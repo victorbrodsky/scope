@@ -1,0 +1,18 @@
+{
+ "study": "q",
+ "protocol": "validation/q-remaining-pathways/protocol.md",
+ "protocol_sha256_registered": "542df4372ff7e013b02b4e7fc7646b2378d7f23c6ae38b1df0062c689a08902c",
+ "registration_tag": "prereg-93.36-final",
+ "build_sha256": {
+  "readable": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341",
+  "minified": "5b412123f17272a36cfa3e01b18695a34c8bae7fcbee50b05f6a8ef4100f66e7"
+ },
+ "started_utc": "2026-12-01T07:23:55Z",
+ "finished_utc": "2026-12-01T08:48:53Z",
+ "git_commit": "a7197a0f8d146224d01cec0bb2fca514b7116ed2",
+ "software": {
+  "R": "Rscript (R) version 4.6.1 (2026-06-24)",
+  "node": "v24.20.0",
+  "python": "3.15.1"
+ }
+}

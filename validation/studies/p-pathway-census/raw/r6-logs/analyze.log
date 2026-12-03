@@ -1,0 +1,9 @@
+pathways 8988 primary 1983
+distinct (status, Total, formula-200, methods-200): 946
+distinct (status, Total, formula-200): 786
+distinct Totals: 511
+
+=== A. One radio varied (the other nine equal): share of value pairs with identical status, Total and Active formula (first 200 chars)
+
+-- phase: pairs 8274, identical 2803
+written raw/analysis.txt, 810 lines

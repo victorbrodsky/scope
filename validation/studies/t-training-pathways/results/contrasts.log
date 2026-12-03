@@ -1,0 +1,51 @@
+autonomous | single-label Se/Sp | cap-imperfect | validation -> {"outcome":"ok","style":"ok","phase":"ok","timing":"ok"} autonomous validation cap-imperfect initial ok 350 
+autonomous | single-label Se/Sp | cap-imperfect | verification of a SaMD -> {"outcome":"ok","style":"ok","phase":"ok","timing":"ok"} autonomous verification-samd cap-imperfect initial ok 176 
+autonomous | single-label Se/Sp | cap-imperfect | verification of an IVD -> {"outcome":"ok","style":"ok","phase":"ok","timing":"ok"} autonomous verification-ivd cap-imperfect initial ok 176 
+autonomous | single-label Se/Sp | cap-imperfect | periodic check -> {"outcome":"ok","style":"ok","phase":"ok","timing":"ok"} autonomous validation cap-imperfect periodic ok 788 
+autonomous | single-label Se/Sp | cap-imperfect | continuous monitoring -> {"outcome":"ok","style":"ok","phase":"ok","timing":"ok"} autonomous validation cap-imperfect continuous ok 350 
+autonomous | single-label Se/Sp | fda | validation -> {"outcome":"ok","style":"ok","phase":"ok","timing":"ok"} autonomous validation fda initial ok 674 
+autonomous | single-label Se/Sp | fda | verification of a SaMD -> {"outcome":"ok","style":"ok","phase":"ok","timing":"ok"} autonomous verification-samd fda initial ok 268 
+autonomous | single-label Se/Sp | fda | verification of an IVD -> {"outcome":"ok","style":"ok","phase":"ok","timing":"ok"} autonomous verification-ivd fda initial ok 268 
+autonomous | single-label Se/Sp | fda | periodic check -> {"outcome":"ok","style":"ok","phase":"ok","timing":"ok"} autonomous validation fda periodic ok 588 
+autonomous | single-label Se/Sp | fda | continuous monitoring -> {"outcome":"ok","style":"ok","phase":"ok","timing":"ok"} autonomous validation fda continuous ok 674 
+autonomous | continuous, binned | cap-imperfect | validation -> {"outcome":"ok","style":"ok","phase":"ok","timing":"ok"} autonomous validation cap-imperfect initial ok 114 
+autonomous | continuous, binned | cap-imperfect | verification of a SaMD -> {"outcome":"ok","style":"ok","phase":"ok","timing":"ok"} autonomous verification-samd cap-imperfect initial ok 104 
+autonomous | continuous, binned | cap-imperfect | verification of an IVD -> {"outcome":"ok","style":"ok","phase":"ok","timing":"ok"} autonomous verification-ivd cap-imperfect initial ok 104 
+autonomous | continuous, binned | cap-imperfect | periodic check -> {"outcome":"ok","style":"ok","phase":"ok","timing":"ok"} autonomous validation cap-imperfect periodic ok 188 
+autonomous | continuous, binned | cap-imperfect | continuous monitoring -> {"outcome":"ok","style":"ok","phase":"ok","timing":"ok"} autonomous validation cap-imperfect continuous ok 114 
+autonomous | continuous, binned | fda | validation -> {"outcome":"ok","style":"ok","phase":"ok","timing":"ok"} autonomous validation fda initial ok 120 
+autonomous | continuous, binned | fda | verification of a SaMD -> {"outcome":"ok","style":"ok","phase":"ok","timing":"ok"} autonomous verification-samd fda initial ok 244 
+autonomous | continuous, binned | fda | verification of an IVD -> {"outcome":"ok","style":"ok","phase":"ok","timing":"ok"} autonomous verification-ivd fda initial ok 244 
+autonomous | continuous, binned | fda | periodic check -> {"outcome":"ok","style":"ok","phase":"ok","timing":"ok"} autonomous validation fda periodic ok 244 
+autonomous | continuous, binned | fda | continuous monitoring -> {"outcome":"ok","style":"ok","phase":"ok","timing":"ok"} autonomous validation fda continuous ok 120 
+autonomous | prognostic | cap-imperfect | validation -> {"outcome":"ok","style":"disabled","phase":"ok","timing":"ok"} autonomous validation cap-gold initial ok 5,007 
+autonomous | prognostic | cap-imperfect | verification of a SaMD -> {"outcome":"ok","style":"disabled","phase":"ok","timing":"ok"} autonomous verification-samd cap-gold initial ok 1,554 
+autonomous | prognostic | cap-imperfect | verification of an IVD -> {"outcome":"ok","style":"disabled","phase":"disabled","timing":"ok"} autonomous validation cap-gold initial ok 5,007 
+autonomous | prognostic | cap-imperfect | periodic check -> {"outcome":"ok","style":"disabled","phase":"ok","timing":"disabled"} autonomous validation cap-gold initial ok 5,007 
+autonomous | prognostic | cap-imperfect | continuous monitoring -> {"outcome":"ok","style":"disabled","phase":"ok","timing":"ok"} autonomous validation cap-gold continuous ok 5,007 
+autonomous | prognostic | fda | validation -> {"outcome":"ok","style":"ok","phase":"ok","timing":"ok"} autonomous validation fda initial ok 7,688 
+autonomous | prognostic | fda | verification of a SaMD -> {"outcome":"ok","style":"ok","phase":"ok","timing":"ok"} autonomous verification-samd fda initial ok 1,554 
+autonomous | prognostic | fda | verification of an IVD -> {"outcome":"ok","style":"ok","phase":"disabled","timing":"ok"} autonomous validation fda initial ok 7,688 
+autonomous | prognostic | fda | periodic check -> {"outcome":"ok","style":"ok","phase":"ok","timing":"disabled"} autonomous validation fda initial ok 7,688 
+autonomous | prognostic | fda | continuous monitoring -> {"outcome":"ok","style":"ok","phase":"ok","timing":"ok"} autonomous validation fda continuous ok 7,688 
+assistive | single-label Se/Sp | cap-imperfect | validation -> {"mode":"ok","outcome":"ok","style":"ok","phase":"ok","timing":"ok"} assistive validation cap-imperfect initial ok 550 
+assistive | single-label Se/Sp | cap-imperfect | verification of a SaMD -> {"mode":"ok","outcome":"ok","style":"ok","phase":"ok","timing":"ok"} assistive verification-samd cap-imperfect initial ok 446 
+assistive | single-label Se/Sp | cap-imperfect | verification of an IVD -> {"mode":"ok","outcome":"ok","style":"ok","phase":"ok","timing":"ok"} assistive verification-ivd cap-imperfect initial ok 446 
+assistive | single-label Se/Sp | cap-imperfect | periodic check -> {"mode":"ok","outcome":"ok","style":"ok","phase":"ok","timing":"ok"} assistive validation cap-imperfect periodic ok 550 
+assistive | single-label Se/Sp | cap-imperfect | continuous monitoring -> {"mode":"ok","outcome":"ok","style":"ok","phase":"ok","timing":"ok"} assistive validation cap-imperfect continuous ok 550 
+assistive | single-label Se/Sp | fda | validation -> {"mode":"ok","outcome":"ok","style":"ok","phase":"ok","timing":"ok"} assistive validation fda initial ok 704 
+assistive | single-label Se/Sp | fda | verification of a SaMD -> {"mode":"ok","outcome":"ok","style":"ok","phase":"ok","timing":"ok"} assistive verification-samd fda initial ok 446 
+assistive | single-label Se/Sp | fda | verification of an IVD -> {"mode":"ok","outcome":"ok","style":"ok","phase":"ok","timing":"ok"} assistive verification-ivd fda initial ok 446 
+assistive | single-label Se/Sp | fda | periodic check -> {"mode":"ok","outcome":"ok","style":"ok","phase":"ok","timing":"ok"} assistive validation fda periodic ok 704 
+assistive | single-label Se/Sp | fda | continuous monitoring -> {"mode":"ok","outcome":"ok","style":"ok","phase":"ok","timing":"ok"} assistive validation fda continuous ok 704 
+hybrid | single-label Se/Sp | cap-imperfect | validation -> {"mode":"ok","outcome":"ok","style":"ok","phase":"ok","timing":"ok"} hybrid validation cap-imperfect initial ok 1,674 
+hybrid | single-label Se/Sp | cap-imperfect | verification of a SaMD -> {"mode":"ok","outcome":"ok","style":"ok","phase":"ok","timing":"ok"} hybrid verification-samd cap-imperfect initial ok 1,264 
+hybrid | single-label Se/Sp | cap-imperfect | verification of an IVD -> {"mode":"ok","outcome":"ok","style":"ok","phase":"ok","timing":"ok"} hybrid verification-ivd cap-imperfect initial ok 1,264 
+hybrid | single-label Se/Sp | cap-imperfect | periodic check -> {"mode":"ok","outcome":"ok","style":"ok","phase":"ok","timing":"ok"} hybrid validation cap-imperfect periodic ok 1,888 
+hybrid | single-label Se/Sp | cap-imperfect | continuous monitoring -> {"mode":"ok","outcome":"ok","style":"ok","phase":"ok","timing":"ok"} hybrid validation cap-imperfect continuous ok 1,674 
+hybrid | single-label Se/Sp | fda | validation -> {"mode":"ok","outcome":"ok","style":"ok","phase":"ok","timing":"ok"} hybrid validation fda initial ok 2,178 
+hybrid | single-label Se/Sp | fda | verification of a SaMD -> {"mode":"ok","outcome":"ok","style":"ok","phase":"ok","timing":"ok"} hybrid verification-samd fda initial ok 1,264 
+hybrid | single-label Se/Sp | fda | verification of an IVD -> {"mode":"ok","outcome":"ok","style":"ok","phase":"ok","timing":"ok"} hybrid verification-ivd fda initial ok 1,264 
+hybrid | single-label Se/Sp | fda | periodic check -> {"mode":"ok","outcome":"ok","style":"ok","phase":"ok","timing":"ok"} hybrid validation fda periodic ok 2,178 
+hybrid | single-label Se/Sp | fda | continuous monitoring -> {"mode":"ok","outcome":"ok","style":"ok","phase":"ok","timing":"ok"} hybrid validation fda continuous ok 2,178 
+wrote results/phase-contrasts.json 50

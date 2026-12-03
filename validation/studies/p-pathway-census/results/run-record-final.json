@@ -1,0 +1,18 @@
+{
+ "study": "p",
+ "protocol": "validation/p-pathway-census/protocol.md",
+ "protocol_sha256_registered": "0cfe804e8f14e650d36dc51a39f32f7bb3e78067f52efb61c34e530a5c6170d8",
+ "registration_tag": "prereg-93.36-final",
+ "build_sha256": {
+  "readable": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341",
+  "minified": "5b412123f17272a36cfa3e01b18695a34c8bae7fcbee50b05f6a8ef4100f66e7"
+ },
+ "started_utc": "2026-12-01T05:33:27Z",
+ "finished_utc": "2026-12-01T08:06:47Z",
+ "git_commit": "06199c2538539b0e7de55c2e36731fd85fac3a09",
+ "software": {
+  "R": "Rscript (R) version 4.6.1 (2026-06-24)",
+  "node": "v24.20.0",
+  "python": "3.15.1"
+ }
+}

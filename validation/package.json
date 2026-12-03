@@ -1,0 +1,10 @@
+{
+  "name": "scope-validation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The browser scripts of the SCOPE validation package: Playwright with Chromium (npm install, then npx playwright install chromium).",
+  "license": "AGPL-3.0-only",
+  "dependencies": {
+    "playwright": "1.63.0"
+  }
+}

@@ -1,0 +1,9 @@
+training-wsi base 1556 shown {"clicked":true,"lo":358,"median":1756,"hi":11438,"status":"ok","K":500,"seed":42,"counts":{"attempted":500,"finite":500,"unattainable":0,"unresolved":0,"failed":0},"priorFields":["DEFF","lc_alpha","l direct 358 11438
+training-wsi rows 33
+training-cnn base 410 shown {"clicked":true,"lo":190,"median":460,"hi":1860,"status":"ok","K":500,"seed":42,"counts":{"attempted":500,"finite":500,"unattainable":0,"unresolved":0,"failed":0},"priorFields":["DEFF","lc_alpha","lc_ direct 190 1860
+training-cnn rows 66
+fine-tuning-imagenet base 1556 shown {"clicked":true,"lo":358,"median":1756,"hi":11438,"status":"ok","K":500,"seed":42,"counts":{"attempted":500,"finite":500,"unattainable":0,"unresolved":0,"failed":0},"priorFields":["DEFF","lc_alpha","l direct 358 11438
+fine-tuning-imagenet rows 99
+fine-tuning-foundation base 120 shown {"clicked":true,"lo":116,"median":124,"hi":406,"status":"ok","K":500,"seed":42,"counts":{"attempted":500,"finite":500,"unattainable":0,"unresolved":0,"failed":0},"priorFields":["DEFF","lc_alpha","lc_b direct 116 406
+fine-tuning-foundation rows 132
+wrote sensitivity.csv 132 figure-data.csv 40

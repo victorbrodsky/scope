@@ -1,0 +1,3 @@
+# SHA-256 of the two builds of SCOPE 93.36 that this study measured: the frozen copies in freeze/calculator-93.36/, equal to freeze/manifest-v93.360.tsv
+5b412123f17272a36cfa3e01b18695a34c8bae7fcbee50b05f6a8ef4100f66e7  index.html
+862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341  pathology-ai-sample-size-calculator.html

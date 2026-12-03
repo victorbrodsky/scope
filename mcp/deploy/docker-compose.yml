@@ -1,0 +1,50 @@
+# The SCOPE MCP server on a small virtual machine (2 vCPU, 4 GB of memory is comfortable), behind Caddy (automatic TLS):
+#   https://<SCOPE_DOMAIN>/scope/        the calculator (Caddy serves the files)
+#   https://<SCOPE_DOMAIN>/scope/mcp     the MCP endpoint (Claude and other clients), /scope/mcp/chatgpt (ChatGPT), /healthz
+# Before the first start, from the server folder (mcp/ in the repository):
+#   node scripts/prepare_static.mjs --repo .. --out static        (the calculator files, with the page interface)
+#   cd deploy && SCOPE_DOMAIN=example.com docker compose up -d --build
+# The domain's A (and AAAA) record must point to the machine, and ports 80 and 443 must be open, for Caddy to obtain the certificate.
+services:
+  scope-mcp:
+    build:
+      context: ..
+      dockerfile: Dockerfile
+    environment:
+      PUBLIC_BASE_URL: "https://${SCOPE_DOMAIN:?set SCOPE_DOMAIN, for example example.com}/scope/"
+      POOL_SIZE: "2"
+      CALL_TIMEOUT_MS: "50000"          # no proxy cuts the call here: it may be raised (Caddy waits)
+      BACKGROUND_CAP_MS: "180000"
+      LOG_LEVEL: "info"
+    init: true
+    shm_size: "1gb"
+    restart: unless-stopped
+    expose:
+      - "8080"
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:8080/healthz').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+  caddy:
+    image: caddy:2.11.9
+    restart: unless-stopped
+    depends_on:
+      - scope-mcp
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    environment:
+      SCOPE_DOMAIN: "${SCOPE_DOMAIN}"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - ../static:/srv/scope:ro
+      - caddy_data:/data
+      - caddy_config:/config
+
+volumes:
+  caddy_data: {}
+  caddy_config: {}

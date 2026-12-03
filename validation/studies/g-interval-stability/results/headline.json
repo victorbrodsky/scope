@@ -1,0 +1,372 @@
+{
+ "scope_version": "93.360",
+ "builds": {
+  "index.html": "21be6acb6befb14739bd5eabb42bf7043dfd3199db5275b3a8302b13e5f9dc74",
+  "pathology-ai-sample-size-calculator.html": "af45e6a915097546f9d5e6563dee278c0a62e1528b221b284e992824460b7278"
+ },
+ "reread": null,
+ "designs": 19,
+ "designs_missing": [],
+ "designs_with_5000_draws": 19,
+ "designs_500_only": [],
+ "endpoints": 38,
+ "endpoints_within_10pct_between_sequences_at_500": 36,
+ "endpoints_at_5000": 38,
+ "endpoints_within_3pct_between_sequences_at_5000": 36,
+ "endpoints_within_all_thresholds_run": 34,
+ "outside": [
+  {
+   "design": "ordinal-gleason",
+   "endpoint": "interval_upper",
+   "sequences_500": 0.10100673392387324,
+   "sequences_5000": 0.004070908674980379
+  },
+  {
+   "design": "prognostic-prostate",
+   "endpoint": "interval_lower",
+   "sequences_500": 0.04403745228812671,
+   "sequences_5000": 0.03916212261769727
+  },
+  {
+   "design": "assistive-reader",
+   "endpoint": "interval_upper",
+   "sequences_500": 0.03080872913992298,
+   "sequences_5000": 0.03495145631067961
+  },
+  {
+   "design": "training-foundation",
+   "endpoint": "interval_upper",
+   "sequences_500": 0.2125340599455041,
+   "sequences_5000": 0.016260162601626018
+  }
+ ],
+ "between_sequences_500": {
+  "all_finite": {
+   "n": 35,
+   "median": 0.017391304347826087,
+   "max": 0.2125340599455041
+  },
+  "lower": {
+   "n": 19,
+   "median": 0.013878572672473458,
+   "max": 0.06324110671936758
+  },
+  "upper_finite": {
+   "n": 16,
+   "median": 0.023382121527034873,
+   "max": 0.2125340599455041
+  },
+  "designs_with_5000_only": {
+   "n": 35,
+   "median": 0.017391304347826087,
+   "max": 0.2125340599455041
+  }
+ },
+ "between_sequences_5000": {
+  "all_finite": {
+   "n": 35,
+   "median": 0.004324865074416422,
+   "max": 0.03916212261769727
+  },
+  "lower": {
+   "n": 19,
+   "median": 0.003193897541447771,
+   "max": 0.03916212261769727
+  },
+  "upper_finite": {
+   "n": 16,
+   "median": 0.004880820057874135,
+   "max": 0.03495145631067961
+  }
+ },
+ "rel_block_sd_500": {
+  "all_finite": {
+   "n": 35,
+   "median": 0.017971681499556115,
+   "max": 0.09188416144838926
+  },
+  "lower": {
+   "n": 19,
+   "median": 0.013869373055542585,
+   "max": 0.04742425081191225
+  },
+  "upper_finite": {
+   "n": 16,
+   "median": 0.021551910742222895,
+   "max": 0.09188416144838926
+  }
+ },
+ "rel_order_statistic_se_5000": {
+  "all_finite": {
+   "n": 35,
+   "median": 0.005949552920078996,
+   "max": 0.02895752895752896
+  },
+  "lower": {
+   "n": 19,
+   "median": 0.0046392754819152724,
+   "max": 0.01647744393941134
+  },
+  "upper_finite": {
+   "n": 16,
+   "median": 0.006509226391142419,
+   "max": 0.02895752895752896
+  }
+ },
+ "unbounded_upper": [
+  {
+   "design": "binned-ki67",
+   "unattainable_pooled": 579,
+   "pooled_draws": 10000,
+   "blocks_unbounded_of_20": 20
+  },
+  {
+   "design": "prognostic-prostate",
+   "unattainable_pooled": 349,
+   "pooled_draws": 10000,
+   "blocks_unbounded_of_20": 19
+  },
+  {
+   "design": "hybrid",
+   "unattainable_pooled": 285,
+   "pooled_draws": 10000,
+   "blocks_unbounded_of_20": 12
+  }
+ ],
+ "draws": {
+  "total": 190000,
+  "finite": 188772,
+  "unattainable": 1228,
+  "unresolved": 0,
+  "failed": 0
+ },
+ "status_accounting": {
+  "designs_all_checks_hold": 19,
+  "designs_failing": [],
+  "page_runs_incomplete": [],
+  "page_runs_unbounded": [
+   {
+    "design": "binned-ki67",
+    "printed": "261 – unbounded (35/500 draws unattainable)"
+   },
+   {
+    "design": "prognostic-prostate",
+    "printed": "8,756 – unbounded (18/500 draws unattainable)"
+   },
+   {
+    "design": "hybrid",
+    "printed": "1,044 – unbounded (15/500 draws unattainable)"
+   }
+  ],
+  "designs_with_unattainable_draws": [
+   {
+    "design": "binned-ki67",
+    "pooled_draws": 10000,
+    "unattainable": 579,
+    "share": 0.0579,
+    "wilson": [
+     0.053489917857932376,
+     0.06264961350141986
+    ]
+   },
+   {
+    "design": "prognostic-prostate",
+    "pooled_draws": 10000,
+    "unattainable": 349,
+    "share": 0.0349,
+    "wilson": [
+     0.03147780239685026,
+     0.03867939288755309
+    ]
+   },
+   {
+    "design": "assistive-reader",
+    "pooled_draws": 10000,
+    "unattainable": 15,
+    "share": 0.0015,
+    "wilson": [
+     0.0009092618255931228,
+     0.002473584549971443
+    ]
+   },
+   {
+    "design": "hybrid",
+    "pooled_draws": 10000,
+    "unattainable": 285,
+    "share": 0.0285,
+    "wilson": [
+     0.025415349812625856,
+     0.031946760650922175
+    ]
+   }
+  ],
+  "designs_with_unresolved_draws": [],
+  "designs_with_failed_draws": [],
+  "total_outside_page_interval": []
+ },
+ "unit_plans": [
+  {
+   "design": "units-in-part",
+   "seed": 42,
+   "draws": 5000,
+   "criterion_met": true,
+   "max_relative_error_of_product": 0
+  },
+  {
+   "design": "units-in-part",
+   "seed": 20261122,
+   "draws": 5000,
+   "criterion_met": true,
+   "max_relative_error_of_product": 0
+  },
+  {
+   "design": "units-in-part-040",
+   "seed": 42,
+   "draws": 5000,
+   "criterion_met": true,
+   "max_relative_error_of_product": 0
+  },
+  {
+   "design": "units-in-part-040",
+   "seed": 20261122,
+   "draws": 5000,
+   "criterion_met": true,
+   "max_relative_error_of_product": 0
+  },
+  {
+   "design": "units-in-part-040-parts",
+   "seed": 42,
+   "draws": 5000,
+   "criterion_met": true,
+   "max_relative_error_of_product": 0
+  },
+  {
+   "design": "units-in-part-040-parts",
+   "seed": 20261122,
+   "draws": 5000,
+   "criterion_met": true,
+   "max_relative_error_of_product": 0
+  }
+ ],
+ "derived_cards": {
+  "checked": 131,
+  "printed_equal": 131,
+  "own_percentiles": 16,
+  "records_compared": 66,
+  "records_equal": 66,
+  "not_counts": 26,
+  "strata_rows_without_interval": [],
+  "designs_with_cards": 19,
+  "designs_all_printed_equal": 19,
+  "designs_all_records_equal": 19,
+  "differing": []
+ },
+ "rounding_overhead": [
+  {
+   "design": "fda-mcc",
+   "d": 1,
+   "total_shown": "340",
+   "unrounded_total": 338.1052631578948
+  },
+  {
+   "design": "cap-auroc",
+   "d": 1,
+   "total_shown": "150",
+   "unrounded_total": 148.21052631578948
+  },
+  {
+   "design": "multi-label",
+   "d": 1,
+   "total_shown": "572",
+   "unrounded_total": 570.2104611856566
+  },
+  {
+   "design": "ordinal-gleason",
+   "d": 1,
+   "total_shown": "185",
+   "unrounded_total": 183.33333333333337
+  },
+  {
+   "design": "binned-ki67",
+   "d": 2,
+   "total_shown": "742",
+   "unrounded_total": 739.4444444444445
+  },
+  {
+   "design": "prognostic-prostate",
+   "d": 2,
+   "total_shown": "28,384",
+   "unrounded_total": 28381.100000000002
+  },
+  {
+   "design": "periodic-er",
+   "d": 1,
+   "total_shown": "120",
+   "unrounded_total": 118.88888888888889
+  },
+  {
+   "design": "periodic-prostate01",
+   "d": 1,
+   "total_shown": "408",
+   "unrounded_total": 406.66666666666663
+  },
+  {
+   "design": "units-in-part",
+   "d": 1,
+   "total_shown": "1,796",
+   "unrounded_total": 1794.7368421052633
+  },
+  {
+   "design": "units-in-part-040",
+   "d": 1,
+   "total_shown": "5,038",
+   "unrounded_total": 5036.842105263158
+  }
+ ],
+ "identity_page_500": "19 of 19",
+ "parity": {
+  "readable_identical": "7 of 7",
+  "worker_500_identical": "7 of 7",
+  "worker_5000_identical": "2 of 2",
+  "designs": {
+   "readable": [
+    "default-cap-imperfect",
+    "binned-ki67",
+    "hybrid",
+    "assistive-reader",
+    "units-in-part",
+    "units-in-part-040",
+    "units-in-part-040-parts"
+   ],
+   "worker500": [
+    "default-cap-imperfect",
+    "binned-ki67",
+    "hybrid",
+    "assistive-reader",
+    "units-in-part",
+    "units-in-part-040",
+    "units-in-part-040-parts"
+   ],
+   "worker5000": [
+    "default-cap-imperfect",
+    "binned-ki67"
+   ]
+  }
+ },
+ "page_run_500_seconds": {
+  "n": 19,
+  "median": 19.98,
+  "max": 127.856
+ },
+ "seeds": [
+  42,
+  20261122
+ ],
+ "seed_rule": "fixed seed 42, xorshift32; reader attrition from a second xorshift32 stream seeded 42 XOR 0x9E3779B9; K draws are the first K of the sequence",
+ "criteria": {
+  "reproducibility": "exact identity of endpoints, status and counts (page run against draws 1 to 500; readable against compressed build; worker against page)",
+  "movement": "between sequences: within 3% at 5,000 draws and within 10% at 500 draws, each endpoint",
+  "status_accounting": "counts add up; status rule; reasons consistent with states; printed text and methods clause state the printed limits (outward rounding plus the card rounding overhead) and the counts; a finite interval with unattainable draws states their number in both marker tooltips and the methods; no failed draw; every interval printed beside another count equals its rule recomputed from the draws, and every record of the published result agrees",
+  "unit_plans": "combined effect = drawn part-level effect times recomputed unit effect in every draw; part-level effect within 1 to 5"
+ }
+}

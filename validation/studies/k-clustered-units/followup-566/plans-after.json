@@ -1,0 +1,1069 @@
+{
+ "build": "pathology-ai-sample-size-calculator.html",
+ "sha256": "1de34967613baa46b929cbe4227f8fb008a40d593a714745b5bbd08919077f1e",
+ "note": "the sixth-build calculator scripts with #566 (A2 and its follow-up, with the exact check at equal yields), then #672 (calculator); not the frozen build: run.sh reads the frozen build",
+ "plans": [
+  {
+   "id": "imp-cv0-0.02",
+   "kind": "imp",
+   "cv": 0,
+   "rho": 0.02,
+   "miss": [],
+   "status": "ok",
+   "nTotal": 1136.6399999999999,
+   "perRowEval": [
+    384,
+    384
+   ],
+   "perRowTarget": [
+    568.3199999999999,
+    568.3199999999999
+   ],
+   "D": 1.48,
+   "Dmodel": 1.48,
+   "Du": 1.48,
+   "check": "not-applicable",
+   "reason": "pathway",
+   "checkParts": null,
+   "alpha": null,
+   "n0check": null,
+   "ls": null,
+   "total": "1,138",
+   "parts": "46",
+   "version": "93.360"
+  },
+  {
+   "id": "imp-cv0-0.1",
+   "kind": "imp",
+   "cv": 0,
+   "rho": 0.1,
+   "miss": [],
+   "status": "ok",
+   "nTotal": 2611.2000000000003,
+   "perRowEval": [
+    384,
+    384
+   ],
+   "perRowTarget": [
+    1305.6000000000001,
+    1305.6000000000001
+   ],
+   "D": 3.4000000000000004,
+   "Dmodel": 3.4000000000000004,
+   "Du": 3.4000000000000004,
+   "check": "not-applicable",
+   "reason": "pathway",
+   "checkParts": null,
+   "alpha": null,
+   "n0check": null,
+   "ls": null,
+   "total": "2,612",
+   "parts": "105",
+   "version": "93.360"
+  },
+  {
+   "id": "imp-cv0-0.4",
+   "kind": "imp",
+   "cv": 0,
+   "rho": 0.4,
+   "miss": [],
+   "status": "ok",
+   "nTotal": 8140.800000000001,
+   "perRowEval": [
+    384,
+    384
+   ],
+   "perRowTarget": [
+    4070.4000000000005,
+    4070.4000000000005
+   ],
+   "D": 10.600000000000001,
+   "Dmodel": 10.600000000000001,
+   "Du": 10.600000000000001,
+   "check": "not-applicable",
+   "reason": "pathway",
+   "checkParts": null,
+   "alpha": null,
+   "n0check": null,
+   "ls": null,
+   "total": "8,142",
+   "parts": "326",
+   "version": "93.360"
+  },
+  {
+   "id": "imp-cv0.5-0.02",
+   "kind": "imp",
+   "cv": 0.5,
+   "rho": 0.02,
+   "miss": [],
+   "status": "ok",
+   "nTotal": 1232.6399999999999,
+   "perRowEval": [
+    384,
+    384
+   ],
+   "perRowTarget": [
+    616.3199999999999,
+    616.3199999999999
+   ],
+   "D": 1.605,
+   "Dmodel": 1.605,
+   "Du": 1.605,
+   "check": "not-applicable",
+   "reason": "variable-yield",
+   "checkParts": null,
+   "alpha": null,
+   "n0check": null,
+   "ls": null,
+   "total": "1,234",
+   "parts": "50",
+   "version": "93.360"
+  },
+  {
+   "id": "imp-cv0.5-0.1",
+   "kind": "imp",
+   "cv": 0.5,
+   "rho": 0.1,
+   "miss": [],
+   "status": "ok",
+   "nTotal": 3091.2000000000003,
+   "perRowEval": [
+    384,
+    384
+   ],
+   "perRowTarget": [
+    1545.6000000000001,
+    1545.6000000000001
+   ],
+   "D": 4.025,
+   "Dmodel": 4.025,
+   "Du": 4.025,
+   "check": "not-applicable",
+   "reason": "variable-yield",
+   "checkParts": null,
+   "alpha": null,
+   "n0check": null,
+   "ls": null,
+   "total": "3,092",
+   "parts": "124",
+   "version": "93.360"
+  },
+  {
+   "id": "imp-cv0.5-0.4",
+   "kind": "imp",
+   "cv": 0.5,
+   "rho": 0.4,
+   "miss": [],
+   "status": "ok",
+   "nTotal": 10060.800000000001,
+   "perRowEval": [
+    384,
+    384
+   ],
+   "perRowTarget": [
+    5030.400000000001,
+    5030.400000000001
+   ],
+   "D": 13.100000000000001,
+   "Dmodel": 13.100000000000001,
+   "Du": 13.100000000000001,
+   "check": "not-applicable",
+   "reason": "variable-yield",
+   "checkParts": null,
+   "alpha": null,
+   "n0check": null,
+   "ls": null,
+   "total": "10,062",
+   "parts": "403",
+   "version": "93.360"
+  },
+  {
+   "id": "ba-cv0-0.02",
+   "kind": "ba",
+   "cv": 0,
+   "rho": 0.02,
+   "miss": [],
+   "status": "ok",
+   "nTotal": 340.4,
+   "perRowEval": [
+    115,
+    115
+   ],
+   "perRowTarget": [
+    170.2,
+    170.2
+   ],
+   "D": 1.48,
+   "Dmodel": 1.48,
+   "Du": 1.48,
+   "check": "not-applicable",
+   "reason": "pathway",
+   "checkParts": null,
+   "alpha": null,
+   "n0check": null,
+   "ls": null,
+   "total": "342",
+   "parts": "14",
+   "version": "93.360"
+  },
+  {
+   "id": "ba-cv0-0.1",
+   "kind": "ba",
+   "cv": 0,
+   "rho": 0.1,
+   "miss": [],
+   "status": "ok",
+   "nTotal": 782.0000000000001,
+   "perRowEval": [
+    115,
+    115
+   ],
+   "perRowTarget": [
+    391,
+    391
+   ],
+   "D": 3.4000000000000004,
+   "Dmodel": 3.4000000000000004,
+   "Du": 3.4000000000000004,
+   "check": "not-applicable",
+   "reason": "pathway",
+   "checkParts": null,
+   "alpha": null,
+   "n0check": null,
+   "ls": null,
+   "total": "783",
+   "parts": "32",
+   "version": "93.360"
+  },
+  {
+   "id": "ba-cv0-0.4",
+   "kind": "ba",
+   "cv": 0,
+   "rho": 0.4,
+   "miss": [],
+   "status": "ok",
+   "nTotal": 2438.0000000000005,
+   "perRowEval": [
+    115,
+    115
+   ],
+   "perRowTarget": [
+    1219,
+    1219
+   ],
+   "D": 10.600000000000001,
+   "Dmodel": 10.600000000000001,
+   "Du": 10.600000000000001,
+   "check": "not-applicable",
+   "reason": "pathway",
+   "checkParts": null,
+   "alpha": null,
+   "n0check": null,
+   "ls": null,
+   "total": "2,439",
+   "parts": "98",
+   "version": "93.360"
+  },
+  {
+   "id": "ba-cv0.5-0.02",
+   "kind": "ba",
+   "cv": 0.5,
+   "rho": 0.02,
+   "miss": [],
+   "status": "ok",
+   "nTotal": 369.15,
+   "perRowEval": [
+    115,
+    115
+   ],
+   "perRowTarget": [
+    184.575,
+    184.575
+   ],
+   "D": 1.605,
+   "Dmodel": 1.605,
+   "Du": 1.605,
+   "check": "not-applicable",
+   "reason": "variable-yield",
+   "checkParts": null,
+   "alpha": null,
+   "n0check": null,
+   "ls": null,
+   "total": "370",
+   "parts": "15",
+   "version": "93.360"
+  },
+  {
+   "id": "ba-cv0.5-0.1",
+   "kind": "ba",
+   "cv": 0.5,
+   "rho": 0.1,
+   "miss": [],
+   "status": "ok",
+   "nTotal": 925.7500000000001,
+   "perRowEval": [
+    115,
+    115
+   ],
+   "perRowTarget": [
+    462.87500000000006,
+    462.87500000000006
+   ],
+   "D": 4.025,
+   "Dmodel": 4.025,
+   "Du": 4.025,
+   "check": "not-applicable",
+   "reason": "variable-yield",
+   "checkParts": null,
+   "alpha": null,
+   "n0check": null,
+   "ls": null,
+   "total": "926",
+   "parts": "38",
+   "version": "93.360"
+  },
+  {
+   "id": "ba-cv0.5-0.4",
+   "kind": "ba",
+   "cv": 0.5,
+   "rho": 0.4,
+   "miss": [],
+   "status": "ok",
+   "nTotal": 3013.0000000000005,
+   "perRowEval": [
+    115,
+    115
+   ],
+   "perRowTarget": [
+    1506.5000000000002,
+    1506.5000000000002
+   ],
+   "D": 13.100000000000001,
+   "Dmodel": 13.100000000000001,
+   "Du": 13.100000000000001,
+   "check": "not-applicable",
+   "reason": "variable-yield",
+   "checkParts": null,
+   "alpha": null,
+   "n0check": null,
+   "ls": null,
+   "total": "3,014",
+   "parts": "121",
+   "version": "93.360"
+  },
+  {
+   "id": "mcc-cv0-0.02",
+   "kind": "mcc",
+   "cv": 0,
+   "rho": 0.02,
+   "miss": [],
+   "status": "ok",
+   "nTotal": 353.71999999999997,
+   "perRowEval": [
+    119.49999999999999,
+    119.49999999999999
+   ],
+   "perRowTarget": [
+    176.85999999999999,
+    176.85999999999999
+   ],
+   "D": 1.48,
+   "Dmodel": 1.48,
+   "Du": 1.48,
+   "check": "not-applicable",
+   "reason": "pathway",
+   "checkParts": null,
+   "alpha": null,
+   "n0check": null,
+   "ls": null,
+   "total": "354",
+   "parts": "15",
+   "version": "93.360"
+  },
+  {
+   "id": "mcc-cv0-0.1",
+   "kind": "mcc",
+   "cv": 0,
+   "rho": 0.1,
+   "miss": [],
+   "status": "ok",
+   "nTotal": 812.6000000000001,
+   "perRowEval": [
+    119.50000000000001,
+    119.50000000000001
+   ],
+   "perRowTarget": [
+    406.30000000000007,
+    406.30000000000007
+   ],
+   "D": 3.4000000000000004,
+   "Dmodel": 3.4000000000000004,
+   "Du": 3.4000000000000004,
+   "check": "not-applicable",
+   "reason": "pathway",
+   "checkParts": null,
+   "alpha": null,
+   "n0check": null,
+   "ls": null,
+   "total": "814",
+   "parts": "33",
+   "version": "93.360"
+  },
+  {
+   "id": "mcc-cv0-0.4",
+   "kind": "mcc",
+   "cv": 0,
+   "rho": 0.4,
+   "miss": [],
+   "status": "ok",
+   "nTotal": 2533.4000000000005,
+   "perRowEval": [
+    119.50000000000001,
+    119.50000000000001
+   ],
+   "perRowTarget": [
+    1266.7000000000003,
+    1266.7000000000003
+   ],
+   "D": 10.600000000000001,
+   "Dmodel": 10.600000000000001,
+   "Du": 10.600000000000001,
+   "check": "not-applicable",
+   "reason": "pathway",
+   "checkParts": null,
+   "alpha": null,
+   "n0check": null,
+   "ls": null,
+   "total": "2,534",
+   "parts": "102",
+   "version": "93.360"
+  },
+  {
+   "id": "mcc-cv0.5-0.02",
+   "kind": "mcc",
+   "cv": 0.5,
+   "rho": 0.02,
+   "miss": [],
+   "status": "ok",
+   "nTotal": 383.59499999999997,
+   "perRowEval": [
+    119.49999999999999,
+    119.49999999999999
+   ],
+   "perRowTarget": [
+    191.79749999999999,
+    191.79749999999999
+   ],
+   "D": 1.605,
+   "Dmodel": 1.605,
+   "Du": 1.605,
+   "check": "not-applicable",
+   "reason": "variable-yield",
+   "checkParts": null,
+   "alpha": null,
+   "n0check": null,
+   "ls": null,
+   "total": "384",
+   "parts": "16",
+   "version": "93.360"
+  },
+  {
+   "id": "mcc-cv0.5-0.1",
+   "kind": "mcc",
+   "cv": 0.5,
+   "rho": 0.1,
+   "miss": [],
+   "status": "ok",
+   "nTotal": 961.9750000000001,
+   "perRowEval": [
+    119.5,
+    119.5
+   ],
+   "perRowTarget": [
+    480.98750000000007,
+    480.98750000000007
+   ],
+   "D": 4.025,
+   "Dmodel": 4.025,
+   "Du": 4.025,
+   "check": "not-applicable",
+   "reason": "variable-yield",
+   "checkParts": null,
+   "alpha": null,
+   "n0check": null,
+   "ls": null,
+   "total": "962",
+   "parts": "39",
+   "version": "93.360"
+  },
+  {
+   "id": "mcc-cv0.5-0.4",
+   "kind": "mcc",
+   "cv": 0.5,
+   "rho": 0.4,
+   "miss": [],
+   "status": "ok",
+   "nTotal": 3130.9000000000005,
+   "perRowEval": [
+    119.50000000000001,
+    119.50000000000001
+   ],
+   "perRowTarget": [
+    1565.4500000000003,
+    1565.4500000000003
+   ],
+   "D": 13.100000000000001,
+   "Dmodel": 13.100000000000001,
+   "Du": 13.100000000000001,
+   "check": "not-applicable",
+   "reason": "variable-yield",
+   "checkParts": null,
+   "alpha": null,
+   "n0check": null,
+   "ls": null,
+   "total": "3,132",
+   "parts": "126",
+   "version": "93.360"
+  },
+  {
+   "id": "f1-cv0-0.02",
+   "kind": "f1",
+   "cv": 0,
+   "rho": 0.02,
+   "miss": [],
+   "status": "ok",
+   "nTotal": 362.6,
+   "perRowEval": [
+    122.50000000000001,
+    122.50000000000001
+   ],
+   "perRowTarget": [
+    181.3,
+    181.3
+   ],
+   "D": 1.48,
+   "Dmodel": 1.48,
+   "Du": 1.48,
+   "check": "not-applicable",
+   "reason": "pathway",
+   "checkParts": null,
+   "alpha": null,
+   "n0check": null,
+   "ls": null,
+   "total": "364",
+   "parts": "15",
+   "version": "93.360"
+  },
+  {
+   "id": "f1-cv0-0.1",
+   "kind": "f1",
+   "cv": 0,
+   "rho": 0.1,
+   "miss": [],
+   "status": "ok",
+   "nTotal": 833.0000000000001,
+   "perRowEval": [
+    122.5,
+    122.5
+   ],
+   "perRowTarget": [
+    416.50000000000006,
+    416.50000000000006
+   ],
+   "D": 3.4000000000000004,
+   "Dmodel": 3.4000000000000004,
+   "Du": 3.4000000000000004,
+   "check": "not-applicable",
+   "reason": "pathway",
+   "checkParts": null,
+   "alpha": null,
+   "n0check": null,
+   "ls": null,
+   "total": "834",
+   "parts": "34",
+   "version": "93.360"
+  },
+  {
+   "id": "f1-cv0-0.4",
+   "kind": "f1",
+   "cv": 0,
+   "rho": 0.4,
+   "miss": [],
+   "status": "ok",
+   "nTotal": 2597.0000000000005,
+   "perRowEval": [
+    122.5,
+    122.5
+   ],
+   "perRowTarget": [
+    1298.5000000000002,
+    1298.5000000000002
+   ],
+   "D": 10.600000000000001,
+   "Dmodel": 10.600000000000001,
+   "Du": 10.600000000000001,
+   "check": "not-applicable",
+   "reason": "pathway",
+   "checkParts": null,
+   "alpha": null,
+   "n0check": null,
+   "ls": null,
+   "total": "2,598",
+   "parts": "104",
+   "version": "93.360"
+  },
+  {
+   "id": "f1-cv0.5-0.02",
+   "kind": "f1",
+   "cv": 0.5,
+   "rho": 0.02,
+   "miss": [],
+   "status": "ok",
+   "nTotal": 393.225,
+   "perRowEval": [
+    122.50000000000001,
+    122.50000000000001
+   ],
+   "perRowTarget": [
+    196.6125,
+    196.6125
+   ],
+   "D": 1.605,
+   "Dmodel": 1.605,
+   "Du": 1.605,
+   "check": "not-applicable",
+   "reason": "variable-yield",
+   "checkParts": null,
+   "alpha": null,
+   "n0check": null,
+   "ls": null,
+   "total": "394",
+   "parts": "16",
+   "version": "93.360"
+  },
+  {
+   "id": "f1-cv0.5-0.1",
+   "kind": "f1",
+   "cv": 0.5,
+   "rho": 0.1,
+   "miss": [],
+   "status": "ok",
+   "nTotal": 986.1250000000001,
+   "perRowEval": [
+    122.5,
+    122.5
+   ],
+   "perRowTarget": [
+    493.06250000000006,
+    493.06250000000006
+   ],
+   "D": 4.025,
+   "Dmodel": 4.025,
+   "Du": 4.025,
+   "check": "not-applicable",
+   "reason": "variable-yield",
+   "checkParts": null,
+   "alpha": null,
+   "n0check": null,
+   "ls": null,
+   "total": "988",
+   "parts": "40",
+   "version": "93.360"
+  },
+  {
+   "id": "f1-cv0.5-0.4",
+   "kind": "f1",
+   "cv": 0.5,
+   "rho": 0.4,
+   "miss": [],
+   "status": "ok",
+   "nTotal": 3209.5000000000005,
+   "perRowEval": [
+    122.5,
+    122.5
+   ],
+   "perRowTarget": [
+    1604.7500000000002,
+    1604.7500000000002
+   ],
+   "D": 13.100000000000001,
+   "Dmodel": 13.100000000000001,
+   "Du": 13.100000000000001,
+   "check": "not-applicable",
+   "reason": "variable-yield",
+   "checkParts": null,
+   "alpha": null,
+   "n0check": null,
+   "ls": null,
+   "total": "3,210",
+   "parts": "129",
+   "version": "93.360"
+  },
+  {
+   "id": "hybq0-drift-cv0-0.02",
+   "kind": "hybq0-drift",
+   "cv": 0,
+   "rho": 0.02,
+   "miss": [],
+   "status": "ok",
+   "nTotal": 600,
+   "perRowEval": [
+    180,
+    180
+   ],
+   "perRowTarget": [
+    300,
+    300
+   ],
+   "D": 1.6666666666666667,
+   "Dmodel": 1.48,
+   "Du": 1.48,
+   "check": "ok",
+   "reason": null,
+   "checkParts": 24,
+   "alpha": 0.025,
+   "n0check": 180,
+   "ls": null,
+   "total": "600",
+   "parts": "24",
+   "version": "93.360"
+  },
+  {
+   "id": "hybq0-drift-cv0-0.1",
+   "kind": "hybq0-drift",
+   "cv": 0,
+   "rho": 0.1,
+   "miss": [],
+   "status": "ok",
+   "nTotal": 1250,
+   "perRowEval": [
+    180,
+    180
+   ],
+   "perRowTarget": [
+    625,
+    625
+   ],
+   "D": 3.4722222222222223,
+   "Dmodel": 3.4000000000000004,
+   "Du": 3.4000000000000004,
+   "check": "ok",
+   "reason": null,
+   "checkParts": 50,
+   "alpha": 0.025,
+   "n0check": 180,
+   "ls": null,
+   "total": "1,250",
+   "parts": "50",
+   "version": "93.360"
+  },
+  {
+   "id": "hybq0-drift-cv0-0.4",
+   "kind": "hybq0-drift",
+   "cv": 0,
+   "rho": 0.4,
+   "miss": [],
+   "status": "ok",
+   "nTotal": 4000,
+   "perRowEval": [
+    180,
+    180
+   ],
+   "perRowTarget": [
+    2000,
+    2000
+   ],
+   "D": 11.11111111111111,
+   "Dmodel": 10.600000000000001,
+   "Du": 10.600000000000001,
+   "check": "ok",
+   "reason": null,
+   "checkParts": 160,
+   "alpha": 0.025,
+   "n0check": 180,
+   "ls": null,
+   "total": "4,000",
+   "parts": "160",
+   "version": "93.360"
+  },
+  {
+   "id": "hybq0-drift-cv0.5-0.02",
+   "kind": "hybq0-drift",
+   "cv": 0.5,
+   "rho": 0.02,
+   "miss": [],
+   "status": "ok",
+   "nTotal": 650,
+   "perRowEval": [
+    180,
+    180
+   ],
+   "perRowTarget": [
+    325,
+    325
+   ],
+   "D": 1.8055555555555556,
+   "Dmodel": 1.605,
+   "Du": 1.605,
+   "check": "not-applicable",
+   "reason": "variable-yield",
+   "checkParts": null,
+   "alpha": 0.025,
+   "n0check": null,
+   "ls": {
+    "n0": 180,
+    "nLS": 185
+   },
+   "total": "650",
+   "parts": "26",
+   "version": "93.360"
+  },
+  {
+   "id": "hybq0-drift-cv0.5-0.1",
+   "kind": "hybq0-drift",
+   "cv": 0.5,
+   "rho": 0.1,
+   "miss": [],
+   "status": "ok",
+   "nTotal": 1489.25000000016,
+   "perRowEval": [
+    180,
+    180
+   ],
+   "perRowTarget": [
+    744.62500000008,
+    744.62500000008
+   ],
+   "D": 4.136805555556,
+   "Dmodel": 4.025,
+   "Du": 4.025,
+   "check": "not-applicable",
+   "reason": "variable-yield",
+   "checkParts": null,
+   "alpha": 0.025,
+   "n0check": null,
+   "ls": {
+    "n0": 180,
+    "nLS": 185
+   },
+   "total": "1,490",
+   "parts": "60",
+   "version": "93.360"
+  },
+  {
+   "id": "hybq0-drift-cv0.5-0.4",
+   "kind": "hybq0-drift",
+   "cv": 0.5,
+   "rho": 0.4,
+   "miss": [],
+   "status": "ok",
+   "nTotal": 4950,
+   "perRowEval": [
+    180,
+    180
+   ],
+   "perRowTarget": [
+    2475,
+    2475
+   ],
+   "D": 13.75,
+   "Dmodel": 13.100000000000001,
+   "Du": 13.100000000000001,
+   "check": "not-applicable",
+   "reason": "variable-yield",
+   "checkParts": null,
+   "alpha": 0.025,
+   "n0check": null,
+   "ls": {
+    "n0": 180,
+    "nLS": 185
+   },
+   "total": "4,950",
+   "parts": "198",
+   "version": "93.360"
+  },
+  {
+   "id": "aut-drift-cv0-0.02",
+   "kind": "aut-drift",
+   "cv": 0,
+   "rho": 0.02,
+   "miss": [],
+   "status": "ok",
+   "nTotal": 600,
+   "perRowEval": [
+    180,
+    180
+   ],
+   "perRowTarget": [
+    300,
+    300
+   ],
+   "D": 1.6666666666666667,
+   "Dmodel": 1.48,
+   "Du": 1.48,
+   "check": "ok",
+   "reason": null,
+   "checkParts": 24,
+   "alpha": 0.025,
+   "n0check": 180,
+   "ls": null,
+   "total": "600",
+   "parts": "24",
+   "version": "93.360"
+  },
+  {
+   "id": "aut-drift-cv0-0.1",
+   "kind": "aut-drift",
+   "cv": 0,
+   "rho": 0.1,
+   "miss": [],
+   "status": "ok",
+   "nTotal": 1250,
+   "perRowEval": [
+    180,
+    180
+   ],
+   "perRowTarget": [
+    625,
+    625
+   ],
+   "D": 3.4722222222222223,
+   "Dmodel": 3.4000000000000004,
+   "Du": 3.4000000000000004,
+   "check": "ok",
+   "reason": null,
+   "checkParts": 50,
+   "alpha": 0.025,
+   "n0check": 180,
+   "ls": null,
+   "total": "1,250",
+   "parts": "50",
+   "version": "93.360"
+  },
+  {
+   "id": "aut-drift-cv0-0.4",
+   "kind": "aut-drift",
+   "cv": 0,
+   "rho": 0.4,
+   "miss": [],
+   "status": "ok",
+   "nTotal": 4000,
+   "perRowEval": [
+    180,
+    180
+   ],
+   "perRowTarget": [
+    2000,
+    2000
+   ],
+   "D": 11.11111111111111,
+   "Dmodel": 10.600000000000001,
+   "Du": 10.600000000000001,
+   "check": "ok",
+   "reason": null,
+   "checkParts": 160,
+   "alpha": 0.025,
+   "n0check": 180,
+   "ls": null,
+   "total": "4,000",
+   "parts": "160",
+   "version": "93.360"
+  },
+  {
+   "id": "aut-drift-cv0.5-0.02",
+   "kind": "aut-drift",
+   "cv": 0.5,
+   "rho": 0.02,
+   "miss": [],
+   "status": "ok",
+   "nTotal": 650,
+   "perRowEval": [
+    180,
+    180
+   ],
+   "perRowTarget": [
+    325,
+    325
+   ],
+   "D": 1.8055555555555556,
+   "Dmodel": 1.605,
+   "Du": 1.605,
+   "check": "not-applicable",
+   "reason": "variable-yield",
+   "checkParts": null,
+   "alpha": 0.025,
+   "n0check": null,
+   "ls": {
+    "n0": 180,
+    "nLS": 185
+   },
+   "total": "650",
+   "parts": "26",
+   "version": "93.360"
+  },
+  {
+   "id": "aut-drift-cv0.5-0.1",
+   "kind": "aut-drift",
+   "cv": 0.5,
+   "rho": 0.1,
+   "miss": [],
+   "status": "ok",
+   "nTotal": 1489.25000000016,
+   "perRowEval": [
+    180,
+    180
+   ],
+   "perRowTarget": [
+    744.62500000008,
+    744.62500000008
+   ],
+   "D": 4.136805555556,
+   "Dmodel": 4.025,
+   "Du": 4.025,
+   "check": "not-applicable",
+   "reason": "variable-yield",
+   "checkParts": null,
+   "alpha": 0.025,
+   "n0check": null,
+   "ls": {
+    "n0": 180,
+    "nLS": 185
+   },
+   "total": "1,490",
+   "parts": "60",
+   "version": "93.360"
+  },
+  {
+   "id": "aut-drift-cv0.5-0.4",
+   "kind": "aut-drift",
+   "cv": 0.5,
+   "rho": 0.4,
+   "miss": [],
+   "status": "ok",
+   "nTotal": 4950,
+   "perRowEval": [
+    180,
+    180
+   ],
+   "perRowTarget": [
+    2475,
+    2475
+   ],
+   "D": 13.75,
+   "Dmodel": 13.100000000000001,
+   "Du": 13.100000000000001,
+   "check": "not-applicable",
+   "reason": "variable-yield",
+   "checkParts": null,
+   "alpha": 0.025,
+   "n0check": null,
+   "ls": {
+    "n0": 180,
+    "nLS": 185
+   },
+   "total": "4,950",
+   "parts": "198",
+   "version": "93.360"
+  }
+ ]
+}

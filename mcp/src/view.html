@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S.C.O.P.E. calculator</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff; --fg: #1c2330; --muted: #556072; --line: #d5dbe5; --accent: #1d5bb8; --btn: #eef2f8; --btn-fg: #1c2330;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg: #15181e; --fg: #e7eaf0; --muted: #a2abba; --line: #343b47; --accent: #86b4ff; --btn: #232a35; --btn-fg: #e7eaf0; }
+  }
+  :root[data-theme="dark"] { --bg: #15181e; --fg: #e7eaf0; --muted: #a2abba; --line: #343b47; --accent: #86b4ff; --btn: #232a35; --btn-fg: #e7eaf0; }
+  html, body { margin: 0; padding: 0; background: var(--color-background-primary, var(--bg)); color: var(--color-text-primary, var(--fg)); }
+  body { font: 14px/1.45 var(--font-sans, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif); }
+  .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; padding: 8px 12px; border-bottom: 1px solid var(--line); }
+  .name { font-weight: 600; margin-right: auto; }
+  .headline { color: var(--muted); font-size: 13px; flex: 1 1 100%; order: 3; overflow-wrap: anywhere; }
+  .headline:empty { display: none; }
+  button, a.btn { font: inherit; font-size: 13px; min-height: 32px; padding: 4px 12px; border-radius: 6px; border: 1px solid var(--line); background: var(--btn); color: var(--btn-fg); cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; }
+  button:focus-visible, a.btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .status { padding: 10px 12px; color: var(--muted); font-size: 13px; }
+  .status:empty { display: none; }
+  .status a { color: var(--accent); }
+  iframe { display: block; width: 100%; height: 720px; border: 0; background: var(--color-background-primary, var(--bg)); }
+  iframe[hidden], .fallback[hidden] { display: none; }
+  .fallback { padding: 14px 12px 16px; }
+  .fallback p { margin: 0 0 10px; }
+  .fallback .primary { background: var(--accent); color: var(--bg); border-color: var(--accent); font-weight: 600; }
+  .fallback label { display: block; margin: 12px 0 4px; color: var(--muted); font-size: 13px; }
+  .fallback textarea { box-sizing: border-box; width: 100%; min-height: 64px; resize: vertical; font: 12px/1.4 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    color: var(--fg); background: var(--btn); border: 1px solid var(--line); border-radius: 6px; padding: 6px 8px; overflow-wrap: anywhere; user-select: all; }
+  @media (max-width: 420px) { .bar { padding: 6px 8px; } button, a.btn { padding: 4px 9px; } }
+</style>
+</head>
+<body>
+<div class="bar">
+  <span class="name">S.C.O.P.E. calculator</span>
+  <button id="fullBtn" type="button" hidden>Full screen</button>
+  <a id="openLink" class="btn" href="#" target="_blank" rel="noopener noreferrer">Open in a new tab</a>
+  <span id="headline" class="headline" aria-live="polite"></span>
+</div>
+<div id="status" class="status" role="status">Waiting for the plan from the assistant&#8230;</div>
+<div id="fallback" class="fallback" hidden>
+  <p>The calculator cannot be shown inside this chat. Open it in your browser: the link carries the whole plan, so the page opens with the same design, inputs and results.</p>
+  <button id="openBtn" class="primary" type="button">Open the calculator</button>
+  <label for="linkText">Plan link (select and copy it)</label>
+  <textarea id="linkText" readonly rows="3" spellcheck="false"></textarea>
+</div>
+<iframe id="calc" title="S.C.O.P.E. sample-size calculator" hidden referrerpolicy="no-referrer"></iframe>
+<script>
+(function () {
+  'use strict';
+  var PROTOCOL = '2026-01-26';
+  var frame = document.getElementById('calc'), statusEl = document.getElementById('status'), headEl = document.getElementById('headline');
+  var fullBtn = document.getElementById('fullBtn'), openLink = document.getElementById('openLink');
+  var fallbackEl = document.getElementById('fallback'), openBtn = document.getElementById('openBtn'), linkText = document.getElementById('linkText');
+  var FALLBACK_AFTER_LOAD_MS = 8000, FALLBACK_NO_LOAD_MS = 20000, fallbackTimer = null, frameLoaded = false;
+  var nextId = 1, pending = {}, hostCaps = {}, hostCtx = {}, displayMode = 'inline', calcOrigin = null, embedUrl = null, openUrl = null;
+  var helloTimer = null, helloTries = 0, gotState = false, lastContext = null, initialized = false;
+
+  function post(msg) { try { window.parent.postMessage(msg, '*'); } catch (e) { /* no host */ } }
+  function request(method, params) {
+    var id = nextId++;
+    post({ jsonrpc: '2.0', id: id, method: method, params: params || {} });
+    return new Promise(function (resolve, reject) {
+      pending[id] = { resolve: resolve, reject: reject };
+      setTimeout(function () { if (pending[id]) { delete pending[id]; reject(new Error(method + ' timed out')); } }, 30000);
+    });
+  }
+  function notify(method, params) { post({ jsonrpc: '2.0', method: method, params: params || {} }); }
+  function respond(id, result) { post({ jsonrpc: '2.0', id: id, result: result || {} }); }
+  function respondError(id, code, message) { post({ jsonrpc: '2.0', id: id, error: { code: code, message: message } }); }
+  function setStatus(html) { statusEl.innerHTML = html || ''; }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+
+  function applyContext(ctx) {
+    if (!ctx) return;
+    for (var k in ctx) if (Object.prototype.hasOwnProperty.call(ctx, k)) hostCtx[k] = ctx[k];
+    if (ctx.theme === 'light' || ctx.theme === 'dark') document.documentElement.setAttribute('data-theme', ctx.theme);
+    var vars = ctx.styles && ctx.styles.variables;
+    if (vars) for (var v in vars) if (vars[v] != null && /^--[\w-]+$/.test(v)) document.documentElement.style.setProperty(v, String(vars[v]));
+    if (ctx.displayMode) { displayMode = ctx.displayMode; fullBtn.textContent = displayMode === 'fullscreen' ? 'Exit full screen' : 'Full screen'; }
+    var modes = hostCtx.availableDisplayModes || [];
+    fullBtn.hidden = !(modes.indexOf && modes.indexOf('fullscreen') >= 0);
+    layout();
+  }
+
+  function layout() {
+    var bar = document.querySelector('.bar').offsetHeight + (statusEl.textContent ? statusEl.offsetHeight : 0);
+    var cd = hostCtx.containerDimensions || {}, h = 720;
+    if (displayMode === 'fullscreen') h = Math.max(320, window.innerHeight - bar);
+    else if (typeof cd.height === 'number') h = Math.max(240, cd.height - bar);
+    else if (typeof cd.maxHeight === 'number') h = Math.max(240, Math.min(720, cd.maxHeight - bar));
+    frame.style.height = h + 'px';
+    reportSize();
+  }
+
+  var sizeTimer = null, lastSize = '';
+  function reportSize() {
+    clearTimeout(sizeTimer);
+    sizeTimer = setTimeout(function () {
+      if (!initialized) return;
+      var w = Math.ceil(document.documentElement.scrollWidth), h = Math.ceil(document.documentElement.scrollHeight), k = w + 'x' + h;
+      if (k !== lastSize) { lastSize = k; notify('ui/notifications/size-changed', { width: w, height: h }); }
+    }, 80);
+  }
+  if (window.ResizeObserver) new ResizeObserver(reportSize).observe(document.documentElement);
+  window.addEventListener('resize', layout);
+
+  function showPlan(sc) {
+    if (!sc || typeof sc.embedUrl !== 'string') return;
+    var u;
+    try { u = new URL(sc.embedUrl); } catch (e) { setStatus('The calculator address is not valid.'); return; }
+    if (u.protocol !== 'https:' && u.protocol !== 'http:') { setStatus('The calculator address is not a web address.'); return; }
+    embedUrl = u.toString(); calcOrigin = u.origin;
+    openUrl = typeof sc.openUrl === 'string' ? sc.openUrl : (typeof sc.shareUrl === 'string' ? sc.shareUrl : embedUrl.replace(/([?&])embed=mcp&?/, '$1').replace(/[?&]$/, ''));
+    openLink.href = openUrl; linkText.value = openUrl;
+    gotState = false; helloTries = 0; frameLoaded = false;
+    hideFallback();
+    setStatus('Loading the calculator&#8230; If it does not appear, <a href="' + esc(openUrl) + '" target="_blank" rel="noopener noreferrer">open it in a new tab</a>.');
+    frame.hidden = false;
+    frame.src = embedUrl;
+    armFallback(FALLBACK_NO_LOAD_MS);   // a frame the host blocks may never load
+    layout();
+  }
+
+  // Some hosts do not show embedded sites (or only after the person allows the origin): when the calculator does not answer, show the
+  // link instead of an empty frame. A late answer brings the frame back.
+  function armFallback(ms) { clearTimeout(fallbackTimer); fallbackTimer = setTimeout(function () { if (!gotState) showFallback(); }, ms); }
+  function showFallback() {
+    if (!openUrl) return;
+    clearTimeout(fallbackTimer);
+    frame.hidden = true; fallbackEl.hidden = false; linkText.value = openUrl; setStatus('');
+    layout();
+  }
+  function hideFallback() { fallbackEl.hidden = true; }
+  function openExternal(url) {
+    if (!url) return;
+    if (hostCaps.openLinks) request('ui/open-link', { url: url }).catch(function () { window.open(url, '_blank', 'noopener'); });
+    else window.open(url, '_blank', 'noopener');
+  }
+  openBtn.addEventListener('click', function () { openExternal(openUrl); });
+  linkText.addEventListener('focus', function () { try { linkText.select(); } catch (e) { /* selection is optional */ } });
+  frame.addEventListener('error', function () { showFallback(); });
+
+  function sayHello() {
+    clearTimeout(helloTimer);
+    if (!frame.contentWindow || !calcOrigin) return;
+    try { frame.contentWindow.postMessage({ type: 'scope:hello' }, calcOrigin); } catch (e) { /* not ready */ }
+    if (!gotState && helloTries++ < 15) helloTimer = setTimeout(sayHello, 2000);
+  }
+  frame.addEventListener('load', function () {
+    if (!embedUrl) return;
+    frameLoaded = true; setStatus(''); layout(); helloTries = 0; sayHello();
+    armFallback(FALLBACK_AFTER_LOAD_MS);
+  });
+
+  function contextText(s) {
+    var d = s.design || {}, parts = [];
+    for (var k in d) if (Object.prototype.hasOwnProperty.call(d, k)) parts.push(k + '=' + d[k]);
+    var ed = s.edited || {}, eds = [];
+    for (var j in ed) if (Object.prototype.hasOwnProperty.call(ed, j)) eds.push(j + '=' + ed[j]);
+    var h = s.headline || {};
+    var t = 'The person\u0027s SCOPE calculator (shown in the chat) now has: Study design ' + (parts.join(', ') || 'default') + '; edited inputs ' + (eds.join(', ') || 'none') + '.';
+    if (s.budget) t += ' Available sample budget ' + s.budget + '.';
+    if (s.available && s.available.length) t += ' Available counts per row ' + s.available.join(', ') + '.';
+    t += ' Total cohort ' + (h.total || 'not shown') + (h.interval ? ' (' + h.interval + ')' : '') + ', status ' + (h.status || 'unknown') + '.';
+    t += ' To use these numbers, call scope_calculate with this design and these inputs (the page is the source of every number).';
+    return t;
+  }
+
+  function onCalcState(s) {
+    gotState = true; clearTimeout(fallbackTimer);
+    if (!fallbackEl.hidden) { hideFallback(); frame.hidden = false; layout(); }
+    var h = s.headline || {};
+    headEl.textContent = h.total ? 'Total ' + h.total + (h.interval ? ' (' + h.interval + ')' : '') + (h.status && h.status !== 'ok' ? ', ' + h.status : '') : '';
+    var caps = hostCaps.updateModelContext;
+    if (!caps) return;
+    var text = contextText(s);
+    if (text === lastContext) return;
+    lastContext = text;
+    var params = { content: [{ type: 'text', text: text }] };
+    if (caps.structuredContent) params.structuredContent = { scope: { design: s.design, edited: s.edited, budget: s.budget, available: s.available, headline: s.headline, scopeVersion: s.scopeVersion } };
+    request('ui/update-model-context', params).catch(function () { /* the host may decline */ });
+  }
+
+  window.addEventListener('message', function (ev) {
+    var m = ev.data;
+    if (!m || typeof m !== 'object') return;
+    if (frame.contentWindow && ev.source === frame.contentWindow) {
+      if (ev.origin === calcOrigin && m.type === 'scope:state') onCalcState(m);
+      return;
+    }
+    if (ev.source !== window.parent || m.jsonrpc !== '2.0') return;
+    if (m.id != null && !m.method) {
+      var p = pending[m.id]; if (!p) return; delete pending[m.id];
+      if (m.error) p.reject(new Error(m.error.message || 'error')); else p.resolve(m.result || {});
+      return;
+    }
+    switch (m.method) {
+      case 'ui/notifications/tool-result': showPlan((m.params || {}).structuredContent); break;
+      case 'ui/notifications/tool-input': case 'ui/notifications/tool-input-partial': break;
+      case 'ui/notifications/tool-cancelled': if (!embedUrl) setStatus('The tool call was cancelled.'); break;
+      case 'ui/notifications/host-context-changed': applyContext(m.params || {}); break;
+      case 'ui/resource-teardown': respond(m.id, {}); break;
+      case 'ping': respond(m.id, {}); break;
+      default: if (m.id != null) respondError(m.id, -32601, 'Method not found: ' + m.method);
+    }
+  });
+
+  fullBtn.addEventListener('click', function () {
+    var want = displayMode === 'fullscreen' ? 'inline' : 'fullscreen';
+    request('ui/request-display-mode', { mode: want }).then(function (r) { applyContext({ displayMode: (r && r.mode) || displayMode }); }).catch(function () {});
+  });
+  openLink.addEventListener('click', function (ev) {
+    if (!openUrl) { ev.preventDefault(); return; }
+    if (hostCaps.openLinks) { ev.preventDefault(); openExternal(openUrl); }
+  });
+
+  request('ui/initialize', { appInfo: { name: 'scope-calculator-view', version: '1.0.0' }, appCapabilities: { availableDisplayModes: ['inline', 'fullscreen'] }, protocolVersion: PROTOCOL })
+    .then(function (r) {
+      hostCaps = (r && r.hostCapabilities) || {};
+      initialized = true;
+      applyContext((r && r.hostContext) || {});
+      notify('ui/notifications/initialized', {});
+      reportSize();
+    })
+    .catch(function () {
+      // No MCP Apps host answered: a host that injects the tool output directly (window.openai) still works.
+      if (window.openai && window.openai.toolOutput) showPlan(window.openai.toolOutput);
+    });
+  window.addEventListener('openai:set_globals', function () { if (window.openai && window.openai.toolOutput && !embedUrl) showPlan(window.openai.toolOutput); });
+})();
+</script>
+</body>
+</html>

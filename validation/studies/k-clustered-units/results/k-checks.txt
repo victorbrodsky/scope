@@ -1,0 +1,76 @@
+Validation study (k): code checks (own seeds; not part of the simulations)
+
+Truncated negative binomial yields: mean 25.0041, CV 0.4998 (size 4.7619)
+
+(1) Largest absolute difference of the cluster-robust standard error, direct implementation against packages:
+       hc0adj           hc0        gee_id gee_logit_est  gee_logit_se 
+     2.08e-17      2.08e-17      2.08e-17      1.78e-15      4.44e-16 
+    hc0adj: sandwich::vcovCL HC0 with C/(C-1), 200 studies; hc0: without it; gee_id / gee_logit_*: geepack::geeglm independence, 50 studies
+
+(2) C convolution against independent R convolution (60 configurations, 5 observed counts each): largest absolute difference of the P value 6.1e-14
+
+(3) Generator moments from 200,000 simulated parts each (target mean; ANOVA intraclass correlation of the pooled sample):
+    mechanism 1  rho 0.02: unit-weighted sensitivity 0.9003 (target 0.9000), ANOVA rho 0.0199, eligible units per part mean 25.00 CV 0.000, parts without eligible units 0.0000
+    mechanism 1  rho 0.10: unit-weighted sensitivity 0.9002 (target 0.9000), ANOVA rho 0.0999, eligible units per part mean 25.00 CV 0.000, parts without eligible units 0.0000
+    mechanism 1  rho 0.40: unit-weighted sensitivity 0.8997 (target 0.9000), ANOVA rho 0.4003, eligible units per part mean 25.00 CV 0.000, parts without eligible units 0.0000
+    mechanism 2  rho 0.02: unit-weighted sensitivity 0.8999 (target 0.9000), ANOVA rho 0.0201, eligible units per part mean 25.02 CV 0.499, parts without eligible units 0.0000
+    mechanism 2  rho 0.10: unit-weighted sensitivity 0.8997 (target 0.9000), ANOVA rho 0.1008, eligible units per part mean 25.04 CV 0.500, parts without eligible units 0.0000
+    mechanism 2  rho 0.40: unit-weighted sensitivity 0.9001 (target 0.9000), ANOVA rho 0.3995, eligible units per part mean 25.00 CV 0.499, parts without eligible units 0.0000
+    mechanism 3a rho 0.02: unit-weighted sensitivity 0.9003 (target 0.9000), ANOVA rho 0.0507, eligible units per part mean 24.99 CV 0.499, parts without eligible units 0.0000
+    mechanism 3a rho 0.10: unit-weighted sensitivity 0.9000 (target 0.9000), ANOVA rho 0.1271, eligible units per part mean 25.00 CV 0.499, parts without eligible units 0.0000
+    mechanism 3a rho 0.40: unit-weighted sensitivity 0.9010 (target 0.9000), ANOVA rho 0.4201, eligible units per part mean 24.99 CV 0.500, parts without eligible units 0.0000
+    mechanism 3b rho 0.02: unit-weighted sensitivity 0.9000 (target 0.9000), ANOVA rho 0.0478, eligible units per part mean 25.03 CV 0.500, parts without eligible units 0.0000
+    mechanism 3b rho 0.10: unit-weighted sensitivity 0.8997 (target 0.9000), ANOVA rho 0.1253, eligible units per part mean 24.99 CV 0.500, parts without eligible units 0.0000
+    mechanism 3b rho 0.40: unit-weighted sensitivity 0.9006 (target 0.9000), ANOVA rho 0.4181, eligible units per part mean 25.04 CV 0.498, parts without eligible units 0.0000
+    mechanism 4  rho 0.02: unit-weighted sensitivity 0.9002 (target 0.9000), ANOVA rho 0.0198, eligible units per part mean 12.49 CV 0.483, parts without eligible units 0.0082
+    mechanism 4  rho 0.10: unit-weighted sensitivity 0.9000 (target 0.9000), ANOVA rho 0.1001, eligible units per part mean 12.48 CV 0.482, parts without eligible units 0.0080
+    mechanism 4  rho 0.40: unit-weighted sensitivity 0.9005 (target 0.9000), ANOVA rho 0.3990, eligible units per part mean 12.48 CV 0.482, parts without eligible units 0.0077
+    mechanism 5  rho 0.02: unit-weighted sensitivity 0.9001 (target 0.9000), ANOVA rho 0.0200, eligible units per part mean 25.00 CV 0.000, parts without eligible units 0.0000
+    mechanism 5  rho 0.10: unit-weighted sensitivity 0.8998 (target 0.9000), ANOVA rho 0.0996, eligible units per part mean 25.00 CV 0.000, parts without eligible units 0.0000
+    mechanism 5  rho 0.40: unit-weighted sensitivity 0.9003 (target 0.9000), ANOVA rho 0.4013, eligible units per part mean 25.00 CV 0.000, parts without eligible units 0.0000
+
+    informative-yield intercepts a (g = +0.5, -0.5) at p = 0.90, 0.95:  2.5727 2.0559 3.3441 2.8145 
+    logit-normal (mu, sigma) at p = 0.90 / 0.95:
+      rho 0.02: (2.2824, 0.4660) / (3.1124, 0.6168)
+      rho 0.10: (2.5945, 1.0442) / (3.6302, 1.2898)
+      rho 0.40: (4.1125, 2.6718) / (5.8629, 3.0740)
+
+(4) Class-yield generator, 200,000 simulated parts of 25 units each (class share 0.5):
+    class clustering 0.00: share 0.5001, ANOVA correlation of class membership 0.0000, E[M^2]/E[M] 13.002 (model (1 - a) + 25 a = 13.000, a = s + (1 - s) rho_mix), parts without units of class 1 0.0000
+    class clustering 0.20 (mechanism 4: Beta(2, 2) share): share 0.4998, ANOVA correlation of class membership 0.2000, E[M^2]/E[M] 15.396 (model (1 - a) + 25 a = 15.400, a = s + (1 - s) rho_mix), parts without units of class 1 0.0080
+    class clustering 0.25: share 0.4999, ANOVA correlation of class membership 0.2500, E[M^2]/E[M] 15.999 (model (1 - a) + 25 a = 16.000, a = s + (1 - s) rho_mix), parts without units of class 1 0.0166
+    class clustering 0.50: share 0.4993, ANOVA correlation of class membership 0.4983, E[M^2]/E[M] 18.971 (model (1 - a) + 25 a = 19.000, a = s + (1 - s) rho_mix), parts without units of class 1 0.1122
+    class clustering 1.00: share 0.5029, ANOVA correlation of class membership 0.9990, E[M^2]/E[M] 25.000 (model (1 - a) + 25 a = 25.000, a = s + (1 - s) rho_mix), parts without units of class 1 0.4971
+
+(5) Exact operating characteristics of the planned tests with a known correlation at SCOPE's parts (25 eligible units per part; independent R code):
+     claim  plan rho_u parts critical exact_size exact_power score_critical
+   primary score  0.02    15      352   0.017227     0.82535            352
+   primary score  0.10    32      750   0.020866     0.82551            751
+   primary score  0.40   100     2341   0.024110     0.83551           2346
+   primary exact  0.02    15      352   0.017227     0.82535            352
+   primary exact  0.10    32      750   0.020866     0.82551            751
+   primary exact  0.40    98     2295   0.024148     0.82814           2300
+ secondary score  0.02     8      165   0.021801     0.81666            165
+ secondary score  0.10    18      370   0.024434     0.82541            371
+ secondary score  0.40    56     1151   0.024057     0.81948           1154
+ secondary exact  0.02     8      165   0.021801     0.81666            165
+ secondary exact  0.10    18      370   0.024434     0.82541            371
+ secondary exact  0.40    56     1151   0.024057     0.81948           1154
+ score_size score_power
+   0.017227     0.82535
+   0.017175     0.80462
+   0.017878     0.80216
+   0.017227     0.82535
+   0.017175     0.80462
+   0.017839     0.79345
+   0.021801     0.81666
+   0.020841     0.80782
+   0.020680     0.80203
+   0.021801     0.81666
+   0.020841     0.80782
+   0.020680     0.80203
+    critical, exact_size, exact_power: the exact beta-binomial test; score_*: the clustered score test with the known correlation (same convolution)
+
+(6) Shortcut of the exact test: smallest P value of a study whose observed proportion is at or just below the null proportion, over 210 configurations (2 to 244 parts; equal, variable and mixed yields; correlation 0 to 0.999): 0.431
+
+All checks passed.

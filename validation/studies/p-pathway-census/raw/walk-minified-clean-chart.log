@@ -1,0 +1,16 @@
+groups 126, already done 0, to walk 14, build index.html, leafEvery 12, conc 2, targets mode
+  autonomous|single|validation: 195 pathways (0 leaf), 133 s  [total 335, 2 min]
+  autonomous|cont-segmented|validation: 33 pathways (0 leaf), 15 s  [total 386, 2 min]
+  autonomous|prognostic-time-to-event|validation: 3 pathways (0 leaf), 9 s  [total 392, 3 min]
+  autonomous|multi|validation: 195 pathways (0 leaf), 174 s  [total 445, 3 min]
+  assistive|prognostic-time-to-event|validation: 45 pathways (0 leaf), 35 s  [total 488, 3 min]
+  hybrid|prognostic-time-to-event|validation: 45 pathways (0 leaf), 34 s  [total 546, 3 min]
+  autonomous|single|verification-samd: 195 pathways (0 leaf), 92 s  [total 806, 5 min]
+  autonomous|cont-segmented|verification-samd: 33 pathways (0 leaf), 15 s  [total 857, 5 min]
+  assistive|prognostic-time-to-event|verification-samd: 45 pathways (0 leaf), 29 s  [total 974, 5 min]
+  autonomous|multi|verification-samd: 195 pathways (0 leaf), 123 s  [total 984, 6 min]
+  hybrid|prognostic-time-to-event|verification-samd: 45 pathways (0 leaf), 35 s  [total 1085, 6 min]
+  autonomous|single|verification-ivd: 195 pathways (0 leaf), 115 s  [total 1304, 7 min]
+  autonomous|cont-segmented|verification-ivd: 33 pathways (0 leaf), 19 s  [total 1355, 8 min]
+  autonomous|multi|verification-ivd: 195 pathways (0 leaf), 138 s  [total 1452, 8 min]
+walk finished in 501 s, 1452 pathways

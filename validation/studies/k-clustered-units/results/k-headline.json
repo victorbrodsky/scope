@@ -1,0 +1,1054 @@
+{
+  "scope_version": "93.360",
+  "builds": [
+    {
+      "file": "pathology-ai-sample-size-calculator.html",
+      "kind": "readable",
+      "sha256": "af45e6a915097546f9d5e6563dee278c0a62e1528b221b284e992824460b7278"
+    },
+    {
+      "file": "index.html",
+      "kind": "minified",
+      "sha256": "21be6acb6befb14739bd5eabb42bf7043dfd3199db5275b3a8302b13e5f9dc74"
+    }
+  ],
+  "plans_simulated_equal_plans_read": {
+    "read_on": "93.360",
+    "main_cells": 48,
+    "joint_cells": 24,
+    "exact_rows": 12,
+    "more_parts_bases": 6,
+    "all_equal": true
+  },
+  "n_sim_main": 20000,
+  "n_sim_joint": 20000,
+  "part1": {
+    "rows": 5,
+    "parts_design_effect": [10, 14, 32, 98, 231],
+    "parts_exact": [10, 15, 30, 92, 231],
+    "power_at_design_effect": [0.811281, 0.796282, 0.82551, 0.828145, 0.816407],
+    "parts_scope_plan": [10, 15, 32, 98, 231],
+    "power_at_scope_plan": [0.811281, 0.825346, 0.82551, 0.828145, 0.816407],
+    "size_at_scope_plan": [0.017508, 0.017227, 0.020866, 0.024148, 0.023896],
+    "max_abs_gap_parts": 6,
+    "max_abs_z": 1.706562,
+    "naive": {
+      "rho": 0.1,
+      "parts": 10,
+      "units": 250,
+      "critical": 235,
+      "size": 0.133323,
+      "power": 0.715126
+    },
+    "page_parts_two_classes": [20, 30, 64, 196, 462],
+    "page_total_two_classes": [500, 750, 1600, 4900, 11550]
+  },
+  "exact_planned_tests": {
+    "exact_rule": [
+      {
+        "claim": "primary",
+        "rho_u": 0.02,
+        "parts": 15,
+        "exact_size": 0.017227,
+        "exact_power": 0.825346
+      },
+      {
+        "claim": "primary",
+        "rho_u": 0.1,
+        "parts": 32,
+        "exact_size": 0.020866,
+        "exact_power": 0.82551
+      },
+      {
+        "claim": "primary",
+        "rho_u": 0.4,
+        "parts": 98,
+        "exact_size": 0.024148,
+        "exact_power": 0.828145
+      },
+      {
+        "claim": "secondary",
+        "rho_u": 0.02,
+        "parts": 8,
+        "exact_size": 0.021801,
+        "exact_power": 0.816664
+      },
+      {
+        "claim": "secondary",
+        "rho_u": 0.1,
+        "parts": 18,
+        "exact_size": 0.024434,
+        "exact_power": 0.82541
+      },
+      {
+        "claim": "secondary",
+        "rho_u": 0.4,
+        "parts": 56,
+        "exact_size": 0.024057,
+        "exact_power": 0.819483
+      }
+    ],
+    "score_rule": [
+      {
+        "claim": "primary",
+        "rho_u": 0.02,
+        "parts": 15,
+        "score_size": 0.017227,
+        "score_power": 0.825346
+      },
+      {
+        "claim": "primary",
+        "rho_u": 0.1,
+        "parts": 32,
+        "score_size": 0.017175,
+        "score_power": 0.804623
+      },
+      {
+        "claim": "primary",
+        "rho_u": 0.4,
+        "parts": 100,
+        "score_size": 0.017878,
+        "score_power": 0.80216
+      },
+      {
+        "claim": "secondary",
+        "rho_u": 0.02,
+        "parts": 8,
+        "score_size": 0.021801,
+        "score_power": 0.816664
+      },
+      {
+        "claim": "secondary",
+        "rho_u": 0.1,
+        "parts": 18,
+        "score_size": 0.020841,
+        "score_power": 0.807823
+      },
+      {
+        "claim": "secondary",
+        "rho_u": 0.4,
+        "parts": 56,
+        "score_size": 0.02068,
+        "score_power": 0.802031
+      }
+    ]
+  },
+  "check": {
+    "comparisons": 48,
+    "max_abs_z": 3.11498,
+    "within_3_mcse": 46
+  },
+  "mcse": {
+    "type1_max": 0.002404,
+    "power_max": 0.003438,
+    "joint_type1_max": 0.001769,
+    "joint_power_max": 0.003342
+  },
+  "criterion": {
+    "cells_all": 48,
+    "supports_all": 41,
+    "primary_cells": 36,
+    "primary_supports": 29,
+    "by_mechanism": {
+      "1": {
+        "cells": 6,
+        "supports": 6,
+        "planned_type1": [0.01525, 0.0247],
+        "planned_power": [0.8027, 0.83355]
+      },
+      "2": {
+        "cells": 6,
+        "supports": 6,
+        "planned_type1": [0.01565, 0.0241],
+        "planned_power": [0.8139, 0.84335]
+      },
+      "3a": {
+        "cells": 6,
+        "supports": 0,
+        "planned_type1": [0.03675, 0.08115],
+        "planned_power": [0.78675, 0.81245]
+      },
+      "3b": {
+        "cells": 6,
+        "supports": 5,
+        "planned_type1": [0.01035, 0.03735],
+        "planned_power": [0.7821, 0.8518]
+      },
+      "4": {
+        "cells": 6,
+        "supports": 6,
+        "planned_type1": [0.0165, 0.0258],
+        "planned_power": [0.8048, 0.83255]
+      },
+      "5": {
+        "cells": 6,
+        "supports": 6,
+        "planned_type1": [0.0146, 0.0253],
+        "planned_power": [0.80105, 0.83105]
+      }
+    },
+    "secondary_cells": 12,
+    "secondary_supports": 12,
+    "inside_model_cells": 24,
+    "inside_model_supports": 24,
+    "by_rule": {
+      "exact": {
+        "inside_cells": 12,
+        "inside_supports": 12,
+        "inside_type1": [0.0166, 0.0258],
+        "inside_power": [0.81815, 0.84335],
+        "inside_type1_bound": 12,
+        "inside_power_bound": 12,
+        "informative_cells": 6,
+        "informative_supports": 2,
+        "informative_type1": [0.01685, 0.08115],
+        "informative_power": [0.7821, 0.8518]
+      },
+      "score": {
+        "inside_cells": 12,
+        "inside_supports": 12,
+        "inside_type1": [0.0146, 0.01955],
+        "inside_power": [0.80105, 0.8293],
+        "inside_type1_bound": 12,
+        "inside_power_bound": 12,
+        "informative_cells": 6,
+        "informative_supports": 3,
+        "informative_type1": [0.01035, 0.0767],
+        "informative_power": [0.78675, 0.8235]
+      }
+    },
+    "secondary_by_rule": {
+      "exact": {
+        "cells": 6,
+        "supports": 6,
+        "type1": [0.0216, 0.02525],
+        "power": [0.8156, 0.8386]
+      },
+      "score": {
+        "cells": 6,
+        "supports": 6,
+        "type1": [0.0196, 0.0223],
+        "power": [0.7996, 0.8224]
+      }
+    }
+  },
+  "planned_m125_exact": {
+    "type1": [0.0166, 0.0253],
+    "power": [0.81815, 0.84335]
+  },
+  "extension_m125_exact": {
+    "At": {
+      "type1": [0.043, 0.06245],
+      "power": [0.842, 0.86905]
+    },
+    "Alogit": {
+      "type1": [0.02535, 0.03645],
+      "power": [0.7061, 0.7528]
+    },
+    "B": {
+      "type1": [0.0294, 0.0478],
+      "power": [0.79285, 0.82495]
+    },
+    "D": {
+      "type1": [0.02675, 0.04355],
+      "power": [0.7623, 0.8085]
+    },
+    "C": {
+      "type1": [0.0521, 0.30445],
+      "power": [0.9043, 0.99265]
+    }
+  },
+  "extension_m125_both_rules": {
+    "At": {
+      "type1": [0.043, 0.0641],
+      "power": [0.842, 0.8716]
+    },
+    "Alogit": {
+      "type1": [0.02465, 0.03775],
+      "power": [0.7061, 0.76445]
+    },
+    "B": {
+      "type1": [0.02905, 0.04975],
+      "power": [0.79285, 0.83225]
+    },
+    "D": {
+      "type1": [0.02675, 0.0449],
+      "power": [0.7623, 0.8085]
+    }
+  },
+  "extension_both_bounds_primary": {
+    "At": {
+      "cells": 36,
+      "both": 0,
+      "type1_bound": 0,
+      "power_bound": 35
+    },
+    "Alogit": {
+      "cells": 36,
+      "both": 2,
+      "type1_bound": 26,
+      "power_bound": 2
+    },
+    "B": {
+      "cells": 36,
+      "both": 12,
+      "type1_bound": 14,
+      "power_bound": 33
+    },
+    "D": {
+      "cells": 36,
+      "both": 16,
+      "type1_bound": 22,
+      "power_bound": 19
+    }
+  },
+  "by_mechanism_exact": {
+    "1": {
+      "planned": {
+        "type1": [0.0166, 0.0247],
+        "power": [0.8215, 0.83355]
+      },
+      "At": {
+        "type1": [0.043, 0.05555],
+        "power": [0.8483, 0.86905]
+      },
+      "Alogit": {
+        "type1": [0.02535, 0.03285],
+        "power": [0.72525, 0.7484]
+      },
+      "B": {
+        "type1": [0.0294, 0.043],
+        "power": [0.79995, 0.824]
+      },
+      "D": {
+        "type1": [0.0289, 0.0382],
+        "power": [0.76485, 0.8083]
+      }
+    },
+    "2": {
+      "planned": {
+        "type1": [0.0208, 0.0241],
+        "power": [0.81815, 0.84335]
+      },
+      "At": {
+        "type1": [0.0529, 0.06165],
+        "power": [0.8473, 0.8658]
+      },
+      "Alogit": {
+        "type1": [0.02895, 0.03615],
+        "power": [0.7061, 0.7528]
+      },
+      "B": {
+        "type1": [0.0322, 0.0428],
+        "power": [0.79285, 0.82155]
+      },
+      "D": {
+        "type1": [0.02675, 0.0356],
+        "power": [0.76675, 0.77925]
+      }
+    },
+    "3a": {
+      "planned": {
+        "type1": [0.045, 0.08115],
+        "power": [0.8006, 0.81245]
+      },
+      "At": {
+        "type1": [0.07015, 0.1108],
+        "power": [0.76115, 0.78655]
+      },
+      "Alogit": {
+        "type1": [0.03995, 0.0674],
+        "power": [0.61685, 0.6451]
+      },
+      "B": {
+        "type1": [0.0598, 0.093],
+        "power": [0.75775, 0.7859]
+      },
+      "D": {
+        "type1": [0.0488, 0.08995],
+        "power": [0.73295, 0.7449]
+      }
+    },
+    "3b": {
+      "planned": {
+        "type1": [0.01685, 0.03735],
+        "power": [0.7821, 0.8518]
+      },
+      "At": {
+        "type1": [0.04395, 0.0548],
+        "power": [0.7976, 0.8975]
+      },
+      "Alogit": {
+        "type1": [0.0212, 0.03035],
+        "power": [0.6256, 0.80955]
+      },
+      "B": {
+        "type1": [0.0233, 0.0251],
+        "power": [0.6811, 0.82415]
+      },
+      "D": {
+        "type1": [0.017, 0.0201],
+        "power": [0.62705, 0.77455]
+      }
+    },
+    "4": {
+      "planned": {
+        "type1": [0.02095, 0.0258],
+        "power": [0.8293, 0.83255]
+      },
+      "At": {
+        "type1": [0.04815, 0.05825],
+        "power": [0.8592, 0.88025]
+      },
+      "Alogit": {
+        "type1": [0.026, 0.03345],
+        "power": [0.7484, 0.76235]
+      },
+      "B": {
+        "type1": [0.0248, 0.0376],
+        "power": [0.80755, 0.8119]
+      },
+      "D": {
+        "type1": [0.02465, 0.033],
+        "power": [0.77315, 0.7934]
+      }
+    },
+    "5": {
+      "planned": {
+        "type1": [0.01785, 0.0253],
+        "power": [0.8254, 0.83105]
+      },
+      "At": {
+        "type1": [0.0465, 0.06245],
+        "power": [0.842, 0.8665]
+      },
+      "Alogit": {
+        "type1": [0.02705, 0.03645],
+        "power": [0.73095, 0.7443]
+      },
+      "B": {
+        "type1": [0.0312, 0.0478],
+        "power": [0.7971, 0.82495]
+      },
+      "D": {
+        "type1": [0.0315, 0.04355],
+        "power": [0.7623, 0.8085]
+      }
+    }
+  },
+  "secondary": {
+    "planned": {
+      "type1": [0.0196, 0.02525],
+      "power": [0.7996, 0.8386]
+    },
+    "At": {
+      "type1": [0.03355, 0.0481],
+      "power": [0.76775, 0.8417]
+    },
+    "Alogit": {
+      "type1": [0.02325, 0.0331],
+      "power": [0.642, 0.77085]
+    },
+    "B": {
+      "type1": [0.02695, 0.0397],
+      "power": [0.78305, 0.8189]
+    },
+    "D": {
+      "type1": [0.02655, 0.03745],
+      "power": [0.7754, 0.79755]
+    }
+  },
+  "joint": {
+    "cells_endpoints": 32,
+    "supports": 32,
+    "rho_u_above_0": {
+      "endpoints": 24,
+      "supports": 24,
+      "planned_type1": [0.01515, 0.0255],
+      "planned_power": [0.7889, 0.8362],
+      "exact_plan_power": [0.81395, 0.8362],
+      "score_plan_power": [0.7889, 0.82095],
+      "exact_plan_type1": [0.0185, 0.0255],
+      "score_plan_type1": [0.01515, 0.01895],
+      "D_ratio": [0.973414, 1.030099],
+      "D_ratio_mean": 1.001986,
+      "power_both": [0.6234, 0.6942]
+    },
+    "by_rule": {
+      "exact": {
+        "above0_endpoints": 12,
+        "above0_supports": 12,
+        "above0_type1": [0.0185, 0.0255],
+        "above0_power": [0.81395, 0.8362],
+        "zero_endpoints": 4,
+        "zero_supports": 4,
+        "zero_type1": [0.01815, 0.0197],
+        "zero_power": [0.80875, 0.8204]
+      },
+      "score": {
+        "above0_endpoints": 12,
+        "above0_supports": 12,
+        "above0_type1": [0.01515, 0.01895],
+        "above0_power": [0.7889, 0.82095],
+        "zero_endpoints": 4,
+        "zero_supports": 4,
+        "zero_type1": [0.01765, 0.02055],
+        "zero_power": [0.81795, 0.8244]
+      }
+    },
+    "independent_fixed_count": [
+      {
+        "test": "exact",
+        "n": 231,
+        "c": 217,
+        "size": 0.023896,
+        "power": 0.816407
+      },
+      {
+        "test": "score",
+        "n": 217,
+        "c": 204,
+        "size": 0.025725,
+        "power": 0.800013
+      }
+    ],
+    "rho_u_0": {
+      "endpoints": 8,
+      "supports": 8,
+      "planned_type1": [0.01765, 0.02055],
+      "planned_power": [0.80875, 0.8244],
+      "D_ratio": [0.998477, 1.037825],
+      "sd_units": [11.140297, 29.74001],
+      "mean_units": [249.7438, 250.2562]
+    },
+    "default_mix": {
+      "0": {
+        "parts": 20,
+        "units": 500,
+        "planned_power": [0.80875, 0.82055],
+        "planned_type1": [0.01765, 0.0204]
+      },
+      "0.02": {
+        "parts": 26,
+        "units": 650,
+        "planned_power": [0.8202, 0.8313],
+        "planned_type1": [0.0188, 0.0203]
+      },
+      "0.1": {
+        "parts": [46, 48],
+        "units": [1150, 1200],
+        "planned_power": [0.7889, 0.8362],
+        "planned_type1": [0.01575, 0.02255]
+      },
+      "0.4": {
+        "parts": [134, 130],
+        "units": [3350, 3250],
+        "planned_power": [0.80595, 0.83145],
+        "planned_type1": [0.0171, 0.0255]
+      }
+    },
+    "too_low": {
+      "endpoints": 16,
+      "planned_power": [0.71005, 0.79425],
+      "planned_type1": [0.01495, 0.0255],
+      "D_ratio": [1.116774, 1.228688],
+      "by_case": {
+        "entered_0_true_0.25": {
+          "planned_power": [0.71005, 0.78485],
+          "D_ratio": [1.117074, 1.228688]
+        },
+        "entered_0.25_true_0.5": {
+          "planned_power": [0.73285, 0.79425],
+          "D_ratio": [1.116774, 1.188142]
+        }
+      }
+    },
+    "extension_rho_u_above_0": {
+      "At": {
+        "type1": [0.0436, 0.05895],
+        "power": [0.8517, 0.87895]
+      },
+      "Alogit": {
+        "type1": [0.02115, 0.03365],
+        "power": [0.7375, 0.76315]
+      },
+      "B": {
+        "type1": [0.0212, 0.03755],
+        "power": [0.79265, 0.824]
+      },
+      "D": {
+        "type1": [0.02125, 0.03385],
+        "power": [0.76295, 0.79185]
+      }
+    }
+  },
+  "sawtooth": {
+    "exact": {
+      "planned_n": 231,
+      "power_at_planned": 0.816407,
+      "size_at_planned": 0.023896,
+      "power_one_below": 0.736958,
+      "power_range_within_12": [0.736958, 0.838891],
+      "power_mean_within_12": 0.780711,
+      "size_range_within_12": [0.013446, 0.024345]
+    },
+    "score": {
+      "planned_n": 217,
+      "power_at_planned": 0.800013,
+      "size_at_planned": 0.025725,
+      "power_one_below": 0.713736,
+      "power_range_within_12": [0.713736, 0.824722],
+      "power_mean_within_12": 0.761189,
+      "size_range_within_12": [0.014266, 0.026269]
+    }
+  },
+  "record_54_cells": {
+    "location": "test-data folder of the calculator repository",
+    "sha256": "02383b61d28f24e717006b343419b41f681ff5e8f8a9b212520200283a3e4b5e",
+    "studies_per_cell": 10000,
+    "seed": 20261122,
+    "summary": {
+      "cells": 54,
+      "cells_planned_with_the_true_clustering": 52,
+      "design_effect_empirical_over_model": {
+        "min": 0.963,
+        "max": 1.11,
+        "mean": 1.005,
+        "endpoints": 224,
+        "note": "the largest ratio (1.11) is at rho_u = 0 with one class per part, where the class count itself varies most and the design effect is 1"
+      },
+      "two_classes_rho_u_above_0": {
+        "cells": 35,
+        "power_exact_binding_endpoints": [
+          0.792,
+          0.84
+        ],
+        "power_score_binding_endpoints": [
+          0.781,
+          0.801
+        ],
+        "size_exact_max": 0.027,
+        "size_score_max": 0.023
+      },
+      "two_classes_rho_u_0": {
+        "cells": 9,
+        "power_exact_binding_endpoints": [
+          0.759,
+          0.803
+        ],
+        "power_score_binding_endpoints": [
+          0.759,
+          0.812
+        ],
+        "note": "independent units: the shortfall of up to 0.04 is the exact rule evaluated at a random class count (classes mixed within parts cannot be held at a quota), the expected-count convention of every natural-sampling design; it does not involve the design effect (D = 1)"
+      },
+      "three_classes": {
+        "cells": 8,
+        "power_score_all_endpoints": [
+          0.876,
+          1
+        ],
+        "note": "the applied effect is the larger of the sensitivity and specificity sides, so every endpoint is at or above the target (an upper bound when the sensitivity side sets the count)"
+      },
+      "planned_with_too_low_clustering": [
+        {
+          "cell": 53,
+          "sampling": "enriched",
+          "shares": [
+            0.5,
+            0.5
+          ],
+          "planned": 0,
+          "true": 0.3,
+          "binding": [
+            {
+              "endpoint": "Se1",
+              "D_model": 5.8,
+              "D_empirical": 7.27,
+              "power_score": 0.688,
+              "power_exact": 0.744
+            },
+            {
+              "endpoint": "Sp2",
+              "D_model": 5.8,
+              "D_empirical": 7.29,
+              "power_score": 0.693,
+              "power_exact": 0.748
+            }
+          ]
+        },
+        {
+          "cell": 54,
+          "sampling": "natural",
+          "shares": [
+            0.2,
+            0.8
+          ],
+          "planned": 0,
+          "true": 0.3,
+          "binding": [
+            {
+              "endpoint": "Se1",
+              "D_model": 2.92,
+              "D_empirical": 5.27,
+              "power_score": 0.507,
+              "power_exact": 0.594
+            },
+            {
+              "endpoint": "Sp2",
+              "D_model": 2.92,
+              "D_empirical": 5.18,
+              "power_score": 0.504,
+              "power_exact": 0.594
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "more_parts": {
+    "first": [
+      {
+        "mechanism": "1",
+        "rho_u": 0.02,
+        "analysis": "At",
+        "scope_parts": 15,
+        "factor_for_power_0.80": 1,
+        "parts": 15,
+        "power": 0.86905,
+        "type1_there": 0.043,
+        "type1_at_plan": 0.043,
+        "power_at_plan": 0.86905,
+        "type1_at_twice": 0.04245,
+        "power_at_twice": 0.98805
+      },
+      {
+        "mechanism": "1",
+        "rho_u": 0.02,
+        "analysis": "Alogit",
+        "scope_parts": 15,
+        "factor_for_power_0.80": 1.15,
+        "parts": 18,
+        "power": 0.8223,
+        "type1_there": 0.02405,
+        "type1_at_plan": 0.02535,
+        "power_at_plan": 0.7361,
+        "type1_at_twice": 0.0262,
+        "power_at_twice": 0.97485
+      },
+      {
+        "mechanism": "1",
+        "rho_u": 0.02,
+        "analysis": "B",
+        "scope_parts": 15,
+        "factor_for_power_0.80": 1,
+        "parts": 15,
+        "power": 0.824,
+        "type1_there": 0.0294,
+        "type1_at_plan": 0.0294,
+        "power_at_plan": 0.824,
+        "type1_at_twice": 0.03045,
+        "power_at_twice": 0.9828
+      },
+      {
+        "mechanism": "1",
+        "rho_u": 0.02,
+        "analysis": "D",
+        "scope_parts": 15,
+        "factor_for_power_0.80": 1,
+        "parts": 15,
+        "power": 0.8083,
+        "type1_there": 0.0289,
+        "type1_at_plan": 0.0289,
+        "power_at_plan": 0.8083,
+        "type1_at_twice": 0.02955,
+        "power_at_twice": 0.98025
+      },
+      {
+        "mechanism": "1",
+        "rho_u": 0.1,
+        "analysis": "At",
+        "scope_parts": 32,
+        "factor_for_power_0.80": 1,
+        "parts": 32,
+        "power": 0.8483,
+        "type1_there": 0.055,
+        "type1_at_plan": 0.055,
+        "power_at_plan": 0.8483,
+        "type1_at_twice": 0.04575,
+        "power_at_twice": 0.9821
+      },
+      {
+        "mechanism": "1",
+        "rho_u": 0.1,
+        "analysis": "Alogit",
+        "scope_parts": 32,
+        "factor_for_power_0.80": 1.3,
+        "parts": 42,
+        "power": 0.8449,
+        "type1_there": 0.03,
+        "type1_at_plan": 0.03285,
+        "power_at_plan": 0.72525,
+        "type1_at_twice": 0.02955,
+        "power_at_twice": 0.9625
+      },
+      {
+        "mechanism": "1",
+        "rho_u": 0.1,
+        "analysis": "B",
+        "scope_parts": 32,
+        "factor_for_power_0.80": 1.15,
+        "parts": 37,
+        "power": 0.8518,
+        "type1_there": 0.04295,
+        "type1_at_plan": 0.043,
+        "power_at_plan": 0.79995,
+        "type1_at_twice": 0.03745,
+        "power_at_twice": 0.9742
+      },
+      {
+        "mechanism": "1",
+        "rho_u": 0.1,
+        "analysis": "D",
+        "scope_parts": 32,
+        "factor_for_power_0.80": 1.15,
+        "parts": 37,
+        "power": 0.82315,
+        "type1_there": 0.0377,
+        "type1_at_plan": 0.0382,
+        "power_at_plan": 0.76485,
+        "type1_at_twice": 0.0334,
+        "power_at_twice": 0.96805
+      },
+      {
+        "mechanism": "1",
+        "rho_u": 0.4,
+        "analysis": "At",
+        "scope_parts": 98,
+        "factor_for_power_0.80": 1,
+        "parts": 98,
+        "power": 0.86795,
+        "type1_there": 0.05555,
+        "type1_at_plan": 0.05555,
+        "power_at_plan": 0.86795,
+        "type1_at_twice": 0.04425,
+        "power_at_twice": 0.987
+      },
+      {
+        "mechanism": "1",
+        "rho_u": 0.4,
+        "analysis": "Alogit",
+        "scope_parts": 98,
+        "factor_for_power_0.80": 1.15,
+        "parts": 113,
+        "power": 0.8113,
+        "type1_there": 0.0268,
+        "type1_at_plan": 0.02935,
+        "power_at_plan": 0.7484,
+        "type1_at_twice": 0.0264,
+        "power_at_twice": 0.97065
+      },
+      {
+        "mechanism": "1",
+        "rho_u": 0.4,
+        "analysis": "B",
+        "scope_parts": 98,
+        "factor_for_power_0.80": 1,
+        "parts": 98,
+        "power": 0.80915,
+        "type1_there": 0.0396,
+        "type1_at_plan": 0.0396,
+        "power_at_plan": 0.80915,
+        "type1_at_twice": 0.03335,
+        "power_at_twice": 0.9783
+      },
+      {
+        "mechanism": "1",
+        "rho_u": 0.4,
+        "analysis": "D",
+        "scope_parts": 98,
+        "factor_for_power_0.80": 1.15,
+        "parts": 113,
+        "power": 0.8262,
+        "type1_there": 0.0288,
+        "type1_at_plan": 0.033,
+        "power_at_plan": 0.7703,
+        "type1_at_twice": 0.02765,
+        "power_at_twice": 0.9727
+      },
+      {
+        "mechanism": "2",
+        "rho_u": 0.02,
+        "analysis": "At",
+        "scope_parts": 15,
+        "factor_for_power_0.80": 1,
+        "parts": 15,
+        "power": 0.8473,
+        "type1_there": 0.0529,
+        "type1_at_plan": 0.0529,
+        "power_at_plan": 0.8473,
+        "type1_at_twice": 0.04305,
+        "power_at_twice": 0.98275
+      },
+      {
+        "mechanism": "2",
+        "rho_u": 0.02,
+        "analysis": "Alogit",
+        "scope_parts": 15,
+        "factor_for_power_0.80": 1.3,
+        "parts": 20,
+        "power": 0.83765,
+        "type1_there": 0.02905,
+        "type1_at_plan": 0.02895,
+        "power_at_plan": 0.7061,
+        "type1_at_twice": 0.0262,
+        "power_at_twice": 0.96095
+      },
+      {
+        "mechanism": "2",
+        "rho_u": 0.02,
+        "analysis": "B",
+        "scope_parts": 15,
+        "factor_for_power_0.80": 1.15,
+        "parts": 18,
+        "power": 0.85925,
+        "type1_there": 0.0302,
+        "type1_at_plan": 0.0322,
+        "power_at_plan": 0.79285,
+        "type1_at_twice": 0.03015,
+        "power_at_twice": 0.97575
+      },
+      {
+        "mechanism": "2",
+        "rho_u": 0.02,
+        "analysis": "D",
+        "scope_parts": 15,
+        "factor_for_power_0.80": 1.15,
+        "parts": 18,
+        "power": 0.8367,
+        "type1_there": 0.02935,
+        "type1_at_plan": 0.03055,
+        "power_at_plan": 0.76675,
+        "type1_at_twice": 0.0289,
+        "power_at_twice": 0.97125
+      },
+      {
+        "mechanism": "2",
+        "rho_u": 0.1,
+        "analysis": "At",
+        "scope_parts": 38,
+        "factor_for_power_0.80": 1,
+        "parts": 38,
+        "power": 0.85995,
+        "type1_there": 0.06165,
+        "type1_at_plan": 0.06165,
+        "power_at_plan": 0.85995,
+        "type1_at_twice": 0.0509,
+        "power_at_twice": 0.9802
+      },
+      {
+        "mechanism": "2",
+        "rho_u": 0.1,
+        "analysis": "Alogit",
+        "scope_parts": 38,
+        "factor_for_power_0.80": 1.15,
+        "parts": 44,
+        "power": 0.80725,
+        "type1_there": 0.03435,
+        "type1_at_plan": 0.03615,
+        "power_at_plan": 0.752,
+        "type1_at_twice": 0.0336,
+        "power_at_twice": 0.95665
+      },
+      {
+        "mechanism": "2",
+        "rho_u": 0.1,
+        "analysis": "B",
+        "scope_parts": 38,
+        "factor_for_power_0.80": 1,
+        "parts": 38,
+        "power": 0.8196,
+        "type1_there": 0.0428,
+        "type1_at_plan": 0.0428,
+        "power_at_plan": 0.8196,
+        "type1_at_twice": 0.0365,
+        "power_at_twice": 0.9754
+      },
+      {
+        "mechanism": "2",
+        "rho_u": 0.1,
+        "analysis": "D",
+        "scope_parts": 38,
+        "factor_for_power_0.80": 1.15,
+        "parts": 44,
+        "power": 0.8307,
+        "type1_there": 0.034,
+        "type1_at_plan": 0.0356,
+        "power_at_plan": 0.7777,
+        "type1_at_twice": 0.03155,
+        "power_at_twice": 0.9674
+      },
+      {
+        "mechanism": "2",
+        "rho_u": 0.4,
+        "analysis": "At",
+        "scope_parts": 122,
+        "factor_for_power_0.80": 1,
+        "parts": 122,
+        "power": 0.8658,
+        "type1_there": 0.05815,
+        "type1_at_plan": 0.05815,
+        "power_at_plan": 0.8658,
+        "type1_at_twice": 0.0476,
+        "power_at_twice": 0.9844
+      },
+      {
+        "mechanism": "2",
+        "rho_u": 0.4,
+        "analysis": "Alogit",
+        "scope_parts": 122,
+        "factor_for_power_0.80": 1.15,
+        "parts": 141,
+        "power": 0.80795,
+        "type1_there": 0.0332,
+        "type1_at_plan": 0.03275,
+        "power_at_plan": 0.7528,
+        "type1_at_twice": 0.03105,
+        "power_at_twice": 0.96555
+      },
+      {
+        "mechanism": "2",
+        "rho_u": 0.4,
+        "analysis": "B",
+        "scope_parts": 122,
+        "factor_for_power_0.80": 1,
+        "parts": 122,
+        "power": 0.82155,
+        "type1_there": 0.03455,
+        "type1_at_plan": 0.03455,
+        "power_at_plan": 0.82155,
+        "type1_at_twice": 0.03295,
+        "power_at_twice": 0.98085
+      },
+      {
+        "mechanism": "2",
+        "rho_u": 0.4,
+        "analysis": "D",
+        "scope_parts": 122,
+        "factor_for_power_0.80": 1.15,
+        "parts": 141,
+        "power": 0.83155,
+        "type1_there": 0.02815,
+        "type1_at_plan": 0.02675,
+        "power_at_plan": 0.77925,
+        "type1_at_twice": 0.0267,
+        "power_at_twice": 0.9747
+      }
+    ],
+    "At_type1_at_larger": [0.04185, 0.06025],
+    "At_type1_at_twice": [0.04245, 0.0509],
+    "Alogit_type1_at_larger": [0.02345, 0.0374],
+    "mcse_type1_max": 0.001775,
+    "mcse_power_max": 0.003221
+  }
+}

@@ -1,0 +1,119 @@
+build pathology-ai-sample-size-calculator.html af45e6a915097546f9d5e6563dee278c0a62e1528b221b284e992824460b7278 
+rows of summary.csv 48 ; criterion met in 47 of 48 
+single comparisons met: type I 22 of 22; power target 22 of 22; power stated 22 of 22; coverage 3 of 4 
+reference tables: latent mixture distant: 13; mixture latent distant: 9 ; modes: search: 22 
+n: 37 to 274 ; n / n_LS: 0.926 to 1.218 ; n below ceil(n_LS) in 11 ; looks: 1:16 2:6 ; critical value 1.823 to 2.041 ; index 97645 to 97660 
+target 0.80 (12 designs): simulated power 0.8069 to 0.8206; minus target 0.0069 to 0.0206; SCOPE states 0.8066 to 0.8196
+target 0.90 (10 designs): simulated power 0.9022 to 0.9142; minus target 0.0022 to 0.0142; SCOPE states 0.9063 to 0.9150
+simulated minus stated power: -0.0043 to 0.0059 ; largest |difference| 0.0059 ( C04 ); as a multiple of the combined SE: largest 1.961 
+type I error simulated: 0.0204 to 0.0248 ; largest F12 ; SCOPE states 0.0197 to 0.0247 ; simulated minus stated -0.0014 to 0.0016 ; in SE units largest 1.774 
+MCSE: type I 0.00045 to 0.00049 ; power 0.00089 to 0.00125 
+coverage (CAP rows): C01 0.9400 (MCSE 0.0008, limit 0.9377, met); C02 0.9384 (MCSE 0.0008, limit 0.9377, met); C03 0.9446 (MCSE 0.0007, limit 0.9378, met); C04 0.9369 (MCSE 0.0008, limit 0.9377, missed) 
+coverage of the textbook interval over all 44 main cells: 0.9254 to 0.9467 ; CAP alternative cells median half-width 0.077 to 0.086 
+textbook B: type I 0.0318 to 0.0549 ( 1.272 to 2.198 times 0.025 ); power minus A: 0.0211 to 0.0990 
+nominal z: type I 0.0158 to 0.0284 ; power below A by -0.0219 to 0.0532 
+printed critical value (three decimals): largest |difference from A| power 0.0002 ; type I 0.00004 ; type I range 0.0204 to 0.0248 
+enriched:
+ design_id quantity nominal_or_target planned_analysis_A       mcse_A
+       F01    power             0.800            0.87038 0.0010621613
+       F01    type1             0.025            0.02531 0.0004966830
+       F02    power             0.900            0.94064 0.0007472375
+       F02    type1             0.025            0.01635 0.0004010321
+       F07    power             0.900            0.94574 0.0007163508
+       F07    type1             0.025            0.01855 0.0004266837
+       F10    power             0.900            0.91874 0.0008640417
+       F10    type1             0.025            0.01791 0.0004193952
+       F11    power             0.900            0.94683 0.0007095277
+       F11    type1             0.025            0.02170 0.0004607506
+       F12    power             0.800            0.85186 0.0011233634
+       F12    type1             0.025            0.01970 0.0004394532
+ nominal_z_in_place_of_c textbook_test_B criterion_met_A
+                 0.88708         0.95283            TRUE
+                 0.02868         0.05755            TRUE
+                 0.94103         0.97453            TRUE
+                 0.01651         0.03743            TRUE
+                 0.95030         0.97934            TRUE
+                 0.02050         0.04254            TRUE
+                 0.91712         0.95325            TRUE
+                 0.01752         0.03204            TRUE
+                 0.95326         0.98067            TRUE
+                 0.02432         0.04734            TRUE
+                 0.85001         0.91437            TRUE
+                 0.01940         0.03798            TRUE
+enriched: type I 0.0163 to 0.0253 ; power minus target 0.0187 to 0.0704 
+exploratory, critical value: slope of type I error 0.048 to 0.068 ; slope of power 0.170 to 0.361 
+  SD of a plain 97.5% point: 10,000 null studies 0.0231 to 0.0327 ; 100,000 0.0073 to 0.0103 
+  power change per SD: 10,000 0.0045 to 0.0108 ; 100,000 0.0014 to 0.0034 ; type I change per SD: 0.0016 and 0.00049 
+  SCOPE c minus this study's plain 97.5% point 0.0048 to 0.0795 (mean 0.0339 ); minus this study's order statistic of the same index -0.0193 to 0.0518 (mean 0.0090 , SD 0.0205 )
+  allowance (same-index order statistic minus plain point) 0.0181 to 0.0324 ; power given up by it    NA to    NA (mean    NA )
+planner clock (ms): readable build 956 to 18726 (load average 4 to 259 ); minified build 3058 to 20676 (load average 125 to 291 )
+planner processor time (ms): readable 768 to 3996 ; minified 775 to 3998 
+ design_id   n critical_value sim_power sim_power_lo95 sim_power_hi95 sim_type1
+       F01  67          2.041    0.8202         0.8178         0.8225   0.02423
+       F02 111          1.963    0.9109         0.9091         0.9126   0.02364
+       F03 103          1.839    0.9131         0.9113         0.9148   0.02368
+       F04 116          1.827    0.8171         0.8147         0.8195   0.02279
+       F05 171          1.948    0.8116         0.8091         0.8140   0.02037
+       F06  95          1.990    0.8069         0.8044         0.8093   0.02295
+       F07  82          1.996    0.9045         0.9027         0.9063   0.02390
+       F08 115          1.861    0.9091         0.9073         0.9109   0.02319
+       F09  66          1.823    0.8200         0.8176         0.8224   0.02356
+       F10 258          1.952    0.9022         0.9004         0.9040   0.02092
+       F11  78          2.012    0.9059         0.9041         0.9077   0.02384
+       F12  99          1.953    0.8127         0.8103         0.8151   0.02482
+       F13  37          1.839    0.8137         0.8113         0.8161   0.02277
+       F14 149          1.876    0.9131         0.9113         0.9148   0.02251
+       F15 155          1.977    0.8190         0.8166         0.8213   0.02136
+       F16 162          2.020    0.9142         0.9124         0.9159   0.02387
+       C01 102          2.033    0.8110         0.8086         0.8134   0.02232
+       C02 130          1.989    0.8106         0.8082         0.8131   0.02385
+       C03 233          1.913    0.9119         0.9101         0.9136   0.02182
+       C04 191          1.852    0.8206         0.8182         0.8230   0.02326
+       E01  79          1.978    0.8105         0.8081         0.8129   0.02433
+       E02 274          1.935    0.9125         0.9107         0.9142   0.02193
+ sim_type1_mcse scope_power scope_type1 all_criteria_met
+      0.0004862      0.8196     0.02360             TRUE
+      0.0004804      0.9116     0.02315             TRUE
+      0.0004808      0.9103     0.02255             TRUE
+      0.0004719      0.8194     0.02390             TRUE
+      0.0004467      0.8092     0.01970             TRUE
+      0.0004735      0.8066     0.02272             TRUE
+      0.0004830      0.9063     0.02380             TRUE
+      0.0004759      0.9080     0.02460             TRUE
+      0.0004796      0.8189     0.02442             TRUE
+      0.0004526      0.9065     0.02057             TRUE
+      0.0004824      0.9082     0.02403             TRUE
+      0.0004920      0.8114     0.02473             TRUE
+      0.0004717      0.8143     0.02353             TRUE
+      0.0004691      0.9113     0.02300             TRUE
+      0.0004572      0.8185     0.02050             TRUE
+      0.0004827      0.9136     0.02440             TRUE
+      0.0004671      0.8105     0.02375             TRUE
+      0.0004825      0.8136     0.02353             TRUE
+      0.0004620      0.9126     0.02278             TRUE
+      0.0004766      0.8147     0.02453            FALSE
+      0.0004872      0.8140     0.02275             TRUE
+      0.0004631      0.9150     0.02283             TRUE
+ planner_clock_ms_readable
+                       956
+                      1042
+                      1510
+                      2209
+                      3274
+                      3671
+                      3774
+                      4959
+                      3744
+                      8102
+                      3476
+                      4644
+                      2805
+                      7769
+                      7763
+                      6626
+                      7254
+                      5676
+                     11646
+                      9627
+                      8650
+                     18726

@@ -1,0 +1,7 @@
+node_modules/
+# built from the calculator build (npm run build:catalog, the Docker build, or the server at start); never committed
+catalog/
+# a local patched copy of the calculator (scripts/prepare_static.mjs)
+static/
+*.log
+.DS_Store

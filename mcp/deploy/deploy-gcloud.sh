@@ -1,0 +1,355 @@
+#!/usr/bin/env bash
+# Deploys the SCOPE MCP server to Google Cloud Run and the calculator to Firebase Hosting on your own domain:
+#   https://<domain><base>/       the calculator (and privacy.html, terms.html, llms.txt; /llms.txt at the site root too)
+#   https://<domain><base>/mcp          the MCP endpoint for Claude and every other client (Firebase Hosting rewrites it to Cloud Run)
+#   https://<domain><base>/mcp/chatgpt  the same server with the view metadata ChatGPT expects (for example /scope/mcp/chatgpt)
+#   https://<domain>/ and https://<domain><base>   forwarded to https://<domain><base>/; for a domain without a subdomain (such as
+#   samplesize.org), https://www.<domain>/... forwarded (301, path and query kept) to https://<domain>/... (a redirect domain, set in the console)
+# SCOPE's own deployment: --domain samplesize.org --base-path /scope (https://samplesize.org/scope/, https://samplesize.org/scope/mcp).
+# Run it from the repository root (the folder that holds pathology-ai-sample-size-calculator.html):
+#   bash mcp/deploy/deploy-gcloud.sh [--dry-run] [--project ID] [--region R] [--domain D] [--base-path /scope] [--service scope-mcp]
+#        [--create-project] [--billing instance|request] [--max-instances 1] [--min-instances 0] [--memory 2Gi] [--budget-usd N] [--yes]
+#        [--allow-dirty]   (deploy files that differ from the commit; by default the hosted copy must be the committed build)
+#        [--no-www]        (do not list the www.<domain> redirect domain among the console steps)
+# Every value can also come from the environment: SCOPE_PROJECT, SCOPE_REGION, SCOPE_DOMAIN, SCOPE_BASE_PATH, SCOPE_SERVICE,
+# SCOPE_BILLING, SCOPE_MAX_INSTANCES, SCOPE_MIN_INSTANCES, SCOPE_MEMORY, SCOPE_BUDGET_USD. Costs and the choices: deploy/README.md.
+# --dry-run prints every command (and every file it would write) without running anything.
+# Works with the bash 3.2 of macOS. Sign-in is through the browser (gcloud auth login, firebase login); no key file is stored.
+set -euo pipefail
+
+DRY=0; YES=0; CREATE=0; ALLOW_DIRTY=0; NO_WWW=0
+PROJECT="${SCOPE_PROJECT:-}"; REGION="${SCOPE_REGION:-}"; DOMAIN="${SCOPE_DOMAIN:-}"; BASE_PATH="${SCOPE_BASE_PATH:-}"; SERVICE="${SCOPE_SERVICE:-}"
+BILLING_MODE="${SCOPE_BILLING:-instance}"; MAX_INSTANCES="${SCOPE_MAX_INSTANCES:-1}"; MIN_INSTANCES="${SCOPE_MIN_INSTANCES:-0}"; BUDGET_USD="${SCOPE_BUDGET_USD:-}"
+MEMORY="${SCOPE_MEMORY:-2Gi}"
+REPO_ROOT="${REPO_ROOT:-$PWD}"
+HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+SERVER_DIR="$(cd "$HERE/.." && pwd)"
+
+usage() { awk 'NR > 1 && /^#/ { sub(/^# ?/, ""); print; next } NR > 1 { exit }' "${BASH_SOURCE[0]}"; exit "${1:-0}"; }
+while [ $# -gt 0 ]; do
+  case "$1" in
+    --dry-run) DRY=1 ;;
+    --yes|-y) YES=1 ;;
+    --create-project) CREATE=1 ;;
+    --allow-dirty) ALLOW_DIRTY=1 ;;
+    --no-www) NO_WWW=1 ;;
+    --billing) BILLING_MODE="$2"; shift ;;
+    --max-instances) MAX_INSTANCES="$2"; shift ;;
+    --min-instances) MIN_INSTANCES="$2"; shift ;;
+    --budget-usd) BUDGET_USD="$2"; shift ;;
+    --memory) MEMORY="$2"; shift ;;
+    --project) PROJECT="$2"; shift ;;
+    --region) REGION="$2"; shift ;;
+    --domain) DOMAIN="$2"; shift ;;
+    --base-path) BASE_PATH="$2"; shift ;;
+    --service) SERVICE="$2"; shift ;;
+    --repo) REPO_ROOT="$2"; shift ;;
+    -h|--help) usage 0 ;;
+    *) echo "Unknown option: $1" >&2; usage 1 ;;
+  esac
+  shift
+done
+case "$BILLING_MODE" in instance|request) ;; *) echo "--billing takes instance or request" >&2; exit 1 ;; esac
+case "$MAX_INSTANCES" in ''|*[!0-9]*) echo "--max-instances takes a whole number" >&2; exit 1 ;; esac
+case "$MIN_INSTANCES" in ''|*[!0-9]*) echo "--min-instances takes a whole number" >&2; exit 1 ;; esac
+case "$BUDGET_USD" in ''|*[!0-9]*) [ -z "$BUDGET_USD" ] || { echo "--budget-usd takes a whole number of US dollars" >&2; exit 1; } ;; esac
+
+say()  { printf '\n== %s\n' "$*"; }
+note() { printf '   %s\n' "$*"; }
+die()  { printf '\nERROR: %s\n' "$*" >&2; exit 1; }
+# run CMD...: print it; run it unless --dry-run
+run() {
+  printf '+'; printf ' %q' "$@"; printf '\n'
+  if [ "$DRY" -eq 0 ]; then "$@"; fi
+}
+# write_file PATH: write stdin to PATH (in --dry-run, print it instead)
+write_file() {
+  local p="$1" body; body="$(cat)"
+  printf '+ write %s\n' "$p"
+  if [ "$DRY" -eq 1 ]; then printf '%s\n' "$body" | sed 's/^/    | /'; else printf '%s\n' "$body" > "$p"; fi
+}
+# ask VAR "question" "default": keeps a value already given, else prompts (in --dry-run or with --yes, takes the default)
+ask() {
+  local var="$1" q="$2" def="${3:-}" cur ans
+  eval "cur=\${$var:-}"
+  if [ -n "$cur" ]; then return 0; fi
+  if [ "$DRY" -eq 1 ] || [ "$YES" -eq 1 ]; then
+    [ -n "$def" ] || die "$q: give it with a flag or an environment variable (see --help)"
+    eval "$var=\$def"; note "$q: $def"; return 0
+  fi
+  if [ -n "$def" ]; then read -r -p "$q [$def]: " ans; else read -r -p "$q: " ans; fi
+  ans="${ans:-$def}"; [ -n "$ans" ] || die "$q is required"
+  eval "$var=\$ans"
+}
+confirm() {   # confirm "question" -> 0 for yes
+  if [ "$DRY" -eq 1 ] || [ "$YES" -eq 1 ]; then return 0; fi
+  local a; read -r -p "$1 [y/N]: " a; case "$a" in y|Y|yes|YES) return 0 ;; *) return 1 ;; esac
+}
+
+# ---- 0. the repository and the tools -----------------------------------------------------------------------------------------
+say "Checking the repository and the tools"
+[ -f "$REPO_ROOT/pathology-ai-sample-size-calculator.html" ] && [ -f "$REPO_ROOT/index.html" ] \
+  || die "run this from the repository root (pathology-ai-sample-size-calculator.html and index.html), or pass --repo <path>"
+[ -f "$SERVER_DIR/package.json" ] && [ -f "$SERVER_DIR/Dockerfile" ] || die "the server folder ($SERVER_DIR) lacks package.json or Dockerfile"
+note "repository: $REPO_ROOT"; note "server:     $SERVER_DIR"
+# The hosted copy must be the committed (released) build: no uncommitted change to a file it serves.
+if command -v git >/dev/null 2>&1 && git -C "$REPO_ROOT" rev-parse --git-dir >/dev/null 2>&1; then
+  DIRTY="$(git -C "$REPO_ROOT" status --porcelain -- index.html pathology-ai-sample-size-calculator.html scope-release-notes.json manual tour llms.txt integrations/listing "${SERVER_DIR#$REPO_ROOT/}" 2>/dev/null || true)"
+  TAGS="$(git -C "$REPO_ROOT" tag --points-at HEAD 2>/dev/null | tr '\n' ' ')"
+  VER="$(grep -o 'SCOPE_VERSION = "[^"]*"' "$REPO_ROOT/pathology-ai-sample-size-calculator.html" | head -1)"
+  note "commit:     $(git -C "$REPO_ROOT" rev-parse --short HEAD) ${TAGS:+(tags: $TAGS)}; $VER"
+  [ -n "$TAGS" ] || note "warning: HEAD carries no release tag; deploy the released commit (git checkout v93.360 or main after the release)"
+  if [ -n "$DIRTY" ]; then
+    note "files that differ from the commit:"; printf '%s\n' "$DIRTY" | sed 's/^/     /'
+    if [ "$ALLOW_DIRTY" -eq 1 ] || [ "$DRY" -eq 1 ]; then note "(continuing: --allow-dirty or --dry-run)"; else die "commit these files (or pass --allow-dirty): the hosted copy must be the committed build"; fi
+  fi
+fi
+missing_tool=0
+if ! command -v gcloud >/dev/null 2>&1; then
+  note "gcloud (Google Cloud CLI) is not installed. Install it with Homebrew:  brew install --cask google-cloud-sdk"
+  note "  (or see https://cloud.google.com/sdk/docs/install), then open a new terminal and run this script again."
+  missing_tool=1
+fi
+if ! command -v firebase >/dev/null 2>&1; then
+  note "firebase (Firebase CLI) is not installed. Install it with npm:  npm install -g firebase-tools"
+  missing_tool=1
+fi
+if ! command -v node >/dev/null 2>&1; then
+  note "node (Node.js 20 or later) is not installed. Install it with Homebrew:  brew install node"
+  missing_tool=1
+fi
+if [ "$missing_tool" -eq 1 ]; then
+  if [ "$DRY" -eq 1 ]; then note "(dry run: continuing to print the commands)"; else die "install the tools above first"; fi
+fi
+
+# ---- 1. sign-in, project, billing ---------------------------------------------------------------------------------------------
+say "Google Cloud sign-in"
+if [ "$DRY" -eq 1 ]; then
+  run gcloud auth list --filter=status:ACTIVE --format='value(account)'
+  note "(dry run: if no account is active, the script runs:)"; run gcloud auth login
+else
+  ACCOUNT="$(gcloud auth list --filter=status:ACTIVE --format='value(account)' 2>/dev/null | head -1 || true)"
+  if [ -z "$ACCOUNT" ]; then note "No active account: a browser window opens for the sign-in."; run gcloud auth login; fi
+  ACCOUNT="$(gcloud auth list --filter=status:ACTIVE --format='value(account)' 2>/dev/null | head -1 || true)"
+  [ -n "$ACCOUNT" ] || die "the sign-in did not complete"
+  note "signed in as $ACCOUNT"
+fi
+
+say "Project"
+if [ -z "$PROJECT" ] && [ "$DRY" -eq 0 ] && [ "$YES" -eq 0 ]; then
+  note "Your projects:"; gcloud projects list --format='table(projectId,name)' 2>/dev/null | sed 's/^/     /' || true
+  read -r -p "Project id (an existing one, or a new id to create, 6-30 lowercase letters, digits, hyphens): " PROJECT
+fi
+[ -n "$PROJECT" ] || { [ "$DRY" -eq 1 ] && PROJECT="scope-mcp-example"; } || true
+[ -n "$PROJECT" ] || die "a project id is required (--project)"
+note "project: $PROJECT"
+if [ "$DRY" -eq 1 ]; then
+  run gcloud projects describe "$PROJECT" --format='value(projectId)'
+  note "(dry run: if the project does not exist and you agree, the script runs:)"; run gcloud projects create "$PROJECT" --name="SCOPE MCP"
+else
+  if ! gcloud projects describe "$PROJECT" --format='value(projectId)' >/dev/null 2>&1; then
+    if [ "$CREATE" -eq 1 ] || confirm "Project $PROJECT does not exist (or you cannot see it). Create it?"; then
+      run gcloud projects create "$PROJECT" --name="SCOPE MCP"
+    else die "choose an existing project or allow creating it (--create-project)"; fi
+  fi
+fi
+run gcloud config set project "$PROJECT"
+
+say "Billing (Cloud Run needs a billing account; the free tiers still apply)"
+if [ "$DRY" -eq 1 ]; then
+  run gcloud billing projects describe "$PROJECT" --format='value(billingEnabled)'
+else
+  BILLING="$(gcloud billing projects describe "$PROJECT" --format='value(billingEnabled)' 2>/dev/null || true)"
+  if [ "$BILLING" != "True" ]; then
+    note "Billing is not enabled for $PROJECT. Your billing accounts:"
+    gcloud billing accounts list --format='table(name,displayName,open)' 2>/dev/null | sed 's/^/     /' || true
+    note "Link one with:  gcloud billing projects link $PROJECT --billing-account=XXXXXX-XXXXXX-XXXXXX"
+    note "or in the console: https://console.cloud.google.com/billing/linkedaccount?project=$PROJECT"
+    note "(a new billing account is created at https://console.cloud.google.com/billing/create)"
+    ACC=""
+    if [ "$YES" -eq 0 ]; then read -r -p "Billing account id to link now (blank to stop here): " ACC; fi
+    [ -n "$ACC" ] || die "link a billing account, then run the script again"
+    run gcloud billing projects link "$PROJECT" --billing-account="$ACC"
+  else note "billing is enabled"; fi
+fi
+
+# ---- 2. the choices ---------------------------------------------------------------------------------------------------------
+say "Deployment choices"
+ask REGION "Region (Cloud Run and the Hosting rewrite)" "us-central1"
+ask DOMAIN "Domain where the calculator and its MCP endpoint will live (e.g. samplesize.org; or $PROJECT.web.app to start with Firebase's address)" "$PROJECT.web.app"
+ask BASE_PATH "Base path of the calculator" "/scope"
+ask SERVICE "Cloud Run service name" "scope-mcp"
+DOMAIN="${DOMAIN#https://}"; DOMAIN="${DOMAIN#http://}"; DOMAIN="${DOMAIN%%/*}"
+case "$BASE_PATH" in /*) ;; *) BASE_PATH="/$BASE_PATH" ;; esac
+BASE_PATH="${BASE_PATH%/}"                     # "" means the site root
+PUBLIC_BASE_URL="https://$DOMAIN$BASE_PATH/"
+# a domain without a subdomain (one dot, such as samplesize.org) also gets www.<domain> as a redirect domain (the console steps below)
+WWW=""
+case "$DOMAIN" in
+  *.web.app|*.firebaseapp.com|www.*) ;;
+  *.*.*) ;;
+  *.*) [ "$NO_WWW" -eq 1 ] || WWW="www.$DOMAIN" ;;
+esac
+note "calculator:    $PUBLIC_BASE_URL"
+[ -z "$WWW" ] || note "www:           https://$WWW/... forwards (301, path and query kept) to https://$DOMAIN/... (a redirect domain, step 7)"
+note "MCP endpoints: https://$DOMAIN$BASE_PATH/mcp (Claude and other clients), https://$DOMAIN$BASE_PATH/mcp/chatgpt (ChatGPT)"
+if [ "$BILLING_MODE" = "request" ]; then
+  CPU_FLAG="--cpu-throttling"
+  note "billing: request-based (CPU only while a request runs): a Monte-Carlo interval longer than one call advances only during later calls"
+else
+  CPU_FLAG="--no-cpu-throttling"
+  note "billing: instance-based (CPU for the whole life of an instance, billed for that life): a slow interval finishes in the background"
+fi
+note "instances: at most $MAX_INSTANCES, at least $MIN_INSTANCES$([ "$MAX_INSTANCES" -gt 1 ] && printf ' (with more than one instance, the reuse of a background result is best effort)')"
+confirm "Deploy with these settings?" || die "stopped"
+
+# ---- 3. APIs ----------------------------------------------------------------------------------------------------------------
+say "Enabling the APIs"
+run gcloud services enable run.googleapis.com artifactregistry.googleapis.com cloudbuild.googleapis.com firebasehosting.googleapis.com --project "$PROJECT"
+# A project created since 2024 builds with the Compute Engine default service account, which may lack the build permissions
+# ("PERMISSION_DENIED: Build failed because the default service account is missing required IAM permissions"): grant it the Cloud
+# Run Builder role (https://cloud.google.com/run/docs/configuring/services/build-service-account). Idempotent; a minute to propagate.
+if [ "$DRY" -eq 1 ]; then PNUM="<project-number>"; run gcloud projects describe "$PROJECT" --format='value(projectNumber)'
+else PNUM="$(gcloud projects describe "$PROJECT" --format='value(projectNumber)')"; fi
+SA_DOMAIN=developer.gserviceaccount.com   # the Compute Engine default service account is <project number>-compute at this domain
+run gcloud projects add-iam-policy-binding "$PROJECT" --member="serviceAccount:$PNUM-compute@$SA_DOMAIN" \
+  --role=roles/run.builder --condition=None --quiet --format='value(etag)'
+
+# ---- 4. stage the build ------------------------------------------------------------------------------------------------------
+say "Staging the server image and the hosting files"
+if [ "$DRY" -eq 1 ]; then STAGE="/tmp/scope-deploy.XXXXXX"; printf '+ STAGE=$(mktemp -d /tmp/scope-deploy.XXXXXX)\n'; else STAGE="$(mktemp -d /tmp/scope-deploy.XXXXXX)"; fi
+IMG="$STAGE/server"; PUB="$STAGE/hosting/public"; SITE="$PUB$BASE_PATH"
+run mkdir -p "$IMG" "$SITE"
+for f in package.json package-lock.json Dockerfile .dockerignore; do run cp "$SERVER_DIR/$f" "$IMG/$f"; done
+run cp -R "$SERVER_DIR/src" "$SERVER_DIR/scripts" "$IMG/"
+# the calculator files from the repository root; the page interface is inserted into this copy when the build lacks it
+run node "$SERVER_DIR/scripts/prepare_static.mjs" --repo "$REPO_ROOT" --out "$IMG/static"
+run cp -R "$IMG/static/." "$SITE/"
+if [ "$DRY" -eq 1 ]; then
+  note "(prepare_static copies, when present: llms.txt, CITATION.cff, LICENSE, LICENSE-docs, NOTICE, TRADEMARKS.md, integrations/listing/privacy-policy.html as privacy.html,"
+  note " integrations/listing/terms-of-use.html as terms.html; it reports each one that is missing)"
+  run test -f "$REPO_ROOT/llms.txt"
+  note "(dry run: when it exists, llms.txt is also copied to the site root:)"; run cp "$REPO_ROOT/llms.txt" "$PUB/llms.txt"
+else
+  if [ -f "$REPO_ROOT/llms.txt" ]; then run cp "$REPO_ROOT/llms.txt" "$PUB/llms.txt"; else note "warning: llms.txt is missing at the repository root (not served)"; fi
+  for f in privacy.html terms.html; do [ -f "$SITE/$f" ] || note "warning: $f is missing (integrations/listing/ in the repository); it will not be served"; done
+fi
+
+# ---- 5. Cloud Run -----------------------------------------------------------------------------------------------------------
+say "Deploying the MCP server to Cloud Run (Cloud Build builds the image; the first build takes several minutes)"
+run gcloud run deploy "$SERVICE" --source "$IMG" --region "$REGION" --project "$PROJECT" \
+  --memory "$MEMORY" --cpu 2 --concurrency 4 --timeout 120 --min-instances "$MIN_INSTANCES" --max-instances "$MAX_INSTANCES" \
+  --execution-environment gen2 --cpu-boost "$CPU_FLAG" --allow-unauthenticated --quiet \
+  --set-env-vars "PUBLIC_BASE_URL=$PUBLIC_BASE_URL,POOL_SIZE=2,BACKGROUND_MAX_JOBS=1,CALL_TIMEOUT_MS=50000,LOG_LEVEL=info"
+if [ "$DRY" -eq 1 ]; then RUN_URL="https://$SERVICE-<hash>-$REGION.a.run.app"; run gcloud run services describe "$SERVICE" --region "$REGION" --format='value(status.url)';
+else RUN_URL="$(gcloud run services describe "$SERVICE" --region "$REGION" --project "$PROJECT" --format='value(status.url)')"; fi
+note "Cloud Run address: $RUN_URL"
+
+# ---- 6. Firebase Hosting ----------------------------------------------------------------------------------------------------
+say "Firebase sign-in and project"
+if [ "$DRY" -eq 1 ]; then
+  run firebase login:list
+  note "(dry run: if no account is signed in, the script runs:)"; run firebase login
+  run firebase projects:list --json
+  note "(dry run: if Firebase is not yet added to the project, the script runs:)"; run firebase projects:addfirebase "$PROJECT"
+else
+  if firebase login:list 2>/dev/null | grep -qi 'no authorized accounts'; then run firebase login; fi
+  if ! firebase projects:list --json 2>/dev/null | grep -q "\"projectId\": *\"$PROJECT\""; then run firebase projects:addfirebase "$PROJECT"; fi
+fi
+
+say "Writing the Hosting configuration"
+RW="{ \"serviceId\": \"$SERVICE\", \"region\": \"$REGION\" }"
+if [ -n "$BASE_PATH" ]; then HEALTH_RW="{ \"source\": \"$BASE_PATH/healthz\", \"run\": $RW },"; else HEALTH_RW=""; fi
+if [ -n "$BASE_PATH" ]; then
+  # Only the site root is redirected. Hosting itself answers $BASE_PATH with a 301 to $BASE_PATH/ (a folder with an index.html), and a
+  # redirect whose source is $BASE_PATH also matches $BASE_PATH/ (Hosting ignores the trailing slash when it matches), which loops.
+  REDIRECTS="[ { \"source\": \"/\", \"destination\": \"$BASE_PATH/\", \"type\": 302 } ]"
+else REDIRECTS="[]"; fi
+write_file "$STAGE/hosting/firebase.json" <<EOF
+{
+  "hosting": {
+    "public": "public",
+    "ignore": ["**/.*"],
+    "redirects": $REDIRECTS,
+    "rewrites": [
+      { "source": "$BASE_PATH/mcp", "run": $RW },
+      { "source": "$BASE_PATH/mcp/**", "run": $RW },
+      { "source": "/healthz", "run": $RW }, $HEALTH_RW
+      { "source": "/.well-known/openai-apps-challenge", "run": $RW }
+    ],
+    "headers": [
+      { "source": "**/*.@(html|json|txt)", "headers": [ { "key": "Cache-Control", "value": "public, max-age=300" } ] }
+    ]
+  }
+}
+EOF
+write_file "$STAGE/hosting/.firebaserc" <<EOF
+{ "projects": { "default": "$PROJECT" } }
+EOF
+note "No X-Frame-Options header is set, so assistants can show the calculator in their chat."
+
+say "Deploying the calculator to Firebase Hosting"
+if [ "$DRY" -eq 1 ]; then printf '+ cd %q\n' "$STAGE/hosting"; run firebase deploy --only hosting --project "$PROJECT" --non-interactive;
+else (cd "$STAGE/hosting" && run firebase deploy --only hosting --project "$PROJECT" --non-interactive); fi
+
+# ---- 7. the custom domain -----------------------------------------------------------------------------------------------------
+case "$DOMAIN" in
+  *.web.app|*.firebaseapp.com) say "Using Firebase's own address ($DOMAIN): no DNS step is needed." ;;
+  *)
+    say "Connect your domain ($DOMAIN) to Firebase Hosting (once, in the console)"
+    cat <<EOF
+   1. Open https://console.firebase.google.com/project/$PROJECT/hosting/sites and choose the site "$PROJECT".
+   2. Click "Add custom domain", enter $DOMAIN (leave "Redirect" off) and continue.
+   3. At your domain registrar (the DNS settings of $DOMAIN), add exactly the records the console shows:
+        - a TXT record on $DOMAIN (host "@") with the value the console shows (of the form hosting-site=$PROJECT; it proves you own the domain);
+        - the A record(s) on $DOMAIN (host "@") pointing to the IP address(es) the console lists;
+        - for a subdomain (for example scope.example.com) the console may ask for a CNAME instead.
+      Remove any other A or AAAA records on that name, or the certificate cannot be issued.
+   4. Back in the console, click "Verify". Firebase then issues the TLS certificate (minutes, at most 24 hours).
+EOF
+    if [ -n "$WWW" ]; then
+      cat <<EOF
+   5. The www address as a second custom domain that forwards to $DOMAIN: click "Add custom domain" again, enter $WWW,
+      check the box that redirects it to another domain and choose $DOMAIN, then continue. Add at the registrar the record(s)
+      the console shows for $WWW (usually a CNAME on host "www", or A records), remove any other A, AAAA or CNAME record on
+      "www", and click "Verify". Firebase then answers https://$WWW/<path>?<query> with a 301 (Moved Permanently) to
+      https://$DOMAIN/<path>?<query>, on its own certificate for $WWW.
+EOF
+    fi
+    cat <<EOF
+   The site root https://$DOMAIN/ forwards to $PUBLIC_BASE_URL (firebase.json "redirects"); /llms.txt stays at the root.
+   Until the domain is connected, use https://$PROJECT.web.app$BASE_PATH/ (and https://$PROJECT.web.app$BASE_PATH/mcp); the server's
+   PUBLIC_BASE_URL is $PUBLIC_BASE_URL, so the share links it returns open once the domain is connected.
+EOF
+    ;;
+esac
+
+# ---- 8. a budget alert --------------------------------------------------------------------------------------------------------
+say "Budget alert (recommended)"
+if [ -n "$BUDGET_USD" ]; then
+  if [ "$DRY" -eq 1 ]; then BA="billingAccounts/XXXXXX-XXXXXX-XXXXXX"; run gcloud billing projects describe "$PROJECT" --format='value(billingAccountName)';
+  else BA="$(gcloud billing projects describe "$PROJECT" --format='value(billingAccountName)')"; fi
+  run gcloud services enable billingbudgets.googleapis.com --project "$PROJECT"
+  run gcloud billing budgets create --billing-account="${BA#billingAccounts/}" --display-name="SCOPE MCP ($PROJECT)" \
+    --budget-amount="${BUDGET_USD}USD" --filter-projects="projects/$PROJECT" \
+    --threshold-rule=percent=0.5 --threshold-rule=percent=0.9 --threshold-rule=percent=1.0
+  note "E-mails go to the billing account's administrators at 50%, 90% and 100% of \$$BUDGET_USD a month (an alert does not stop the service)."
+else
+  note "Not created (pass --budget-usd 10 to create one). In the console: Billing > Budgets & alerts > Create budget"
+  note "  (https://console.cloud.google.com/billing/budgets), scope it to project $PROJECT, set an amount and the 50/90/100% thresholds."
+fi
+
+# ---- 9. checks --------------------------------------------------------------------------------------------------------------
+say "Checks (run them again once the domain is connected)"
+INIT='{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-06-18","capabilities":{},"clientInfo":{"name":"curl","version":"1.0"}}}'
+for H in "$RUN_URL" "https://$DOMAIN"; do
+  run curl -sS --max-time 60 "$H/healthz"
+  run curl -sS --max-time 60 -X POST "$H$BASE_PATH/mcp" -H 'Content-Type: application/json' -H 'Accept: application/json, text/event-stream' -d "$INIT"
+  run curl -sS --max-time 60 -X POST "$H$BASE_PATH/mcp/chatgpt" -H 'Content-Type: application/json' -H 'Accept: application/json, text/event-stream' -d "$INIT"
+done
+run curl -sSI --max-time 30 "$PUBLIC_BASE_URL"
+if [ -n "$BASE_PATH" ]; then run curl -sSI --max-time 30 "https://$DOMAIN/"; fi            # 302, Location: $BASE_PATH/
+run curl -sS --max-time 30 -o /dev/null -w '%{http_code}\n' "https://$DOMAIN/llms.txt"   # 200
+if [ -n "$WWW" ]; then run curl -sSI --max-time 30 "https://$WWW$BASE_PATH/?check=1"; fi   # 301, Location: $PUBLIC_BASE_URL?check=1
+say "Done. MCP endpoints: https://$DOMAIN$BASE_PATH/mcp and https://$DOMAIN$BASE_PATH/mcp/chatgpt   Calculator: $PUBLIC_BASE_URL"
+note "Staged files: $STAGE (delete when no longer needed)"

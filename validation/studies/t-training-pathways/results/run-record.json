@@ -1,0 +1,18 @@
+{
+ "study": "t",
+ "protocol": "validation/t-training-pathways/protocol.md",
+ "protocol_sha256_registered": "5ed691d0d58f1def5dc18cc84ee4c158fc8b1b24a64a78da03f2ee8fd99b0536",
+ "registration_tag": "prereg-93.36-final",
+ "build_sha256": {
+  "readable": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341",
+  "minified": "5b412123f17272a36cfa3e01b18695a34c8bae7fcbee50b05f6a8ef4100f66e7"
+ },
+ "started_utc": "2026-12-01T06:44:48Z",
+ "finished_utc": "2026-12-01T07:26:16Z",
+ "git_commit": "a88fd511fd99522e05015d36487de24f4d63cf64",
+ "software": {
+  "R": "Rscript (R) version 4.6.1 (2026-06-24)",
+  "node": "v24.20.0",
+  "python": "3.15.1"
+ }
+}

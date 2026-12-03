@@ -1,0 +1,46 @@
+Readable build and minified build, validation study (c)
+
+readable build: pathology-ai-sample-size-calculator.html, 9,605,559 bytes, SHA-256 af45e6a915097546f9d5e6563dee278c0a62e1528b221b284e992824460b7278, read 2026-12-03T02:58:04.761Z to 2026-12-03T03:12:46.612Z
+minified build: index.html, 5,401,053 bytes, SHA-256 21be6acb6befb14739bd5eabb42bf7043dfd3199db5275b3a8302b13e5f9dc74, read 2026-12-03T03:12:47.218Z to 2026-12-03T03:31:00.735Z
+(both files of the frozen release, tag v93.360; the minified build was made from the readable build with html-minifier-terser 7.2.0: --collapse-whitespace --remove-comments --minify-js true --minify-css true)
+
+F01: n 67, critical value 2.040924 (order statistic 97,660), power 0.81965, type I error 0.0236, looks 2; planner clock 956 ms / 5212 ms: identical values and texts in both builds
+F02: n 111, critical value 1.962997 (order statistic 97,645), power 0.9116, type I error 0.02315, looks 1; planner clock 1042 ms / 5954 ms: identical values and texts in both builds
+F03: n 103, critical value 1.838835 (order statistic 97,645), power 0.91035, type I error 0.02255, looks 1; planner clock 1510 ms / 4676 ms: identical values and texts in both builds
+F04: n 116, critical value 1.826533 (order statistic 97,645), power 0.8194, type I error 0.0239, looks 2; planner clock 2209 ms / 9674 ms: identical values and texts in both builds
+F05: n 171, critical value 1.947542 (order statistic 97,645), power 0.8092, type I error 0.0197, looks 1; planner clock 3274 ms / 8228 ms: identical values and texts in both builds
+F06: n 95, critical value 1.990472 (order statistic 97,645), power 0.8066, type I error 0.022725, looks 1; planner clock 3671 ms / 7310 ms: identical values and texts in both builds
+F07: n 82, critical value 1.995979 (order statistic 97,645), power 0.90635, type I error 0.0238, looks 1; planner clock 3774 ms / 5635 ms: identical values and texts in both builds
+F08: n 115, critical value 1.860662 (order statistic 97,645), power 0.90795, type I error 0.0246, looks 1; planner clock 4959 ms / 6041 ms: identical values and texts in both builds
+F09: n 66, critical value 1.822769 (order statistic 97,645), power 0.81895, type I error 0.024425, looks 1; planner clock 3744 ms / 3893 ms: identical values and texts in both builds
+F10: n 258, critical value 1.951901 (order statistic 97,645), power 0.9065, type I error 0.020575, looks 1; planner clock 8102 ms / 12489 ms: identical values and texts in both builds
+F11: n 78, critical value 2.011973 (order statistic 97,645), power 0.90815, type I error 0.024025, looks 1; planner clock 3476 ms / 4890 ms: identical values and texts in both builds
+F12: n 99, critical value 1.953208 (order statistic 97,645), power 0.8114, type I error 0.024725, looks 1; planner clock 4644 ms / 4267 ms: identical values and texts in both builds
+F13: n 37, critical value 1.838538 (order statistic 97,645), power 0.8143, type I error 0.023525, looks 1; planner clock 2805 ms / 3058 ms: identical values and texts in both builds
+F14: n 149, critical value 1.876106 (order statistic 97,645), power 0.91125, type I error 0.023, looks 1; planner clock 7769 ms / 7059 ms: identical values and texts in both builds
+F15: n 155, critical value 1.977278 (order statistic 97,645), power 0.8185, type I error 0.0205, looks 1; planner clock 7763 ms / 7909 ms: identical values and texts in both builds
+F16: n 162, critical value 2.019919 (order statistic 97,645), power 0.91365, type I error 0.0244, looks 1; planner clock 6626 ms / 6071 ms: identical values and texts in both builds
+C01: n 102, critical value 2.032820 (order statistic 97,660), power 0.81055, type I error 0.02375, looks 2; planner clock 7254 ms / 6793 ms: identical values and texts in both builds
+C02: n 130, critical value 1.988957 (order statistic 97,645), power 0.8136, type I error 0.023525, looks 1; planner clock 5676 ms / 5319 ms: identical values and texts in both builds
+C03: n 233, critical value 1.913032 (order statistic 97,645), power 0.91265, type I error 0.022775, looks 1; planner clock 11646 ms / 11306 ms: identical values and texts in both builds
+C04: n 191, critical value 1.852200 (order statistic 97,660), power 0.8147, type I error 0.024525, looks 2; planner clock 9627 ms / 12740 ms: identical values and texts in both builds
+E01: n 79, critical value 1.978101 (order statistic 97,660), power 0.814, type I error 0.02275, looks 2; planner clock 8650 ms / 7157 ms: identical values and texts in both builds
+E02: n 274, critical value 1.935096 (order statistic 97,645), power 0.915, type I error 0.022825, looks 2; planner clock 18726 ms / 20676 ms: identical values and texts in both builds
+
+designs: 22 read from the readable build, 22 from the minified build
+compared per design: 27 values of the simulation record, the planning specification, 9 values of the published result, and the methods paragraph, the Active formula and the simulation row (texts compared character by character)
+differences: 0
+clause on the planning interval of the Total (not part of this study; set aside in the comparison of the methods paragraphs): still being computed when the page was read in 0 of 22 readable and 0 of 22 minified reads; shown in both reads for 22 designs, with the same interval in 22
+controls and specification equal to designs.json: readable 22 of 22, minified 22 of 22
+Download record equal to the published result: readable 22, minified 22
+page errors: readable 0, minified 0
+
+Enriched sampling (designs of the enriched sensitivity analysis, Sampling design = Enriched, every other control as in the main design):
+F01: simulated plan n 67, critical value 2.040924 (same as the plan read under natural sampling); Total card 69; per-grade collection targets 22.3333, 22.3333, 22.3333 (whole cases 23, 23, 23); identical values and texts in both builds
+F02: simulated plan n 111, critical value 1.962997 (same as the plan read under natural sampling); Total card 111; per-grade collection targets 37.0000, 37.0000, 37.0000 (whole cases 37, 37, 37); identical values and texts in both builds
+F07: simulated plan n 82, critical value 1.995979 (same as the plan read under natural sampling); Total card 84; per-grade collection targets 20.5000, 20.5000, 20.5000, 20.5000 (whole cases 21, 21, 21, 21); identical values and texts in both builds
+F10: simulated plan n 258, critical value 1.951901 (same as the plan read under natural sampling); Total card 260; per-grade collection targets 64.5000, 64.5000, 64.5000, 64.5000 (whole cases 65, 65, 65, 65); identical values and texts in both builds
+F11: simulated plan n 78, critical value 2.011973 (same as the plan read under natural sampling); Total card 80; per-grade collection targets 15.6000, 15.6000, 15.6000, 15.6000, 15.6000 (whole cases 16, 16, 16, 16, 16); identical values and texts in both builds
+F12: simulated plan n 99, critical value 1.953208 (same as the plan read under natural sampling); Total card 100; per-grade collection targets 19.8000, 19.8000, 19.8000, 19.8000, 19.8000 (whole cases 20, 20, 20, 20, 20); identical values and texts in both builds
+enriched designs: 6 read from the readable build, 6 from the minified build; differences between the builds: 0; simulated plan equal to the natural-sampling plan in 6
+controls and specification equal to designs.json under enriched sampling: readable 6 of 6, minified 6 of 6; page errors: readable 0, minified 0

@@ -1,0 +1,209 @@
+Study (t): comparison of every file of this run with the previous run (the files of commit prereg-93.36-final~1, the commit before the registration).
+Status per file: "identical" (byte for byte); "same values" (every CSV cell or JSON leaf equal except the build SHA-256, read time, size or run-time fields named); "TEXT DIFF" / "CSV DIFF" / "JSON DIFF" with the lines, cells or leaves that differ; "NEW"; "REMOVED".
+Results: no number differs. The independent recomputation (independent-check.csv) and the simulation of aim 5 (results/observed-events-sim.csv) are byte-identical; every page read equals the previous read except the build SHA-256.
+Text that differs: the methods paragraphs and Active formulas of the 20 reader scenarios of aim 4 (results/phase-contrasts.json) name the reader power "integrated power" / "Pint" / "Integrated power of the planned test" where the previous build printed "exact power" / "Pexact" / "Exact power of the planned test", and "computing the integrated power does not calibrate the test" where it printed "computing the power exactly does not calibrate the test"; every number in those texts is unchanged (the Active formula is recorded to its first 2,400 characters, so its last words shift with the longer label).
+Inputs that differ (not results): protocol.md (the registration section, committed before the run); make_summary.py (the header sentence of summary.md: the registration, the run record and the full run; the date of the page reads written once) and README.md (the build's commit, the registration, the run record, the run time), edited before they were run or regenerated from the same files.
+results/stored-inputs-check.json is removed: it recorded the condition under which the previous run kept the results of the two R scripts without running them; this run ran them in full, so the summary no longer states that condition. results/run-record.json is new (preregister_studies.py start t / finish t).
+Absolute paths are masked as <repository root>.
+Written on 2026-12-01, after the last output of the run.
+
+identical    tables/sup-phase-contrasts.md
+identical    tables/sup-training-sensitivity.md
+identical    tables/sup-training.md
+TEXT DIFF    validation/t-training-pathways/README.md: 14 diff lines
+    --- prev/validation/t-training-pathways/README.md
+    +++ new/validation/t-training-pathways/README.md
+    @@ -3 +3 @@
+    -Build under test: SCOPE 93.36, the released build (tag `v93.360`, commit `cf107246`, `SCOPE_VERSION` "93.360"). Every value is read from the readable build `pathology-ai-sample-size-calculator.html`, loaded from disk with `?liveci=0`; all 24 training pathways are read again on the minified build of the release, `index.html`. Both files are those of `freeze/manifest-v93.360.tsv` (run `freeze/verify_freeze.sh` first). ...
+    +Build under test: SCOPE 93.36, the released build (tag `v93.360`, commit `2138b365`, `SCOPE_VERSION` "93.360"). Every value is read from the readable build `pathology-ai-sample-size-calculator.html`, loaded from disk with `?liveci=0`; all 24 training pathways are read again on the minified build of the release, `index.html`. Both files are those of `freeze/manifest-v93.360.tsv` (run `freeze/verify_freeze.sh` first). ...
+    @@ -9 +9 @@
+    -| `protocol.md` | Written before the run: aims, methods, the grid of the independent check, the pass criteria, and the amendments of 2026-11-25 (the build, and the Results cards of a prognostic training design), of 2026-11-26 (the events floor counted in events observed after censoring, block G of the grid, a fourth card design, the card intervals from their own draws, and aim 5, the simulation of the events a train ...
+    +| `protocol.md` | Written before the run: aims, methods, the grid of the independent check, the pass criteria, and the amendments of 2026-11-25 (the build, and the Results cards of a prognostic training design), of 2026-11-26 (the events floor counted in events observed after censoring, block G of the grid, a fourth card design, the card intervals from their own draws, and aim 5, the simulation of the events a train ...
+    @@ -20 +20 @@
+    -| `results/` | Raw page reads (`defaults-readable.json`, `defaults-minified.json`, `inputs-shown.json`, `prognostic-training-cards.json` (aim 1: the Results cards of 16 prognostic training designs, before and after the marker of the Total is pressed, with the 500 planning draws reproduced from the page's draw functions), `grid-scope.csv` and its blocks `grid-scope-A.csv` to `grid-scope-G.csv`, `planning-interval-def ...
+    +| `results/` | Raw page reads (`defaults-readable.json`, `defaults-minified.json`, `inputs-shown.json`, `prognostic-training-cards.json` (aim 1: the Results cards of 16 prognostic training designs, before and after the marker of the Total is pressed, with the 500 planning draws reproduced from the page's draw functions), `grid-scope.csv` and its blocks `grid-scope-A.csv` to `grid-scope-G.csv`, `planning-interval-def ...
+    @@ -57 +57 @@
+    -Run time on a heavily loaded machine: about one hour in total (55 minutes; a page load took 15 to 30 seconds; the simulation of aim 5 takes about 10 seconds). The page reads alone (`run_page_reads.sh`) took 36 minutes.
+    +Run time on a heavily loaded machine: 40 minutes to one hour in total (`run_all.sh` took 39 and 55 minutes in two full runs; a page load took 15 to 30 seconds; the independent recomputation takes about 1 second and the simulation of aim 5 about 10 seconds). The page reads alone (`run_page_reads.sh`) took 36 minutes.
+identical    validation/t-training-pathways/check_stored_inputs.py
+identical    validation/t-training-pathways/figure-data.csv
+identical    validation/t-training-pathways/independent-check.csv
+identical    validation/t-training-pathways/independent_training.R
+TEXT DIFF    validation/t-training-pathways/make_summary.py: 7 diff lines
+    --- prev/validation/t-training-pathways/make_summary.py
+    +++ new/validation/t-training-pathways/make_summary.py
+    @@ -32,2 +32,2 @@
+    -A('SCOPE 93.36 (runtime 93.360, tag `v93.360`). Readable build `pathology-ai-sample-size-calculator.html`, SHA-256 `%s`; the minified build of the release, `index.html`, SHA-256 `%s`, read for the build comparison; both equal the values of `freeze/manifest-v93.360.tsv`. Protocol: `protocol.md` (2026-11-22, amended on 2026-11-25, twice on 2026-11-26 and on 2026-11-27; each written before the run it governs). The run  ...
+    -  % (sorted(sha['readable'])[0], sorted(sha['minified'])[0], days[0], days[-1]))
+    +A('SCOPE 93.36 (runtime 93.360, tag `v93.360`). Readable build `pathology-ai-sample-size-calculator.html`, SHA-256 `%s`; the minified build of the release, `index.html`, SHA-256 `%s`, read for the build comparison; both equal the values of `freeze/manifest-v93.360.tsv`. Protocol: `protocol.md` (2026-11-22, amended on 2026-11-25, twice on 2026-11-26 and on 2026-11-27; each written before the run it governs; registere ...
+    +  % (sorted(sha['readable'])[0], sorted(sha['minified'])[0], ('The page reads were made on %s (UTC).' % days[0]) if days[0] == days[-1] else ('The page reads started on %s and ended on %s (dates in UTC).' % (days[0], days[-1]))))
+identical    validation/t-training-pathways/make_summary_tables.py
+identical    validation/t-training-pathways/make_sup_tables.py
+identical    validation/t-training-pathways/make_tables.py
+same values  validation/t-training-pathways/phase-contrasts.csv (50 rows; differs only in: build_sha256)
+TEXT DIFF    validation/t-training-pathways/protocol.md: 12 diff lines
+    --- prev/validation/t-training-pathways/protocol.md
+    +++ new/validation/t-training-pathways/protocol.md
+    @@ -118,0 +119,9 @@
+    +
+    +## Registration of the final run (2026-12-01)
+    +
+    +Written and committed before any page reading, simulation or exact computation of this study on the build named here, the frozen release of `freeze/manifest-v93.360.tsv` (SHA-256 `862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341` readable, `5b412123f17272a36cfa3e01b18695a34c8bae7fcbee50b05f6a8ef4100f66e7` minified).
+    +
+    +1. Every cell of the design above is run again in full on this build, with its seed rule, its numbers of simulated studies and its acceptance criterion unchanged, and every SCOPE number a cell uses is read again from the page.
+    +2. Each value is compared with the value of the previous run (the files of the commit before this registration), and every difference is reported with its size. No cell, criterion or analysis is changed after this registration; an analysis added after the results are seen is labelled exploratory.
+    +3. The run writes a run record (the build's SHA-256, the registered SHA-256 of this protocol, the start and end times in UTC, the commit it ran from and the software versions).
+    +4. This protocol, as registered, has the SHA-256 listed in `logs/preregistration-93.36.md`; it was committed and tagged (`prereg-93.36-final`) before the run. A change after the registration is a dated section headed "Deviation of", committed on its own.
+identical    validation/t-training-pathways/results/R-session.txt
+same values  validation/t-training-pathways/results/builds-read.json (42 leaves; differs only in: []/bytes, []/read_at, []/sha256)
+identical    validation/t-training-pathways/results/contrasts.log
+same values  validation/t-training-pathways/results/defaults-minified.json (1852 leaves; differs only in: []/buildSha256)
+identical    validation/t-training-pathways/results/defaults-minified.log
+same values  validation/t-training-pathways/results/defaults-readable.json (1852 leaves; differs only in: []/buildSha256)
+identical    validation/t-training-pathways/results/defaults-readable.log
+same values  validation/t-training-pathways/results/grid-scope-A.csv (160 rows; differs only in: buildSha256)
+same values  validation/t-training-pathways/results/grid-scope-B.csv (96 rows; differs only in: buildSha256)
+same values  validation/t-training-pathways/results/grid-scope-C.csv (48 rows; differs only in: buildSha256)
+same values  validation/t-training-pathways/results/grid-scope-D.csv (12 rows; differs only in: buildSha256)
+same values  validation/t-training-pathways/results/grid-scope-E.csv (28 rows; differs only in: buildSha256)
+same values  validation/t-training-pathways/results/grid-scope-F.csv (40 rows; differs only in: buildSha256)
+same values  validation/t-training-pathways/results/grid-scope-G.csv (32 rows; differs only in: buildSha256)
+same values  validation/t-training-pathways/results/grid-scope.csv (416 rows; differs only in: buildSha256)
+identical    validation/t-training-pathways/results/grid.log
+JSON DIFF    validation/t-training-pathways/results/headline-numbers.json: 4 leaves differ; also build/time leaves: /pathways/build_sha256[], /pathways/minified_sha256[], /phase_contrasts/build_sha256[], /prognostic_training_cards/build_sha256[], /stored_inputs/stored_build_sha256[], /stored_inputs/this_run_build_sha256[]
+    /stored_inputs/card_designs: 16 -> "<absent>"
+    /stored_inputs/grid_columns: 58 -> "<absent>"
+    /stored_inputs/grid_rows: 416 -> "<absent>"
+    /stored_inputs/stored_reads: "git revision 225b2b4d" -> "<absent>"
+identical    validation/t-training-pathways/results/independent.log
+same values  validation/t-training-pathways/results/inputs-shown.json (3628 leaves; differs only in: []/buildSha256)
+identical    validation/t-training-pathways/results/inputs.log
+identical    validation/t-training-pathways/results/observed-events-sim.csv
+same values  validation/t-training-pathways/results/observed-events-sim.json (56 leaves; differs only in: /generated, /seconds)
+JSON DIFF    validation/t-training-pathways/results/phase-contrasts.json: 40 leaves differ; also build/time leaves: []/buildSha256
+    [30]/formula: "Neval = min{ N : Pexact(N) ≥ 1 − β } (searched from NH), NH = min{ N : PH(N) ≥ 1 − β }, PH(N) = P(F1, ddfH(λ(N)) > F1−α; 1, ddfH) (the Hillis approximation; Pexact, the power of the planned test, is defined below), λ(N) = J·Δ² / (2·D(N)), D(N) = σ²TR + (c/N)·[σ²ε(1−ρ₁) + (J−1)·σ²ε·max(ρ₂−ρ₃, 0)] (O -> "Neval = min{ N : Pint(N) ≥ 1 − β } (searched from NH), NH = min{ N : PH(N) ≥ 1 − β }, PH(N) = P(F1, ddfH(λ(N)) > F1−α; 1, ddfH) (the Hillis approximation; Pint, the integrated power of the planned test, is defined below), λ(N) = J·Δ² / (2·D(N)), D(N) = σ²TR + (c/N)·[σ²ε(1−ρ₁) + (J−1)·σ²ε·max(ρ₂−ρ₃,
+    [30]/methods: "To evaluate whether assistance from the artificial intelligence (AI) classifier improves reader performance in single-label classification, we sized a multi-reader multi-case (MRMC) reader study against the reference standard. The minimum sample size was determined with a multi-reader multi-case (M -> "To evaluate whether assistance from the artificial intelligence (AI) classifier improves reader performance in single-label classification, we sized a multi-reader multi-case (MRMC) reader study against the reference standard. The minimum sample size was determined with a multi-reader multi-case (M
+    [31]/formula: "Neval = min{ N : Pexact(N) ≥ 1 − β } (searched from NH), NH = min{ N : PH(N) ≥ 1 − β }, PH(N) = P(F1, ddfH(λ(N)) > F1−α; 1, ddfH) (the Hillis approximation; Pexact, the power of the planned test, is defined below), λ(N) = J·Δ² / (2·D(N)), D(N) = σ²TR + (c/N)·[σ²ε(1−ρ₁) + (J−1)·σ²ε·max(ρ₂−ρ₃, 0)] (O -> "Neval = min{ N : Pint(N) ≥ 1 − β } (searched from NH), NH = min{ N : PH(N) ≥ 1 − β }, PH(N) = P(F1, ddfH(λ(N)) > F1−α; 1, ddfH) (the Hillis approximation; Pint, the integrated power of the planned test, is defined below), λ(N) = J·Δ² / (2·D(N)), D(N) = σ²TR + (c/N)·[σ²ε(1−ρ₁) + (J−1)·σ²ε·max(ρ₂−ρ₃,
+    [31]/methods: "To verify, in a local verification study, whether assistance from the artificial intelligence (AI) classifier improves reader performance in single-label classification, we sized a multi-reader multi-case (MRMC) reader study against the reference standard. The minimum sample size was determined wit -> "To verify, in a local verification study, whether assistance from the artificial intelligence (AI) classifier improves reader performance in single-label classification, we sized a multi-reader multi-case (MRMC) reader study against the reference standard. The minimum sample size was determined wit
+    [32]/formula: "Neval = min{ N : Pexact(N) ≥ 1 − β } (searched from NH), NH = min{ N : PH(N) ≥ 1 − β }, PH(N) = P(F1, ddfH(λ(N)) > F1−α; 1, ddfH) (the Hillis approximation; Pexact, the power of the planned test, is defined below), λ(N) = J·Δ² / (2·D(N)), D(N) = σ²TR + (c/N)·[σ²ε(1−ρ₁) + (J−1)·σ²ε·max(ρ₂−ρ₃, 0)] (O -> "Neval = min{ N : Pint(N) ≥ 1 − β } (searched from NH), NH = min{ N : PH(N) ≥ 1 − β }, PH(N) = P(F1, ddfH(λ(N)) > F1−α; 1, ddfH) (the Hillis approximation; Pint, the integrated power of the planned test, is defined below), λ(N) = J·Δ² / (2·D(N)), D(N) = σ²TR + (c/N)·[σ²ε(1−ρ₁) + (J−1)·σ²ε·max(ρ₂−ρ₃,
+    [32]/methods: "To verify, in a local verification study, whether assistance from the artificial intelligence (AI) classifier improves reader performance in single-label classification, we sized a multi-reader multi-case (MRMC) reader study against the reference standard. The minimum sample size was determined wit -> "To verify, in a local verification study, whether assistance from the artificial intelligence (AI) classifier improves reader performance in single-label classification, we sized a multi-reader multi-case (MRMC) reader study against the reference standard. The minimum sample size was determined wit
+    [33]/formula: "Neval = min{ N : Pexact(N) ≥ 1 − β } (searched from NH), NH = min{ N : PH(N) ≥ 1 − β }, PH(N) = P(F1, ddfH(λ(N)) > F1−α; 1, ddfH) (the Hillis approximation; Pexact, the power of the planned test, is defined below), λ(N) = J·Δ² / (2·D(N)), D(N) = σ²TR + (c/N)·[σ²ε(1−ρ₁) + (J−1)·σ²ε·max(ρ₂−ρ₃, 0)] (O -> "Neval = min{ N : Pint(N) ≥ 1 − β } (searched from NH), NH = min{ N : PH(N) ≥ 1 − β }, PH(N) = P(F1, ddfH(λ(N)) > F1−α; 1, ddfH) (the Hillis approximation; Pint, the integrated power of the planned test, is defined below), λ(N) = J·Δ² / (2·D(N)), D(N) = σ²TR + (c/N)·[σ²ε(1−ρ₁) + (J−1)·σ²ε·max(ρ₂−ρ₃,
+    [33]/methods: "To evaluate whether assistance from the artificial intelligence (AI) classifier improves reader performance in single-label classification, we sized a multi-reader multi-case (MRMC) reader study against the reference standard. The minimum sample size was determined with a multi-reader multi-case (M -> "To evaluate whether assistance from the artificial intelligence (AI) classifier improves reader performance in single-label classification, we sized a multi-reader multi-case (MRMC) reader study against the reference standard. The minimum sample size was determined with a multi-reader multi-case (M
+    [34]/formula: "Neval = min{ N : Pexact(N) ≥ 1 − β } (searched from NH), NH = min{ N : PH(N) ≥ 1 − β }, PH(N) = P(F1, ddfH(λ(N)) > F1−α; 1, ddfH) (the Hillis approximation; Pexact, the power of the planned test, is defined below), λ(N) = J·Δ² / (2·D(N)), D(N) = σ²TR + (c/N)·[σ²ε(1−ρ₁) + (J−1)·σ²ε·max(ρ₂−ρ₃, 0)] (O -> "Neval = min{ N : Pint(N) ≥ 1 − β } (searched from NH), NH = min{ N : PH(N) ≥ 1 − β }, PH(N) = P(F1, ddfH(λ(N)) > F1−α; 1, ddfH) (the Hillis approximation; Pint, the integrated power of the planned test, is defined below), λ(N) = J·Δ² / (2·D(N)), D(N) = σ²TR + (c/N)·[σ²ε(1−ρ₁) + (J−1)·σ²ε·max(ρ₂−ρ₃,
+    [34]/methods: "To evaluate whether assistance from the artificial intelligence (AI) classifier improves reader performance in single-label classification, we sized a multi-reader multi-case (MRMC) reader study against the reference standard. The minimum sample size was determined with a multi-reader multi-case (M -> "To evaluate whether assistance from the artificial intelligence (AI) classifier improves reader performance in single-label classification, we sized a multi-reader multi-case (MRMC) reader study against the reference standard. The minimum sample size was determined with a multi-reader multi-case (M
+    [35]/formula: "Neval = min{ N : Pexact(N) ≥ 1 − β } (searched from NH), NH = min{ N : PH(N) ≥ 1 − β }, PH(N) = P(F1, ddfH(λ(N)) > F1−α; 1, ddfH) (the Hillis approximation; Pexact, the power of the planned test, is defined below), λ(N) = J·Δ² / (2·D(N)), D(N) = σ²TR + (c/N)·[σ²ε(1−ρ₁) + (J−1)·σ²ε·max(ρ₂−ρ₃, 0)] (O -> "Neval = min{ N : Pint(N) ≥ 1 − β } (searched from NH), NH = min{ N : PH(N) ≥ 1 − β }, PH(N) = P(F1, ddfH(λ(N)) > F1−α; 1, ddfH) (the Hillis approximation; Pint, the integrated power of the planned test, is defined below), λ(N) = J·Δ² / (2·D(N)), D(N) = σ²TR + (c/N)·[σ²ε(1−ρ₁) + (J−1)·σ²ε·max(ρ₂−ρ₃,
+    [35]/methods: "To evaluate whether assistance from the artificial intelligence (AI) classifier improves reader performance in single-label classification, we sized a multi-reader multi-case (MRMC) reader study against the reference standard. The minimum sample size was determined with a multi-reader multi-case (M -> "To evaluate whether assistance from the artificial intelligence (AI) classifier improves reader performance in single-label classification, we sized a multi-reader multi-case (MRMC) reader study against the reference standard. The minimum sample size was determined with a multi-reader multi-case (M
+    [36]/formula: "Neval = min{ N : Pexact(N) ≥ 1 − β } (searched from NH), NH = min{ N : PH(N) ≥ 1 − β }, PH(N) = P(F1, ddfH(λ(N)) > F1−α; 1, ddfH) (the Hillis approximation; Pexact, the power of the planned test, is defined below), λ(N) = J·Δ² / (2·D(N)), D(N) = σ²TR + (c/N)·[σ²ε(1−ρ₁) + (J−1)·σ²ε·max(ρ₂−ρ₃, 0)] (O -> "Neval = min{ N : Pint(N) ≥ 1 − β } (searched from NH), NH = min{ N : PH(N) ≥ 1 − β }, PH(N) = P(F1, ddfH(λ(N)) > F1−α; 1, ddfH) (the Hillis approximation; Pint, the integrated power of the planned test, is defined below), λ(N) = J·Δ² / (2·D(N)), D(N) = σ²TR + (c/N)·[σ²ε(1−ρ₁) + (J−1)·σ²ε·max(ρ₂−ρ₃,
+    [36]/methods: "To verify, in a local verification study, whether assistance from the artificial intelligence (AI) classifier improves reader performance in single-label classification, we sized a multi-reader multi-case (MRMC) reader study against the reference standard. The minimum sample size was determined wit -> "To verify, in a local verification study, whether assistance from the artificial intelligence (AI) classifier improves reader performance in single-label classification, we sized a multi-reader multi-case (MRMC) reader study against the reference standard. The minimum sample size was determined wit
+    [37]/formula: "Neval = min{ N : Pexact(N) ≥ 1 − β } (searched from NH), NH = min{ N : PH(N) ≥ 1 − β }, PH(N) = P(F1, ddfH(λ(N)) > F1−α; 1, ddfH) (the Hillis approximation; Pexact, the power of the planned test, is defined below), λ(N) = J·Δ² / (2·D(N)), D(N) = σ²TR + (c/N)·[σ²ε(1−ρ₁) + (J−1)·σ²ε·max(ρ₂−ρ₃, 0)] (O -> "Neval = min{ N : Pint(N) ≥ 1 − β } (searched from NH), NH = min{ N : PH(N) ≥ 1 − β }, PH(N) = P(F1, ddfH(λ(N)) > F1−α; 1, ddfH) (the Hillis approximation; Pint, the integrated power of the planned test, is defined below), λ(N) = J·Δ² / (2·D(N)), D(N) = σ²TR + (c/N)·[σ²ε(1−ρ₁) + (J−1)·σ²ε·max(ρ₂−ρ₃,
+    [37]/methods: "To verify, in a local verification study, whether assistance from the artificial intelligence (AI) classifier improves reader performance in single-label classification, we sized a multi-reader multi-case (MRMC) reader study against the reference standard. The minimum sample size was determined wit -> "To verify, in a local verification study, whether assistance from the artificial intelligence (AI) classifier improves reader performance in single-label classification, we sized a multi-reader multi-case (MRMC) reader study against the reference standard. The minimum sample size was determined wit
+    [38]/formula: "Neval = min{ N : Pexact(N) ≥ 1 − β } (searched from NH), NH = min{ N : PH(N) ≥ 1 − β }, PH(N) = P(F1, ddfH(λ(N)) > F1−α; 1, ddfH) (the Hillis approximation; Pexact, the power of the planned test, is defined below), λ(N) = J·Δ² / (2·D(N)), D(N) = σ²TR + (c/N)·[σ²ε(1−ρ₁) + (J−1)·σ²ε·max(ρ₂−ρ₃, 0)] (O -> "Neval = min{ N : Pint(N) ≥ 1 − β } (searched from NH), NH = min{ N : PH(N) ≥ 1 − β }, PH(N) = P(F1, ddfH(λ(N)) > F1−α; 1, ddfH) (the Hillis approximation; Pint, the integrated power of the planned test, is defined below), λ(N) = J·Δ² / (2·D(N)), D(N) = σ²TR + (c/N)·[σ²ε(1−ρ₁) + (J−1)·σ²ε·max(ρ₂−ρ₃,
+    [38]/methods: "To evaluate whether assistance from the artificial intelligence (AI) classifier improves reader performance in single-label classification, we sized a multi-reader multi-case (MRMC) reader study against the reference standard. The minimum sample size was determined with a multi-reader multi-case (M -> "To evaluate whether assistance from the artificial intelligence (AI) classifier improves reader performance in single-label classification, we sized a multi-reader multi-case (MRMC) reader study against the reference standard. The minimum sample size was determined with a multi-reader multi-case (M
+    [39]/formula: "Neval = min{ N : Pexact(N) ≥ 1 − β } (searched from NH), NH = min{ N : PH(N) ≥ 1 − β }, PH(N) = P(F1, ddfH(λ(N)) > F1−α; 1, ddfH) (the Hillis approximation; Pexact, the power of the planned test, is defined below), λ(N) = J·Δ² / (2·D(N)), D(N) = σ²TR + (c/N)·[σ²ε(1−ρ₁) + (J−1)·σ²ε·max(ρ₂−ρ₃, 0)] (O -> "Neval = min{ N : Pint(N) ≥ 1 − β } (searched from NH), NH = min{ N : PH(N) ≥ 1 − β }, PH(N) = P(F1, ddfH(λ(N)) > F1−α; 1, ddfH) (the Hillis approximation; Pint, the integrated power of the planned test, is defined below), λ(N) = J·Δ² / (2·D(N)), D(N) = σ²TR + (c/N)·[σ²ε(1−ρ₁) + (J−1)·σ²ε·max(ρ₂−ρ₃,
+    [39]/methods: "To evaluate whether assistance from the artificial intelligence (AI) classifier improves reader performance in single-label classification, we sized a multi-reader multi-case (MRMC) reader study against the reference standard. The minimum sample size was determined with a multi-reader multi-case (M -> "To evaluate whether assistance from the artificial intelligence (AI) classifier improves reader performance in single-label classification, we sized a multi-reader multi-case (MRMC) reader study against the reference standard. The minimum sample size was determined with a multi-reader multi-case (M
+    [40]/formula: "Hybrid mode (natural workflow routing): Autonomous arm (one claim, the Autonomous design's own): its class quotas Nauto · sj (Nauto = 456.6, sj = 0.50 / 0.50: enriched, every class recruited in equal numbers) among the cases each class sends to the AI, aj = Nauto · sj / ((1 − Qj)·ccov,j) = 456.6; 4 -> "Hybrid mode (natural workflow routing): Autonomous arm (one claim, the Autonomous design's own): its class quotas Nauto · sj (Nauto = 456.6, sj = 0.50 / 0.50: enriched, every class recruited in equal numbers) among the cases each class sends to the AI, aj = Nauto · sj / ((1 − Qj)·ccov,j) = 456.6; 4
+    [40]/methods: "To size a hybrid deferral workflow in which the artificial intelligence (AI) classifier handles a fraction (1 − Q) of the caseload autonomously and routes the remaining fraction Q to AI-assisted readers, we sized both arms against the reference standard under natural workflow routing with enriched  -> "To size a hybrid deferral workflow in which the artificial intelligence (AI) classifier handles a fraction (1 − Q) of the caseload autonomously and routes the remaining fraction Q to AI-assisted readers, we sized both arms against the reference standard under natural workflow routing with enriched 
+    [41]/formula: "Hybrid mode (natural workflow routing): Autonomous arm (one claim, the Autonomous design's own): its class quotas Nauto · sj (Nauto = 228.3, sj = 0.50 / 0.50: enriched, every class recruited in equal numbers) among the cases each class sends to the AI, aj = Nauto · sj / ((1 − Qj)·ccov,j) = 228.3; 2 -> "Hybrid mode (natural workflow routing): Autonomous arm (one claim, the Autonomous design's own): its class quotas Nauto · sj (Nauto = 228.3, sj = 0.50 / 0.50: enriched, every class recruited in equal numbers) among the cases each class sends to the AI, aj = Nauto · sj / ((1 − Qj)·ccov,j) = 228.3; 2
+    [41]/methods: "To verify, in a local verification study, a hybrid deferral workflow in which the artificial intelligence (AI) classifier handles a fraction (1 − Q) of the caseload autonomously and routes the remaining fraction Q to AI-assisted readers, we sized both arms against the reference standard under natur -> "To verify, in a local verification study, a hybrid deferral workflow in which the artificial intelligence (AI) classifier handles a fraction (1 − Q) of the caseload autonomously and routes the remaining fraction Q to AI-assisted readers, we sized both arms against the reference standard under natur
+    [42]/formula: "Hybrid mode (natural workflow routing): Autonomous arm (one claim, the Autonomous design's own): its class quotas Nauto · sj (Nauto = 228.3, sj = 0.50 / 0.50: enriched, every class recruited in equal numbers) among the cases each class sends to the AI, aj = Nauto · sj / ((1 − Qj)·ccov,j) = 228.3; 2 -> "Hybrid mode (natural workflow routing): Autonomous arm (one claim, the Autonomous design's own): its class quotas Nauto · sj (Nauto = 228.3, sj = 0.50 / 0.50: enriched, every class recruited in equal numbers) among the cases each class sends to the AI, aj = Nauto · sj / ((1 − Qj)·ccov,j) = 228.3; 2
+    [42]/methods: "To verify, in a local verification study, a hybrid deferral workflow in which the artificial intelligence (AI) classifier handles a fraction (1 − Q) of the caseload autonomously and routes the remaining fraction Q to AI-assisted readers, we sized both arms against the reference standard under natur -> "To verify, in a local verification study, a hybrid deferral workflow in which the artificial intelligence (AI) classifier handles a fraction (1 − Q) of the caseload autonomously and routes the remaining fraction Q to AI-assisted readers, we sized both arms against the reference standard under natur
+    [43]/formula: "Hybrid mode (natural workflow routing): Autonomous arm (one claim, the Autonomous design's own): Nauto / Σj pj·aj, aj = (1 − Qj)·ccov,j = ⌈943.16 / 0.5000⌉ = 1,887 Reader arm (one claim, the Assistive design's own): NMRMC / Σj pj·Qj = 837 / 0.50 = 1,674 (recruited for dropout δdrop = 0.05: ⌈Nevalua -> "Hybrid mode (natural workflow routing): Autonomous arm (one claim, the Autonomous design's own): Nauto / Σj pj·aj, aj = (1 − Qj)·ccov,j = ⌈943.16 / 0.5000⌉ = 1,887 Reader arm (one claim, the Assistive design's own): NMRMC / Σj pj·Qj = 837 / 0.50 = 1,674 (recruited for dropout δdrop = 0.05: ⌈Nevalua
+    [43]/methods: "To size a hybrid deferral workflow in which the artificial intelligence (AI) classifier handles a fraction (1 − Q) of the caseload autonomously and routes the remaining fraction Q to AI-assisted readers, we sized both arms against the reference standard under natural workflow routing, in which each -> "To size a hybrid deferral workflow in which the artificial intelligence (AI) classifier handles a fraction (1 − Q) of the caseload autonomously and routes the remaining fraction Q to AI-assisted readers, we sized both arms against the reference standard under natural workflow routing, in which each
+    [44]/formula: "Hybrid mode (natural workflow routing): Autonomous arm (one claim, the Autonomous design's own): its class quotas Nauto · sj (Nauto = 456.6, sj = 0.50 / 0.50: enriched, every class recruited in equal numbers) among the cases each class sends to the AI, aj = Nauto · sj / ((1 − Qj)·ccov,j) = 456.6; 4 -> "Hybrid mode (natural workflow routing): Autonomous arm (one claim, the Autonomous design's own): its class quotas Nauto · sj (Nauto = 456.6, sj = 0.50 / 0.50: enriched, every class recruited in equal numbers) among the cases each class sends to the AI, aj = Nauto · sj / ((1 − Qj)·ccov,j) = 456.6; 4
+    [44]/methods: "To size a hybrid deferral workflow in which the artificial intelligence (AI) classifier handles a fraction (1 − Q) of the caseload autonomously and routes the remaining fraction Q to AI-assisted readers, we sized both arms against the reference standard under natural workflow routing with enriched  -> "To size a hybrid deferral workflow in which the artificial intelligence (AI) classifier handles a fraction (1 − Q) of the caseload autonomously and routes the remaining fraction Q to AI-assisted readers, we sized both arms against the reference standard under natural workflow routing with enriched 
+    [45]/formula: "Hybrid mode (natural workflow routing): Autonomous arm (one claim, the Autonomous design's own): its class quotas Nauto · sj (Nauto = 829.1, sj = 0.50 / 0.50: enriched, every class recruited in equal numbers) among the cases each class sends to the AI, aj = Nauto · sj / ((1 − Qj)·ccov,j) = 829.1; 8 -> "Hybrid mode (natural workflow routing): Autonomous arm (one claim, the Autonomous design's own): its class quotas Nauto · sj (Nauto = 829.1, sj = 0.50 / 0.50: enriched, every class recruited in equal numbers) among the cases each class sends to the AI, aj = Nauto · sj / ((1 − Qj)·ccov,j) = 829.1; 8
+    [45]/methods: "To size a hybrid deferral workflow in which the artificial intelligence (AI) classifier handles a fraction (1 − Q) of the caseload autonomously and routes the remaining fraction Q to AI-assisted readers, we sized both arms against the reference standard under natural workflow routing with enriched  -> "To size a hybrid deferral workflow in which the artificial intelligence (AI) classifier handles a fraction (1 − Q) of the caseload autonomously and routes the remaining fraction Q to AI-assisted readers, we sized both arms against the reference standard under natural workflow routing with enriched 
+    [46]/formula: "Hybrid mode (natural workflow routing): Autonomous arm (one claim, the Autonomous design's own): its class quotas Nauto · sj (Nauto = 338.9, sj = 0.50 / 0.50: enriched, every class recruited in equal numbers) among the cases each class sends to the AI, aj = Nauto · sj / ((1 − Qj)·ccov,j) = 338.9; 3 -> "Hybrid mode (natural workflow routing): Autonomous arm (one claim, the Autonomous design's own): its class quotas Nauto · sj (Nauto = 338.9, sj = 0.50 / 0.50: enriched, every class recruited in equal numbers) among the cases each class sends to the AI, aj = Nauto · sj / ((1 − Qj)·ccov,j) = 338.9; 3
+    [46]/methods: "To verify, in a local verification study, a hybrid deferral workflow in which the artificial intelligence (AI) classifier handles a fraction (1 − Q) of the caseload autonomously and routes the remaining fraction Q to AI-assisted readers, we sized both arms against the reference standard under natur -> "To verify, in a local verification study, a hybrid deferral workflow in which the artificial intelligence (AI) classifier handles a fraction (1 − Q) of the caseload autonomously and routes the remaining fraction Q to AI-assisted readers, we sized both arms against the reference standard under natur
+    [47]/formula: "Hybrid mode (natural workflow routing): Autonomous arm (one claim, the Autonomous design's own): its class quotas Nauto · sj (Nauto = 338.9, sj = 0.50 / 0.50: enriched, every class recruited in equal numbers) among the cases each class sends to the AI, aj = Nauto · sj / ((1 − Qj)·ccov,j) = 338.9; 3 -> "Hybrid mode (natural workflow routing): Autonomous arm (one claim, the Autonomous design's own): its class quotas Nauto · sj (Nauto = 338.9, sj = 0.50 / 0.50: enriched, every class recruited in equal numbers) among the cases each class sends to the AI, aj = Nauto · sj / ((1 − Qj)·ccov,j) = 338.9; 3
+    [47]/methods: "To verify, in a local verification study, a hybrid deferral workflow in which the artificial intelligence (AI) classifier handles a fraction (1 − Q) of the caseload autonomously and routes the remaining fraction Q to AI-assisted readers, we sized both arms against the reference standard under natur -> "To verify, in a local verification study, a hybrid deferral workflow in which the artificial intelligence (AI) classifier handles a fraction (1 − Q) of the caseload autonomously and routes the remaining fraction Q to AI-assisted readers, we sized both arms against the reference standard under natur
+    [48]/formula: "Hybrid mode (natural workflow routing): Autonomous arm (one claim, the Autonomous design's own): Nauto / Σj pj·aj, aj = (1 − Qj)·ccov,j = ⌈705.26 / 0.5000⌉ = 1,411 Reader arm (one claim, the Assistive design's own): NMRMC / Σj pj·Qj = 1,089 / 0.50 = 2,178 (recruited for dropout δdrop = 0.05: ⌈Neval -> "Hybrid mode (natural workflow routing): Autonomous arm (one claim, the Autonomous design's own): Nauto / Σj pj·aj, aj = (1 − Qj)·ccov,j = ⌈705.26 / 0.5000⌉ = 1,411 Reader arm (one claim, the Assistive design's own): NMRMC / Σj pj·Qj = 1,089 / 0.50 = 2,178 (recruited for dropout δdrop = 0.05: ⌈Neval
+    [48]/methods: "To size a hybrid deferral workflow in which the artificial intelligence (AI) classifier handles a fraction (1 − Q) of the caseload autonomously and routes the remaining fraction Q to AI-assisted readers, we sized both arms against the reference standard under natural workflow routing, in which each -> "To size a hybrid deferral workflow in which the artificial intelligence (AI) classifier handles a fraction (1 − Q) of the caseload autonomously and routes the remaining fraction Q to AI-assisted readers, we sized both arms against the reference standard under natural workflow routing, in which each
+    [49]/formula: "Hybrid mode (natural workflow routing): Autonomous arm (one claim, the Autonomous design's own): its class quotas Nauto · sj (Nauto = 829.1, sj = 0.50 / 0.50: enriched, every class recruited in equal numbers) among the cases each class sends to the AI, aj = Nauto · sj / ((1 − Qj)·ccov,j) = 829.1; 8 -> "Hybrid mode (natural workflow routing): Autonomous arm (one claim, the Autonomous design's own): its class quotas Nauto · sj (Nauto = 829.1, sj = 0.50 / 0.50: enriched, every class recruited in equal numbers) among the cases each class sends to the AI, aj = Nauto · sj / ((1 − Qj)·ccov,j) = 829.1; 8
+    [49]/methods: "To size a hybrid deferral workflow in which the artificial intelligence (AI) classifier handles a fraction (1 − Q) of the caseload autonomously and routes the remaining fraction Q to AI-assisted readers, we sized both arms against the reference standard under natural workflow routing with enriched  -> "To size a hybrid deferral workflow in which the artificial intelligence (AI) classifier handles a fraction (1 − Q) of the caseload autonomously and routes the remaining fraction Q to AI-assisted readers, we sized both arms against the reference standard under natural workflow routing with enriched 
+same values  validation/t-training-pathways/results/planning-interval-defaults.json (248 leaves; differs only in: []/buildSha256)
+identical    validation/t-training-pathways/results/prog-cards.log
+same values  validation/t-training-pathways/results/prognostic-training-cards.json (52676 leaves; differs only in: []/buildSha256)
+NEW          validation/t-training-pathways/results/run-record.json
+TEXT DIFF    validation/t-training-pathways/results/run_all.log: 45 diff lines
+    --- prev/validation/t-training-pathways/results/run_all.log
+    +++ new/validation/t-training-pathways/results/run_all.log
+    @@ -1,21 +1,21 @@
+    -== defaults-readable: 08:16:32
+    -   exit 0 08:21:21
+    -== defaults-minified: 08:21:21
+    -   exit 0 08:24:49
+    -== inputs: 08:24:49
+    -   exit 0 08:25:59
+    -== prog-cards: 08:25:59
+    -   exit 0 08:32:56
+    -== grid: 08:32:56
+    -   exit 0 08:57:44
+    -== independent: 08:57:44
+    -   exit 0 08:57:45
+    -== simulate: 08:57:45
+    -   exit 0 08:57:54
+    -== sensitivity: 08:57:54
+    -   exit 0 09:03:41
+    -== contrasts: 09:03:41
+    -   exit 0 09:11:45
+    -== tables: 09:11:45
+    -   exit 0 09:11:46
+    -== done 09:11:46
+    +== defaults-readable: 00:45:11
+    +   exit 0 00:47:43
+    +== defaults-minified: 00:47:43
+    +   exit 0 00:50:04
+    +== inputs: 00:50:04
+    +   exit 0 00:50:53
+    +== prog-cards: 00:50:53
+    +   exit 0 00:55:48
+    +== grid: 00:55:48
+    +   exit 0 01:13:05
+    +== independent: 01:13:05
+    +   exit 0 01:13:06
+    +== simulate: 01:13:06
+    +   exit 0 01:13:13
+    +== sensitivity: 01:13:13
+    +   exit 0 01:18:13
+    +== contrasts: 01:18:13
+    +   exit 0 01:24:30
+    +== tables: 01:24:30
+    +   exit 0 01:24:30
+    +== done 01:24:30
+identical    validation/t-training-pathways/results/run_page_reads.log
+identical    validation/t-training-pathways/results/sensitivity.log
+TEXT DIFF    validation/t-training-pathways/results/simulate.log: 5 diff lines
+    --- prev/validation/t-training-pathways/results/simulate.log
+    +++ new/validation/t-training-pathways/results/simulate.log
+    @@ -7 +7 @@
+    -120 of 124 designs (6 s)
+    +120 of 124 designs (5 s)
+REMOVED      validation/t-training-pathways/results/stored-inputs-check.json
+TEXT DIFF    validation/t-training-pathways/results/tables.log: 5 diff lines
+    --- prev/validation/t-training-pathways/results/tables.log
+    +++ new/validation/t-training-pathways/results/tables.log
+    @@ -4 +4 @@
+    -wrote summary.md (122 lines)
+    +wrote summary.md (121 lines)
+identical    validation/t-training-pathways/results/tables.md
+identical    validation/t-training-pathways/run_all.sh
+identical    validation/t-training-pathways/run_contrasts.js
+identical    validation/t-training-pathways/run_defaults.js
+identical    validation/t-training-pathways/run_grid.js
+identical    validation/t-training-pathways/run_inputs.js
+identical    validation/t-training-pathways/run_page_reads.sh
+identical    validation/t-training-pathways/run_prog_cards.js
+identical    validation/t-training-pathways/run_sensitivity.js
+identical    validation/t-training-pathways/scope_lib.js
+identical    validation/t-training-pathways/sensitivity.csv
+identical    validation/t-training-pathways/simulate_observed_events.R
+TEXT DIFF    validation/t-training-pathways/summary.md: 7 diff lines
+    --- prev/validation/t-training-pathways/summary.md
+    +++ new/validation/t-training-pathways/summary.md
+    @@ -3,3 +3 @@
+    -SCOPE 93.36 (runtime 93.360, tag `v93.360`). Readable build `pathology-ai-sample-size-calculator.html`, SHA-256 `c52e3de78c62f361183569cbd7ce03bb529e9cee39c7358c7a128cc51d4471ba`; the minified build of the release, `index.html`, SHA-256 `edc77303a32b1ebe69caea0946089e94dd7cf3559299827c24c437befc763f65`, read for the build comparison; both equal the values of `freeze/manifest-v93.360.tsv`. Protocol: `protocol.md` (20 ...
+    -
+    -The independent recomputation (aim 2) and the simulation of aim 5 read only values that the page reads record; they were run on the page reads of the readable build SHA-256 `360a04945d4eb62221f63f3b8c6c55880c1b61934b220eb1bcade5e3c23a1874` of the same release, and every value they read (416 designs of the grid × 58 columns; the plans of the 16 card designs) is identical on the build measured here (`results/stored-in ...
+    +SCOPE 93.36 (runtime 93.360, tag `v93.360`). Readable build `pathology-ai-sample-size-calculator.html`, SHA-256 `862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341`; the minified build of the release, `index.html`, SHA-256 `5b412123f17272a36cfa3e01b18695a34c8bae7fcbee50b05f6a8ef4100f66e7`, read for the build comparison; both equal the values of `freeze/manifest-v93.360.tsv`. Protocol: `protocol.md` (20 ...
+same values  validation/t-training-pathways/training-pathways.csv (24 rows; differs only in: build_sha256, minified_sha256)

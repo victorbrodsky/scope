@@ -1,0 +1,126 @@
+pathways 8988 groups done 126 group errors 0 unreachable targets 7935
+{
+ "groups_where_hidden_metric_options_vary": [],
+ "recheck": {
+  "same": 798,
+  "differs": 0
+ },
+ "status": {
+  "ok": 8988
+ },
+ "status_primary": {
+  "ok": 1983
+ },
+ "pathways_walked": 8988,
+ "pathways_re_read_later": 1500,
+ "re_read": {
+  "compared": 1500,
+  "identical": 1500,
+  "different": [],
+  "hidden_not_default_after": 0,
+  "unreachable_or_on_another_state": 0
+ },
+ "rounds": [
+  {
+   "round": "r6",
+   "re_read": 2284,
+   "identical": 699,
+   "changed_rows": 1585,
+   "changed_fields": {
+    "nTotal": 1182,
+    "card": 1182,
+    "ids": 835,
+    "formula": 882
+   },
+   "changed": [
+    {
+     "signature": "validation|autonomous|initial|n/a|fda|single|enriched|auprc|n/a|bonferroni",
+     "fields": [
+      "nTotal",
+      "card"
+     ],
+     "total_before": 92.63157894736844,
+     "total_after": 213.0526315789474,
+     "card_before": "94",
+     "card_after": "214"
+    },
+    {
+     "signature": "validation|autonomous|initial|n/a|cap-imperfect|single|enriched|auroc|n/a|bonferroni",
+     "fields": [
+      "nTotal",
+      "card",
+      "ids"
+     ],
+     "total_before": 273.537124015817,
+     "total_after": 472.55708200254367,
+     "card_before": "274",
+     "card_after": "474"
+    },
+    {
+     "signature": "validation|autonomous|initial|n/a|cap-gold|single|enriched|auroc|n/a|bonferroni",
+     "fields": [
+      "nTotal",
+      "card",
+      "ids"
+     ],
+     "total_before": 85.7908656145659,
+     "total_after": 148.21052631578948,
+     "card_before": "86",
+     "card_after": "150"
+    },
+    {
+     "signature": "validation|autonomous|initial|n/a|cap-gold|single|enriched|auprc|n/a|bonferroni",
+     "fields": [
+      "nTotal",
+      "card"
+     ],
+     "total_before": 69.47368421052633,
+     "total_after": 326.52631578947376,
+     "card_before": "70",
+     "card_after": "328"
+    },
+    {
+     "signature": "validation|autonomous|initial|n/a|fda|single|natural|auprc|n/a|bonferroni",
+     "fields": [
+      "nTotal",
+      "card"
+     ],
+     "total_before": 111.15789473684211,
+     "total_after": 231.5789473684211,
+     "card_before": "112",
+     "card_after": "232"
+    },
+    {
+     "signature": "validation|autonomous|initial|n/a|cap-imperfect|single|natural|auroc|n/a|bonferroni",
+     "fields": [
+      "nTotal",
+      "card",
+      "ids"
+     ],
+     "total_before": 273.537124015817,
+     "total_after": 479.94078640883345,
+     "card_before": "274",
+     "card_after": "480"
+    },
+    {
+     "signature": "validation|autonomous|initial|n/a|cap-gold|single|natural|auroc|n/a|bonferroni",
+     "fields": [
+      "nTotal",
+      "card",
+      "ids"
+     ],
+     "total_before": 85.7908656145659,
+     "total_after": 150.5263157894737,
+     "card_before": "86",
+     "card_after": "152"
+    },
+    {
+     "signature": "validation|autonomous|initial|n/a|cap-gold|single|natural|auprc|n/a|bonferroni",
+     "fields": [
+      "nTotal",
+      "card"
+     ],
+     "total_before": 69.47368421052633,
+     "total_after": 361.2631578947369,
+     "card_before": "70",
+  

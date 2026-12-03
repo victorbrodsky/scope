@@ -1,0 +1,31 @@
+# Caddy in front of the SCOPE MCP server (deploy/docker-compose.yml). Caddy obtains and renews the TLS certificate for the domain.
+# The calculator files are served under /scope/ (mounted at /srv/scope); /scope/mcp, /scope/mcp/*, /healthz, /scope/healthz and the
+# OpenAI challenge go to the server.
+# No X-Frame-Options and no frame-ancestors policy: assistants show the calculator inside their chat.
+{$SCOPE_DOMAIN} {
+	encode zstd gzip
+
+	@server path /scope/mcp /scope/mcp/* /healthz /scope/healthz /.well-known/openai-apps-challenge
+	handle @server {
+		reverse_proxy scope-mcp:8080
+	}
+
+	redir /scope /scope/ 301
+
+	handle /llms.txt {
+		root * /srv/scope
+		file_server
+	}
+
+	handle /scope/* {
+		root * /srv
+		header Cache-Control "public, max-age=300"
+		file_server
+	}
+
+	handle {
+		redir * /scope/ 302
+	}
+
+	header -X-Frame-Options
+}

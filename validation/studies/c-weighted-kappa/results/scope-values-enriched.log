@@ -1,0 +1,7 @@
+F01 ok wall 7956 ms planner 5329 ms n=67 power=0.81965 size=0.0236 crit=2.0409 k=97660 tables=latent/mixture/distant mode=search looks=2 accepted=2 n0=71.15 Total=69 controls ok download true load 188
+F02 ok wall 7482 ms planner 4732 ms n=111 power=0.9116 size=0.02315 crit=1.9630 k=97645 tables=latent/mixture/distant mode=search looks=1 accepted=1 n0=109.69 Total=111 controls ok download true load 195
+F07 ok wall 8104 ms planner 5556 ms n=82 power=0.90635 size=0.0238 crit=1.9960 k=97645 tables=latent/mixture/distant mode=search looks=1 accepted=1 n0=86.33 Total=84 controls ok download true load 166
+F10 ok wall 10527 ms planner 8391 ms n=258 power=0.9065 size=0.020575 crit=1.9519 k=97645 tables=mixture/latent/distant mode=search looks=1 accepted=1 n0=223.10 Total=260 controls ok download true load 155
+F11 ok wall 7517 ms planner 5200 ms n=78 power=0.90815 size=0.024025 crit=2.0120 k=97645 tables=latent/mixture/distant mode=search looks=1 accepted=1 n0=80.10 Total=80 controls ok download true load 155
+F12 ok wall 8232 ms planner 5956 ms n=99 power=0.8114 size=0.024725 crit=1.9532 k=97645 tables=latent/mixture/distant mode=search looks=1 accepted=1 n0=103.38 Total=100 controls ok download true load 196
+errors 0 written validation/studies/c-weighted-kappa/results/scope-values-enriched.json

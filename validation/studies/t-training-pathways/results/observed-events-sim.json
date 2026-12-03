@@ -1,0 +1,50 @@
+{
+  "script": "simulate_observed_events.R",
+  "generated": "2026-12-01T07:13:13Z",
+  "R": "R version 4.6.1 (2026-06-24)",
+  "RNG": ["Mersenne-Twister", "Inversion", "Rejection"],
+  "B": 20000,
+  "seed_rule": "set.seed(20261126 + index of the design), the same seed for both mechanisms",
+  "designs": 124,
+  "criterion": {
+    "expected_meets_floor_mechanism1": 124,
+    "sim_mean_within_3mcse_mechanism1": 124,
+    "sim_mean_within_3mcse_mechanism2": 124,
+    "designs": 124
+  },
+  "mechanism2_patient_level_check": {
+    "design": "cards-training-wsi-defaults",
+    "training_sets": 2000,
+    "seed": 20261126,
+    "patients": [1778, 593, 254],
+    "pi": [0.05, 0.15, 0.35],
+    "c": [0.1, 0.1, 0.1],
+    "lambda": [0.0512932943875506, 0.162518929497775, 0.430782916092454],
+    "mu": [0.108185812080074, 0.114489026579513, 0.130686857723542],
+    "closed_form_expected_observed": 252.202171809125,
+    "simulated_mean_observed": 252.6185,
+    "mcse": 0.326372851956542,
+    "within_3mcse": true,
+    "simulated_fraction_censored_before_T_without_event": [0.100032339707537, 0.100102023608769, 0.100647637795276],
+    "mcse_fraction": [0.0001601632932737, 0.000272790573603741, 0.000411033234605386]
+  },
+  "size_for_probability_0.90": {
+    "enriched_defaults": {
+      "id": "cards-training-wsi-defaults",
+      "planned_total": 2625,
+      "total": 2824,
+      "patients": [1912, 638, 274],
+      "P": 0.902803797644647,
+      "ratio": 1.07580952380952
+    },
+    "natural_20_events_per_parameter": {
+      "id": "grid-350",
+      "planned_total": 1455,
+      "total": 1566,
+      "P": 0.901697888340033,
+      "ratio": 1.07628865979381,
+      "P_planned": 0.513054415519025
+    }
+  },
+  "seconds": 6.49526500701904
+}

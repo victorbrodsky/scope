@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "scope": {
+      "type": "http",
+      "url": "https://samplesize.org/scope/mcp"
+    }
+  }
+}

@@ -1,0 +1,84 @@
+judged simulation cells: 46 (type I error 19, power 16, coverage 11); criterion met: 43; not met: 3
+cells not met: AUROC-F1 power alternative (stated 0.9000, simulated 0.9270, MCSE 0.0012); AUROC-F2 power alternative (stated 0.9000, simulated 0.9327, MCSE 0.0011); AUROC-F3 power alternative (stated 0.9000, simulated 0.9461, MCSE 0.0010)
+robustness cells of the planned analysis: 17 evaluated; outside the thresholds: AUPRC-F1 binormal-sd2 power alternative (simulated 0.9948, MCSE 0.0005); AUPRC-F1 logistic power alternative (simulated 0.7415, MCSE 0.0031)
+enumeration, cells where SCOPE prints an exact value: 14; within 1e-6: 14; largest absolute difference 6.05e-13
+balanced-accuracy enumeration rows with a criterion: 15; met: 15
+half-width at the anticipated value: 11 designs; at most W + 0.0005 in 11; range 0.0474 to 0.0500
+main cells, Balanced accuracy, type I error: simulated 0.0203 to 0.0254 (stated 0.0242 to 0.0253); MCSE at most 0.00035
+main cells, Balanced accuracy, power: simulated 0.9019 to 0.9052 (stated 0.9010 to 0.9039); MCSE at most 0.00067
+main cells, Balanced accuracy, coverage: simulated 0.9592 to 0.9794 (stated 0.9500 to 0.9500); MCSE at most 0.00044
+main cells, Balanced accuracy, half-width at most W: simulated 0.4991 to 0.5465 (stated none); MCSE at most 0.00112
+main cells, MCC, type I error: simulated 0.0213 to 0.0248 (stated 0.0214 to 0.0250); MCSE at most 0.00035
+main cells, MCC, power: simulated 0.9015 to 0.9028 (stated 0.9011 to 0.9020); MCSE at most 0.00067
+main cells, MCC, coverage: simulated 0.9504 to 0.9596 (stated 0.9516 to 0.9600); MCSE at most 0.00049
+main cells, MCC, half-width at most W: simulated 0.5273 to 0.5325 (stated none); MCSE at most 0.00112
+main cells, F1, type I error: simulated 0.0207 to 0.0225 (stated 0.0209 to 0.0221); MCSE at most 0.00033
+main cells, F1, power: simulated 0.8990 to 0.9037 (stated 0.9002 to 0.9027); MCSE at most 0.00067
+main cells, F1, coverage: simulated 0.9538 to 0.9589 (stated 0.9540 to 0.9608); MCSE at most 0.00047
+main cells, F1, half-width at most W: simulated 0.5218 to 0.5641 (stated none); MCSE at most 0.00112
+main cells, AUROC, type I error: simulated 0.0031 to 0.0206 (stated 0.0250 to 0.0250); MCSE at most 0.00064
+main cells, AUROC, power: simulated 0.9028 to 0.9461 (stated 0.9000 to 0.9000); MCSE at most 0.00133
+main cells, AUROC, coverage: simulated 0.9790 to 0.9830 (stated 0.9500 to 0.9500); MCSE at most 0.00064
+main cells, AUROC, half-width at most W: simulated 0.7470 to 0.8230 (stated none); MCSE at most 0.00194
+main cells, AUPRC, type I error: simulated 0.0015 to 0.0026 (stated 0.0012 to 0.0027); MCSE at most 0.00036
+main cells, AUPRC, power: simulated 0.9063 to 0.9323 (stated 0.9091 to 0.9302); MCSE at most 0.00206
+main cells, AUPRC, coverage: simulated 0.9808 to 0.9852 (stated 0.9500 to 0.9500); MCSE at most 0.00137
+main cells, AUPRC, half-width at most W: simulated 0.7262 to 0.7815 (stated none); MCSE at most 0.00446
+AUROC FDA, score-form test, Hanley-McNeil SE at the floor, type I error, binormal: 0.0031 to 0.0206; MCSE at most 0.00064
+AUROC FDA, score-form test, Hanley-McNeil SE at the floor, type I error, other score distributions: 0.0150 to 0.0181; MCSE at most 0.00060
+AUROC FDA, score-form test, Hanley-McNeil SE at the floor, power, binormal: 0.9028 to 0.9461; MCSE at most 0.00133
+AUROC FDA, score-form test, Hanley-McNeil SE at the floor, power, other score distributions: 0.8914 to 0.9009; MCSE at most 0.00139
+AUROC FDA, Wald test on the AUROC scale, DeLong SE (comparison), type I error, binormal: 0.0356 to 0.0624; MCSE at most 0.00108
+AUROC FDA, Wald test on the AUROC scale, DeLong SE (comparison), type I error, other score distributions: 0.0656 to 0.0686; MCSE at most 0.00113
+AUROC FDA, Wald test on the AUROC scale, DeLong SE (comparison), power, binormal: 0.9413 to 0.9974; MCSE at most 0.00105
+AUROC FDA, Wald test on the AUROC scale, DeLong SE (comparison), power, other score distributions: 0.9645 to 0.9722; MCSE at most 0.00083
+AUROC FDA, Wald test on the logit scale, DeLong SE (comparison), type I error, binormal: 0.0205 to 0.0305; MCSE at most 0.00077
+AUROC FDA, Wald test on the logit scale, DeLong SE (comparison), type I error, other score distributions: 0.0230 to 0.0232; MCSE at most 0.00067
+AUROC FDA, Wald test on the logit scale, DeLong SE (comparison), power, binormal: 0.9124 to 0.9825; MCSE at most 0.00126
+AUROC FDA, Wald test on the logit scale, DeLong SE (comparison), power, other score distributions: 0.8186 to 0.8516; MCSE at most 0.00172
+AUROC FDA, score-form test, Hanley-McNeil formula with finite-count terms (comparison), type I error, binormal: 0.0031 to 0.0202; MCSE at most 0.00063
+AUROC FDA, score-form test, Hanley-McNeil formula with finite-count terms (comparison), type I error, other score distributions: 0.0140 to 0.0166; MCSE at most 0.00057
+AUROC FDA, score-form test, Hanley-McNeil formula with finite-count terms (comparison), power, binormal: 0.9016 to 0.9453; MCSE at most 0.00133
+AUROC FDA, score-form test, Hanley-McNeil formula with finite-count terms (comparison), power, other score distributions: 0.8829 to 0.8929; MCSE at most 0.00144
+AUPRC CAP, jackknife logit interval, SCOPE's multipliers, binormal, coverage: 0.9808 to 0.9852 (3 cells); MCSE at most 0.00137
+AUPRC CAP, jackknife logit interval, SCOPE's multipliers, binormal, half-width at most W: 0.7262 to 0.7815 (3 cells); MCSE at most 0.00446
+AUPRC CAP, jackknife logit interval, SCOPE's multipliers, binormal-sd2, coverage: 0.9783 to 0.9786 (2 cells); MCSE at most 0.00146
+AUPRC CAP, jackknife logit interval, SCOPE's multipliers, binormal-sd2, half-width at most W: 0.9961 to 0.9999 (2 cells); MCSE at most 0.00062
+AUPRC CAP, jackknife logit interval, SCOPE's multipliers, logistic, coverage: 0.9778 to 0.9880 (2 cells); MCSE at most 0.00147
+AUPRC CAP, jackknife logit interval, SCOPE's multipliers, logistic, half-width at most W: 0.3867 to 0.5263 (2 cells); MCSE at most 0.00499
+AUPRC CAP, logit interval, binormal variance at the estimate (comparison), binormal, coverage: 0.9416 to 0.9508 (3 cells); MCSE at most 0.00234
+AUPRC CAP, logit interval, binormal variance at the estimate (comparison), binormal, half-width at most W: 0.9999 to 1.0000 (3 cells); MCSE at most 0.00010
+AUPRC CAP, logit interval, binormal variance at the estimate (comparison), binormal-sd2, coverage: 0.9730 to 0.9824 (2 cells); MCSE at most 0.00162
+AUPRC CAP, logit interval, binormal variance at the estimate (comparison), binormal-sd2, half-width at most W: 1.0000 to 1.0000 (2 cells); MCSE at most 0.00000
+AUPRC CAP, logit interval, binormal variance at the estimate (comparison), logistic, coverage: 0.8649 to 0.8930 (2 cells); MCSE at most 0.00342
+AUPRC CAP, logit interval, binormal variance at the estimate (comparison), logistic, half-width at most W: 0.9996 to 1.0000 (2 cells); MCSE at most 0.00020
+AUPRC CAP, logit interval, bootstrap SE (comparison), binormal, coverage: 0.9361 to 0.9411 (3 cells); MCSE at most 0.00245
+AUPRC CAP, logit interval, bootstrap SE (comparison), binormal, half-width at most W: 0.9908 to 0.9998 (3 cells); MCSE at most 0.00095
+AUPRC CAP, logit interval, bootstrap SE (comparison), binormal-sd2, coverage: 0.9479 to 0.9495 (2 cells); MCSE at most 0.00222
+AUPRC CAP, logit interval, bootstrap SE (comparison), binormal-sd2, half-width at most W: 1.0000 to 1.0000 (2 cells); MCSE at most 0.00000
+AUPRC CAP, logit interval, bootstrap SE (comparison), logistic, coverage: 0.9024 to 0.9210 (2 cells); MCSE at most 0.00297
+AUPRC CAP, logit interval, bootstrap SE (comparison), logistic, half-width at most W: 0.8643 to 0.9562 (2 cells); MCSE at most 0.00342
+AUPRC CAP, percentile bootstrap interval (comparison), binormal, coverage: 0.9143 to 0.9320 (3 cells); MCSE at most 0.00280
+AUPRC CAP, percentile bootstrap interval (comparison), binormal, half-width at most W: 0.9940 to 1.0000 (3 cells); MCSE at most 0.00077
+AUPRC CAP, percentile bootstrap interval (comparison), binormal-sd2, coverage: 0.9368 to 0.9422 (2 cells); MCSE at most 0.00243
+AUPRC CAP, percentile bootstrap interval (comparison), binormal-sd2, half-width at most W: 1.0000 to 1.0000 (2 cells); MCSE at most 0.00000
+AUPRC CAP, percentile bootstrap interval (comparison), logistic, coverage: 0.8668 to 0.9113 (2 cells); MCSE at most 0.00340
+AUPRC CAP, percentile bootstrap interval (comparison), logistic, half-width at most W: 0.8978 to 0.9858 (2 cells); MCSE at most 0.00303
+CAP main cells, share of studies with half-width at most W: 0.499 to 0.823
+AUROC CAP, DeLong logit interval, SCOPE's multipliers, coverage, binormal: 0.9790 to 0.9830
+AUROC CAP, DeLong logit interval, SCOPE's multipliers, coverage, other score distributions: 0.9643 to 0.9707
+AUROC CAP, DeLong logit interval, SCOPE's multipliers, half-width at most W, binormal: 0.7470 to 0.8230
+AUROC CAP, DeLong logit interval, SCOPE's multipliers, half-width at most W, other score distributions: 0.4203 to 0.5058
+AUROC CAP, logit interval, large-sample Hanley-McNeil SE (the earlier build, comparison), coverage, binormal: 0.9832 to 0.9939
+AUROC CAP, logit interval, large-sample Hanley-McNeil SE (the earlier build, comparison), coverage, other score distributions: 0.9629 to 0.9691
+AUROC CAP, logit interval, large-sample Hanley-McNeil SE (the earlier build, comparison), half-width at most W, binormal: 0.9829 to 0.9976
+AUROC CAP, logit interval, large-sample Hanley-McNeil SE (the earlier build, comparison), half-width at most W, other score distributions: 0.9879 to 0.9920
+AUROC CAP, logit interval, Hanley-McNeil SE with finite-count terms (comparison), coverage, binormal: 0.9838 to 0.9940
+AUROC CAP, logit interval, Hanley-McNeil SE with finite-count terms (comparison), coverage, other score distributions: 0.9638 to 0.9699
+AUROC CAP, logit interval, Hanley-McNeil SE with finite-count terms (comparison), half-width at most W, binormal: 0.9821 to 0.9969
+AUROC CAP, logit interval, Hanley-McNeil SE with finite-count terms (comparison), half-width at most W, other score distributions: 0.9867 to 0.9913
+AUROC CAP, logit interval, DeLong SE (comparison), coverage, binormal: 0.9345 to 0.9430
+AUROC CAP, logit interval, DeLong SE (comparison), coverage, other score distributions: 0.9119 to 0.9180
+AUROC CAP, logit interval, DeLong SE (comparison), half-width at most W, binormal: 0.9987 to 0.9994
+AUROC CAP, logit interval, DeLong SE (comparison), half-width at most W, other score distributions: 0.9465 to 0.9655
+pROC check: Wald test on the AUROC scale, DeLong SE (pROC::var): 0.0622 (MCSE 0.0024, 10000 studies); lower limit of pROC::ci.auc (95%, DeLong) above the floor: 0.0622 (MCSE 0.0024, 10000 studies); Wald test on the logit scale, DeLong SE: 0.0210 (MCSE 0.0014, 10000 studies)

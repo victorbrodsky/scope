@@ -1,0 +1,5 @@
+"scenario","scope","package_literal","package_exact_R2","riskN","matched_reference"
+"parameters=5 R2Nag=0.15",511,384,384,511,511
+"parameters=5 R2Nag=0.30",511,179,179,511,511
+"parameters=10 R2Nag=0.15",767,768,767,511,767
+"parameters=10 R2Nag=0.30",511,357,357,511,511

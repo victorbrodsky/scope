@@ -1,0 +1,3 @@
+"design_id","readers","evaluable_cases","nominal_level","scope_model_based_false_positive_rate","simulated_type1","mcse","n_sim"
+"q10c-rb-random-5",5,197,0.05,0.056403633977403,0.05593,0.000513818231965352,200000
+"q10a-rb-random-6",6,134,0.05,0.0536254268716443,0.053425,0.000502845748589963,200000

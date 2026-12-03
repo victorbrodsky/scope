@@ -1,0 +1,99 @@
+"family","scenario","scope","reference","unit","delta","tolerance","pass"
+"Wilson planning","p=0.50 W=0.025",1532.74207192838,1532.74207006982,"continuous n",1.85855515155708e-06,1e-04,TRUE
+"Wilson planning","p=0.50 W=0.050",380.304423861928,380.304423248218,"continuous n",6.13709801200457e-07,1e-04,TRUE
+"Wilson planning","p=0.50 W=0.100",92.1950118453159,92.1950196799917,"continuous n",-7.83467582721187e-06,1e-04,TRUE
+"Wilson planning","p=0.80 W=0.025",981.728094300669,981.728093426331,"continuous n",8.74338297762733e-07,1e-04,TRUE
+"Wilson planning","p=0.80 W=0.050",244.154061773965,244.154033079253,"continuous n",2.86947120287095e-05,1e-04,TRUE
+"Wilson planning","p=0.80 W=0.100",59.7116503926327,59.7116502954339,"continuous n",9.71988285414227e-08,1e-04,TRUE
+"Wilson planning","p=0.95 W=0.025",303.658070352484,303.658070357314,"continuous n",-4.82981477034627e-09,1e-04,TRUE
+"Wilson planning","p=0.95 W=0.050",82.9226995459925,82.9226994245309,"continuous n",1.21461553703739e-07,1e-04,TRUE
+"Wilson planning","p=0.95 W=0.100",24.8284359507513,24.8284360213504,"continuous n",-7.05990430560632e-08,1e-04,TRUE
+"Wilson planning","p=0.99 W=0.025",107.790135353462,107.790135175199,"continuous n",1.78263078964846e-07,1e-04,TRUE
+"Wilson planning","p=0.99 W=0.050",42.1716110776029,42.1716110462046,"continuous n",3.13983008481955e-08,1e-04,TRUE
+"Wilson planning","p=0.99 W=0.100",16.9790140159066,16.9790152349225,"continuous n",-1.21901586425111e-06,1e-04,TRUE
+"Exact binomial","p0=0.70 p1=0.73 power=0.8",1795,1795,"integer n",0,0,TRUE
+"Exact binomial","p0=0.70 p1=0.73 power=0.9",2391,2391,"integer n",0,0,TRUE
+"Exact binomial","p0=0.70 p1=0.75 power=0.8",633,633,"integer n",0,0,TRUE
+"Exact binomial","p0=0.70 p1=0.75 power=0.9",845,845,"integer n",0,0,TRUE
+"Exact binomial","p0=0.90 p1=0.93 power=0.8",697,697,"integer n",0,0,TRUE
+"Exact binomial","p0=0.90 p1=0.93 power=0.9",920,920,"integer n",0,0,TRUE
+"Exact binomial","p0=0.90 p1=0.95 power=0.8",231,231,"integer n",0,0,TRUE
+"Exact binomial","p0=0.90 p1=0.95 power=0.9",292,292,"integer n",0,0,TRUE
+"OR-Hillis power","J=3 N=50",0.154555537395439,0.154555538093327,"probability",-6.9788830270312e-10,1e-07,TRUE
+"OR-Hillis power","J=3 N=100",0.241101775204135,0.241101775950732,"probability",-7.46596839906744e-10,1e-07,TRUE
+"OR-Hillis power","J=3 N=300",0.444301561614517,0.444301561908604,"probability",-2.94087310059865e-10,1e-07,TRUE
+"OR-Hillis power","J=3 N=1000",0.604169488922876,0.604169489759904,"probability",-8.37027780420385e-10,1e-07,TRUE
+"OR-Hillis power","J=6 N=50",0.251827665734244,0.251827665992708,"probability",-2.58463972446776e-10,1e-07,TRUE
+"OR-Hillis power","J=6 N=100",0.42596052362053,0.425960523731909,"probability",-1.11378350986513e-10,1e-07,TRUE
+"OR-Hillis power","J=6 N=300",0.792401044410852,0.79240104515743,"probability",-7.46578243671081e-10,1e-07,TRUE
+"OR-Hillis power","J=6 N=1000",0.973545093000205,0.973545093367328,"probability",-3.67123553779436e-10,1e-07,TRUE
+"OR-Hillis power","J=10 N=50",0.306402660839372,0.306402661133561,"probability",-2.94189561600433e-10,1e-07,TRUE
+"OR-Hillis power","J=10 N=100",0.522780036959933,0.522780037039238,"probability",-7.93056731396291e-11,1e-07,TRUE
+"OR-Hillis power","J=10 N=300",0.903273530976197,0.903273531106682,"probability",-1.30484623106497e-10,1e-07,TRUE
+"OR-Hillis power","J=10 N=1000",0.998414107497632,0.998414107631472,"probability",-1.33840161176124e-10,1e-07,TRUE
+"Riley development","parameters=5 R2Nag=0.15",511,511,"integer n",0,0,TRUE
+"Riley development","parameters=5 R2Nag=0.30",511,511,"integer n",0,0,TRUE
+"Riley development","parameters=10 R2Nag=0.15",767,767,"integer n",0,0,TRUE
+"Riley development","parameters=10 R2Nag=0.30",511,511,"integer n",0,0,TRUE
+"t mean precision","sd=1 W=0.2",99,99,"integer n",0,0,TRUE
+"t mean precision","sd=1 W=0.5",18,18,"integer n",0,0,TRUE
+"t mean precision","sd=1 W=1",7,7,"integer n",0,0,TRUE
+"t mean precision","sd=2 W=0.2",387,387,"integer n",0,0,TRUE
+"t mean precision","sd=2 W=0.5",64,64,"integer n",0,0,TRUE
+"t mean precision","sd=2 W=1",18,18,"integer n",0,0,TRUE
+"t drift detection","sd=1 D=0.2",199,199,"integer n",0,0,TRUE
+"t drift detection","sd=1 D=0.5",34,34,"integer n",0,0,TRUE
+"t drift detection","sd=1 D=1",10,10,"integer n",0,0,TRUE
+"t drift detection","sd=2 D=0.2",787,787,"integer n",0,0,TRUE
+"t drift detection","sd=2 D=0.5",128,128,"integer n",0,0,TRUE
+"t drift detection","sd=2 D=1",34,34,"integer n",0,0,TRUE
+"TOST mean equivalence","n=30 mu=0",0.696508581921214,0.696508614164379,"probability",-3.22431651378352e-08,1e-06,TRUE
+"TOST mean equivalence","n=30 mu=0.2",0.466010303480611,0.46601026009944,"probability",4.33811708777654e-08,1e-06,TRUE
+"TOST mean equivalence","n=60 mu=0",0.970977265911072,0.970977184503738,"probability",8.14073340960064e-08,1e-06,TRUE
+"TOST mean equivalence","n=60 mu=0.2",0.742747362887081,0.742747353334547,"probability",9.55253387502353e-09,1e-06,TRUE
+"TOST mean equivalence","n=100 mu=0",0.999101725397579,0.999101835262614,"probability",-1.09865034847445e-07,1e-06,TRUE
+"TOST mean equivalence","n=100 mu=0.2",0.908987393637978,0.908987447875077,"probability",-5.42370984790708e-08,1e-06,TRUE
+"CUSUM ARL","mu=0",335.367577627195,335.367577627233,"observations",-3.79145603801589e-11,1e-05,TRUE
+"EWMA ARL","mu=0",237.704771680989,237.70477168101,"observations",-2.12025952350814e-11,1e-05,TRUE
+"CUSUM ARL","mu=0.5",26.6791624343384,26.6791624343387,"observations",-3.16191517413245e-13,1e-05,TRUE
+"EWMA ARL","mu=0.5",29.308985431047,29.3089854310474,"observations",-3.90798504668055e-13,1e-05,TRUE
+"CUSUM ARL","mu=1",8.38320212974992,8.38320212974994,"observations",-1.77635683940025e-14,1e-05,TRUE
+"EWMA ARL","mu=1",8.76766033110725,8.76766033110729,"observations",-4.61852778244065e-14,1e-05,TRUE
+"Balanced accuracy, large-sample count","Se=0.95 Sp=0.95 margin=0.05 power=0.90 classes=2",300.881553850816,300.881553734286,"continuous n",1.1653031606329e-07,1e-04,TRUE
+"Balanced accuracy, enumerated design","Se=0.95 Sp=0.95 margin=0.05 power=0.90 classes=2",292,292,"integer n",0,0,TRUE
+"Balanced accuracy, large-sample count","Se=0.95 Sp=0.95 margin=0.05 power=0.80 classes=2",238.033237574588,238.033237395868,"continuous n",1.78719460564025e-07,1e-04,TRUE
+"Balanced accuracy, enumerated design","Se=0.95 Sp=0.95 margin=0.05 power=0.80 classes=2",230,230,"integer n",0,0,TRUE
+"Balanced accuracy, large-sample count","Se=0.90 Sp=0.97 margin=0.05 power=0.90 classes=2",344.308813420369,344.308813306715,"continuous n",1.13654550659703e-07,1e-04,TRUE
+"Balanced accuracy, enumerated design","Se=0.90 Sp=0.97 margin=0.05 power=0.90 classes=2",344,344,"integer n",0,0,TRUE
+"Balanced accuracy, large-sample count","Se=0.90 Sp=0.90 margin=0.05 power=0.90 classes=2",470.293522087872,470.293521963922,"continuous n",1.23949632779841e-07,1e-04,TRUE
+"Balanced accuracy, enumerated design","Se=0.90 Sp=0.90 margin=0.05 power=0.90 classes=2",468,468,"integer n",0,0,TRUE
+"Balanced accuracy, large-sample count","Se=0.85 Sp=0.95 margin=0.04 power=0.80 classes=2",524.895037126593,524.895036796928,"continuous n",3.29664771925309e-07,1e-04,TRUE
+"Balanced accuracy, enumerated design","Se=0.85 Sp=0.95 margin=0.04 power=0.80 classes=2",516,516,"integer n",0,0,TRUE
+"Balanced accuracy, large-sample count","Se=0.95 Sp=0.95 margin=0.03 power=0.90 classes=2",730.859843663106,730.859843442162,"continuous n",2.20944343709562e-07,1e-04,TRUE
+"Balanced accuracy, enumerated design","Se=0.95 Sp=0.95 margin=0.03 power=0.90 classes=2",716,716,"integer n",0,0,TRUE
+"Balanced accuracy, large-sample count","Se=0.95 Sp=0.95 margin=0.05 power=0.90 classes=3",470.377918196327,470.37791807155,"continuous n",1.24776875054522e-07,1e-04,TRUE
+"Balanced accuracy, enumerated design","Se=0.95 Sp=0.95 margin=0.05 power=0.90 classes=3",471,471,"integer n",0,0,TRUE
+"OR-Hillis noncentrality and ddf (iMRMC)","J=3 N=114 (69+45); ddf 4.88730145492 (SCOPE), 4.88730145492 (iMRMC)",4.35347412622456,4.35347412622457,"noncentrality (ddf in the scenario; relative tolerance)",-9.76996261670138e-15,4.35347412622457e-09,TRUE
+"OR-Hillis noncentrality and ddf (iMRMC)","J=3 N=228 (138+90); ddf 3.97060306213 (SCOPE), 3.97060306213 (iMRMC)",7.01498515718849,7.01498515718849,"noncentrality (ddf in the scenario; relative tolerance)",0,7.01498515718849e-09,TRUE
+"OR-Hillis noncentrality and ddf (iMRMC)","J=3 N=456 (276+180); ddf 3.19682739597 (SCOPE), 3.19682739597 (iMRMC)",10.1033408366671,10.1033408366671,"noncentrality (ddf in the scenario; relative tolerance)",0,1.01033408366671e-08,TRUE
+"OR-Hillis noncentrality and ddf (iMRMC)","J=4 N=114 (69+45); ddf 9.19755569902 (SCOPE), 9.19755569902 (iMRMC)",5.18225386833461,5.18225386833461,"noncentrality (ddf in the scenario; relative tolerance)",0,5.18225386833461e-09,TRUE
+"OR-Hillis noncentrality and ddf (iMRMC)","J=4 N=228 (138+90); ddf 7.1642554039 (SCOPE), 7.1642554039 (iMRMC)",8.5281303384001,8.5281303384001,"noncentrality (ddf in the scenario; relative tolerance)",0,8.5281303384001e-09,TRUE
+"OR-Hillis noncentrality and ddf (iMRMC)","J=4 N=456 (276+180); ddf 5.48678274221 (SCOPE), 5.48678274221 (iMRMC)",12.593605435899,12.593605435899,"noncentrality (ddf in the scenario; relative tolerance)",0,1.2593605435899e-08,TRUE
+"OR-Hillis noncentrality and ddf (iMRMC)","J=5 N=114 (69+45); ddf 15.0341808137 (SCOPE), 15.0341808137 (iMRMC)",5.85051900431892,5.85051900431892,"noncentrality (ddf in the scenario; relative tolerance)",0,5.85051900431892e-09,TRUE
+"OR-Hillis noncentrality and ddf (iMRMC)","J=5 N=228 (138+90); ddf 11.3121744726 (SCOPE), 11.3121744726 (iMRMC)",9.79593045137312,9.79593045137312,"noncentrality (ddf in the scenario; relative tolerance)",0,9.79593045137312e-09,TRUE
+"OR-Hillis noncentrality and ddf (iMRMC)","J=5 N=456 (276+180); ddf 8.29985115411 (SCOPE), 8.29985115411 (iMRMC)",14.7792771649496,14.7792771649496,"noncentrality (ddf in the scenario; relative tolerance)",0,1.47792771649496e-08,TRUE
+"OR-Hillis noncentrality and ddf (iMRMC)","J=6 N=114 (69+45); ddf 22.6086531934 (SCOPE), 22.6086531934 (iMRMC)",6.40078420217124,6.40078420217124,"noncentrality (ddf in the scenario; relative tolerance)",0,6.40078420217124e-09,TRUE
+"OR-Hillis noncentrality and ddf (iMRMC)","J=6 N=228 (138+90); ddf 16.5258849079 (SCOPE), 16.5258849079 (iMRMC)",10.8735819296204,10.8735819296204,"noncentrality (ddf in the scenario; relative tolerance)",0,1.08735819296204e-08,TRUE
+"OR-Hillis noncentrality and ddf (iMRMC)","J=6 N=456 (276+180); ddf 11.6825966068 (SCOPE), 11.6825966068 (iMRMC)",16.7130190363437,16.7130190363437,"noncentrality (ddf in the scenario; relative tolerance)",0,1.67130190363437e-08,TRUE
+"OR-Hillis noncentrality and ddf (iMRMC)","J=7 N=114 (69+45); ddf 32.1324492329 (SCOPE), 32.1324492329 (iMRMC)",6.86176798276339,6.86176798276339,"noncentrality (ddf in the scenario; relative tolerance)",0,6.86176798276339e-09,TRUE
+"OR-Hillis noncentrality and ddf (iMRMC)","J=7 N=228 (138+90); ddf 22.9169113498 (SCOPE), 22.9169113498 (iMRMC)",11.8008791619169,11.8008791619169,"noncentrality (ddf in the scenario; relative tolerance)",0,1.18008791619169e-08,TRUE
+"OR-Hillis noncentrality and ddf (iMRMC)","J=7 N=456 (276+180); ddf 15.6815830755 (SCOPE), 15.6815830755 (iMRMC)",18.4360152818003,18.4360152818003,"noncentrality (ddf in the scenario; relative tolerance)",0,1.84360152818003e-08,TRUE
+"OR-Hillis noncentrality and ddf (iMRMC)","J=8 N=114 (69+45); ddf 43.8170453268 (SCOPE), 43.8170453268 (iMRMC)",7.25356891474579,7.25356891474579,"noncentrality (ddf in the scenario; relative tolerance)",0,7.25356891474579e-09,TRUE
+"OR-Hillis noncentrality and ddf (iMRMC)","J=8 N=228 (138+90); ddf 30.5967784381 (SCOPE), 30.5967784381 (iMRMC)",12.6072364071361,12.6072364071361,"noncentrality (ddf in the scenario; relative tolerance)",0,1.26072364071361e-08,TRUE
+"OR-Hillis noncentrality and ddf (iMRMC)","J=8 N=456 (276+180); ddf 20.3433745352 (SCOPE), 20.3433745352 (iMRMC)",19.9809372261784,19.9809372261784,"noncentrality (ddf in the scenario; relative tolerance)",0,1.99809372261784e-08,TRUE
+"OR-Hillis noncentrality and ddf (iMRMC)","J=9 N=114 (69+45); ddf 57.8739178695 (SCOPE), 57.8739178695 (iMRMC)",7.59067400178952,7.59067400178952,"noncentrality (ddf in the scenario; relative tolerance)",0,7.59067400178952e-09,TRUE
+"OR-Hillis noncentrality and ddf (iMRMC)","J=9 N=228 (138+90); ddf 39.6770108125 (SCOPE), 39.6770108125 (iMRMC)",13.3148650933731,13.3148650933731,"noncentrality (ddf in the scenario; relative tolerance)",0,1.33148650933731e-08,TRUE
+"OR-Hillis noncentrality and ddf (iMRMC)","J=9 N=456 (276+180); ddf 25.7145349611 (SCOPE), 25.7145349611 (iMRMC)",21.3740347637471,21.3740347637471,"noncentrality (ddf in the scenario; relative tolerance)",0,2.13740347637471e-08,TRUE
+"OR-Hillis noncentrality and ddf (iMRMC)","J=10 N=114 (69+45); ddf 74.5145432557 (SCOPE), 74.5145432557 (iMRMC)",7.88378935255425,7.88378935255424,"noncentrality (ddf in the scenario; relative tolerance)",9.76996261670138e-15,7.88378935255424e-09,TRUE
+"OR-Hillis noncentrality and ddf (iMRMC)","J=10 N=228 (138+90); ddf 50.269133113 (SCOPE), 50.269133113 (iMRMC)",13.9408513778833,13.9408513778833,"noncentrality (ddf in the scenario; relative tolerance)",0,1.39408513778833e-08,TRUE
+"OR-Hillis noncentrality and ddf (iMRMC)","J=10 N=456 (276+180); ddf 31.8416283284 (SCOPE), 31.8416283284 (iMRMC)",22.6366401053325,22.6366401053325,"noncentrality (ddf in the scenario; relative tolerance)",0,2.26366401053325e-08,TRUE

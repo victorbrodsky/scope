@@ -1,0 +1,65 @@
+engine_primary,mode,"active_formula_family (first 46 characters, digits removed)",pathways
+AUPRC test and interval,autonomous,[multi-label per-label MAX] class # (p=#): n_t,288
+AUPRC test and interval,autonomous,binormal score model: positive scores N(μ# #)#,288
+AUPRC test and interval,hybrid,Hybrid mode (natural workflow routing):Autonom,144
+Balanced accuracy and metric intervals,autonomous,MCC(q) = # from q = (TP# FP# FN# TN) = (# # # ,576
+Balanced accuracy and metric intervals,autonomous,Var(F#) ~ V/N with V = # per total evaluable c,576
+Balanced accuracy and metric intervals,autonomous,[multi-label per-label MAX] class # (p=#): n_t,288
+Balanced accuracy and metric intervals,autonomous,n = min{ n : z·½·√(S̃e(#−S̃e)/(n₊ + #) + S̃p(#,576
+Balanced accuracy and metric intervals,autonomous,s₊ = # (the positive share; enriched: balanced,144
+Balanced accuracy and metric intervals,autonomous,s₊ = # (the positive share; natural: p_pos = #,144
+Balanced accuracy and metric intervals,hybrid,Hybrid mode (natural workflow routing):Autonom,288
+"Balanced accuracy, AUROC, MCC, F1 tests",autonomous,Farrington-Manning score test of Se − (# − Sp),240
+"Balanced accuracy, AUROC, MCC, F1 tests",autonomous,MCC(q) = # from q = (TP# FP# FN# TN) = (# # # ,48
+"Balanced accuracy, AUROC, MCC, F1 tests",autonomous,MCC(q) = (TP·TN − FP·FN)/√(margins) = # from q,240
+"Balanced accuracy, AUROC, MCC, F1 tests",autonomous,Var(F#) ~ V/N with V = # per total evaluable c,288
+"Balanced accuracy, AUROC, MCC, F1 tests",autonomous,[multi-label per-label MAX] class # (p=#): n_t,144
+"Balanced accuracy, AUROC, MCC, F1 tests",autonomous,n = min{ n : z·½·√(S̃e(#−S̃e)/(n₊ + #) + S̃p(#,48
+"Balanced accuracy, AUROC, MCC, F1 tests",autonomous,s₊ = # (the positive share; enriched: balanced,72
+"Balanced accuracy, AUROC, MCC, F1 tests",autonomous,s₊ = # (the positive share; natural: p_pos = #,72
+"Balanced accuracy, AUROC, MCC, F1 tests",hybrid,Hybrid mode (natural workflow routing):Autonom,288
+"Binned agreement (limits of agreement, TOST)",autonomous,Per-bin n_k = max(n_floor# n_bias) with the pe,80
+"Binned agreement (limits of agreement, TOST)",autonomous,n_k = min{ n : P(x̄ − k·s > −Δ and x̄ + k·s < ,40
+"Binned agreement (limits of agreement, TOST)",hybrid,Hybrid cont-segmented: two-arm workflow (natur,30
+Binned reader study (mean absolute error),assistive,Continuous-binned Assistive (per-bin Obuchowsk,72
+Calibration slope at the horizon,autonomous,n_events ≥ max(EPV_min · K# (z_α+z_β)² · σ²_Δ(,40
+Calibration slope at the horizon,autonomous,n_events ≥ max(EPV_min · K# n_T · q (horizon c,10
+Calibration slope at the horizon,hybrid,Prognostic + Hybrid mode (enriched study sampl,160
+Calibration slope at the horizon,hybrid,Prognostic + Hybrid mode (natural study sampli,160
+Calibration slope at the horizon,hybrid,Prognostic + Hybrid mode# management-decision ,20
+Correlation (Fisher-z),assistive,Cont-correlation Assistive (Meng-Rosenthal # /,36
+Correlation (Fisher-z),autonomous,Pearson r (Fisher z): n = ((z_α + z_β) / (F(ρ_,54
+Correlation (Fisher-z),hybrid,Hybrid cont-correlation: two-arm workflow (nat,36
+Exact one-sided binomial design,autonomous,n_TP = max(# min{ n : P(U(X# n) < Se = # | Se ,80
+Exact one-sided binomial design,autonomous,n_TP = min{ n : alarm at ≥ c misses# P(misses ,48
+Exact one-sided binomial design,autonomous,n_TP = min{ n : rule clears p# = Se − δ = # at,240
+Exact one-sided binomial design,autonomous,reference-error model (AI and reference errors,16
+Exact one-sided binomial design,hybrid,Hybrid mode (natural workflow routing):Autonom,90
+Learning curve,n/a,Per-bin n_k = max(n_floor = # max(# n_LC × #/#,4
+Learning curve,n/a,Per-bin n_k = max(n_floor = # max(# n_LC × p_k,4
+Learning curve,n/a,n_class = max(# (α_LC / (# − A_target))^(#/β_L,8
+Learning curve,n/a,n_continuous = max(# (α_LC / (# − A_target))^(,4
+Learning curve,n/a,n_label = max(# (α_LC / (# − A_target))^(#/β_L,8
+Learning curve,n/a,n_level = max(# max(# × # (α_LC / (# − κ_w))^(,8
+Learning curve,n/a,π_T#train (Enriched# equal events per stratum#,8
+Learning curve,n/a,π_T#train (Natural) = Σ w_g · π_T#g = #·# + #·,8
+Management-decision reader study,assistive,McNemar # paired test; sample size from the no,40
+Mean precision and drift (t),autonomous,Per-bin check n_k = max(n_floor# min{n : P(|T|,72
+Mean precision and drift (t),autonomous,Per-bin n_k = max(n_floor# min{n : t_#%#n−# · ,240
+Mean precision and drift (t),hybrid,Hybrid cont-segmented: two-arm workflow (natur,42
+O/E ratio,autonomous,n_events ≥ max(EPV_min · K# [S(τ)²·H(τ)/F(τ)²],20
+O/E ratio,hybrid,Prognostic + Hybrid mode (enriched study sampl,160
+O/E ratio,hybrid,Prognostic + Hybrid mode (natural study sampli,160
+O/E ratio,hybrid,Prognostic + Hybrid mode# management-decision ,20
+Ordinal weighted κ,autonomous,V_# V_# at the latent-normal (threshold) plann,108
+Ordinal weighted κ,hybrid,Hybrid ordinal: two-arm workflow (natural samp,72
+"Reader study, exact power of the planned analysis",assistive,Multi-label reader study (Obuchowski-Rockette ,360
+"Reader study, exact power of the planned analysis",assistive,Neval = min{ N : Pint(N) ≥ # − β } (searched f,396
+"Reader study, exact power of the planned analysis",assistive,Weighted-κ reader-averaged MRMC (Obuchowski-Ro,72
+Uno C and risk-reclassification endpoints,assistive,V = SDΔp#ev² / q + SDΔp#nev² / m (per patient;,160
+Uno C and risk-reclassification endpoints,assistive,V# = rev / q + rnev / m (per patient; q = πT(#,160
+Uno C and risk-reclassification endpoints,assistive,Var(Δ̂C) = Vu + Va − #ρC√(VuVa)# V = C(# − C) ,160
+Uno C and risk-reclassification endpoints,assistive,Var(Δ̂tdAUC) = Vu + Va − #ρC√(VuVa)# V = AUCT(,160
+Wilson half-width,autonomous,n_TP = max(# min{ n : W_Wilson(Se = # n) ≤ # },400
+Wilson half-width,autonomous,reference-error model (AI and reference errors,80
+Wilson half-width,hybrid,Hybrid mode (natural workflow routing):Autonom,90

@@ -1,0 +1,1748 @@
+{
+ "build": "readable build, enriched sampling",
+ "buildFile": "pathology-ai-sample-size-calculator.html",
+ "buildSha256": "af45e6a915097546f9d5e6563dee278c0a62e1528b221b284e992824460b7278",
+ "buildBytes": 9605559,
+ "started": "2026-12-03T03:31:01.318Z",
+ "designs": [
+  {
+   "id": "F01",
+   "design": {
+    "id": "F01",
+    "style": "fda",
+    "K": 3,
+    "weights": "quadratic",
+    "shares": "K3_equal",
+    "model": "latent",
+    "kw": 0.8,
+    "k0": 0.6,
+    "power": 0.8,
+    "eps": 0
+   },
+   "shares": [
+    0.3333333333,
+    0.3333333333,
+    0.3333333334
+   ],
+   "simWait": "ok",
+   "simWaitMs": 7956,
+   "pageLoadMs": 13249,
+   "loadAverage1min": 188.2724609375,
+   "readAt": "2026-12-03T03:31:45.787Z",
+   "check": {
+    "ok": true,
+    "mismatches": [],
+    "downloadRecordEqualsPublished": true
+   },
+   "version": "93.360",
+   "status": "ok",
+   "reasons": [],
+   "nTotal": 67,
+   "nStat": 67,
+   "nEval": 67,
+   "formulaRequired": 67,
+   "effectiveFloor": null,
+   "V0": 0.4707690883361293,
+   "V1": 0.1654000279131096,
+   "zAlpha": 1.959963986120195,
+   "kw": 0.8,
+   "k0": 0.6,
+   "power": 0.8,
+   "epsGrade": 0,
+   "structure": "latent",
+   "simStatus": "ok",
+   "simSkip": null,
+   "spec": {
+    "p": [
+     0.3333333333,
+     0.3333333333,
+     0.3333333334
+    ],
+    "kH0": 0.6,
+    "kH1": 0.8,
+    "scheme": "quadratic",
+    "st": "latent",
+    "eG": 0,
+    "za": 1.959963986120195,
+    "target": 0.8,
+    "n0": 71.154696112681,
+    "seed": 20261108,
+    "nFloor": 0,
+    "mode": "search",
+    "key": "ordq3|latent|quadratic|0.000000|0.600000|0.800000|1.95996399|0.800000|0.33333333,0.33333333,0.33333333|f0",
+    "family": "latent|quadratic|3|0|gt|1.959964|0.800000"
+   },
+   "res": {
+    "kind": "ord",
+    "key": "ordq3|latent|quadratic|0.000000|0.600000|0.800000|1.95996399|0.800000|0.33333333,0.33333333,0.33333333|f0",
+    "family": "latent|quadratic|3|0|gt|1.959964|0.800000",
+    "n0": 71.154696112681,
+    "status": "ok",
+    "alg": "ord-sim-3",
+    "statistic": "log-studentized",
+    "alpha1": 0.02499993086840613,
+    "critRule": "simulated-null-order-statistic-max",
+    "refTables": [
+     "latent",
+     "mixture",
+     "distant"
+    ],
+    "nullReps": 100000,
+    "assurance": {
+     "nullQuantile": 0.99,
+     "power": 0.975
+    },
+    "minimumProven": false,
+    "plannedShares": [
+     0.3333333333,
+     0.3333333333,
+     0.3333333334
+    ],
+    "nullKappa": 0.6,
+    "altKappa": 0.8,
+    "weightScheme": "quadratic",
+    "structure": "latent",
+    "epsGrade": 0,
+    "reps": {
+     "sel": 5000,
+     "selNul": 20000,
+     "fin": 20000,
+     "nul": 100000,
+     "size": 40000
+    },
+    "seed": 20261108,
+    "mode": "search",
+    "n": 67,
+    "x": 16393,
+    "crit": 2.0409241550479753,
+    "critEach": [
+     2.0409241550479753,
+     1.927724704694466,
+     1.682761096844069
+    ],
+    "critIndex": 97660,
+    "powerLooks": 2,
+    "acceptedLook": 2,
+    "looks": [
+     {
+      "look": 1,
+      "n": 64,
+      "critIndex": 97645,
+      "crit": 2.055338298996531,
+      "critEach": [
+       2.055338298996531,
+       1.9224052629000097,
+       1.665228999411874
+      ],
+      "power": 0.7945,
+      "accepted": false
+     },
+     {
+      "look": 2,
+      "n": 67,
+      "critIndex": 97660,
+      "crit": 2.0409241550479753,
+      "critEach": [
+       2.0409241550479753,
+       1.927724704694466,
+       1.682761096844069
+      ],
+      "power": 0.81965,
+      "accepted": true
+     }
+    ],
+    "powerN0": 0.867,
+    "n0ceil": 72,
+    "size": 0.0236,
+    "sizeMcse": 0.0007589967061852114,
+    "sizeLo": 0.0221575093125352,
+    "sizeHi": 0.02513398544973969,
+    "ratio": 0.9416103737397515,
+    "cohort": null,
+    "power": 0.81965,
+    "powerLo": 0.8142602686074614,
+    "powerHi": 0.8249169627418709,
+    "ms": 5329
+   },
+   "download": {
+    "model": "latent-normal",
+    "V0": 0.4707690883361293,
+    "V1": 0.1654000279131096,
+    "plannedTest": "ord-sim-3",
+    "weights": "quadratic",
+    "status": "ok",
+    "simulation": {
+     "status": "ok",
+     "skip": null,
+     "reason": null,
+     "nLargeSample": 71.154696112681,
+     "n": 67,
+     "power": 0.81965,
+     "typeIError": 0.0236,
+     "seed": 20261108,
+     "analysis": {
+      "algorithm": "ord-sim-3",
+      "statistic": "s (1 - kappa_w_hat) [ln(1 - nullKappa) - ln(1 - kappa_w_hat)] / sqrt(V_hat / n), one-sided, s = +1 when alternativeKappa > nullKappa and -1 for a drop; V_hat = the Fleiss-Cohen-Everitt delta-method variance of kappa_w_hat at the observed table (the corrected table P_hat_obs M^-1 when referenceGradeError > 0, its gradient carried through M^-1); V_hat = 0 or kappa_w_hat >= 1: a rejection when kappa_w_hat lies beyond nullKappa in that direction; every case in one grade: no test",
+      "nullKappa": 0.6,
+      "alternativeKappa": 0.8,
+      "weights": "quadratic",
+      "table": "latent",
+      "referenceGradeError": 0,
+      "plannedShares": [
+       0.3333333333,
+       0.3333333333,
+       0.3333333334
+      ],
+      "mode": "search",
+      "referenceTables": [
+       "latent",
+       "mixture",
+       "distant"
+      ],
+      "criticalValues": [
+       2.0409241550479753,
+       1.927724704694466,
+       1.682761096844069
+      ],
+      "criticalValueCount": 67,
+      "criticalValueRaisedToZ": false,
+      "floorCohort": null,
+      "criticalValue": 2.0409241550479753,
+      "criticalValueRule": "simulated-null-order-statistic-max",
+      "criticalIndex": 97660,
+      "nullStudies": 100000,
+      "testLevelOneSided": 0.02499993086840613,
+      "powerInterval95": [
+       0.8142602686074614,
+       0.8249169627418709
+      ],
+      "typeIErrorMcse": 0.0007589967061852114,
+      "typeIErrorInterval95": [
+       0.0221575093125352,
+       0.02513398544973969
+      ],
+      "looks": [
+       {
+        "look": 1,
+        "n": 64,
+        "critIndex": 97645,
+        "crit": 2.055338298996531,
+        "critEach": [
+         2.055338298996531,
+         1.9224052629000097,
+         1.665228999411874
+        ],
+        "power": 0.7945,
+        "accepted": false
+       },
+       {
+        "look": 2,
+        "n": 67,
+        "critIndex": 97660,
+        "crit": 2.0409241550479753,
+        "critEach": [
+         2.0409241550479753,
+         1.927724704694466,
+         1.682761096844069
+        ],
+        "power": 0.81965,
+        "accepted": true
+       }
+      ],
+      "assurance": {
+       "nullQuantile": 0.99,
+       "power": 0.975
+      },
+      "minimumProven": false,
+      "simulatedStudies": {
+       "sel": 5000,
+       "selNul": 20000,
+       "fin": 20000,
+       "nul": 100000,
+       "size": 40000
+      },
+      "largeSampleCountPower": 0.867
+     }
+    }
+   },
+   "fields": {
+    "alpha": "0.025",
+    "power": "0.8",
+    "kappa_w": "0.8",
+    "kappa_0": "0.6",
+    "N": "3",
+    "epsGrade": "0",
+    "ordinalFloor": "0",
+    "diagnosticUnitsFloor": "0",
+    "diagnosticUnitsTotalCohortFloor": "0",
+    "dropRate": "0",
+    "pCalib": "0",
+    "DEFF": "1",
+    "style": "fda",
+    "sampling": "enriched",
+    "weights": "quadratic",
+    "model": "latent",
+    "phase": "validation",
+    "mode": "autonomous",
+    "outcome": "ordinal",
+    "timing": "initial"
+   },
+   "comp": [
+    0.3333333333,
+    0.3333333333,
+    0.3333333334
+   ],
+   "perRowTarget": [
+    22.333333333333332,
+    22.333333333333332,
+    22.333333333333332
+   ],
+   "perRowMin": [
+    22.333333333333332,
+    22.333333333333332,
+    22.333333333333332
+   ],
+   "perGradeCard": "23",
+   "total": "69",
+   "sticky": "69",
+   "methods": "To validate the artificial intelligence (AI) grading model, an autonomous ordinal grading, against the reference standard, we sized the study as follows. The minimum sample size was determined for a hypothesis test of the quadratic-weighted Cohen's kappa between the artificial intelligence (AI) grading model and the reference standard across the ordinal grade categories (class 1 [prevalence 0.333], class 2 [prevalence 0.333], class 3 [prevalence 0.333]). For a target κ_w = 0.8 against a null of κ₀ = 0.6, one-sided α = 0.025 (z₁₋α, the FDA-style one-sided convention of this calculator) and 80% power, the required number of cases was computed with separate null and alternative variances (the method of Cantor 1996 for κ, applied here to weighted κ) as n = (z₁₋α·√V₀ + z₁₋β·√V₁)²/(κ_w − κ₀)², where V₀ and V₁ are the large-sample variances of κ_w under the latent-normal (threshold) joint rating distribution of graded ratings (both grades are cuts, at the normal quantiles of the cumulative marginal proportions, of two correlated latent normal scores, the polychoric model of Olsson 1979, with the latent correlation chosen so that the table's κ_w equals the planned value, so that most disagreements are one grade apart) at the specified marginal category distribution with quadratic weights, computed by the delta method with the estimated marginals (Fleiss, Cohen & Everitt 1969; for two levels both tables give the common-correlation (Bloch & Kraemer 1989) variance used by Donner & Eliasziw 1992); they set this large-sample count, and the planning table sets the power of the plan. The planned analysis is the one-sided Wald test of ln(1 − κ_w): the statistic (1 − κ̂_w)·[ln(1 − κ₀) − ln(1 − κ̂_w)]/√(V̂/n), with V̂ the delta-method variance of κ̂_w at the observed table of the study (Fleiss, Cohen & Everitt 1969), so that its standard error comes from the data and not from the planning table; a study passes when the statistic exceeds the critical value c, that is, when the one-sided confidence limit 1 − (1 − κ̂_w)·exp(c·√(V̂/n)/(1 − κ̂_w)) lies above κ₀ (a study with every case on the diagonal, where V̂ = 0, passes; a study with every case in one grade has no test). The ln(1 − κ_w) scale is used because there the null distribution of the statistic depends little on how the disagreements between AI and reference are spread, so a study whose disagreements differ from the planning table is still tested at its level; at these counts the statistic is not normal, so its critical value is simulated rather than taken as z (with z, a test whose standard error comes from the observed table rejects a true null more often than α at small counts). Because the formula is a large-sample approximation, the sample size and the critical value were set by a seeded simulation of that test (Burton et al. 2006; Morris et al. 2019). A search over candidate sizes (5,000 simulated studies each) proposed a count, which was then checked on simulated studies that the search had not used. The critical value is the largest of 3 values, each order statistic 97,660 of 100,000 statistics simulated at that count under a null table with the planned grade shares and κ_w = κ₀: the latent-normal table (2.041), the diagonal-mixture table (1.928) and a table whose disagreements all lie two or more grades apart (1.683); each lies above its 97.5th percentile by an allowance for the Monte-Carlo error of the simulation (the allowance shared among the tables), so that with 99% assurance the type I error does not exceed the one-sided test level α_test = 0.025 under any of these tables; the level therefore does not rest on the planning table, which sets the power. The count was accepted when an exact binomial test on 20,000 further simulated studies under the planning table showed its power to be above the target (97.5% assurance over the 2 counts tried): n = 67, with the critical value 2.041 in place of z₁₋α = 1.960, with a simulated power of 0.820 (95% Monte-Carlo interval 0.814 to 0.825) under the planning table and a type I error of 0.024 (Monte-Carlo error 0.001) under the planning table on 40,000 further null studies. The count is supported by simulation under the planning model; it is not proven to be the smallest such count. The large-sample formula gave 72 cases, a count that was not checked in this way: the search stage estimated its power as 0.867 (95% Monte-Carlo interval 0.857 to 0.876; 5,000 studies, with critical values read from 20,000 null studies per table without the allowance), a less precise and less strict estimate than the checked value. Agreement magnitude is interpreted on the Landis-Koch (1977) scale. Under enriched sampling each grade is recruited in equal numbers (the per-grade target is the total divided by the number of grades), while the variance is taken at the specified clinical mix; because weighted kappa is prevalence-dependent (Sim & Wright 2005), κ_w estimated on the balanced sample describes agreement on a balanced case mix, and the clinical-mix κ_w is obtained by reweighting each grade to its specified proportion. Sample sizes count independent specimens; the entered within-part image-patch correlation (ρ_patch = 0.84) was not applied to the validation or verification requirement. Under enriched sampling, this yields a total minimum cohort of 69 cases (statistical (total) minimum: 67); a first-order (delta-method) approximation to the 95% uncertainty interval is 32 – 196 (Oehlert 1992); it moves one input at a time, so it can understate the spread where two inputs bind together, and the simulation that replaces it draws them jointly. Enriched recruitment fixes the per-class analyzed quotas; the number of cases screened to fill them may be larger. Calculations were performed in S.C.O.P.E. version 93.360.\n\nReferences for the calculations above:\nBloch DA, Kraemer HC. 2 x 2 kappa coefficients: measures of agreement or association. Biometrics. 1989;45(1):269-287. doi:10.2307/2532052.\nBurton A, Altman DG, Royston P, Holder RL. The design of simulation studies in medical statistics. Stat Med. 2006;25(24):4279-4292. doi:10.1002/sim.2673.\nCantor AB. Sample-size calculations for Cohen's kappa. Psychol Methods. 1996;1(2):150-153. doi:10.1037/1082-989X.1.2.150.\nDonner A, Eliasziw M. A goodness-of-fit approach to inference procedures for the kappa statistic: confidence interval construction, significance-testing and sample size estimation. Stat Med. 1992;11(11):1511–1519.\nFleiss JL, Cohen J, Everitt BS. Large sample standard errors of kappa and weighted kappa. Psychol Bull. 1969;72(5):323–327.\nLandis JR, Koch GG. The measurement of observer agreement for categorical data. Biometrics. 1977;33(1):159–174.\nMorris TP, White IR, Crowther MJ. Using simulation studies to evaluate statistical methods. Stat Med. 2019;38(11):2074–2102. doi:10.1002/sim.8086.\nOehlert GW. A note on the delta method. Am Stat. 1992;46(1):27-29. doi:10.1080/00031305.1992.10475842.\nOlsson U. Maximum likelihood estimation of the polychoric correlation coefficient. Psychometrika. 1979;44(4):443-460. doi:10.1007/BF02296207.\nSim J, Wright CC. The kappa statistic in reliability studies: use, interpretation, and sample size requirements. Phys Ther. 2005;85(3):257–268.",
+   "formula": "V_0, V_1 at the latent-normal (threshold) planning table; n_LS = (z_α √V_0 + z_β √V_1)² / (κ_w − κ_0)² = (1.960 · √0.471 + 0.842 · √0.165)² / (0.8 − 0.6)² ≈ 71.15; n_raw = n_sim, a count at which the simulated planned test is shown to reach the target power = 67 (simulated power 0.820, 95% MC 0.814 to 0.825, 20,000 studies; critical value c = 2.041, the largest of 3 simulated under null tables with the planned grade shares, order statistic 97,660 of 100,000 simulated null statistics per table; type I error 0.024 under the planning table on 40,000 further null studies against α_test = 0.025; search-stage estimate of the power at the large-sample 72: 0.867 (95% MC 0.857 to 0.876, 5,000 studies, critical value without the allowance); not proven to be the smallest such count); n_stat = max(n_floor, max(F_ord, n_raw) · DEFF) = max(0, max(0, 67.00) · 1.000) ≈ 67 (statistical total; F_ord = ordinal total floor of evaluable cases); n_cohort = n_stat · (1 + p_calib) / (1 − δ_drop) = 67 · (1 + 0.00) / (1 − 0.00) ≈ 67 (procurement total before any per-level floor); procurement total: K × ⌈n_cohort / K⌉ = 3 × ⌈67.00 / 3⌉ = 3 × 23 = 69 (the 3 levels are recruited equally, share 1/K) (each level's collection rounded up to a whole case, as on the Total Cohort card)",
+   "row": "= Simulation of the planned test (the one-sided test of ln(1 − κw): (1 − κ̂w)·[ln(1 − κH0) − ln(1 − κ̂w)] divided by the standard error √(V̂/n) of κ̂w estimated from the study's own table; a study passes when the statistic exceeds a critical value c taken from simulated null distributions, c = 2.041; power planned on the latent-normal table): at n = 67 evaluable cases the simulated power is 0.820 (95% Monte-Carlo interval 0.814 to 0.825; 20,000 studies) against the target 0.800, and the type I error under the planning table is 0.024 (Monte-Carlo error 0.001; 40,000 further null studies) against the one-sided test level αtest = 0.025. The critical value is the largest of 3 values, each order statistic 97,660 of 100,000 statistics simulated under a null table with the planned grade shares and κw = κH0: the latent-normal table (2.041), the diagonal-mixture table (1.928) and a table whose disagreements all lie two or more grades apart (1.683); each sits above its 97.5th percentile by an allowance for the Monte-Carlo error of the simulation (99% assurance that the level is not exceeded under any of these tables), so the test keeps its level whichever of these patterns of disagreement the study meets, and the planning table sets only the power. The count was accepted when an exact binomial test showed its simulated power to be above the target (97.5% assurance over the 2 counts tried). It is supported by simulation under the planning model and is not proven to be the smallest such count. The large-sample count of 72 cases was not checked in this way: the search stage estimated its power as 0.867 (95% Monte-Carlo interval 0.857 to 0.876; 5,000 studies, with a critical value read from 20,000 null studies per table without the allowance), a less precise and less strict estimate than the checked value above. Seed 20261108 (Burton 2006; Morris 2019)."
+  },
+  {
+   "id": "F02",
+   "design": {
+    "id": "F02",
+    "style": "fda",
+    "K": 3,
+    "weights": "quadratic",
+    "shares": "K3_skew",
+    "model": "latent",
+    "kw": 0.8,
+    "k0": 0.6,
+    "power": 0.9,
+    "eps": 0
+   },
+   "shares": [
+    0.6,
+    0.3,
+    0.1
+   ],
+   "simWait": "ok",
+   "simWaitMs": 7482,
+   "pageLoadMs": 10980,
+   "loadAverage1min": 195.20703125,
+   "readAt": "2026-12-03T03:32:31.331Z",
+   "check": {
+    "ok": true,
+    "mismatches": [],
+    "downloadRecordEqualsPublished": true
+   },
+   "version": "93.360",
+   "status": "ok",
+   "reasons": [],
+   "nTotal": 111,
+   "nStat": 111,
+   "nEval": 111,
+   "formulaRequired": 111,
+   "effectiveFloor": null,
+   "V0": 0.5728736502134262,
+   "V1": 0.22744165694533436,
+   "zAlpha": 1.959963986120195,
+   "kw": 0.8,
+   "k0": 0.6,
+   "power": 0.9,
+   "epsGrade": 0,
+   "structure": "latent",
+   "simStatus": "ok",
+   "simSkip": null,
+   "spec": {
+    "p": [
+     0.6000000000000001,
+     0.30000000000000004,
+     0.10000000000000002
+    ],
+    "kH0": 0.6,
+    "kH1": 0.8,
+    "scheme": "quadratic",
+    "st": "latent",
+    "eG": 0,
+    "za": 1.959963986120195,
+    "target": 0.9,
+    "n0": 109.68880555490362,
+    "seed": 20261108,
+    "nFloor": 0,
+    "mode": "search",
+    "key": "ordq3|latent|quadratic|0.000000|0.600000|0.800000|1.95996399|0.900000|0.60000000,0.30000000,0.10000000|f0",
+    "family": "latent|quadratic|3|0|gt|1.959964|0.900000"
+   },
+   "res": {
+    "kind": "ord",
+    "key": "ordq3|latent|quadratic|0.000000|0.600000|0.800000|1.95996399|0.900000|0.60000000,0.30000000,0.10000000|f0",
+    "family": "latent|quadratic|3|0|gt|1.959964|0.900000",
+    "n0": 109.68880555490362,
+    "status": "ok",
+    "alg": "ord-sim-3",
+    "statistic": "log-studentized",
+    "alpha1": 0.02499993086840613,
+    "critRule": "simulated-null-order-statistic-max",
+    "refTables": [
+     "latent",
+     "mixture",
+     "distant"
+    ],
+    "nullReps": 100000,
+    "assurance": {
+     "nullQuantile": 0.99,
+     "power": 0.975
+    },
+    "minimumProven": false,
+    "plannedShares": [
+     0.6000000000000001,
+     0.30000000000000004,
+     0.10000000000000002
+    ],
+    "nullKappa": 0.6,
+    "altKappa": 0.8,
+    "weightScheme": "quadratic",
+    "structure": "latent",
+    "epsGrade": 0,
+    "reps": {
+     "sel": 5000,
+     "selNul": 20000,
+     "fin": 20000,
+     "nul": 100000,
+     "size": 40000
+    },
+    "seed": 20261108,
+    "mode": "search",
+    "n": 111,
+    "x": 18232,
+    "crit": 1.9629972515067589,
+    "critEach": [
+     1.9629972515067589,
+     1.933275543953531,
+     1.6858048124635072
+    ],
+    "critIndex": 97645,
+    "powerLooks": 1,
+    "acceptedLook": 1,
+    "looks": [
+     {
+      "look": 1,
+      "n": 111,
+      "critIndex": 97645,
+      "crit": 1.9629972515067589,
+      "critEach": [
+       1.9629972515067589,
+       1.933275543953531,
+       1.6858048124635072
+      ],
+      "power": 0.9116,
+      "accepted": true
+     }
+    ],
+    "powerN0": 0.9074,
+    "n0ceil": 110,
+    "size": 0.02315,
+    "sizeMcse": 0.0007518988878167064,
+    "sizeLo": 0.021721455347989162,
+    "sizeHi": 0.02467012583880929,
+    "ratio": 1.0119537671913117,
+    "cohort": null,
+    "power": 0.9116,
+    "powerLo": 0.9075862968911526,
+    "powerHi": 0.9154556190274621,
+    "ms": 4732
+   },
+   "download": {
+    "model": "latent-normal",
+    "V0": 0.5728736502134262,
+    "V1": 0.22744165694533436,
+    "plannedTest": "ord-sim-3",
+    "weights": "quadratic",
+    "status": "ok",
+    "simulation": {
+     "status": "ok",
+     "skip": null,
+     "reason": null,
+     "nLargeSample": 109.68880555490362,
+     "n": 111,
+     "power": 0.9116,
+     "typeIError": 0.02315,
+     "seed": 20261108,
+     "analysis": {
+      "algorithm": "ord-sim-3",
+      "statistic": "s (1 - kappa_w_hat) [ln(1 - nullKappa) - ln(1 - kappa_w_hat)] / sqrt(V_hat / n), one-sided, s = +1 when alternativeKappa > nullKappa and -1 for a drop; V_hat = the Fleiss-Cohen-Everitt delta-method variance of kappa_w_hat at the observed table (the corrected table P_hat_obs M^-1 when referenceGradeError > 0, its gradient carried through M^-1); V_hat = 0 or kappa_w_hat >= 1: a rejection when kappa_w_hat lies beyond nullKappa in that direction; every case in one grade: no test",
+      "nullKappa": 0.6,
+      "alternativeKappa": 0.8,
+      "weights": "quadratic",
+      "table": "latent",
+      "referenceGradeError": 0,
+      "plannedShares": [
+       0.6000000000000001,
+       0.30000000000000004,
+       0.10000000000000002
+      ],
+      "mode": "search",
+      "referenceTables": [
+       "latent",
+       "mixture",
+       "distant"
+      ],
+      "criticalValues": [
+       1.9629972515067589,
+       1.933275543953531,
+       1.6858048124635072
+      ],
+      "criticalValueCount": 111,
+      "criticalValueRaisedToZ": false,
+      "floorCohort": null,
+      "criticalValue": 1.9629972515067589,
+      "criticalValueRule": "simulated-null-order-statistic-max",
+      "criticalIndex": 97645,
+      "nullStudies": 100000,
+      "testLevelOneSided": 0.02499993086840613,
+      "powerInterval95": [
+       0.9075862968911526,
+       0.9154556190274621
+      ],
+      "typeIErrorMcse": 0.0007518988878167064,
+      "typeIErrorInterval95": [
+       0.021721455347989162,
+       0.02467012583880929
+      ],
+      "looks": [
+       {
+        "look": 1,
+        "n": 111,
+        "critIndex": 97645,
+        "crit": 1.9629972515067589,
+        "critEach": [
+         1.9629972515067589,
+         1.933275543953531,
+         1.6858048124635072
+        ],
+        "power": 0.9116,
+        "accepted": true
+       }
+      ],
+      "assurance": {
+       "nullQuantile": 0.99,
+       "power": 0.975
+      },
+      "minimumProven": false,
+      "simulatedStudies": {
+       "sel": 5000,
+       "selNul": 20000,
+       "fin": 20000,
+       "nul": 100000,
+       "size": 40000
+      },
+      "largeSampleCountPower": 0.9074
+     }
+    }
+   },
+   "fields": {
+    "alpha": "0.025",
+    "power": "0.9",
+    "kappa_w": "0.8",
+    "kappa_0": "0.6",
+    "N": "3",
+    "epsGrade": "0",
+    "ordinalFloor": "0",
+    "diagnosticUnitsFloor": "0",
+    "diagnosticUnitsTotalCohortFloor": "0",
+    "dropRate": "0",
+    "pCalib": "0",
+    "DEFF": "1",
+    "style": "fda",
+    "sampling": "enriched",
+    "weights": "quadratic",
+    "model": "latent",
+    "phase": "validation",
+    "mode": "autonomous",
+    "outcome": "ordinal",
+    "timing": "initial"
+   },
+   "comp": [
+    0.6,
+    0.3,
+    0.1
+   ],
+   "perRowTarget": [
+    37,
+    37,
+    37
+   ],
+   "perRowMin": [
+    37,
+    37,
+    37
+   ],
+   "perGradeCard": "37",
+   "total": "111",
+   "sticky": "111",
+   "methods": "To validate the artificial intelligence (AI) grading model, an autonomous ordinal grading, against the reference standard, we sized the study as follows. The minimum sample size was determined for a hypothesis test of the quadratic-weighted Cohen's kappa between the artificial intelligence (AI) grading model and the reference standard across the ordinal grade categories (class 1 [prevalence 0.6], class 2 [prevalence 0.3], class 3 [prevalence 0.1]). For a target κ_w = 0.8 against a null of κ₀ = 0.6, one-sided α = 0.025 (z₁₋α, the FDA-style one-sided convention of this calculator) and 90% power, the required number of cases was computed with separate null and alternative variances (the method of Cantor 1996 for κ, applied here to weighted κ) as n = (z₁₋α·√V₀ + z₁₋β·√V₁)²/(κ_w − κ₀)², where V₀ and V₁ are the large-sample variances of κ_w under the latent-normal (threshold) joint rating distribution of graded ratings (both grades are cuts, at the normal quantiles of the cumulative marginal proportions, of two correlated latent normal scores, the polychoric model of Olsson 1979, with the latent correlation chosen so that the table's κ_w equals the planned value, so that most disagreements are one grade apart) at the specified marginal category distribution with quadratic weights, computed by the delta method with the estimated marginals (Fleiss, Cohen & Everitt 1969; for two levels both tables give the common-correlation (Bloch & Kraemer 1989) variance used by Donner & Eliasziw 1992); they set this large-sample count, and the planning table sets the power of the plan. The planned analysis is the one-sided Wald test of ln(1 − κ_w): the statistic (1 − κ̂_w)·[ln(1 − κ₀) − ln(1 − κ̂_w)]/√(V̂/n), with V̂ the delta-method variance of κ̂_w at the observed table of the study (Fleiss, Cohen & Everitt 1969), so that its standard error comes from the data and not from the planning table; a study passes when the statistic exceeds the critical value c, that is, when the one-sided confidence limit 1 − (1 − κ̂_w)·exp(c·√(V̂/n)/(1 − κ̂_w)) lies above κ₀ (a study with every case on the diagonal, where V̂ = 0, passes; a study with every case in one grade has no test). The ln(1 − κ_w) scale is used because there the null distribution of the statistic depends little on how the disagreements between AI and reference are spread, so a study whose disagreements differ from the planning table is still tested at its level; at these counts the statistic is not normal, so its critical value is simulated rather than taken as z (with z, a test whose standard error comes from the observed table rejects a true null more often than α at small counts). Because the formula is a large-sample approximation, the sample size and the critical value were set by a seeded simulation of that test (Burton et al. 2006; Morris et al. 2019). A search over candidate sizes (5,000 simulated studies each) proposed a count, which was then checked on simulated studies that the search had not used. The critical value is the largest of 3 values, each order statistic 97,645 of 100,000 statistics simulated at that count under a null table with the planned grade shares and κ_w = κ₀: the latent-normal table (1.963), the diagonal-mixture table (1.933) and a table whose disagreements all lie two or more grades apart (1.686); each lies above its 97.5th percentile by an allowance for the Monte-Carlo error of the simulation (the allowance shared among the tables), so that with 99% assurance the type I error does not exceed the one-sided test level α_test = 0.025 under any of these tables; the level therefore does not rest on the planning table, which sets the power. The count was accepted when an exact binomial test on 20,000 further simulated studies under the planning table showed its power to be above the target (97.5% assurance over the one count tried): n = 111, with the critical value 1.963 in place of z₁₋α = 1.960, with a simulated power of 0.912 (95% Monte-Carlo interval 0.908 to 0.915) under the planning table and a type I error of 0.023 (Monte-Carlo error 0.001) under the planning table on 40,000 further null studies. The count is supported by simulation under the planning model; it is not proven to be the smallest such count. The large-sample formula gave 110 cases, a count that was not checked in this way: the search stage estimated its power as 0.907 (95% Monte-Carlo interval 0.899 to 0.915; 5,000 studies, with critical values read from 20,000 null studies per table without the allowance), a less precise and less strict estimate than the checked value. Agreement magnitude is interpreted on the Landis-Koch (1977) scale. Under enriched sampling each grade is recruited in equal numbers (the per-grade target is the total divided by the number of grades), while the variance is taken at the specified clinical mix; because weighted kappa is prevalence-dependent (Sim & Wright 2005), κ_w estimated on the balanced sample describes agreement on a balanced case mix, and the clinical-mix κ_w is obtained by reweighting each grade to its specified proportion. Sample sizes count independent specimens; the entered within-part image-patch correlation (ρ_patch = 0.84) was not applied to the validation or verification requirement. Under enriched sampling, this yields a total minimum cohort of 111 cases (statistical (total) minimum: 111); a first-order (delta-method) approximation to the 95% uncertainty interval is 48 – 326 (Oehlert 1992); it moves one input at a time, so it can understate the spread where two inputs bind together, and the simulation that replaces it draws them jointly. Enriched recruitment fixes the per-class analyzed quotas; the number of cases screened to fill them may be larger. Calculations were performed in S.C.O.P.E. version 93.360.\n\nReferences for the calculations above:\nBloch DA, Kraemer HC. 2 x 2 kappa coefficients: measures of agreement or association. Biometrics. 1989;45(1):269-287. doi:10.2307/2532052.\nBurton A, Altman DG, Royston P, Holder RL. The design of simulation studies in medical statistics. Stat Med. 2006;25(24):4279-4292. doi:10.1002/sim.2673.\nCantor AB. Sample-size calculations for Cohen's kappa. Psychol Methods. 1996;1(2):150-153. doi:10.1037/1082-989X.1.2.150.\nDonner A, Eliasziw M. A goodness-of-fit approach to inference procedures for the kappa statistic: confidence interval construction, significance-testing and sample size estimation. Stat Med. 1992;11(11):1511–1519.\nFleiss JL, Cohen J, Everitt BS. Large sample standard errors of kappa and weighted kappa. Psychol Bull. 1969;72(5):323–327.\nLandis JR, Koch GG. The measurement of observer agreement for categorical data. Biometrics. 1977;33(1):159–174.\nMorris TP, White IR, Crowther MJ. Using simulation studies to evaluate statistical methods. Stat Med. 2019;38(11):2074–2102. doi:10.1002/sim.8086.\nOehlert GW. A note on the delta method. Am Stat. 1992;46(1):27-29. doi:10.1080/00031305.1992.10475842.\nOlsson U. Maximum likelihood estimation of the polychoric correlation coefficient. Psychometrika. 1979;44(4):443-460. doi:10.1007/BF02296207.\nSim J, Wright CC. The kappa statistic in reliability studies: use, interpretation, and sample size requirements. Phys Ther. 2005;85(3):257–268.",
+   "formula": "V_0, V_1 at the latent-normal (threshold) planning table; n_LS = (z_α √V_0 + z_β √V_1)² / (κ_w − κ_0)² = (1.960 · √0.573 + 1.282 · √0.227)² / (0.8 − 0.6)² ≈ 109.69; n_raw = n_sim, a count at which the simulated planned test is shown to reach the target power = 111 (simulated power 0.912, 95% MC 0.908 to 0.915, 20,000 studies; critical value c = 1.963, the largest of 3 simulated under null tables with the planned grade shares, order statistic 97,645 of 100,000 simulated null statistics per table; type I error 0.023 under the planning table on 40,000 further null studies against α_test = 0.025; search-stage estimate of the power at the large-sample 110: 0.907 (95% MC 0.899 to 0.915, 5,000 studies, critical value without the allowance); not proven to be the smallest such count); n_stat = max(n_floor, max(F_ord, n_raw) · DEFF) = max(0, max(0, 111.00) · 1.000) ≈ 111 (statistical total; F_ord = ordinal total floor of evaluable cases); n_cohort = n_stat · (1 + p_calib) / (1 − δ_drop) = 111 · (1 + 0.00) / (1 − 0.00) ≈ 111 (procurement total before any per-level floor)",
+   "row": "= Simulation of the planned test (the one-sided test of ln(1 − κw): (1 − κ̂w)·[ln(1 − κH0) − ln(1 − κ̂w)] divided by the standard error √(V̂/n) of κ̂w estimated from the study's own table; a study passes when the statistic exceeds a critical value c taken from simulated null distributions, c = 1.963; power planned on the latent-normal table): at n = 111 evaluable cases the simulated power is 0.912 (95% Monte-Carlo interval 0.908 to 0.915; 20,000 studies) against the target 0.900, and the type I error under the planning table is 0.023 (Monte-Carlo error 0.001; 40,000 further null studies) against the one-sided test level αtest = 0.025. The critical value is the largest of 3 values, each order statistic 97,645 of 100,000 statistics simulated under a null table with the planned grade shares and κw = κH0: the latent-normal table (1.963), the diagonal-mixture table (1.933) and a table whose disagreements all lie two or more grades apart (1.686); each sits above its 97.5th percentile by an allowance for the Monte-Carlo error of the simulation (99% assurance that the level is not exceeded under any of these tables), so the test keeps its level whichever of these patterns of disagreement the study meets, and the planning table sets only the power. The count was accepted when an exact binomial test showed its simulated power to be above the target (97.5% assurance over the one count tried). It is supported by simulation under the planning model and is not proven to be the smallest such count. The large-sample count of 110 cases was not checked in this way: the search stage estimated its power as 0.907 (95% Monte-Carlo interval 0.899 to 0.915; 5,000 studies, with a critical value read from 20,000 null studies per table without the allowance), a less precise and less strict estimate than the checked value above. Seed 20261108 (Burton 2006; Morris 2019)."
+  },
+  {
+   "id": "F07",
+   "design": {
+    "id": "F07",
+    "style": "fda",
+    "K": 4,
+    "weights": "quadratic",
+    "shares": "K4_skew",
+    "model": "latent",
+    "kw": 0.8,
+    "k0": 0.6,
+    "power": 0.9,
+    "eps": 0
+   },
+   "shares": [
+    0.4,
+    0.3,
+    0.2,
+    0.1
+   ],
+   "simWait": "ok",
+   "simWaitMs": 8104,
+   "pageLoadMs": 10094,
+   "loadAverage1min": 166.2587890625,
+   "readAt": "2026-12-03T03:33:20.958Z",
+   "check": {
+    "ok": true,
+    "mismatches": [],
+    "downloadRecordEqualsPublished": true
+   },
+   "version": "93.360",
+   "status": "ok",
+   "reasons": [],
+   "nTotal": 82,
+   "nStat": 82,
+   "nEval": 82,
+   "formulaRequired": 82,
+   "effectiveFloor": null,
+   "V0": 0.47686238594678665,
+   "V1": 0.15518025402248448,
+   "zAlpha": 1.959963986120195,
+   "kw": 0.8,
+   "k0": 0.6,
+   "power": 0.9,
+   "epsGrade": 0,
+   "structure": "latent",
+   "simStatus": "ok",
+   "simSkip": null,
+   "spec": {
+    "p": [
+     0.4000000000000001,
+     0.30000000000000004,
+     0.20000000000000004,
+     0.10000000000000002
+    ],
+    "kH0": 0.6,
+    "kH1": 0.8,
+    "scheme": "quadratic",
+    "st": "latent",
+    "eG": 0,
+    "za": 1.959963986120195,
+    "target": 0.9,
+    "n0": 86.33180063176526,
+    "seed": 20261108,
+    "nFloor": 0,
+    "mode": "search",
+    "key": "ordq3|latent|quadratic|0.000000|0.600000|0.800000|1.95996399|0.900000|0.40000000,0.30000000,0.20000000,0.10000000|f0",
+    "family": "latent|quadratic|4|0|gt|1.959964|0.900000"
+   },
+   "res": {
+    "kind": "ord",
+    "key": "ordq3|latent|quadratic|0.000000|0.600000|0.800000|1.95996399|0.900000|0.40000000,0.30000000,0.20000000,0.10000000|f0",
+    "family": "latent|quadratic|4|0|gt|1.959964|0.900000",
+    "n0": 86.33180063176526,
+    "status": "ok",
+    "alg": "ord-sim-3",
+    "statistic": "log-studentized",
+    "alpha1": 0.02499993086840613,
+    "critRule": "simulated-null-order-statistic-max",
+    "refTables": [
+     "latent",
+     "mixture",
+     "distant"
+    ],
+    "nullReps": 100000,
+    "assurance": {
+     "nullQuantile": 0.99,
+     "power": 0.975
+    },
+    "minimumProven": false,
+    "plannedShares": [
+     0.4000000000000001,
+     0.30000000000000004,
+     0.20000000000000004,
+     0.10000000000000002
+    ],
+    "nullKappa": 0.6,
+    "altKappa": 0.8,
+    "weightScheme": "quadratic",
+    "structure": "latent",
+    "epsGrade": 0,
+    "reps": {
+     "sel": 5000,
+     "selNul": 20000,
+     "fin": 20000,
+     "nul": 100000,
+     "size": 40000
+    },
+    "seed": 20261108,
+    "mode": "search",
+    "n": 82,
+    "x": 18127,
+    "crit": 1.9959790015743832,
+    "critEach": [
+     1.9959790015743832,
+     1.9768872232005008,
+     1.8281870387184682
+    ],
+    "critIndex": 97645,
+    "powerLooks": 1,
+    "acceptedLook": 1,
+    "looks": [
+     {
+      "look": 1,
+      "n": 82,
+      "critIndex": 97645,
+      "crit": 1.9959790015743832,
+      "critEach": [
+       1.9959790015743832,
+       1.9768872232005008,
+       1.8281870387184682
+      ],
+      "power": 0.90635,
+      "accepted": true
+     }
+    ],
+    "powerN0": 0.9262,
+    "n0ceil": 87,
+    "size": 0.0238,
+    "sizeMcse": 0.0007621279420149874,
+    "sizeLo": 0.02235135676824825,
+    "sizeHi": 0.02534009958312729,
+    "ratio": 0.9498238123140524,
+    "cohort": null,
+    "power": 0.90635,
+    "powerLo": 0.902233891385488,
+    "powerHi": 0.9103100409117156,
+    "ms": 5556
+   },
+   "download": {
+    "model": "latent-normal",
+    "V0": 0.47686238594678665,
+    "V1": 0.15518025402248448,
+    "plannedTest": "ord-sim-3",
+    "weights": "quadratic",
+    "status": "ok",
+    "simulation": {
+     "status": "ok",
+     "skip": null,
+     "reason": null,
+     "nLargeSample": 86.33180063176526,
+     "n": 82,
+     "power": 0.90635,
+     "typeIError": 0.0238,
+     "seed": 20261108,
+     "analysis": {
+      "algorithm": "ord-sim-3",
+      "statistic": "s (1 - kappa_w_hat) [ln(1 - nullKappa) - ln(1 - kappa_w_hat)] / sqrt(V_hat / n), one-sided, s = +1 when alternativeKappa > nullKappa and -1 for a drop; V_hat = the Fleiss-Cohen-Everitt delta-method variance of kappa_w_hat at the observed table (the corrected table P_hat_obs M^-1 when referenceGradeError > 0, its gradient carried through M^-1); V_hat = 0 or kappa_w_hat >= 1: a rejection when kappa_w_hat lies beyond nullKappa in that direction; every case in one grade: no test",
+      "nullKappa": 0.6,
+      "alternativeKappa": 0.8,
+      "weights": "quadratic",
+      "table": "latent",
+      "referenceGradeError": 0,
+      "plannedShares": [
+       0.4000000000000001,
+       0.30000000000000004,
+       0.20000000000000004,
+       0.10000000000000002
+      ],
+      "mode": "search",
+      "referenceTables": [
+       "latent",
+       "mixture",
+       "distant"
+      ],
+      "criticalValues": [
+       1.9959790015743832,
+       1.9768872232005008,
+       1.8281870387184682
+      ],
+      "criticalValueCount": 82,
+      "criticalValueRaisedToZ": false,
+      "floorCohort": null,
+      "criticalValue": 1.9959790015743832,
+      "criticalValueRule": "simulated-null-order-statistic-max",
+      "criticalIndex": 97645,
+      "nullStudies": 100000,
+      "testLevelOneSided": 0.02499993086840613,
+      "powerInterval95": [
+       0.902233891385488,
+       0.9103100409117156
+      ],
+      "typeIErrorMcse": 0.0007621279420149874,
+      "typeIErrorInterval95": [
+       0.02235135676824825,
+       0.02534009958312729
+      ],
+      "looks": [
+       {
+        "look": 1,
+        "n": 82,
+        "critIndex": 97645,
+        "crit": 1.9959790015743832,
+        "critEach": [
+         1.9959790015743832,
+         1.9768872232005008,
+         1.8281870387184682
+        ],
+        "power": 0.90635,
+        "accepted": true
+       }
+      ],
+      "assurance": {
+       "nullQuantile": 0.99,
+       "power": 0.975
+      },
+      "minimumProven": false,
+      "simulatedStudies": {
+       "sel": 5000,
+       "selNul": 20000,
+       "fin": 20000,
+       "nul": 100000,
+       "size": 40000
+      },
+      "largeSampleCountPower": 0.9262
+     }
+    }
+   },
+   "fields": {
+    "alpha": "0.025",
+    "power": "0.9",
+    "kappa_w": "0.8",
+    "kappa_0": "0.6",
+    "N": "4",
+    "epsGrade": "0",
+    "ordinalFloor": "0",
+    "diagnosticUnitsFloor": "0",
+    "diagnosticUnitsTotalCohortFloor": "0",
+    "dropRate": "0",
+    "pCalib": "0",
+    "DEFF": "1",
+    "style": "fda",
+    "sampling": "enriched",
+    "weights": "quadratic",
+    "model": "latent",
+    "phase": "validation",
+    "mode": "autonomous",
+    "outcome": "ordinal",
+    "timing": "initial"
+   },
+   "comp": [
+    0.4,
+    0.3,
+    0.2,
+    0.1
+   ],
+   "perRowTarget": [
+    20.5,
+    20.5,
+    20.5,
+    20.5
+   ],
+   "perRowMin": [
+    20.5,
+    20.5,
+    20.5,
+    20.5
+   ],
+   "perGradeCard": "21",
+   "total": "84",
+   "sticky": "84",
+   "methods": "To validate the artificial intelligence (AI) grading model, an autonomous ordinal grading, against the reference standard, we sized the study as follows. The minimum sample size was determined for a hypothesis test of the quadratic-weighted Cohen's kappa between the artificial intelligence (AI) grading model and the reference standard across the ordinal grade categories (class 1 [prevalence 0.4], class 2 [prevalence 0.3], class 3 [prevalence 0.2], class 4 [prevalence 0.1]). For a target κ_w = 0.8 against a null of κ₀ = 0.6, one-sided α = 0.025 (z₁₋α, the FDA-style one-sided convention of this calculator) and 90% power, the required number of cases was computed with separate null and alternative variances (the method of Cantor 1996 for κ, applied here to weighted κ) as n = (z₁₋α·√V₀ + z₁₋β·√V₁)²/(κ_w − κ₀)², where V₀ and V₁ are the large-sample variances of κ_w under the latent-normal (threshold) joint rating distribution of graded ratings (both grades are cuts, at the normal quantiles of the cumulative marginal proportions, of two correlated latent normal scores, the polychoric model of Olsson 1979, with the latent correlation chosen so that the table's κ_w equals the planned value, so that most disagreements are one grade apart) at the specified marginal category distribution with quadratic weights, computed by the delta method with the estimated marginals (Fleiss, Cohen & Everitt 1969; for two levels both tables give the common-correlation (Bloch & Kraemer 1989) variance used by Donner & Eliasziw 1992); they set this large-sample count, and the planning table sets the power of the plan. The planned analysis is the one-sided Wald test of ln(1 − κ_w): the statistic (1 − κ̂_w)·[ln(1 − κ₀) − ln(1 − κ̂_w)]/√(V̂/n), with V̂ the delta-method variance of κ̂_w at the observed table of the study (Fleiss, Cohen & Everitt 1969), so that its standard error comes from the data and not from the planning table; a study passes when the statistic exceeds the critical value c, that is, when the one-sided confidence limit 1 − (1 − κ̂_w)·exp(c·√(V̂/n)/(1 − κ̂_w)) lies above κ₀ (a study with every case on the diagonal, where V̂ = 0, passes; a study with every case in one grade has no test). The ln(1 − κ_w) scale is used because there the null distribution of the statistic depends little on how the disagreements between AI and reference are spread, so a study whose disagreements differ from the planning table is still tested at its level; at these counts the statistic is not normal, so its critical value is simulated rather than taken as z (with z, a test whose standard error comes from the observed table rejects a true null more often than α at small counts). Because the formula is a large-sample approximation, the sample size and the critical value were set by a seeded simulation of that test (Burton et al. 2006; Morris et al. 2019). A search over candidate sizes (5,000 simulated studies each) proposed a count, which was then checked on simulated studies that the search had not used. The critical value is the largest of 3 values, each order statistic 97,645 of 100,000 statistics simulated at that count under a null table with the planned grade shares and κ_w = κ₀: the latent-normal table (1.996), the diagonal-mixture table (1.977) and a table whose disagreements all lie two or more grades apart (1.828); each lies above its 97.5th percentile by an allowance for the Monte-Carlo error of the simulation (the allowance shared among the tables), so that with 99% assurance the type I error does not exceed the one-sided test level α_test = 0.025 under any of these tables; the level therefore does not rest on the planning table, which sets the power. The count was accepted when an exact binomial test on 20,000 further simulated studies under the planning table showed its power to be above the target (97.5% assurance over the one count tried): n = 82, with the critical value 1.996 in place of z₁₋α = 1.960, with a simulated power of 0.906 (95% Monte-Carlo interval 0.902 to 0.910) under the planning table and a type I error of 0.024 (Monte-Carlo error 0.001) under the planning table on 40,000 further null studies. The count is supported by simulation under the planning model; it is not proven to be the smallest such count. The large-sample formula gave 87 cases, a count that was not checked in this way: the search stage estimated its power as 0.926 (95% Monte-Carlo interval 0.919 to 0.933; 5,000 studies, with critical values read from 20,000 null studies per table without the allowance), a less precise and less strict estimate than the checked value. Agreement magnitude is interpreted on the Landis-Koch (1977) scale. Under enriched sampling each grade is recruited in equal numbers (the per-grade target is the total divided by the number of grades), while the variance is taken at the specified clinical mix; because weighted kappa is prevalence-dependent (Sim & Wright 2005), κ_w estimated on the balanced sample describes agreement on a balanced case mix, and the clinical-mix κ_w is obtained by reweighting each grade to its specified proportion. Sample sizes count independent specimens; the entered within-part image-patch correlation (ρ_patch = 0.84) was not applied to the validation or verification requirement. Under enriched sampling, this yields a total minimum cohort of 84 cases (statistical (total) minimum: 82); a first-order (delta-method) approximation to the 95% uncertainty interval is 36 – 252 (Oehlert 1992); it moves one input at a time, so it can understate the spread where two inputs bind together, and the simulation that replaces it draws them jointly. Enriched recruitment fixes the per-class analyzed quotas; the number of cases screened to fill them may be larger. Calculations were performed in S.C.O.P.E. version 93.360.\n\nReferences for the calculations above:\nBloch DA, Kraemer HC. 2 x 2 kappa coefficients: measures of agreement or association. Biometrics. 1989;45(1):269-287. doi:10.2307/2532052.\nBurton A, Altman DG, Royston P, Holder RL. The design of simulation studies in medical statistics. Stat Med. 2006;25(24):4279-4292. doi:10.1002/sim.2673.\nCantor AB. Sample-size calculations for Cohen's kappa. Psychol Methods. 1996;1(2):150-153. doi:10.1037/1082-989X.1.2.150.\nDonner A, Eliasziw M. A goodness-of-fit approach to inference procedures for the kappa statistic: confidence interval construction, significance-testing and sample size estimation. Stat Med. 1992;11(11):1511–1519.\nFleiss JL, Cohen J, Everitt BS. Large sample standard errors of kappa and weighted kappa. Psychol Bull. 1969;72(5):323–327.\nLandis JR, Koch GG. The measurement of observer agreement for categorical data. Biometrics. 1977;33(1):159–174.\nMorris TP, White IR, Crowther MJ. Using simulation studies to evaluate statistical methods. Stat Med. 2019;38(11):2074–2102. doi:10.1002/sim.8086.\nOehlert GW. A note on the delta method. Am Stat. 1992;46(1):27-29. doi:10.1080/00031305.1992.10475842.\nOlsson U. Maximum likelihood estimation of the polychoric correlation coefficient. Psychometrika. 1979;44(4):443-460. doi:10.1007/BF02296207.\nSim J, Wright CC. The kappa statistic in reliability studies: use, interpretation, and sample size requirements. Phys Ther. 2005;85(3):257–268.",
+   "formula": "V_0, V_1 at the latent-normal (threshold) planning table; n_LS = (z_α √V_0 + z_β √V_1)² / (κ_w − κ_0)² = (1.960 · √0.477 + 1.282 · √0.155)² / (0.8 − 0.6)² ≈ 86.33; n_raw = n_sim, a count at which the simulated planned test is shown to reach the target power = 82 (simulated power 0.906, 95% MC 0.902 to 0.910, 20,000 studies; critical value c = 1.996, the largest of 3 simulated under null tables with the planned grade shares, order statistic 97,645 of 100,000 simulated null statistics per table; type I error 0.024 under the planning table on 40,000 further null studies against α_test = 0.025; search-stage estimate of the power at the large-sample 87: 0.926 (95% MC 0.919 to 0.933, 5,000 studies, critical value without the allowance); not proven to be the smallest such count); n_stat = max(n_floor, max(F_ord, n_raw) · DEFF) = max(0, max(0, 82.00) · 1.000) ≈ 82 (statistical total; F_ord = ordinal total floor of evaluable cases); n_cohort = n_stat · (1 + p_calib) / (1 − δ_drop) = 82 · (1 + 0.00) / (1 − 0.00) ≈ 82 (procurement total before any per-level floor); procurement total: K × ⌈n_cohort / K⌉ = 4 × ⌈82.00 / 4⌉ = 4 × 21 = 84 (the 4 levels are recruited equally, share 1/K) (each level's collection rounded up to a whole case, as on the Total Cohort card)",
+   "row": "= Simulation of the planned test (the one-sided test of ln(1 − κw): (1 − κ̂w)·[ln(1 − κH0) − ln(1 − κ̂w)] divided by the standard error √(V̂/n) of κ̂w estimated from the study's own table; a study passes when the statistic exceeds a critical value c taken from simulated null distributions, c = 1.996; power planned on the latent-normal table): at n = 82 evaluable cases the simulated power is 0.906 (95% Monte-Carlo interval 0.902 to 0.910; 20,000 studies) against the target 0.900, and the type I error under the planning table is 0.024 (Monte-Carlo error 0.001; 40,000 further null studies) against the one-sided test level αtest = 0.025. The critical value is the largest of 3 values, each order statistic 97,645 of 100,000 statistics simulated under a null table with the planned grade shares and κw = κH0: the latent-normal table (1.996), the diagonal-mixture table (1.977) and a table whose disagreements all lie two or more grades apart (1.828); each sits above its 97.5th percentile by an allowance for the Monte-Carlo error of the simulation (99% assurance that the level is not exceeded under any of these tables), so the test keeps its level whichever of these patterns of disagreement the study meets, and the planning table sets only the power. The count was accepted when an exact binomial test showed its simulated power to be above the target (97.5% assurance over the one count tried). It is supported by simulation under the planning model and is not proven to be the smallest such count. The large-sample count of 87 cases was not checked in this way: the search stage estimated its power as 0.926 (95% Monte-Carlo interval 0.919 to 0.933; 5,000 studies, with a critical value read from 20,000 null studies per table without the allowance), a less precise and less strict estimate than the checked value above. Seed 20261108 (Burton 2006; Morris 2019)."
+  },
+  {
+   "id": "F10",
+   "design": {
+    "id": "F10",
+    "style": "fda",
+    "K": 4,
+    "weights": "quadratic",
+    "shares": "K4_skew",
+    "model": "mixture",
+    "kw": 0.7,
+    "k0": 0.5,
+    "power": 0.9,
+    "eps": 0
+   },
+   "shares": [
+    0.4,
+    0.3,
+    0.2,
+    0.1
+   ],
+   "simWait": "ok",
+   "simWaitMs": 10527,
+   "pageLoadMs": 10129,
+   "loadAverage1min": 154.9365234375,
+   "readAt": "2026-12-03T03:34:07.675Z",
+   "check": {
+    "ok": true,
+    "mismatches": [],
+    "downloadRecordEqualsPublished": true
+   },
+   "version": "93.360",
+   "status": "ok",
+   "reasons": [],
+   "nTotal": 258,
+   "nStat": 258,
+   "nEval": 258,
+   "formulaRequired": 258,
+   "effectiveFloor": null,
+   "V0": 0.9750000000000031,
+   "V1": 0.6738000000000035,
+   "zAlpha": 1.959963986120195,
+   "kw": 0.7,
+   "k0": 0.5,
+   "power": 0.9,
+   "epsGrade": 0,
+   "structure": "mixture",
+   "simStatus": "ok",
+   "simSkip": null,
+   "spec": {
+    "p": [
+     0.4000000000000001,
+     0.30000000000000004,
+     0.20000000000000004,
+     0.10000000000000002
+    ],
+    "kH0": 0.5,
+    "kH1": 0.7,
+    "scheme": "quadratic",
+    "st": "mixture",
+    "eG": 0,
+    "za": 1.959963986120195,
+    "target": 0.9,
+    "n0": 223.09531170331906,
+    "seed": 20261108,
+    "nFloor": 0,
+    "mode": "search",
+    "key": "ordq3|mixture|quadratic|0.000000|0.500000|0.700000|1.95996399|0.900000|0.40000000,0.30000000,0.20000000,0.10000000|f0",
+    "family": "mixture|quadratic|4|0|gt|1.959964|0.900000"
+   },
+   "res": {
+    "kind": "ord",
+    "key": "ordq3|mixture|quadratic|0.000000|0.500000|0.700000|1.95996399|0.900000|0.40000000,0.30000000,0.20000000,0.10000000|f0",
+    "family": "mixture|quadratic|4|0|gt|1.959964|0.900000",
+    "n0": 223.09531170331906,
+    "status": "ok",
+    "alg": "ord-sim-3",
+    "statistic": "log-studentized",
+    "alpha1": 0.02499993086840613,
+    "critRule": "simulated-null-order-statistic-max",
+    "refTables": [
+     "mixture",
+     "latent",
+     "distant"
+    ],
+    "nullReps": 100000,
+    "assurance": {
+     "nullQuantile": 0.99,
+     "power": 0.975
+    },
+    "minimumProven": false,
+    "plannedShares": [
+     0.4000000000000001,
+     0.30000000000000004,
+     0.20000000000000004,
+     0.10000000000000002
+    ],
+    "nullKappa": 0.5,
+    "altKappa": 0.7,
+    "weightScheme": "quadratic",
+    "structure": "mixture",
+    "epsGrade": 0,
+    "reps": {
+     "sel": 5000,
+     "selNul": 20000,
+     "fin": 20000,
+     "nul": 100000,
+     "size": 40000
+    },
+    "seed": 20261108,
+    "mode": "search",
+    "n": 258,
+    "x": 18130,
+    "crit": 1.9519009783099615,
+    "critEach": [
+     1.907025614743102,
+     1.9519009783099615,
+     1.8627412728029638
+    ],
+    "critIndex": 97645,
+    "powerLooks": 1,
+    "acceptedLook": 1,
+    "looks": [
+     {
+      "look": 1,
+      "n": 258,
+      "critIndex": 97645,
+      "crit": 1.9519009783099615,
+      "critEach": [
+       1.907025614743102,
+       1.9519009783099615,
+       1.8627412728029638
+      ],
+      "power": 0.9065,
+      "accepted": true
+     }
+    ],
+    "powerN0": 0.8568,
+    "n0ceil": 224,
+    "size": 0.020575,
+    "sizeMcse": 0.0007097828783332266,
+    "sizeLo": 0.019229194177794475,
+    "sizeHi": 0.022012881549333233,
+    "ratio": 1.1564563953862848,
+    "cohort": null,
+    "power": 0.9065,
+    "powerLo": 0.9023867622772651,
+    "powerHi": 0.9104571124091217,
+    "ms": 8391
+   },
+   "download": {
+    "model": "diagonal-mixture",
+    "V0": 0.9750000000000031,
+    "V1": 0.6738000000000035,
+    "plannedTest": "ord-sim-3",
+    "weights": "quadratic",
+    "status": "ok",
+    "simulation": {
+     "status": "ok",
+     "skip": null,
+     "reason": null,
+     "nLargeSample": 223.09531170331906,
+     "n": 258,
+     "power": 0.9065,
+     "typeIError": 0.020575,
+     "seed": 20261108,
+     "analysis": {
+      "algorithm": "ord-sim-3",
+      "statistic": "s (1 - kappa_w_hat) [ln(1 - nullKappa) - ln(1 - kappa_w_hat)] / sqrt(V_hat / n), one-sided, s = +1 when alternativeKappa > nullKappa and -1 for a drop; V_hat = the Fleiss-Cohen-Everitt delta-method variance of kappa_w_hat at the observed table (the corrected table P_hat_obs M^-1 when referenceGradeError > 0, its gradient carried through M^-1); V_hat = 0 or kappa_w_hat >= 1: a rejection when kappa_w_hat lies beyond nullKappa in that direction; every case in one grade: no test",
+      "nullKappa": 0.5,
+      "alternativeKappa": 0.7,
+      "weights": "quadratic",
+      "table": "mixture",
+      "referenceGradeError": 0,
+      "plannedShares": [
+       0.4000000000000001,
+       0.30000000000000004,
+       0.20000000000000004,
+       0.10000000000000002
+      ],
+      "mode": "search",
+      "referenceTables": [
+       "mixture",
+       "latent",
+       "distant"
+      ],
+      "criticalValues": [
+       1.907025614743102,
+       1.9519009783099615,
+       1.8627412728029638
+      ],
+      "criticalValueCount": 258,
+      "criticalValueRaisedToZ": false,
+      "floorCohort": null,
+      "criticalValue": 1.9519009783099615,
+      "criticalValueRule": "simulated-null-order-statistic-max",
+      "criticalIndex": 97645,
+      "nullStudies": 100000,
+      "testLevelOneSided": 0.02499993086840613,
+      "powerInterval95": [
+       0.9023867622772651,
+       0.9104571124091217
+      ],
+      "typeIErrorMcse": 0.0007097828783332266,
+      "typeIErrorInterval95": [
+       0.019229194177794475,
+       0.022012881549333233
+      ],
+      "looks": [
+       {
+        "look": 1,
+        "n": 258,
+        "critIndex": 97645,
+        "crit": 1.9519009783099615,
+        "critEach": [
+         1.907025614743102,
+         1.9519009783099615,
+         1.8627412728029638
+        ],
+        "power": 0.9065,
+        "accepted": true
+       }
+      ],
+      "assurance": {
+       "nullQuantile": 0.99,
+       "power": 0.975
+      },
+      "minimumProven": false,
+      "simulatedStudies": {
+       "sel": 5000,
+       "selNul": 20000,
+       "fin": 20000,
+       "nul": 100000,
+       "size": 40000
+      },
+      "largeSampleCountPower": 0.8568
+     }
+    }
+   },
+   "fields": {
+    "alpha": "0.025",
+    "power": "0.9",
+    "kappa_w": "0.7",
+    "kappa_0": "0.5",
+    "N": "4",
+    "epsGrade": "0",
+    "ordinalFloor": "0",
+    "diagnosticUnitsFloor": "0",
+    "diagnosticUnitsTotalCohortFloor": "0",
+    "dropRate": "0",
+    "pCalib": "0",
+    "DEFF": "1",
+    "style": "fda",
+    "sampling": "enriched",
+    "weights": "quadratic",
+    "model": "mixture",
+    "phase": "validation",
+    "mode": "autonomous",
+    "outcome": "ordinal",
+    "timing": "initial"
+   },
+   "comp": [
+    0.4,
+    0.3,
+    0.2,
+    0.1
+   ],
+   "perRowTarget": [
+    64.5,
+    64.5,
+    64.5,
+    64.5
+   ],
+   "perRowMin": [
+    64.5,
+    64.5,
+    64.5,
+    64.5
+   ],
+   "perGradeCard": "65",
+   "total": "260",
+   "sticky": "260",
+   "methods": "To validate the artificial intelligence (AI) grading model, an autonomous ordinal grading, against the reference standard, we sized the study as follows. The minimum sample size was determined for a hypothesis test of the quadratic-weighted Cohen's kappa between the artificial intelligence (AI) grading model and the reference standard across the ordinal grade categories (class 1 [prevalence 0.4], class 2 [prevalence 0.3], class 3 [prevalence 0.2], class 4 [prevalence 0.1]). For a target κ_w = 0.7 against a null of κ₀ = 0.5, one-sided α = 0.025 (z₁₋α, the FDA-style one-sided convention of this calculator) and 90% power, the required number of cases was computed with separate null and alternative variances (the method of Cantor 1996 for κ, applied here to weighted κ) as n = (z₁₋α·√V₀ + z₁₋β·√V₁)²/(κ_w − κ₀)², where V₀ and V₁ are the large-sample variances of κ_w under the diagonal-mixture joint rating distribution P_ij = κ·p_i·1(i = j) + (1 − κ)·p_i·p_j (disagreements spread over all grades as chance would as chance would place them) at the specified marginal category distribution with quadratic weights, computed by the delta method with the estimated marginals (Fleiss, Cohen & Everitt 1969; for two levels both tables give the common-correlation (Bloch & Kraemer 1989) variance used by Donner & Eliasziw 1992); they set this large-sample count, and the planning table sets the power of the plan. The planned analysis is the one-sided Wald test of ln(1 − κ_w): the statistic (1 − κ̂_w)·[ln(1 − κ₀) − ln(1 − κ̂_w)]/√(V̂/n), with V̂ the delta-method variance of κ̂_w at the observed table of the study (Fleiss, Cohen & Everitt 1969), so that its standard error comes from the data and not from the planning table; a study passes when the statistic exceeds the critical value c, that is, when the one-sided confidence limit 1 − (1 − κ̂_w)·exp(c·√(V̂/n)/(1 − κ̂_w)) lies above κ₀ (a study with every case on the diagonal, where V̂ = 0, passes; a study with every case in one grade has no test). The ln(1 − κ_w) scale is used because there the null distribution of the statistic depends little on how the disagreements between AI and reference are spread, so a study whose disagreements differ from the planning table is still tested at its level; at these counts the statistic is not normal, so its critical value is simulated rather than taken as z (with z, a test whose standard error comes from the observed table rejects a true null more often than α at small counts). Because the formula is a large-sample approximation, the sample size and the critical value were set by a seeded simulation of that test (Burton et al. 2006; Morris et al. 2019). A search over candidate sizes (5,000 simulated studies each) proposed a count, which was then checked on simulated studies that the search had not used. The critical value is the largest of 3 values, each order statistic 97,645 of 100,000 statistics simulated at that count under a null table with the planned grade shares and κ_w = κ₀: the diagonal-mixture table (1.907), the latent-normal table (1.952) and a table whose disagreements all lie two or more grades apart (1.863); each lies above its 97.5th percentile by an allowance for the Monte-Carlo error of the simulation (the allowance shared among the tables), so that with 99% assurance the type I error does not exceed the one-sided test level α_test = 0.025 under any of these tables; the level therefore does not rest on the planning table, which sets the power. The count was accepted when an exact binomial test on 20,000 further simulated studies under the planning table showed its power to be above the target (97.5% assurance over the one count tried): n = 258, with the critical value 1.952 in place of z₁₋α = 1.960, with a simulated power of 0.906 (95% Monte-Carlo interval 0.902 to 0.910) under the planning table and a type I error of 0.021 (Monte-Carlo error 0.001) under the planning table on 40,000 further null studies. The count is supported by simulation under the planning model; it is not proven to be the smallest such count. The large-sample formula gave 224 cases, a count that was not checked in this way: the search stage estimated its power as 0.857 (95% Monte-Carlo interval 0.847 to 0.866; 5,000 studies, with critical values read from 20,000 null studies per table without the allowance), a less precise and less strict estimate than the checked value. Agreement magnitude is interpreted on the Landis-Koch (1977) scale. Under enriched sampling each grade is recruited in equal numbers (the per-grade target is the total divided by the number of grades), while the variance is taken at the specified clinical mix; because weighted kappa is prevalence-dependent (Sim & Wright 2005), κ_w estimated on the balanced sample describes agreement on a balanced case mix, and the clinical-mix κ_w is obtained by reweighting each grade to its specified proportion. Sample sizes count independent specimens; the entered within-part image-patch correlation (ρ_patch = 0.84) was not applied to the validation or verification requirement. Under enriched sampling, this yields a total minimum cohort of 260 cases (statistical (total) minimum: 258); a first-order (delta-method) approximation to the 95% uncertainty interval is 131 – 612 (Oehlert 1992); it moves one input at a time, so it can understate the spread where two inputs bind together, and the simulation that replaces it draws them jointly. Enriched recruitment fixes the per-class analyzed quotas; the number of cases screened to fill them may be larger. Calculations were performed in S.C.O.P.E. version 93.360.\n\nReferences for the calculations above:\nBloch DA, Kraemer HC. 2 x 2 kappa coefficients: measures of agreement or association. Biometrics. 1989;45(1):269-287. doi:10.2307/2532052.\nBurton A, Altman DG, Royston P, Holder RL. The design of simulation studies in medical statistics. Stat Med. 2006;25(24):4279-4292. doi:10.1002/sim.2673.\nCantor AB. Sample-size calculations for Cohen's kappa. Psychol Methods. 1996;1(2):150-153. doi:10.1037/1082-989X.1.2.150.\nDonner A, Eliasziw M. A goodness-of-fit approach to inference procedures for the kappa statistic: confidence interval construction, significance-testing and sample size estimation. Stat Med. 1992;11(11):1511–1519.\nFleiss JL, Cohen J, Everitt BS. Large sample standard errors of kappa and weighted kappa. Psychol Bull. 1969;72(5):323–327.\nLandis JR, Koch GG. The measurement of observer agreement for categorical data. Biometrics. 1977;33(1):159–174.\nMorris TP, White IR, Crowther MJ. Using simulation studies to evaluate statistical methods. Stat Med. 2019;38(11):2074–2102. doi:10.1002/sim.8086.\nOehlert GW. A note on the delta method. Am Stat. 1992;46(1):27-29. doi:10.1080/00031305.1992.10475842.\nSim J, Wright CC. The kappa statistic in reliability studies: use, interpretation, and sample size requirements. Phys Ther. 2005;85(3):257–268.",
+   "formula": "V_0, V_1 at the diagonal-mixture planning table; n_LS = (z_α √V_0 + z_β √V_1)² / (κ_w − κ_0)² = (1.960 · √0.975 + 1.282 · √0.674)² / (0.7 − 0.5)² ≈ 223.10; n_raw = n_sim, a count at which the simulated planned test is shown to reach the target power = 258 (simulated power 0.906, 95% MC 0.902 to 0.910, 20,000 studies; critical value c = 1.952, the largest of 3 simulated under null tables with the planned grade shares, order statistic 97,645 of 100,000 simulated null statistics per table; type I error 0.021 under the planning table on 40,000 further null studies against α_test = 0.025; search-stage estimate of the power at the large-sample 224: 0.857 (95% MC 0.847 to 0.866, 5,000 studies, critical value without the allowance); not proven to be the smallest such count); n_stat = max(n_floor, max(F_ord, n_raw) · DEFF) = max(0, max(0, 258.00) · 1.000) ≈ 258 (statistical total; F_ord = ordinal total floor of evaluable cases); n_cohort = n_stat · (1 + p_calib) / (1 − δ_drop) = 258 · (1 + 0.00) / (1 − 0.00) ≈ 258 (procurement total before any per-level floor); procurement total: K × ⌈n_cohort / K⌉ = 4 × ⌈258.00 / 4⌉ = 4 × 65 = 260 (the 4 levels are recruited equally, share 1/K) (each level's collection rounded up to a whole case, as on the Total Cohort card)",
+   "row": "= Simulation of the planned test (the one-sided test of ln(1 − κw): (1 − κ̂w)·[ln(1 − κH0) − ln(1 − κ̂w)] divided by the standard error √(V̂/n) of κ̂w estimated from the study's own table; a study passes when the statistic exceeds a critical value c taken from simulated null distributions, c = 1.952; power planned on the diagonal-mixture table): at n = 258 evaluable cases the simulated power is 0.906 (95% Monte-Carlo interval 0.902 to 0.910; 20,000 studies) against the target 0.900, and the type I error under the planning table is 0.021 (Monte-Carlo error 0.001; 40,000 further null studies) against the one-sided test level αtest = 0.025. The critical value is the largest of 3 values, each order statistic 97,645 of 100,000 statistics simulated under a null table with the planned grade shares and κw = κH0: the diagonal-mixture table (1.907), the latent-normal table (1.952) and a table whose disagreements all lie two or more grades apart (1.863); each sits above its 97.5th percentile by an allowance for the Monte-Carlo error of the simulation (99% assurance that the level is not exceeded under any of these tables), so the test keeps its level whichever of these patterns of disagreement the study meets, and the planning table sets only the power. The count was accepted when an exact binomial test showed its simulated power to be above the target (97.5% assurance over the one count tried). It is supported by simulation under the planning model and is not proven to be the smallest such count. The large-sample count of 224 cases was not checked in this way: the search stage estimated its power as 0.857 (95% Monte-Carlo interval 0.847 to 0.866; 5,000 studies, with a critical value read from 20,000 null studies per table without the allowance), a less precise and less strict estimate than the checked value above. Seed 20261108 (Burton 2006; Morris 2019)."
+  },
+  {
+   "id": "F11",
+   "design": {
+    "id": "F11",
+    "style": "fda",
+    "K": 5,
+    "weights": "quadratic",
+    "shares": "K5_equal",
+    "model": "latent",
+    "kw": 0.8,
+    "k0": 0.6,
+    "power": 0.9,
+    "eps": 0
+   },
+   "shares": [
+    0.2,
+    0.2,
+    0.2,
+    0.2,
+    0.2
+   ],
+   "simWait": "ok",
+   "simWaitMs": 7517,
+   "pageLoadMs": 9355,
+   "loadAverage1min": 154.91796875,
+   "readAt": "2026-12-03T03:34:53.519Z",
+   "check": {
+    "ok": true,
+    "mismatches": [],
+    "downloadRecordEqualsPublished": true
+   },
+   "version": "93.360",
+   "status": "ok",
+   "reasons": [],
+   "nTotal": 78,
+   "nStat": 78,
+   "nEval": 78,
+   "formulaRequired": 78,
+   "effectiveFloor": null,
+   "V0": 0.4421824547309845,
+   "V1": 0.14421503152422854,
+   "zAlpha": 1.959963986120195,
+   "kw": 0.8,
+   "k0": 0.6,
+   "power": 0.9,
+   "epsGrade": 0,
+   "structure": "latent",
+   "simStatus": "ok",
+   "simSkip": null,
+   "spec": {
+    "p": [
+     0.2,
+     0.2,
+     0.2,
+     0.2,
+     0.2
+    ],
+    "kH0": 0.6,
+    "kH1": 0.8,
+    "scheme": "quadratic",
+    "st": "latent",
+    "eG": 0,
+    "za": 1.959963986120195,
+    "target": 0.9,
+    "n0": 80.10168940737229,
+    "seed": 20261108,
+    "nFloor": 0,
+    "mode": "search",
+    "key": "ordq3|latent|quadratic|0.000000|0.600000|0.800000|1.95996399|0.900000|0.20000000,0.20000000,0.20000000,0.20000000,0.20000000|f0",
+    "family": "latent|quadratic|5|0|gt|1.959964|0.900000"
+   },
+   "res": {
+    "kind": "ord",
+    "key": "ordq3|latent|quadratic|0.000000|0.600000|0.800000|1.95996399|0.900000|0.20000000,0.20000000,0.20000000,0.20000000,0.20000000|f0",
+    "family": "latent|quadratic|5|0|gt|1.959964|0.900000",
+    "n0": 80.10168940737229,
+    "status": "ok",
+    "alg": "ord-sim-3",
+    "statistic": "log-studentized",
+    "alpha1": 0.02499993086840613,
+    "critRule": "simulated-null-order-statistic-max",
+    "refTables": [
+     "latent",
+     "mixture",
+     "distant"
+    ],
+    "nullReps": 100000,
+    "assurance": {
+     "nullQuantile": 0.99,
+     "power": 0.975
+    },
+    "minimumProven": false,
+    "plannedShares": [
+     0.2,
+     0.2,
+     0.2,
+     0.2,
+     0.2
+    ],
+    "nullKappa": 0.6,
+    "altKappa": 0.8,
+    "weightScheme": "quadratic",
+    "structure": "latent",
+    "epsGrade": 0,
+    "reps": {
+     "sel": 5000,
+     "selNul": 20000,
+     "fin": 20000,
+     "nul": 100000,
+     "size": 40000
+    },
+    "seed": 20261108,
+    "mode": "search",
+    "n": 78,
+    "x": 18163,
+    "crit": 2.011972990377726,
+    "critEach": [
+     2.011972990377726,
+     1.9558984691840267,
+     1.8828017051650696
+    ],
+    "critIndex": 97645,
+    "powerLooks": 1,
+    "acceptedLook": 1,
+    "looks": [
+     {
+      "look": 1,
+      "n": 78,
+      "critIndex": 97645,
+      "crit": 2.011972990377726,
+      "critEach": [
+       2.011972990377726,
+       1.9558984691840267,
+       1.8828017051650696
+      ],
+      "power": 0.90815,
+      "accepted": true
+     }
+    ],
+    "powerN0": 0.9184,
+    "n0ceil": 81,
+    "size": 0.024025,
+    "sizeMcse": 0.0007656337142361222,
+    "sizeLo": 0.02256946816560441,
+    "sizeHi": 0.025571944973509345,
+    "ratio": 0.9737622336941765,
+    "cohort": null,
+    "power": 0.90815,
+    "powerLo": 0.9040685519360424,
+    "powerHi": 0.9120746890313595,
+    "ms": 5200
+   },
+   "download": {
+    "model": "latent-normal",
+    "V0": 0.4421824547309845,
+    "V1": 0.14421503152422854,
+    "plannedTest": "ord-sim-3",
+    "weights": "quadratic",
+    "status": "ok",
+    "simulation": {
+     "status": "ok",
+     "skip": null,
+     "reason": null,
+     "nLargeSample": 80.10168940737229,
+     "n": 78,
+     "power": 0.90815,
+     "typeIError": 0.024025,
+     "seed": 20261108,
+     "analysis": {
+      "algorithm": "ord-sim-3",
+      "statistic": "s (1 - kappa_w_hat) [ln(1 - nullKappa) - ln(1 - kappa_w_hat)] / sqrt(V_hat / n), one-sided, s = +1 when alternativeKappa > nullKappa and -1 for a drop; V_hat = the Fleiss-Cohen-Everitt delta-method variance of kappa_w_hat at the observed table (the corrected table P_hat_obs M^-1 when referenceGradeError > 0, its gradient carried through M^-1); V_hat = 0 or kappa_w_hat >= 1: a rejection when kappa_w_hat lies beyond nullKappa in that direction; every case in one grade: no test",
+      "nullKappa": 0.6,
+      "alternativeKappa": 0.8,
+      "weights": "quadratic",
+      "table": "latent",
+      "referenceGradeError": 0,
+      "plannedShares": [
+       0.2,
+       0.2,
+       0.2,
+       0.2,
+       0.2
+      ],
+      "mode": "search",
+      "referenceTables": [
+       "latent",
+       "mixture",
+       "distant"
+      ],
+      "criticalValues": [
+       2.011972990377726,
+       1.9558984691840267,
+       1.8828017051650696
+      ],
+      "criticalValueCount": 78,
+      "criticalValueRaisedToZ": false,
+      "floorCohort": null,
+      "criticalValue": 2.011972990377726,
+      "criticalValueRule": "simulated-null-order-statistic-max",
+      "criticalIndex": 97645,
+      "nullStudies": 100000,
+      "testLevelOneSided": 0.02499993086840613,
+      "powerInterval95": [
+       0.9040685519360424,
+       0.9120746890313595
+      ],
+      "typeIErrorMcse": 0.0007656337142361222,
+      "typeIErrorInterval95": [
+       0.02256946816560441,
+       0.025571944973509345
+      ],
+      "looks": [
+       {
+        "look": 1,
+        "n": 78,
+        "critIndex": 97645,
+        "crit": 2.011972990377726,
+        "critEach": [
+         2.011972990377726,
+         1.9558984691840267,
+         1.8828017051650696
+        ],
+        "power": 0.90815,
+        "accepted": true
+       }
+      ],
+      "assurance": {
+       "nullQuantile": 0.99,
+       "power": 0.975
+      },
+      "minimumProven": false,
+      "simulatedStudies": {
+       "sel": 5000,
+       "selNul": 20000,
+       "fin": 20000,
+       "nul": 100000,
+       "size": 40000
+      },
+      "largeSampleCountPower": 0.9184
+     }
+    }
+   },
+   "fields": {
+    "alpha": "0.025",
+    "power": "0.9",
+    "kappa_w": "0.8",
+    "kappa_0": "0.6",
+    "N": "5",
+    "epsGrade": "0",
+    "ordinalFloor": "0",
+    "diagnosticUnitsFloor": "0",
+    "diagnosticUnitsTotalCohortFloor": "0",
+    "dropRate": "0",
+    "pCalib": "0",
+    "DEFF": "1",
+    "style": "fda",
+    "sampling": "enriched",
+    "weights": "quadratic",
+    "model": "latent",
+    "phase": "validation",
+    "mode": "autonomous",
+    "outcome": "ordinal",
+    "timing": "initial"
+   },
+   "comp": [
+    0.2,
+    0.2,
+    0.2,
+    0.2,
+    0.2
+   ],
+   "perRowTarget": [
+    15.6,
+    15.6,
+    15.6,
+    15.6,
+    15.6
+   ],
+   "perRowMin": [
+    15.6,
+    15.6,
+    15.6,
+    15.6,
+    15.6
+   ],
+   "perGradeCard": "16",
+   "total": "80",
+   "sticky": "80",
+   "methods": "To validate the artificial intelligence (AI) grading model, an autonomous ordinal grading, against the reference standard, we sized the study as follows. The minimum sample size was determined for a hypothesis test of the quadratic-weighted Cohen's kappa between the artificial intelligence (AI) grading model and the reference standard across the ordinal grade categories (class 1 [prevalence 0.2], class 2 [prevalence 0.2], class 3 [prevalence 0.2], class 4 [prevalence 0.2], class 5 [prevalence 0.2]). For a target κ_w = 0.8 against a null of κ₀ = 0.6, one-sided α = 0.025 (z₁₋α, the FDA-style one-sided convention of this calculator) and 90% power, the required number of cases was computed with separate null and alternative variances (the method of Cantor 1996 for κ, applied here to weighted κ) as n = (z₁₋α·√V₀ + z₁₋β·√V₁)²/(κ_w − κ₀)², where V₀ and V₁ are the large-sample variances of κ_w under the latent-normal (threshold) joint rating distribution of graded ratings (both grades are cuts, at the normal quantiles of the cumulative marginal proportions, of two correlated latent normal scores, the polychoric model of Olsson 1979, with the latent correlation chosen so that the table's κ_w equals the planned value, so that most disagreements are one grade apart) at the specified marginal category distribution with quadratic weights, computed by the delta method with the estimated marginals (Fleiss, Cohen & Everitt 1969; for two levels both tables give the common-correlation (Bloch & Kraemer 1989) variance used by Donner & Eliasziw 1992); they set this large-sample count, and the planning table sets the power of the plan. The planned analysis is the one-sided Wald test of ln(1 − κ_w): the statistic (1 − κ̂_w)·[ln(1 − κ₀) − ln(1 − κ̂_w)]/√(V̂/n), with V̂ the delta-method variance of κ̂_w at the observed table of the study (Fleiss, Cohen & Everitt 1969), so that its standard error comes from the data and not from the planning table; a study passes when the statistic exceeds the critical value c, that is, when the one-sided confidence limit 1 − (1 − κ̂_w)·exp(c·√(V̂/n)/(1 − κ̂_w)) lies above κ₀ (a study with every case on the diagonal, where V̂ = 0, passes; a study with every case in one grade has no test). The ln(1 − κ_w) scale is used because there the null distribution of the statistic depends little on how the disagreements between AI and reference are spread, so a study whose disagreements differ from the planning table is still tested at its level; at these counts the statistic is not normal, so its critical value is simulated rather than taken as z (with z, a test whose standard error comes from the observed table rejects a true null more often than α at small counts). Because the formula is a large-sample approximation, the sample size and the critical value were set by a seeded simulation of that test (Burton et al. 2006; Morris et al. 2019). A search over candidate sizes (5,000 simulated studies each) proposed a count, which was then checked on simulated studies that the search had not used. The critical value is the largest of 3 values, each order statistic 97,645 of 100,000 statistics simulated at that count under a null table with the planned grade shares and κ_w = κ₀: the latent-normal table (2.012), the diagonal-mixture table (1.956) and a table whose disagreements all lie two or more grades apart (1.883); each lies above its 97.5th percentile by an allowance for the Monte-Carlo error of the simulation (the allowance shared among the tables), so that with 99% assurance the type I error does not exceed the one-sided test level α_test = 0.025 under any of these tables; the level therefore does not rest on the planning table, which sets the power. The count was accepted when an exact binomial test on 20,000 further simulated studies under the planning table showed its power to be above the target (97.5% assurance over the one count tried): n = 78, with the critical value 2.012 in place of z₁₋α = 1.960, with a simulated power of 0.908 (95% Monte-Carlo interval 0.904 to 0.912) under the planning table and a type I error of 0.024 (Monte-Carlo error 0.001) under the planning table on 40,000 further null studies. The count is supported by simulation under the planning model; it is not proven to be the smallest such count. The large-sample formula gave 81 cases, a count that was not checked in this way: the search stage estimated its power as 0.918 (95% Monte-Carlo interval 0.910 to 0.926; 5,000 studies, with critical values read from 20,000 null studies per table without the allowance), a less precise and less strict estimate than the checked value. Agreement magnitude is interpreted on the Landis-Koch (1977) scale. Under enriched sampling each grade is recruited in equal numbers (the per-grade target is the total divided by the number of grades), while the variance is taken at the specified clinical mix; because weighted kappa is prevalence-dependent (Sim & Wright 2005), κ_w estimated on the balanced sample describes agreement on a balanced case mix, and the clinical-mix κ_w is obtained by reweighting each grade to its specified proportion. Sample sizes count independent specimens; the entered within-part image-patch correlation (ρ_patch = 0.84) was not applied to the validation or verification requirement. Under enriched sampling, this yields a total minimum cohort of 80 cases (statistical (total) minimum: 78); a first-order (delta-method) approximation to the 95% uncertainty interval is 33 – 240 (Oehlert 1992); it moves one input at a time, so it can understate the spread where two inputs bind together, and the simulation that replaces it draws them jointly. Enriched recruitment fixes the per-class analyzed quotas; the number of cases screened to fill them may be larger. Calculations were performed in S.C.O.P.E. version 93.360.\n\nReferences for the calculations above:\nBloch DA, Kraemer HC. 2 x 2 kappa coefficients: measures of agreement or association. Biometrics. 1989;45(1):269-287. doi:10.2307/2532052.\nBurton A, Altman DG, Royston P, Holder RL. The design of simulation studies in medical statistics. Stat Med. 2006;25(24):4279-4292. doi:10.1002/sim.2673.\nCantor AB. Sample-size calculations for Cohen's kappa. Psychol Methods. 1996;1(2):150-153. doi:10.1037/1082-989X.1.2.150.\nDonner A, Eliasziw M. A goodness-of-fit approach to inference procedures for the kappa statistic: confidence interval construction, significance-testing and sample size estimation. Stat Med. 1992;11(11):1511–1519.\nFleiss JL, Cohen J, Everitt BS. Large sample standard errors of kappa and weighted kappa. Psychol Bull. 1969;72(5):323–327.\nLandis JR, Koch GG. The measurement of observer agreement for categorical data. Biometrics. 1977;33(1):159–174.\nMorris TP, White IR, Crowther MJ. Using simulation studies to evaluate statistical methods. Stat Med. 2019;38(11):2074–2102. doi:10.1002/sim.8086.\nOehlert GW. A note on the delta method. Am Stat. 1992;46(1):27-29. doi:10.1080/00031305.1992.10475842.\nOlsson U. Maximum likelihood estimation of the polychoric correlation coefficient. Psychometrika. 1979;44(4):443-460. doi:10.1007/BF02296207.\nSim J, Wright CC. The kappa statistic in reliability studies: use, interpretation, and sample size requirements. Phys Ther. 2005;85(3):257–268.",
+   "formula": "V_0, V_1 at the latent-normal (threshold) planning table; n_LS = (z_α √V_0 + z_β √V_1)² / (κ_w − κ_0)² = (1.960 · √0.442 + 1.282 · √0.144)² / (0.8 − 0.6)² ≈ 80.10; n_raw = n_sim, a count at which the simulated planned test is shown to reach the target power = 78 (simulated power 0.908, 95% MC 0.904 to 0.912, 20,000 studies; critical value c = 2.012, the largest of 3 simulated under null tables with the planned grade shares, order statistic 97,645 of 100,000 simulated null statistics per table; type I error 0.024 under the planning table on 40,000 further null studies against α_test = 0.025; search-stage estimate of the power at the large-sample 81: 0.918 (95% MC 0.910 to 0.926, 5,000 studies, critical value without the allowance); not proven to be the smallest such count); n_stat = max(n_floor, max(F_ord, n_raw) · DEFF) = max(0, max(0, 78.00) · 1.000) ≈ 78 (statistical total; F_ord = ordinal total floor of evaluable cases); n_cohort = n_stat · (1 + p_calib) / (1 − δ_drop) = 78 · (1 + 0.00) / (1 − 0.00) ≈ 78 (procurement total before any per-level floor); procurement total: K × ⌈n_cohort / K⌉ = 5 × ⌈78.00 / 5⌉ = 5 × 16 = 80 (the 5 levels are recruited equally, share 1/K) (each level's collection rounded up to a whole case, as on the Total Cohort card)",
+   "row": "= Simulation of the planned test (the one-sided test of ln(1 − κw): (1 − κ̂w)·[ln(1 − κH0) − ln(1 − κ̂w)] divided by the standard error √(V̂/n) of κ̂w estimated from the study's own table; a study passes when the statistic exceeds a critical value c taken from simulated null distributions, c = 2.012; power planned on the latent-normal table): at n = 78 evaluable cases the simulated power is 0.908 (95% Monte-Carlo interval 0.904 to 0.912; 20,000 studies) against the target 0.900, and the type I error under the planning table is 0.024 (Monte-Carlo error 0.001; 40,000 further null studies) against the one-sided test level αtest = 0.025. The critical value is the largest of 3 values, each order statistic 97,645 of 100,000 statistics simulated under a null table with the planned grade shares and κw = κH0: the latent-normal table (2.012), the diagonal-mixture table (1.956) and a table whose disagreements all lie two or more grades apart (1.883); each sits above its 97.5th percentile by an allowance for the Monte-Carlo error of the simulation (99% assurance that the level is not exceeded under any of these tables), so the test keeps its level whichever of these patterns of disagreement the study meets, and the planning table sets only the power. The count was accepted when an exact binomial test showed its simulated power to be above the target (97.5% assurance over the one count tried). It is supported by simulation under the planning model and is not proven to be the smallest such count. The large-sample count of 81 cases was not checked in this way: the search stage estimated its power as 0.918 (95% Monte-Carlo interval 0.910 to 0.926; 5,000 studies, with a critical value read from 20,000 null studies per table without the allowance), a less precise and less strict estimate than the checked value above. Seed 20261108 (Burton 2006; Morris 2019)."
+  },
+  {
+   "id": "F12",
+   "design": {
+    "id": "F12",
+    "style": "fda",
+    "K": 5,
+    "weights": "quadratic",
+    "shares": "K5_skew",
+    "model": "latent",
+    "kw": 0.7,
+    "k0": 0.5,
+    "power": 0.8,
+    "eps": 0
+   },
+   "shares": [
+    0.35,
+    0.25,
+    0.2,
+    0.12,
+    0.08
+   ],
+   "simWait": "ok",
+   "simWaitMs": 8232,
+   "pageLoadMs": 11355,
+   "loadAverage1min": 195.70458984375,
+   "readAt": "2026-12-03T03:35:43.731Z",
+   "check": {
+    "ok": true,
+    "mismatches": [],
+    "downloadRecordEqualsPublished": true
+   },
+   "version": "93.360",
+   "status": "ok",
+   "reasons": [],
+   "nTotal": 99,
+   "nStat": 99,
+   "nEval": 99,
+   "formulaRequired": 99,
+   "effectiveFloor": null,
+   "V0": 0.6393464056209754,
+   "V1": 0.3070226190445595,
+   "zAlpha": 1.959963986120195,
+   "kw": 0.7,
+   "k0": 0.5,
+   "power": 0.8,
+   "epsGrade": 0,
+   "structure": "latent",
+   "simStatus": "ok",
+   "simSkip": null,
+   "spec": {
+    "p": [
+     0.35,
+     0.25,
+     0.2,
+     0.12,
+     0.08
+    ],
+    "kH0": 0.5,
+    "kH1": 0.7,
+    "scheme": "quadratic",
+    "st": "latent",
+    "eG": 0,
+    "za": 1.959963986120195,
+    "target": 0.8,
+    "n0": 103.37902096542496,
+    "seed": 20261108,
+    "nFloor": 0,
+    "mode": "search",
+    "key": "ordq3|latent|quadratic|0.000000|0.500000|0.700000|1.95996399|0.800000|0.35000000,0.25000000,0.20000000,0.12000000,0.08000000|f0",
+    "family": "latent|quadratic|5|0|gt|1.959964|0.800000"
+   },
+   "res": {
+    "kind": "ord",
+    "key": "ordq3|latent|quadratic|0.000000|0.500000|0.700000|1.95996399|0.800000|0.35000000,0.25000000,0.20000000,0.12000000,0.08000000|f0",
+    "family": "latent|quadratic|5|0|gt|1.959964|0.800000",
+    "n0": 103.37902096542496,
+    "status": "ok",
+    "alg": "ord-sim-3",
+    "statistic": "log-studentized",
+    "alpha1": 0.02499993086840613,
+    "critRule": "simulated-null-order-statistic-max",
+    "refTables": [
+     "latent",
+     "mixture",
+     "distant"
+    ],
+    "nullReps": 100000,
+    "assurance": {
+     "nullQuantile": 0.99,
+     "power": 0.975
+    },
+    "minimumProven": false,
+    "plannedShares": [
+     0.35,
+     0.25,
+     0.2,
+     0.12,
+     0.08
+    ],
+    "nullKappa": 0.5,
+    "altKappa": 0.7,
+    "weightScheme": "quadratic",
+    "structure": "latent",
+    "epsGrade": 0,
+    "reps": {
+     "sel": 5000,
+     "selNul": 20000,
+     "fin": 20000,
+     "nul": 100000,
+     "size": 40000
+    },
+    "seed": 20261108,
+    "mode": "search",
+    "n": 99,
+    "x": 16228,
+    "crit": 1.953208407015277,
+    "critEach": [
+     1.953208407015277,
+     1.8897565359247335,
+     1.8668697095243234
+    ],
+    "critIndex": 97645,
+    "powerLooks": 1,
+    "acceptedLook": 1,
+    "looks": [
+     {
+      "look": 1,
+      "n": 99,
+      "critIndex": 97645,
+      "crit": 1.953208407015277,
+      "critEach": [
+       1.953208407015277,
+       1.8897565359247335,
+       1.8668697095243234
+      ],
+      "power": 0.8114,
+      "accepted": true
+     }
+    ],
+    "powerN0": 0.8354,
+    "n0ceil": 104,
+    "size": 0.024725,
+    "sizeMcse": 0.0007764289145665557,
+    "sizeLo": 0.02324825544707968,
+    "sizeHi": 0.026293023253886313,
+    "ratio": 0.9576411062464064,
+    "cohort": null,
+    "power": 0.8114,
+    "powerLo": 0.8059188660596619,
+    "powerHi": 0.8167615338845962,
+    "ms": 5956
+   },
+   "download": {
+    "model": "latent-normal",
+    "V0": 0.6393464056209754,
+    "V1": 0.3070226190445595,
+    "plannedTest": "ord-sim-3",
+    "weights": "quadratic",
+    "status": "ok",
+    "simulation": {
+     "status": "ok",
+     "skip": null,
+     "reason": null,
+     "nLargeSample": 103.37902096542496,
+     "n": 99,
+     "power": 0.8114,
+     "typeIError": 0.024725,
+     "seed": 20261108,
+     "analysis": {
+      "algorithm": "ord-sim-3",
+      "statistic": "s (1 - kappa_w_hat) [ln(1 - nullKappa) - ln(1 - kappa_w_hat)] / sqrt(V_hat / n), one-sided, s = +1 when alternativeKappa > nullKappa and -1 for a drop; V_hat = the Fleiss-Cohen-Everitt delta-method variance of kappa_w_hat at the observed table (the corrected table P_hat_obs M^-1 when referenceGradeError > 0, its gradient carried through M^-1); V_hat = 0 or kappa_w_hat >= 1: a rejection when kappa_w_hat lies beyond nullKappa in that direction; every case in one grade: no test",
+      "nullKappa": 0.5,
+      "alternativeKappa": 0.7,
+      "weights": "quadratic",
+      "table": "latent",
+      "referenceGradeError": 0,
+      "plannedShares": [
+       0.35,
+       0.25,
+       0.2,
+       0.12,
+       0.08
+      ],
+      "mode": "search",
+      "referenceTables": [
+       "latent",
+       "mixture",
+       "distant"
+      ],
+      "criticalValues": [
+       1.953208407015277,
+       1.8897565359247335,
+       1.8668697095243234
+      ],
+      "criticalValueCount": 99,
+      "criticalValueRaisedToZ": false,
+      "floorCohort": null,
+      "criticalValue": 1.953208407015277,
+      "criticalValueRule": "simulated-null-order-statistic-max",
+      "criticalIndex": 97645,
+      "nullStudies": 100000,
+      "testLevelOneSided": 0.02499993086840613,
+      "powerInterval95": [
+       0.8059188660596619,
+       0.8167615338845962
+      ],
+      "typeIErrorMcse": 0.0007764289145665557,
+      "typeIErrorInterval95": [
+       0.02324825544707968,
+       0.026293023253886313
+      ],
+      "looks": [
+       {
+        "look": 1,
+        "n": 99,
+        "critIndex": 97645,
+        "crit": 1.953208407015277,
+        "critEach": [
+         1.953208407015277,
+         1.8897565359247335,
+         1.8668697095243234
+        ],
+        "power": 0.8114,
+        "accepted": true
+       }
+      ],
+      "assurance": {
+       "nullQuantile": 0.99,
+       "power": 0.975
+      },
+      "minimumProven": false,
+      "simulatedStudies": {
+       "sel": 5000,
+       "selNul": 20000,
+       "fin": 20000,
+       "nul": 100000,
+       "size": 40000
+      },
+      "largeSampleCountPower": 0.8354
+     }
+    }
+   },
+   "fields": {
+    "alpha": "0.025",
+    "power": "0.8",
+    "kappa_w": "0.7",
+    "kappa_0": "0.5",
+    "N": "5",
+    "epsGrade": "0",
+    "ordinalFloor": "0",
+    "diagnosticUnitsFloor": "0",
+    "diagnosticUnitsTotalCohortFloor": "0",
+    "dropRate": "0",
+    "pCalib": "0",
+    "DEFF": "1",
+    "style": "fda",
+    "sampling": "enriched",
+    "weights": "quadratic",
+    "model": "latent",
+    "phase": "validation",
+    "mode": "autonomous",
+    "outcome": "ordinal",
+    "timing": "initial"
+   },
+   "comp": [
+    0.35,
+    0.25,
+    0.2,
+    0.12,
+    0.08
+   ],
+   "perRowTarget": [
+    19.8,
+    19.8,
+    19.8,
+    19.8,
+    19.8
+   ],
+   "perRowMin": [
+    19.8,
+    19.8,
+    19.8,
+    19.8,
+    19.8
+   ],
+   "perGradeCard": "20",
+   "total": "100",
+   "sticky": "100",
+   "methods": "To validate the artificial intelligence (AI) grading model, an autonomous ordinal grading, against the reference standard, we sized the study as follows. The minimum sample size was determined for a hypothesis test of the quadratic-weighted Cohen's kappa between the artificial intelligence (AI) grading model and the reference standard across the ordinal grade categories (class 1 [prevalence 0.35], class 2 [prevalence 0.25], class 3 [prevalence 0.2], class 4 [prevalence 0.12], class 5 [prevalence 0.08]). For a target κ_w = 0.7 against a null of κ₀ = 0.5, one-sided α = 0.025 (z₁₋α, the FDA-style one-sided convention of this calculator) and 80% power, the required number of cases was computed with separate null and alternative variances (the method of Cantor 1996 for κ, applied here to weighted κ) as n = (z₁₋α·√V₀ + z₁₋β·√V₁)²/(κ_w − κ₀)², where V₀ and V₁ are the large-sample variances of κ_w under the latent-normal (threshold) joint rating distribution of graded ratings (both grades are cuts, at the normal quantiles of the cumulative marginal proportions, of two correlated latent normal scores, the polychoric model of Olsson 1979, with the latent correlation chosen so that the table's κ_w equals the planned value, so that most disagreements are one grade apart) at the specified marginal category distribution with quadratic weights, computed by the delta method with the estimated marginals (Fleiss, Cohen & Everitt 1969; for two levels both tables give the common-correlation (Bloch & Kraemer 1989) variance used by Donner & Eliasziw 1992); they set this large-sample count, and the planning table sets the power of the plan. The planned analysis is the one-sided Wald test of ln(1 − κ_w): the statistic (1 − κ̂_w)·[ln(1 − κ₀) − ln(1 − κ̂_w)]/√(V̂/n), with V̂ the delta-method variance of κ̂_w at the observed table of the study (Fleiss, Cohen & Everitt 1969), so that its standard error comes from the data and not from the planning table; a study passes when the statistic exceeds the critical value c, that is, when the one-sided confidence limit 1 − (1 − κ̂_w)·exp(c·√(V̂/n)/(1 − κ̂_w)) lies above κ₀ (a study with every case on the diagonal, where V̂ = 0, passes; a study with every case in one grade has no test). The ln(1 − κ_w) scale is used because there the null distribution of the statistic depends little on how the disagreements between AI and reference are spread, so a study whose disagreements differ from the planning table is still tested at its level; at these counts the statistic is not normal, so its critical value is simulated rather than taken as z (with z, a test whose standard error comes from the observed table rejects a true null more often than α at small counts). Because the formula is a large-sample approximation, the sample size and the critical value were set by a seeded simulation of that test (Burton et al. 2006; Morris et al. 2019). A search over candidate sizes (5,000 simulated studies each) proposed a count, which was then checked on simulated studies that the search had not used. The critical value is the largest of 3 values, each order statistic 97,645 of 100,000 statistics simulated at that count under a null table with the planned grade shares and κ_w = κ₀: the latent-normal table (1.953), the diagonal-mixture table (1.890) and a table whose disagreements all lie two or more grades apart (1.867); each lies above its 97.5th percentile by an allowance for the Monte-Carlo error of the simulation (the allowance shared among the tables), so that with 99% assurance the type I error does not exceed the one-sided test level α_test = 0.025 under any of these tables; the level therefore does not rest on the planning table, which sets the power. The count was accepted when an exact binomial test on 20,000 further simulated studies under the planning table showed its power to be above the target (97.5% assurance over the one count tried): n = 99, with the critical value 1.953 in place of z₁₋α = 1.960, with a simulated power of 0.811 (95% Monte-Carlo interval 0.806 to 0.817) under the planning table and a type I error of 0.025 (Monte-Carlo error 0.001) under the planning table on 40,000 further null studies. The count is supported by simulation under the planning model; it is not proven to be the smallest such count. The large-sample formula gave 104 cases, a count that was not checked in this way: the search stage estimated its power as 0.835 (95% Monte-Carlo interval 0.825 to 0.845; 5,000 studies, with critical values read from 20,000 null studies per table without the allowance), a less precise and less strict estimate than the checked value. Agreement magnitude is interpreted on the Landis-Koch (1977) scale. Under enriched sampling each grade is recruited in equal numbers (the per-grade target is the total divided by the number of grades), while the variance is taken at the specified clinical mix; because weighted kappa is prevalence-dependent (Sim & Wright 2005), κ_w estimated on the balanced sample describes agreement on a balanced case mix, and the clinical-mix κ_w is obtained by reweighting each grade to its specified proportion. Sample sizes count independent specimens; the entered within-part image-patch correlation (ρ_patch = 0.84) was not applied to the validation or verification requirement. Under enriched sampling, this yields a total minimum cohort of 100 cases (statistical (total) minimum: 99); a first-order (delta-method) approximation to the 95% uncertainty interval is 50 – 240 (Oehlert 1992); it moves one input at a time, so it can understate the spread where two inputs bind together, and the simulation that replaces it draws them jointly. Enriched recruitment fixes the per-class analyzed quotas; the number of cases screened to fill them may be larger. Calculations were performed in S.C.O.P.E. version 93.360.\n\nReferences for the calculations above:\nBloch DA, Kraemer HC. 2 x 2 kappa coefficients: measures of agreement or association. Biometrics. 1989;45(1):269-287. doi:10.2307/2532052.\nBurton A, Altman DG, Royston P, Holder RL. The design of simulation studies in medical statistics. Stat Med. 2006;25(24):4279-4292. doi:10.1002/sim.2673.\nCantor AB. Sample-size calculations for Cohen's kappa. Psychol Methods. 1996;1(2):150-153. doi:10.1037/1082-989X.1.2.150.\nDonner A, Eliasziw M. A goodness-of-fit approach to inference procedures for the kappa statistic: confidence interval construction, significance-testing and sample size estimation. Stat Med. 1992;11(11):1511–1519.\nFleiss JL, Cohen J, Everitt BS. Large sample standard errors of kappa and weighted kappa. Psychol Bull. 1969;72(5):323–327.\nLandis JR, Koch GG. The measurement of observer agreement for categorical data. Biometrics. 1977;33(1):159–174.\nMorris TP, White IR, Crowther MJ. Using simulation studies to evaluate statistical methods. Stat Med. 2019;38(11):2074–2102. doi:10.1002/sim.8086.\nOehlert GW. A note on the delta method. Am Stat. 1992;46(1):27-29. doi:10.1080/00031305.1992.10475842.\nOlsson U. Maximum likelihood estimation of the polychoric correlation coefficient. Psychometrika. 1979;44(4):443-460. doi:10.1007/BF02296207.\nSim J, Wright CC. The kappa statistic in reliability studies: use, interpretation, and sample size requirements. Phys Ther. 2005;85(3):257–268.",
+   "formula": "V_0, V_1 at the latent-normal (threshold) planning table; n_LS = (z_α √V_0 + z_β √V_1)² / (κ_w − κ_0)² = (1.960 · √0.639 + 0.842 · √0.307)² / (0.7 − 0.5)² ≈ 103.38; n_raw = n_sim, a count at which the simulated planned test is shown to reach the target power = 99 (simulated power 0.811, 95% MC 0.806 to 0.817, 20,000 studies; critical value c = 1.953, the largest of 3 simulated under null tables with the planned grade shares, order statistic 97,645 of 100,000 simulated null statistics per table; type I error 0.025 under the planning table on 40,000 further null studies against α_test = 0.025; search-stage estimate of the power at the large-sample 104: 0.835 (95% MC 0.825 to 0.845, 5,000 studies, critical value without the allowance); not proven to be the smallest such count); n_stat = max(n_floor, max(F_ord, n_raw) · DEFF) = max(0, max(0, 99.00) · 1.000) ≈ 99 (statistical total; F_ord = ordinal total floor of evaluable cases); n_cohort = n_stat · (1 + p_calib) / (1 − δ_drop) = 99 · (1 + 0.00) / (1 − 0.00) ≈ 99 (procurement total before any per-level floor); procurement total: K × ⌈n_cohort / K⌉ = 5 × ⌈99.00 / 5⌉ = 5 × 20 = 100 (the 5 levels are recruited equally, share 1/K) (each level's collection rounded up to a whole case, as on the Total Cohort card)",
+   "row": "= Simulation of the planned test (the one-sided test of ln(1 − κw): (1 − κ̂w)·[ln(1 − κH0) − ln(1 − κ̂w)] divided by the standard error √(V̂/n) of κ̂w estimated from the study's own table; a study passes when the statistic exceeds a critical value c taken from simulated null distributions, c = 1.953; power planned on the latent-normal table): at n = 99 evaluable cases the simulated power is 0.811 (95% Monte-Carlo interval 0.806 to 0.817; 20,000 studies) against the target 0.800, and the type I error under the planning table is 0.025 (Monte-Carlo error 0.001; 40,000 further null studies) against the one-sided test level αtest = 0.025. The critical value is the largest of 3 values, each order statistic 97,645 of 100,000 statistics simulated under a null table with the planned grade shares and κw = κH0: the latent-normal table (1.953), the diagonal-mixture table (1.890) and a table whose disagreements all lie two or more grades apart (1.867); each sits above its 97.5th percentile by an allowance for the Monte-Carlo error of the simulation (99% assurance that the level is not exceeded under any of these tables), so the test keeps its level whichever of these patterns of disagreement the study meets, and the planning table sets only the power. The count was accepted when an exact binomial test showed its simulated power to be above the target (97.5% assurance over the one count tried). It is supported by simulation under the planning model and is not proven to be the smallest such count. The large-sample count of 104 cases was not checked in this way: the search stage estimated its power as 0.835 (95% Monte-Carlo interval 0.825 to 0.845; 5,000 studies, with a critical value read from 20,000 null studies per table without the allowance), a less precise and less strict estimate than the checked value above. Seed 20261108 (Burton 2006; Morris 2019)."
+  }
+ ],
+ "sampling": "enriched",
+ "pageErrors": [],
+ "finished": "2026-12-03T03:35:43.737Z"
+}

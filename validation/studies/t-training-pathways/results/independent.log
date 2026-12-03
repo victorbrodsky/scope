@@ -1,0 +1,16 @@
+rows 416; Totals identical 416; unrounded within 1e-9: 416; all within tolerance 416; largest relative difference 0
+by block:
+                                          block within_tolerance
+                            A single-label grid       160 of 160
+                 B multi-label, ordinal, binned         96 of 96
+                                   C continuous         24 of 24
+                                   C prognostic         24 of 24
+                       D non-evaluable examples         12 of 12
+                          E four bins or levels         16 of 16
+           E prognostic, Riley criteria binding         12 of 12
+ F prognostic, events per predictor 20 to 1,000         40 of 40
+                        G prognostic, censoring         32 of 32
+by status:
+
+ ok 
+416 

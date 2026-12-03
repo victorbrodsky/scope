@@ -1,0 +1,4 @@
+groups 126, already done 0, to walk 2, build index.html, leafEvery 12, conc 2, targets mode
+  hybrid|multi|verification-samd: 108 pathways (0 leaf), 108 s  [total 420, 2 min]
+  autonomous|multi|verification-ivd: 624 pathways (0 leaf), 296 s  [total 732, 5 min]
+walk finished in 296 s, 732 pathways

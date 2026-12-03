@@ -1,0 +1,1283 @@
+{
+ "builds": {
+  "index.html": "21be6acb6befb14739bd5eabb42bf7043dfd3199db5275b3a8302b13e5f9dc74",
+  "pathology-ai-sample-size-calculator.html": "af45e6a915097546f9d5e6563dee278c0a62e1528b221b284e992824460b7278"
+ },
+ "readable": [
+  {
+   "id": "default-cap-imperfect",
+   "version": "93.360",
+   "nTotalReadable": 349.12274797802047,
+   "nTotalMinified": 349.12274797802047,
+   "readable": {
+    "status": "ok",
+    "lo": 285.691836989233,
+    "median": 386.35674469588895,
+    "hi": 576.4975066266471,
+    "counts": {
+     "attempted": 500,
+     "finite": 500,
+     "unattainable": 0,
+     "unresolved": 0,
+     "failed": 0
+    },
+    "resolved": {
+     "n": 500,
+     "lo": 285.691836989233,
+     "median": 386.35674469588895,
+     "hi": 576.4975066266471
+    },
+    "conditional": {
+     "n": 500,
+     "lo": 285.691836989233,
+     "hi": 576.4975066266471
+    }
+   },
+   "minified": {
+    "status": "ok",
+    "lo": 285.691836989233,
+    "median": 386.35674469588895,
+    "hi": 576.4975066266471,
+    "counts": {
+     "attempted": 500,
+     "finite": 500,
+     "unattainable": 0,
+     "unresolved": 0,
+     "failed": 0
+    },
+    "resolved": {
+     "n": 500,
+     "lo": 285.691836989233,
+     "median": 386.35674469588895,
+     "hi": 576.4975066266471
+    },
+    "conditional": {
+     "n": 500,
+     "lo": 285.691836989233,
+     "hi": 576.4975066266471
+    }
+   },
+   "drawsIdentical": true,
+   "totalsIdentical": true
+  },
+  {
+   "id": "binned-ki67",
+   "version": "93.360",
+   "nTotalReadable": 739.4444444444445,
+   "nTotalMinified": 739.4444444444445,
+   "readable": {
+    "status": "ok",
+    "lo": 259.9143634731775,
+    "median": 779.5460827444354,
+    "hi": "Infinity",
+    "counts": {
+     "attempted": 500,
+     "finite": 465,
+     "unattainable": 35,
+     "unresolved": 0,
+     "failed": 0
+    },
+    "resolved": {
+     "n": 500,
+     "lo": 259.9143634731775,
+     "median": 779.5460827444354,
+     "hi": "Infinity"
+    },
+    "conditional": {
+     "n": 465,
+     "lo": 247.35953516001712,
+     "hi": 9090.75966477744
+    }
+   },
+   "minified": {
+    "status": "ok",
+    "lo": 259.9143634731775,
+    "median": 779.5460827444354,
+    "hi": "Infinity",
+    "counts": {
+     "attempted": 500,
+     "finite": 465,
+     "unattainable": 35,
+     "unresolved": 0,
+     "failed": 0
+    },
+    "resolved": {
+     "n": 500,
+     "lo": 259.9143634731775,
+     "median": 779.5460827444354,
+     "hi": "Infinity"
+    },
+    "conditional": {
+     "n": 465,
+     "lo": 247.35953516001712,
+     "hi": 9090.75966477744
+    }
+   },
+   "drawsIdentical": true,
+   "totalsIdentical": true
+  },
+  {
+   "id": "hybrid",
+   "version": "93.360",
+   "nTotalReadable": 1674,
+   "nTotalMinified": 1674,
+   "readable": {
+    "status": "ok",
+    "lo": 1044,
+    "median": 1946,
+    "hi": "Infinity",
+    "counts": {
+     "attempted": 500,
+     "finite": 485,
+     "unattainable": 15,
+     "unresolved": 0,
+     "failed": 0
+    },
+    "resolved": {
+     "n": 500,
+     "lo": 1044,
+     "median": 1946,
+     "hi": "Infinity"
+    },
+    "conditional": {
+     "n": 485,
+     "lo": 1044,
+     "hi": 9086
+    }
+   },
+   "minified": {
+    "status": "ok",
+    "lo": 1044,
+    "median": 1946,
+    "hi": "Infinity",
+    "counts": {
+     "attempted": 500,
+     "finite": 485,
+     "unattainable": 15,
+     "unresolved": 0,
+     "failed": 0
+    },
+    "resolved": {
+     "n": 500,
+     "lo": 1044,
+     "median": 1946,
+     "hi": "Infinity"
+    },
+    "conditional": {
+     "n": 485,
+     "lo": 1044,
+     "hi": 9086
+    }
+   },
+   "drawsIdentical": true,
+   "totalsIdentical": true
+  },
+  {
+   "id": "assistive-reader",
+   "version": "93.360",
+   "nTotalReadable": 550,
+   "nTotalMinified": 550,
+   "readable": {
+    "status": "ok",
+    "lo": 328,
+    "median": 616,
+    "hi": 1534,
+    "counts": {
+     "attempted": 500,
+     "finite": 498,
+     "unattainable": 2,
+     "unresolved": 0,
+     "failed": 0
+    },
+    "resolved": {
+     "n": 500,
+     "lo": 328,
+     "median": 616,
+     "hi": 1534
+    },
+    "conditional": {
+     "n": 498,
+     "lo": 328,
+     "hi": 1496
+    }
+   },
+   "minified": {
+    "status": "ok",
+    "lo": 328,
+    "median": 616,
+    "hi": 1534,
+    "counts": {
+     "attempted": 500,
+     "finite": 498,
+     "unattainable": 2,
+     "unresolved": 0,
+     "failed": 0
+    },
+    "resolved": {
+     "n": 500,
+     "lo": 328,
+     "median": 616,
+     "hi": 1534
+    },
+    "conditional": {
+     "n": 498,
+     "lo": 328,
+     "hi": 1496
+    }
+   },
+   "drawsIdentical": true,
+   "totalsIdentical": true
+  },
+  {
+   "id": "units-in-part",
+   "version": "93.360",
+   "nTotalReadable": 1794.7368421052633,
+   "nTotalMinified": 1794.7368421052633,
+   "readable": {
+    "status": "ok",
+    "lo": 1607.7422532822904,
+    "median": 1940.3982146221265,
+    "hi": 2485.8058670328546,
+    "counts": {
+     "attempted": 500,
+     "finite": 500,
+     "unattainable": 0,
+     "unresolved": 0,
+     "failed": 0
+    },
+    "resolved": {
+     "n": 500,
+     "lo": 1607.7422532822904,
+     "median": 1940.3982146221265,
+     "hi": 2485.8058670328546
+    },
+    "conditional": {
+     "n": 500,
+     "lo": 1607.7422532822904,
+     "hi": 2485.8058670328546
+    }
+   },
+   "minified": {
+    "status": "ok",
+    "lo": 1607.7422532822904,
+    "median": 1940.3982146221265,
+    "hi": 2485.8058670328546,
+    "counts": {
+     "attempted": 500,
+     "finite": 500,
+     "unattainable": 0,
+     "unresolved": 0,
+     "failed": 0
+    },
+    "resolved": {
+     "n": 500,
+     "lo": 1607.7422532822904,
+     "median": 1940.3982146221265,
+     "hi": 2485.8058670328546
+    },
+    "conditional": {
+     "n": 500,
+     "lo": 1607.7422532822904,
+     "hi": 2485.8058670328546
+    }
+   },
+   "drawsIdentical": true,
+   "totalsIdentical": true
+  },
+  {
+   "id": "units-in-part-040",
+   "version": "93.360",
+   "nTotalReadable": 5036.842105263158,
+   "nTotalMinified": 5036.842105263158,
+   "readable": {
+    "status": "ok",
+    "lo": 4512.050839856751,
+    "median": 5445.633699100807,
+    "hi": 6976.293884898658,
+    "counts": {
+     "attempted": 500,
+     "finite": 500,
+     "unattainable": 0,
+     "unresolved": 0,
+     "failed": 0
+    },
+    "resolved": {
+     "n": 500,
+     "lo": 4512.050839856751,
+     "median": 5445.633699100807,
+     "hi": 6976.293884898658
+    },
+    "conditional": {
+     "n": 500,
+     "lo": 4512.050839856751,
+     "hi": 6976.293884898658
+    }
+   },
+   "minified": {
+    "status": "ok",
+    "lo": 4512.050839856751,
+    "median": 5445.633699100807,
+    "hi": 6976.293884898658,
+    "counts": {
+     "attempted": 500,
+     "finite": 500,
+     "unattainable": 0,
+     "unresolved": 0,
+     "failed": 0
+    },
+    "resolved": {
+     "n": 500,
+     "lo": 4512.050839856751,
+     "median": 5445.633699100807,
+     "hi": 6976.293884898658
+    },
+    "conditional": {
+     "n": 500,
+     "lo": 4512.050839856751,
+     "hi": 6976.293884898658
+    }
+   },
+   "drawsIdentical": true,
+   "totalsIdentical": true
+  },
+  {
+   "id": "units-in-part-040-parts",
+   "version": "93.360",
+   "nTotalReadable": 7555.2631578947385,
+   "nTotalMinified": 7555.2631578947385,
+   "readable": {
+    "status": "ok",
+    "lo": 6342.275781640806,
+    "median": 8171.894931787879,
+    "hi": 10903.43816885479,
+    "counts": {
+     "attempted": 500,
+     "finite": 500,
+     "unattainable": 0,
+     "unresolved": 0,
+     "failed": 0
+    },
+    "resolved": {
+     "n": 500,
+     "lo": 6342.275781640806,
+     "median": 8171.894931787879,
+     "hi": 10903.43816885479
+    },
+    "conditional": {
+     "n": 500,
+     "lo": 6342.275781640806,
+     "hi": 10903.43816885479
+    }
+   },
+   "minified": {
+    "status": "ok",
+    "lo": 6342.275781640806,
+    "median": 8171.894931787879,
+    "hi": 10903.43816885479,
+    "counts": {
+     "attempted": 500,
+     "finite": 500,
+     "unattainable": 0,
+     "unresolved": 0,
+     "failed": 0
+    },
+    "resolved": {
+     "n": 500,
+     "lo": 6342.275781640806,
+     "median": 8171.894931787879,
+     "hi": 10903.43816885479
+    },
+    "conditional": {
+     "n": 500,
+     "lo": 6342.275781640806,
+     "hi": 10903.43816885479
+    }
+   },
+   "drawsIdentical": true,
+   "totalsIdentical": true
+  }
+ ],
+ "worker500": [
+  {
+   "id": "default-cap-imperfect",
+   "live": true,
+   "nTotal": 349.12274797802047,
+   "automaticRunAtDefaultLimit": {
+    "finished": true,
+    "seconds": 9.185
+   },
+   "worker": {
+    "lo": 285.691836989233,
+    "median": 386.35674469588895,
+    "hi": 576.4975066266471,
+    "status": "ok",
+    "counts": {
+     "attempted": 500,
+     "finite": 500,
+     "unattainable": 0,
+     "unresolved": 0,
+     "failed": 0
+    },
+    "K": 500,
+    "seed": 42,
+    "source": "worker",
+    "requested": 500,
+    "resolved": {
+     "n": 500,
+     "lo": 285.691836989233,
+     "median": 386.35674469588895,
+     "hi": 576.4975066266471
+    },
+    "shown": "285 – 577",
+    "shownTitle": "",
+    "sticky": "285 – 577",
+    "marker": {
+     "text": "=",
+     "title": "Simulated empirical CI",
+     "state": "refined"
+    },
+    "unified": {
+     "status": "ok",
+     "lo": 285,
+     "hi": 577,
+     "counts": {
+      "attempted": 500,
+      "finite": 500,
+      "unattainable": 0,
+      "unresolved": 0,
+      "failed": 0
+     },
+     "resolved": null,
+     "conditional": {
+      "n": 500,
+      "lo": 285.691836989233,
+      "hi": 576.4975066266471
+     }
+    },
+    "stickyMarker": {
+     "text": "=",
+     "tip": "Simulated empirical CI: the total-cohort Monte-Carlo (simulated empirical) interval. Shown in full in the Results section; click to scroll there.",
+     "fullTip": "Simulated empirical CI: the total-cohort Monte-Carlo (simulated empirical) interval. Shown in full in the Results section; click to scroll there."
+    },
+    "shift": 0,
+    "methodsClause": "the 95% uncertainty interval around the required cohort is 285 – 577 (input-perturbation Monte Carlo, K = 500 draws, seed 42, 2.5th and 97.5th percentiles by inverse empirical CDF).",
+    "methodsGeneral": "The 95% uncertainty interval uses every attempted Monte-Carlo draw: a draw whose perturbed inputs make the design unattainable is kept as an unbounded cohort, a draw whose search stopped at its budget is counted separately as unresolved (not proven unattainable, not a failure), any unresolved or failed draw makes the unconditional interval unavailable (the simulation is reported as incomplete and the interval shown is conditional on the draws that resolved, with the excluded counts stated; no draw is dropped or replaced by a fresh random draw), and any feasible-only interval is labeled as conditional.",
+    "mcK": 500,
+    "reqExtras": [],
+    "reqPriorFields": [
+     "classComposition",
+     "epsSe",
+     "Se",
+     "Sp",
+     "dropRate"
+    ]
+   },
+   "page": {
+    "lo": 285.691836989233,
+    "hi": 576.4975066266471,
+    "status": "ok",
+    "counts": {
+     "attempted": 500,
+     "finite": 500,
+     "unattainable": 0,
+     "unresolved": 0,
+     "failed": 0
+    },
+    "resolved": {
+     "n": 500,
+     "lo": 285.691836989233,
+     "median": 386.35674469588895,
+     "hi": 576.4975066266471
+    },
+    "shown": "285 – 577",
+    "source": "main"
+   },
+   "seconds": 9.185,
+   "identical": true
+  },
+  {
+   "id": "binned-ki67",
+   "live": true,
+   "nTotal": 739.4444444444445,
+   "automaticRunAtDefaultLimit": {
+    "finished": true,
+    "seconds": 44.313
+   },
+   "worker": {
+    "lo": 259.9143634731775,
+    "median": 779.5460827444354,
+    "hi": "Infinity",
+    "status": "ok",
+    "counts": {
+     "attempted": 500,
+     "finite": 465,
+     "unattainable": 35,
+     "unresolved": 0,
+     "failed": 0
+    },
+    "K": 500,
+    "seed": 42,
+    "source": "worker",
+    "requested": 500,
+    "resolved": {
+     "n": 500,
+     "lo": 259.9143634731775,
+     "median": 779.5460827444354,
+     "hi": "Infinity"
+    },
+    "shown": "261 – unbounded (35/500 draws unattainable)",
+    "shownTitle": "Conditional on a feasible design (465/500 draws): 249 – 9,093; seed 42",
+    "sticky": "261 – unbounded",
+    "marker": {
+     "text": "=",
+     "title": "Simulated empirical interval (unbounded upper limit)",
+     "state": "refined"
+    },
+    "unified": {
+     "status": "unbounded",
+     "lo": 261,
+     "hi": "Infinity",
+     "counts": {
+      "attempted": 500,
+      "finite": 465,
+      "unattainable": 35,
+      "unresolved": 0,
+      "failed": 0
+     },
+     "resolved": null,
+     "conditional": {
+      "n": 465,
+      "lo": 249.35953516001712,
+      "hi": 9092.75966477744
+     }
+    },
+    "stickyMarker": {
+     "text": "=",
+     "tip": "Simulated empirical CI: the total-cohort Monte-Carlo (simulated empirical) interval. Shown in full in the Results section; click to scroll there.",
+     "fullTip": "Simulated empirical CI: the total-cohort Monte-Carlo (simulated empirical) interval. Shown in full in the Results section; click to scroll there. (35/500 draws unattainable)"
+    },
+    "shift": 2,
+    "methodsClause": "the 95% uncertainty interval has lower limit 261 and an unbounded upper limit because 35 of 500 draws of the stated input distribution require an unattainable design; conditional on a feasible design (465/500 draws) the interval is 249 – 9,093 (seed 42, 2.5th and 97.5th percentiles by inverse empirical CDF).",
+    "methodsGeneral": "The 95% uncertainty interval uses every attempted Monte-Carlo draw: a draw whose perturbed inputs make the design unattainable is kept as an unbounded cohort, a draw whose search stopped at its budget is counted separately as unresolved (not proven unattainable, not a failure), any unresolved or failed draw makes the unconditional interval unavailable (the simulation is reported as incomplete and the interval shown is conditional on the draws that resolved, with the excluded counts stated; no draw is dropped or replaced by a fresh random draw), and any feasible-only interval is labeled as conditional.",
+    "mcK": 500,
+    "reqExtras": [
+     "=powerAtPlan:739.4444444444445:3.192957398103101",
+     "=exactPowerAt:{\"kind\":\"bins\"}"
+    ],
+    "reqPriorFields": [
+     "dropRate",
+     "contSegSigmaScale",
+     "mu_d"
+    ]
+   },
+   "page": {
+    "lo": 259.9143634731775,
+    "hi": "Infinity",
+    "status": "ok",
+    "counts": {
+     "attempted": 500,
+     "finite": 465,
+     "unattainable": 35,
+     "unresolved": 0,
+     "failed": 0
+    },
+    "resolved": {
+     "n": 500,
+     "lo": 259.9143634731775,
+     "median": 779.5460827444354,
+     "hi": "Infinity"
+    },
+    "shown": "261 – unbounded (35/500 draws unattainable)",
+    "source": "main"
+   },
+   "seconds": 44.313,
+   "identical": true
+  },
+  {
+   "id": "hybrid",
+   "live": true,
+   "nTotal": 1674,
+   "automaticRunAtDefaultLimit": {
+    "finished": true,
+    "seconds": 158.114
+   },
+   "worker": {
+    "lo": 1044,
+    "median": 1946,
+    "hi": "Infinity",
+    "status": "ok",
+    "counts": {
+     "attempted": 500,
+     "finite": 485,
+     "unattainable": 15,
+     "unresolved": 0,
+     "failed": 0
+    },
+    "K": 500,
+    "seed": 42,
+    "source": "worker",
+    "requested": 500,
+    "resolved": {
+     "n": 500,
+     "lo": 1044,
+     "median": 1946,
+     "hi": "Infinity"
+    },
+    "shown": "1,044 – unbounded (15/500 draws unattainable)",
+    "shownTitle": "Conditional on a feasible design (485/500 draws): 1,044 – 9,086; seed 42",
+    "sticky": "1,044 – unbounded",
+    "marker": {
+     "text": "=",
+     "title": "Simulated empirical interval (unbounded upper limit)",
+     "state": "refined"
+    },
+    "unified": {
+     "status": "unbounded",
+     "lo": 1044,
+     "hi": "Infinity",
+     "counts": {
+      "attempted": 500,
+      "finite": 485,
+      "unattainable": 15,
+      "unresolved": 0,
+      "failed": 0
+     },
+     "resolved": null,
+     "conditional": {
+      "n": 485,
+      "lo": 1044,
+      "hi": 9086
+     }
+    },
+    "stickyMarker": {
+     "text": "=",
+     "tip": "Simulated empirical CI: the total-cohort Monte-Carlo (simulated empirical) interval. Shown in full in the Results section; click to scroll there.",
+     "fullTip": "Simulated empirical CI: the total-cohort Monte-Carlo (simulated empirical) interval. Shown in full in the Results section; click to scroll there. (15/500 draws unattainable)"
+    },
+    "shift": 0,
+    "methodsClause": "the 95% uncertainty interval has lower limit 1,044 and an unbounded upper limit because 15 of 500 draws of the stated input distribution require an unattainable design; conditional on a feasible design (485/500 draws) the interval is 1,044 – 9,086 (seed 42, 2.5th and 97.5th percentiles by inverse empirical CDF).",
+    "methodsGeneral": "The 95% uncertainty interval uses every attempted Monte-Carlo draw: a draw whose perturbed inputs make the design unattainable is kept as an unbounded cohort, a draw whose search stopped at its budget is counted separately as unresolved (not proven unattainable, not a failure), any unresolved or failed draw makes the unconditional interval unavailable (the simulation is reported as incomplete and the interval shown is conditional on the draws that resolved, with the excluded counts stated; no draw is dropped or replaced by a fresh random draw), and any feasible-only interval is labeled as conditional.",
+    "mcK": 500,
+    "reqExtras": [
+     "N_autonomous_arm",
+     "N_uno_arm",
+     "=powerAtPlan:1674:0.5262254629800571"
+    ],
+    "reqPriorFields": [
+     "classComposition",
+     "epsSe",
+     "rho_1",
+     "rho_2",
+     "rho_3",
+     "sigma2_TR",
+     "sigma2_eps",
+     "delta_se",
+     "Se",
+     "Sp",
+     "dropRate"
+    ]
+   },
+   "page": {
+    "lo": 1044,
+    "hi": "Infinity",
+    "status": "ok",
+    "counts": {
+     "attempted": 500,
+     "finite": 485,
+     "unattainable": 15,
+     "unresolved": 0,
+     "failed": 0
+    },
+    "resolved": {
+     "n": 500,
+     "lo": 1044,
+     "median": 1946,
+     "hi": "Infinity"
+    },
+    "shown": "1,044 – unbounded (15/500 draws unattainable)",
+    "source": "main"
+   },
+   "seconds": 158.114,
+   "identical": true
+  },
+  {
+   "id": "assistive-reader",
+   "live": true,
+   "nTotal": 550,
+   "automaticRunAtDefaultLimit": {
+    "finished": true,
+    "seconds": 106.506
+   },
+   "worker": {
+    "lo": 328,
+    "median": 616,
+    "hi": 1534,
+    "status": "ok",
+    "counts": {
+     "attempted": 500,
+     "finite": 498,
+     "unattainable": 2,
+     "unresolved": 0,
+     "failed": 0
+    },
+    "K": 500,
+    "seed": 42,
+    "source": "worker",
+    "requested": 500,
+    "resolved": {
+     "n": 500,
+     "lo": 328,
+     "median": 616,
+     "hi": 1534
+    },
+    "shown": "328 – 1,534",
+    "shownTitle": "",
+    "sticky": "328 – 1,534",
+    "marker": {
+     "text": "=",
+     "title": "Simulated empirical CI; 2 of 500 draws required an unattainable design (fewer than 2.5%, so the upper limit is finite)",
+     "state": "refined"
+    },
+    "unified": {
+     "status": "ok",
+     "lo": 328,
+     "hi": 1534,
+     "counts": {
+      "attempted": 500,
+      "finite": 498,
+      "unattainable": 2,
+      "unresolved": 0,
+      "failed": 0
+     },
+     "resolved": null,
+     "conditional": {
+      "n": 498,
+      "lo": 328,
+      "hi": 1496
+     }
+    },
+    "stickyMarker": {
+     "text": "=",
+     "tip": "Simulated empirical CI: the total-cohort Monte-Carlo (simulated empirical) interval; 2 of 500 draws required an unattainable design (fewer than 2.5%, so the upper limit is finite). Shown in full in the Results section; click to scroll there.",
+     "fullTip": "Simulated empirical CI: the total-cohort Monte-Carlo (simulated empirical) interval; 2 of 500 draws required an unattainable design (fewer than 2.5%, so the upper limit is finite). Shown in full in the Results section; click to scroll there."
+    },
+    "shift": 0,
+    "methodsClause": "the 95% uncertainty interval around the required cohort is 328 – 1,534 (input-perturbation Monte Carlo, K = 500 draws, seed 42, 2.5th and 97.5th percentiles by inverse empirical CDF); 2 of the 500 draws required an unattainable design and are counted as unbounded, fewer than the 2.5% that would leave the upper limit unbounded.",
+    "methodsGeneral": "The 95% uncertainty interval uses every attempted Monte-Carlo draw: a draw whose perturbed inputs make the design unattainable is kept as an unbounded cohort, a draw whose search stopped at its budget is counted separately as unresolved (not proven unattainable, not a failure), any unresolved or failed draw makes the unconditional interval unavailable (the simulation is reported as incomplete and the interval shown is conditional on the draws that resolved, with the excluded counts stated; no draw is dropped or replaced by a fresh random draw), and any feasible-only interval is labeled as conditional.",
+    "mcK": 500,
+    "reqExtras": [
+     "~eta_mrmc",
+     "=powerAtPlan:550:0.9229578405188985"
+    ],
+    "reqPriorFields": [
+     "classComposition",
+     "epsSe",
+     "rho_1",
+     "rho_2",
+     "rho_3",
+     "sigma2_TR",
+     "sigma2_eps",
+     "delta_se",
+     "dropRate"
+    ]
+   },
+   "page": {
+    "lo": 328,
+    "hi": 1534,
+    "status": "ok",
+    "counts": {
+     "attempted": 500,
+     "finite": 498,
+     "unattainable": 2,
+     "unresolved": 0,
+     "failed": 0
+    },
+    "resolved": {
+     "n": 500,
+     "lo": 328,
+     "median": 616,
+     "hi": 1534
+    },
+    "shown": "328 – 1,534",
+    "source": "main"
+   },
+   "seconds": 106.506,
+   "identical": true
+  },
+  {
+   "id": "units-in-part",
+   "live": true,
+   "nTotal": 1794.7368421052633,
+   "automaticRunAtDefaultLimit": {
+    "finished": true,
+    "seconds": 54.469
+   },
+   "worker": {
+    "lo": 1607.7422532822904,
+    "median": 1940.3982146221265,
+    "hi": 2485.8058670328546,
+    "status": "ok",
+    "counts": {
+     "attempted": 500,
+     "finite": 500,
+     "unattainable": 0,
+     "unresolved": 0,
+     "failed": 0
+    },
+    "K": 500,
+    "seed": 42,
+    "source": "worker",
+    "requested": 500,
+    "resolved": {
+     "n": 500,
+     "lo": 1607.7422532822904,
+     "median": 1940.3982146221265,
+     "hi": 2485.8058670328546
+    },
+    "shown": "1,608 – 2,487",
+    "shownTitle": "",
+    "sticky": "1,608 – 2,487",
+    "marker": {
+     "text": "=",
+     "title": "Simulated empirical CI",
+     "state": "refined"
+    },
+    "unified": {
+     "status": "ok",
+     "lo": 1608,
+     "hi": 2487,
+     "counts": {
+      "attempted": 500,
+      "finite": 500,
+      "unattainable": 0,
+      "unresolved": 0,
+      "failed": 0
+     },
+     "resolved": null,
+     "conditional": {
+      "n": 500,
+      "lo": 1607.7422532822904,
+      "hi": 2485.8058670328546
+     }
+    },
+    "stickyMarker": {
+     "text": "=",
+     "tip": "Simulated empirical CI: the total-cohort Monte-Carlo (simulated empirical) interval. Shown in full in the Results section; click to scroll there.",
+     "fullTip": "Simulated empirical CI: the total-cohort Monte-Carlo (simulated empirical) interval. Shown in full in the Results section; click to scroll there."
+    },
+    "shift": 1,
+    "methodsClause": "the 95% uncertainty interval around the required cohort is 1,608 – 2,487 (input-perturbation Monte Carlo, K = 500 draws, seed 42, 2.5th and 97.5th percentiles by inverse empirical CDF).",
+    "methodsGeneral": "The 95% uncertainty interval uses every attempted Monte-Carlo draw: a draw whose perturbed inputs make the design unattainable is kept as an unbounded cohort, a draw whose search stopped at its budget is counted separately as unresolved (not proven unattainable, not a failure), any unresolved or failed draw makes the unconditional interval unavailable (the simulation is reported as incomplete and the interval shown is conditional on the draws that resolved, with the excluded counts stated; no draw is dropped or replaced by a fresh random draw), and any feasible-only interval is labeled as conditional.",
+    "mcK": 500,
+    "reqExtras": [
+     "=powerAtPlan:1794.7368421052633:2.1573548944369403"
+    ],
+    "reqPriorFields": [
+     "Se",
+     "Sp",
+     "dropRate"
+    ]
+   },
+   "page": {
+    "lo": 1607.7422532822904,
+    "hi": 2485.8058670328546,
+    "status": "ok",
+    "counts": {
+     "attempted": 500,
+     "finite": 500,
+     "unattainable": 0,
+     "unresolved": 0,
+     "failed": 0
+    },
+    "resolved": {
+     "n": 500,
+     "lo": 1607.7422532822904,
+     "median": 1940.3982146221265,
+     "hi": 2485.8058670328546
+    },
+    "shown": "1,608 – 2,487",
+    "source": "main"
+   },
+   "seconds": 54.469,
+   "identical": true
+  },
+  {
+   "id": "units-in-part-040",
+   "live": true,
+   "nTotal": 5036.842105263158,
+   "automaticRunAtDefaultLimit": {
+    "finished": true,
+    "seconds": 59.05
+   },
+   "worker": {
+    "lo": 4512.050839856751,
+    "median": 5445.633699100807,
+    "hi": 6976.293884898658,
+    "status": "ok",
+    "counts": {
+     "attempted": 500,
+     "finite": 500,
+     "unattainable": 0,
+     "unresolved": 0,
+     "failed": 0
+    },
+    "K": 500,
+    "seed": 42,
+    "source": "worker",
+    "requested": 500,
+    "resolved": {
+     "n": 500,
+     "lo": 4512.050839856751,
+     "median": 5445.633699100807,
+     "hi": 6976.293884898658
+    },
+    "shown": "4,513 – 6,978",
+    "shownTitle": "",
+    "sticky": "4,513 – 6,978",
+    "marker": {
+     "text": "=",
+     "title": "Simulated empirical CI",
+     "state": "refined"
+    },
+    "unified": {
+     "status": "ok",
+     "lo": 4513,
+     "hi": 6978,
+     "counts": {
+      "attempted": 500,
+      "finite": 500,
+      "unattainable": 0,
+      "unresolved": 0,
+      "failed": 0
+     },
+     "resolved": null,
+     "conditional": {
+      "n": 500,
+      "lo": 4512.050839856751,
+      "hi": 6976.293884898658
+     }
+    },
+    "stickyMarker": {
+     "text": "=",
+     "tip": "Simulated empirical CI: the total-cohort Monte-Carlo (simulated empirical) interval. Shown in full in the Results section; click to scroll there.",
+     "fullTip": "Simulated empirical CI: the total-cohort Monte-Carlo (simulated empirical) interval. Shown in full in the Results section; click to scroll there."
+    },
+    "shift": 1,
+    "methodsClause": "the 95% uncertainty interval around the required cohort is 4,513 – 6,978 (input-perturbation Monte Carlo, K = 500 draws, seed 42, 2.5th and 97.5th percentiles by inverse empirical CDF).",
+    "methodsGeneral": "The 95% uncertainty interval uses every attempted Monte-Carlo draw: a draw whose perturbed inputs make the design unattainable is kept as an unbounded cohort, a draw whose search stopped at its budget is counted separately as unresolved (not proven unattainable, not a failure), any unresolved or failed draw makes the unconditional interval unavailable (the simulation is reported as incomplete and the interval shown is conditional on the draws that resolved, with the excluded counts stated; no draw is dropped or replaced by a fresh random draw), and any feasible-only interval is labeled as conditional.",
+    "mcK": 500,
+    "reqExtras": [
+     "=powerAtPlan:5036.842105263158:2.1573548944369394"
+    ],
+    "reqPriorFields": [
+     "Se",
+     "Sp",
+     "dropRate"
+    ]
+   },
+   "page": {
+    "lo": 4512.050839856751,
+    "hi": 6976.293884898658,
+    "status": "ok",
+    "counts": {
+     "attempted": 500,
+     "finite": 500,
+     "unattainable": 0,
+     "unresolved": 0,
+     "failed": 0
+    },
+    "resolved": {
+     "n": 500,
+     "lo": 4512.050839856751,
+     "median": 5445.633699100807,
+     "hi": 6976.293884898658
+    },
+    "shown": "4,513 – 6,978",
+    "source": "main"
+   },
+   "seconds": 59.05,
+   "identical": true
+  },
+  {
+   "id": "units-in-part-040-parts",
+   "live": true,
+   "nTotal": 7555.2631578947385,
+   "automaticRunAtDefaultLimit": {
+    "finished": true,
+    "seconds": 67.275
+   },
+   "worker": {
+    "lo": 6342.275781640806,
+    "median": 8171.894931787879,
+    "hi": 10903.43816885479,
+    "status": "ok",
+    "counts": {
+     "attempted": 500,
+     "finite": 500,
+     "unattainable": 0,
+     "unresolved": 0,
+     "failed": 0
+    },
+    "K": 500,
+    "seed": 42,
+    "source": "worker",
+    "requested": 500,
+    "resolved": {
+     "n": 500,
+     "lo": 6342.275781640806,
+     "median": 8171.894931787879,
+     "hi": 10903.43816885479
+    },
+    "shown": "6,342 – 10,904",
+    "shownTitle": "",
+    "sticky": "6,342 – 10,904",
+    "marker": {
+     "text": "=",
+     "title": "Simulated empirical CI",
+     "state": "refined"
+    },
+    "unified": {
+     "status": "ok",
+     "lo": 6342,
+     "hi": 10904,
+     "counts": {
+      "attempted": 500,
+      "finite": 500,
+      "unattainable": 0,
+      "unresolved": 0,
+      "failed": 0
+     },
+     "resolved": null,
+     "conditional": {
+      "n": 500,
+      "lo": 6342.275781640806,
+      "hi": 10903.43816885479
+     }
+    },
+    "stickyMarker": {
+     "text": "=",
+     "tip": "Simulated empirical CI: the total-cohort Monte-Carlo (simulated empirical) interval. Shown in full in the Results section; click to scroll there.",
+     "fullTip": "Simulated empirical CI: the total-cohort Monte-Carlo (simulated empirical) interval. Shown in full in the Results section; click to scroll there."
+    },
+    "shift": 0,
+    "methodsClause": "the 95% uncertainty interval around the required cohort is 6,342 – 10,904 (input-perturbation Monte Carlo, K = 500 draws, seed 42, 2.5th and 97.5th percentiles by inverse empirical CDF).",
+    "methodsGeneral": "The 95% uncertainty interval uses every attempted Monte-Carlo draw: a draw whose perturbed inputs make the design unattainable is kept as an unbounded cohort, a draw whose search stopped at its budget is counted separately as unresolved (not proven unattainable, not a failure), any unresolved or failed draw makes the unconditional interval unavailable (the simulation is reported as incomplete and the interval shown is conditional on the draws that resolved, with the excluded counts stated; no draw is dropped or replaced by a fresh random draw), and any feasible-only interval is labeled as conditional.",
+    "mcK": 500,
+    "reqExtras": [
+     "=powerAtPlan:7555.2631578947385:2.1573548944369394"
+    ],
+    "reqPriorFields": [
+     "DEFF",
+     "Se",
+     "Sp",
+     "dropRate"
+    ]
+   },
+   "page": {
+    "lo": 6342.275781640806,
+    "hi": 10903.43816885479,
+    "status": "ok",
+    "counts": {
+     "attempted": 500,
+     "finite": 500,
+     "unattainable": 0,
+     "unresolved": 0,
+     "failed": 0
+    },
+    "resolved": {
+     "n": 500,
+     "lo": 6342.275781640806,
+     "median": 8171.894931787879,
+     "hi": 10903.43816885479
+    },
+    "shown": "6,342 – 10,904",
+    "source": "main"
+   },
+   "seconds": 67.275,
+   "identical": true
+  }
+ ],
+ "worker5000": [
+  {
+   "id": "default-cap-imperfect",
+   "live": true,
+   "nTotal": 349.12274797802047,
+   "worker": {
+    "lo": 285.53609089778513,
+    "median": 384.94986908446856,
+    "hi": 560.0052474100062,
+    "status": "ok",
+    "counts": {
+     "attempted": 5000,
+     "finite": 5000,
+     "unattainable": 0,
+     "unresolved": 0,
+     "failed": 0
+    },
+    "K": 5000,
+    "seed": 42,
+    "source": "worker",
+    "requested": 5000,
+    "resolved": {
+     "n": 5000,
+     "lo": 285.53609089778513,
+     "median": 384.94986908446856,
+     "hi": 560.0052474100062
+    },
+    "shown": "285 – 561",
+    "shownTitle": "",
+    "sticky": "285 – 561",
+    "marker": {
+     "text": "=",
+     "title": "Simulated empirical CI",
+     "state": "refined"
+    },
+    "unified": {
+     "status": "ok",
+     "lo": 285,
+     "hi": 561,
+     "counts": {
+      "attempted": 5000,
+      "finite": 5000,
+      "unattainable": 0,
+      "unresolved": 0,
+      "failed": 0
+     },
+     "resolved": null,
+     "conditional": {
+      "n": 5000,
+      "lo": 285.53609089778513,
+      "hi": 560.0052474100062
+     }
+    },
+    "stickyMarker": {
+     "text": "=",
+     "tip": "Simulated empirical CI: the total-cohort Monte-Carlo (simulated empirical) interval. Shown in full in the Results section; click to scroll there.",
+     "fullTip": "Simulated empirical CI: the total-cohort Monte-Carlo (simulated empirical) interval. Shown in full in the Results section; click to scroll there."
+    },
+    "shift": 0,
+    "methodsClause": "the 95% uncertainty interval around the required cohort is 285 – 561 (input-perturbation Monte Carlo, K = 5,000 draws, seed 42, 2.5th and 97.5th percentiles by inverse empirical CDF).",
+    "methodsGeneral": "The 95% uncertainty interval uses every attempted Monte-Carlo draw: a draw whose perturbed inputs make the design unattainable is kept as an unbounded cohort, a draw whose search stopped at its budget is counted separately as unresolved (not proven unattainable, not a failure), any unresolved or failed draw makes the unconditional interval unavailable (the simulation is reported as incomplete and the interval shown is conditional on the draws that resolved, with the excluded counts stated; no draw is dropped or replaced by a fresh random draw), and any feasible-only interval is labeled as conditional.",
+    "mcK": 5000,
+    "reqExtras": [],
+    "reqPriorFields": [
+     "classComposition",
+     "epsSe",
+     "Se",
+     "Sp",
+     "dropRate"
+    ]
+   },
+   "replica": {
+    "status": "ok",
+    "lo": 285.53609089778513,
+    "hi": 560.0052474100062,
+    "counts": {
+     "attempted": 5000,
+     "finite": 5000,
+     "unattainable": 0,
+     "unresolved": 0,
+     "failed": 0
+    },
+    "resolved": {
+     "n": 5000,
+     "lo": 285.53609089778513,
+     "hi": 560.0052474100062
+    }
+   },
+   "secondsAfterSetup": 16.789,
+   "identical": true
+  },
+  {
+   "id": "binned-ki67",
+   "live": true,
+   "nTotal": 739.4444444444445,
+   "worker": {
+    "lo": 268.0792713263762,
+    "median": 798.8635015832442,
+    "hi": "Infinity",
+    "status": "ok",
+    "counts": {
+     "attempted": 5000,
+     "finite": 4723,
+     "unattainable": 277,
+     "unresolved": 0,
+     "failed": 0
+    },
+    "K": 5000,
+    "seed": 42,
+    "source": "worker",
+    "requested": 5000,
+    "resolved": {
+     "n": 5000,
+     "lo": 268.0792713263762,
+     "median": 798.8635015832442,
+     "hi": "Infinity"
+    },
+    "shown": "270 – unbounded (277/5,000 draws unattainable)",
+    "shownTitle": "Conditional on a feasible design (4,723/5,000 draws): 267 – 14,094; seed 42",
+    "sticky": "270 – unbounded",
+    "marker": {
+     "text": "=",
+     "title": "Simulated empirical interval (unbounded upper limit)",
+     "state": "refined"
+    },
+    "unified": {
+     "status": "unbounded",
+     "lo": 270,
+     "hi": "Infinity",
+     "counts": {
+      "attempted": 5000,
+      "finite": 4723,
+      "unattainable": 277,
+      "unresolved": 0,
+      "failed": 0
+     },
+     "resolved": null,
+     "conditional": {
+      "n": 4723,
+      "lo": 267.27709776374076,
+      "hi": 14093.49264812279
+     }
+    },
+    "stickyMarker": {
+     "text": "=",
+     "tip": "Simulated empirical CI: the total-cohort Monte-Carlo (simulated empirical) interval. Shown in full in the Results section; click to scroll there.",
+     "fullTip": "Simulated empirical CI: the total-cohort Monte-Carlo (simulated empirical) interval. Shown in full in the Results section; click to scroll there. (277/5,000 draws unattainable)"
+    },
+    "shift": 2,
+    "methodsClause": "the 95% uncertainty interval has lower limit 270 and an unbounded upper limit because 277 of 5,000 draws of the stated input distribution require an unattainable design; conditional on a feasible design (4,723/5,000 draws) the interval is 267 – 14,094 (seed 42, 2.5th and 97.5th percentiles by inverse empirical CDF).",
+    "methodsGeneral": "The 95% uncertainty interval uses every attempted Monte-Carlo draw: a draw whose perturbed inputs make the design unattainable is kept as an unbounded cohort, a draw whose search stopped at its budget is counted separately as unresolved (not proven unattainable, not a failure), any unresolved or failed draw makes the unconditional interval unavailable (the simulation is reported as incomplete and the interval shown is conditional on the draws that resolved, with the excluded counts stated; no draw is dropped or replaced by a fresh random draw), and any feasible-only interval is labeled as conditional.",
+    "mcK": 5000,
+    "reqExtras": [
+     "=powerAtPlan:739.4444444444445:3.192957398103101",
+     "=exactPowerAt:{\"kind\":\"bins\"}"
+    ],
+    "reqPriorFields": [
+     "dropRate",
+     "contSegSigmaScale",
+     "mu_d"
+    ]
+   },
+   "replica": {
+    "status": "ok",
+    "lo": 268.0792713263762,
+    "hi": "Infinity",
+    "counts": {
+     "attempted": 5000,
+     "finite": 4723,
+     "unattainable": 277,
+     "unresolved": 0,
+     "failed": 0
+    },
+    "resolved": {
+     "n": 5000,
+     "lo": 268.0792713263762,
+     "hi": "Infinity"
+    }
+   },
+   "secondsAfterSetup": 65.054,
+   "identical": true
+  }
+ ]
+}

@@ -1,0 +1,340 @@
+[
+ {
+  "phase": "training-wsi",
+  "total": 1556,
+  "shown": {
+   "clicked": true,
+   "lo": 358,
+   "median": 1756,
+   "hi": 11438,
+   "status": "ok",
+   "K": 500,
+   "seed": 42,
+   "counts": {
+    "attempted": 500,
+    "finite": 500,
+    "unattainable": 0,
+    "unresolved": 0,
+    "failed": 0
+   },
+   "priorFields": [
+    "DEFF",
+    "lc_alpha",
+    "lc_beta",
+    "augFactor"
+   ],
+   "text": "358 – 11,438",
+   "sticky": "358 – 11,438"
+  },
+  "direct": {
+   "K": 500,
+   "lo": 358,
+   "median": 1756,
+   "hi": 11438,
+   "status": "ok",
+   "counts": {
+    "attempted": 500,
+    "finite": 500,
+    "unattainable": 0,
+    "unresolved": 0,
+    "failed": 0
+   },
+   "prior": [
+    {
+     "field": "DEFF",
+     "distribution": "lognormalExcess",
+     "cv": 0.2,
+     "scale": 0.2,
+     "pilotN": null,
+     "clampLo": 1,
+     "clampHi": 5
+    },
+    {
+     "field": "lc_alpha",
+     "distribution": "lognormal",
+     "cv": 0.15,
+     "scale": 0.15,
+     "pilotN": null,
+     "clampLo": 0.01,
+     "clampHi": 100
+    },
+    {
+     "field": "lc_beta",
+     "distribution": "lognormal",
+     "cv": 0.1,
+     "scale": 0.1,
+     "pilotN": null,
+     "clampLo": 0.01,
+     "clampHi": 5
+    },
+    {
+     "field": "augFactor",
+     "distribution": "lognormal",
+     "cv": 0.35,
+     "scale": 0.35,
+     "pilotN": null,
+     "clampLo": 1,
+     "clampHi": 20
+    }
+   ]
+  },
+  "build": "pathology-ai-sample-size-calculator.html",
+  "buildSha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+ },
+ {
+  "phase": "training-cnn",
+  "total": 410,
+  "shown": {
+   "clicked": true,
+   "lo": 190,
+   "median": 460,
+   "hi": 1860,
+   "status": "ok",
+   "K": 500,
+   "seed": 42,
+   "counts": {
+    "attempted": 500,
+    "finite": 500,
+    "unattainable": 0,
+    "unresolved": 0,
+    "failed": 0
+   },
+   "priorFields": [
+    "DEFF",
+    "lc_alpha",
+    "lc_beta",
+    "rhoPatch",
+    "augFactor"
+   ],
+   "text": "190 – 1,860",
+   "sticky": "190 – 1,860"
+  },
+  "direct": {
+   "K": 500,
+   "lo": 190,
+   "median": 460,
+   "hi": 1860,
+   "status": "ok",
+   "counts": {
+    "attempted": 500,
+    "finite": 500,
+    "unattainable": 0,
+    "unresolved": 0,
+    "failed": 0
+   },
+   "prior": [
+    {
+     "field": "DEFF",
+     "distribution": "lognormalExcess",
+     "cv": 0.2,
+     "scale": 0.2,
+     "pilotN": null,
+     "clampLo": 1,
+     "clampHi": 5
+    },
+    {
+     "field": "lc_alpha",
+     "distribution": "lognormal",
+     "cv": 0.15,
+     "scale": 0.15,
+     "pilotN": null,
+     "clampLo": 0.01,
+     "clampHi": 100
+    },
+    {
+     "field": "lc_beta",
+     "distribution": "lognormal",
+     "cv": 0.1,
+     "scale": 0.1,
+     "pilotN": null,
+     "clampLo": 0.01,
+     "clampHi": 5
+    },
+    {
+     "field": "rhoPatch",
+     "distribution": "fisherZ",
+     "cv": 0.14359163172354764,
+     "scale": 0.14359163172354764,
+     "pilotN": 50,
+     "clampLo": null,
+     "clampHi": null
+    },
+    {
+     "field": "augFactor",
+     "distribution": "lognormal",
+     "cv": 0.35,
+     "scale": 0.35,
+     "pilotN": null,
+     "clampLo": 1,
+     "clampHi": 20
+    }
+   ]
+  },
+  "build": "pathology-ai-sample-size-calculator.html",
+  "buildSha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+ },
+ {
+  "phase": "fine-tuning-imagenet",
+  "total": 1556,
+  "shown": {
+   "clicked": true,
+   "lo": 358,
+   "median": 1756,
+   "hi": 11438,
+   "status": "ok",
+   "K": 500,
+   "seed": 42,
+   "counts": {
+    "attempted": 500,
+    "finite": 500,
+    "unattainable": 0,
+    "unresolved": 0,
+    "failed": 0
+   },
+   "priorFields": [
+    "DEFF",
+    "lc_alpha",
+    "lc_beta",
+    "augFactor"
+   ],
+   "text": "358 – 11,438",
+   "sticky": "358 – 11,438"
+  },
+  "direct": {
+   "K": 500,
+   "lo": 358,
+   "median": 1756,
+   "hi": 11438,
+   "status": "ok",
+   "counts": {
+    "attempted": 500,
+    "finite": 500,
+    "unattainable": 0,
+    "unresolved": 0,
+    "failed": 0
+   },
+   "prior": [
+    {
+     "field": "DEFF",
+     "distribution": "lognormalExcess",
+     "cv": 0.2,
+     "scale": 0.2,
+     "pilotN": null,
+     "clampLo": 1,
+     "clampHi": 5
+    },
+    {
+     "field": "lc_alpha",
+     "distribution": "lognormal",
+     "cv": 0.15,
+     "scale": 0.15,
+     "pilotN": null,
+     "clampLo": 0.01,
+     "clampHi": 100
+    },
+    {
+     "field": "lc_beta",
+     "distribution": "lognormal",
+     "cv": 0.1,
+     "scale": 0.1,
+     "pilotN": null,
+     "clampLo": 0.01,
+     "clampHi": 5
+    },
+    {
+     "field": "augFactor",
+     "distribution": "lognormal",
+     "cv": 0.35,
+     "scale": 0.35,
+     "pilotN": null,
+     "clampLo": 1,
+     "clampHi": 20
+    }
+   ]
+  },
+  "build": "pathology-ai-sample-size-calculator.html",
+  "buildSha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+ },
+ {
+  "phase": "fine-tuning-foundation",
+  "total": 120,
+  "shown": {
+   "clicked": true,
+   "lo": 116,
+   "median": 124,
+   "hi": 406,
+   "status": "ok",
+   "K": 500,
+   "seed": 42,
+   "counts": {
+    "attempted": 500,
+    "finite": 500,
+    "unattainable": 0,
+    "unresolved": 0,
+    "failed": 0
+   },
+   "priorFields": [
+    "DEFF",
+    "lc_alpha",
+    "lc_beta",
+    "augFactor"
+   ],
+   "text": "116 – 406",
+   "sticky": "116 – 406"
+  },
+  "direct": {
+   "K": 500,
+   "lo": 116,
+   "median": 124,
+   "hi": 406,
+   "status": "ok",
+   "counts": {
+    "attempted": 500,
+    "finite": 500,
+    "unattainable": 0,
+    "unresolved": 0,
+    "failed": 0
+   },
+   "prior": [
+    {
+     "field": "DEFF",
+     "distribution": "lognormalExcess",
+     "cv": 0.2,
+     "scale": 0.2,
+     "pilotN": null,
+     "clampLo": 1,
+     "clampHi": 5
+    },
+    {
+     "field": "lc_alpha",
+     "distribution": "lognormal",
+     "cv": 0.15,
+     "scale": 0.15,
+     "pilotN": null,
+     "clampLo": 0.01,
+     "clampHi": 100
+    },
+    {
+     "field": "lc_beta",
+     "distribution": "lognormal",
+     "cv": 0.1,
+     "scale": 0.1,
+     "pilotN": null,
+     "clampLo": 0.01,
+     "clampHi": 5
+    },
+    {
+     "field": "augFactor",
+     "distribution": "lognormal",
+     "cv": 0.35,
+     "scale": 0.35,
+     "pilotN": null,
+     "clampLo": 1,
+     "clampHi": 20
+    }
+   ]
+  },
+  "build": "pathology-ai-sample-size-calculator.html",
+  "buildSha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+ }
+]

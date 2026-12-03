@@ -1,0 +1,11 @@
+page_plans_per_build,28
+page_parity_max_abs_diff,0
+methods_paragraphs_identical_on_both_builds,TRUE
+function_level_parity_max_abs_diff,0
+planning_interval_sentences_complete,56
+calibration_reproduced_byte_for_byte,TRUE
+cells_simulated_again,8
+cell_hypotheses_simulated_again,16
+cell_hypotheses_identical,16
+cell_hypotheses_kept,0
+cell_hypotheses_simulated_in_this_run,54

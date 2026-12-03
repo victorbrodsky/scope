@@ -1,0 +1,12 @@
+designs: 124 (cards 16, grid 108)
+20 of 124 designs (1 s)
+40 of 124 designs (2 s)
+60 of 124 designs (3 s)
+80 of 124 designs (4 s)
+100 of 124 designs (5 s)
+120 of 124 designs (5 s)
+mechanism 1: expected effective events >= floor in 124 of 124 designs; simulated mean within 3 MCSE in 124 of 124
+mechanism 1: P(reach floor) where the floor sets the size: 0.502 to 0.594
+mechanism 2: P(reach floor) where the floor sets the size: 0.518 to 1.000
+patient-level check of mechanism 2: closed form 252.202, simulated 252.619 (MCSE 0.326)
+size for P >= 0.90: enriched defaults 2824 (planned 2625), natural EPV 20 1566 (planned 1455)

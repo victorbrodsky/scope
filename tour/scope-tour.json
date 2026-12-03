@@ -1,0 +1,628 @@
+{
+  "_readme": [
+    "Editable text for the S.C.O.P.E. guided tour (scope-tour.js). Changes take effect on the next page load; no JavaScript edits needed.",
+    "Edit 'title', 'text' and 'tip' freely. Plain text; wrap words in **double asterisks** for bold. Keep each 'text' to roughly 15-40 words so tooltips fit on phones held sideways.",
+    "'tip' is an optional one-line note aimed at one kind of reader: { label, text }.",
+    "Stops play in the order they appear under 'steps'. Delete an entry to drop that stop; move an entry to reorder. Stop ids must match ids known to scope-tour.js. Stops whose page element is not shown for the current study design are skipped automatically.",
+    "'narration' is the script recorded into the audio file. Editing it does NOT change the audio: regenerate that clip (see scope-tour-narration.json) and run rebuild-audio.py, which rewrites audio.segments here.",
+    "demoPreset is the preset the tour loads to demonstrate the calculator (the visitor's own settings are restored when the tour ends).",
+    "modal.keys is the keyboard hint in the start dialog, shown only on devices with a mouse or trackpad. Write a key as [[Esc]] to show it as a key cap."
+  ],
+  "version": 1,
+  "demoPreset": "autonomous-lab-ai-fda-clearance-prostate-01-validation",
+  "modal": {
+    "title": "Take the tour",
+    "intro": "A guided look at S.C.O.P.E., from picking a preset to reading, defending and sharing your results. It takes about four and a half minutes.",
+    "autoLabel": "Play the narrated tour",
+    "autoHint": "Sit back. It moves along by itself, with voice narration.",
+    "manualLabel": "Step through it myself",
+    "manualHint": "No narration. Use Next and Back at your own pace.",
+    "soundOn": "Narration sound: on",
+    "soundOff": "Narration sound: off",
+    "note": "Leave at any time with the ✕ button, the Esc key, or a click on the darkened page. The tour loads a sample preset and puts your own settings back when it ends.",
+    "keys": "Keyboard: [[→]] next stop, [[←]] back, [[Esc]] leave. Page Down and Page Up work too.",
+    "loadingAudio": "Loading narration…"
+  },
+  "ui": {
+    "next": "Next",
+    "back": "Back",
+    "finish": "Finish",
+    "close": "Exit the tour",
+    "pause": "Pause",
+    "play": "Resume",
+    "mute": "Mute narration",
+    "unmute": "Turn narration on",
+    "stepOf": "{n} of {total}"
+  },
+  "steps": {
+    "welcome": {
+      "title": "Welcome to S.C.O.P.E.",
+      "text": "S.C.O.P.E. works out how many samples a pathology-AI study needs (to train, validate, verify or monitor a model) and shows the math behind every answer. It works on phones, tablets and desktops.",
+      "narration": "[warmly] Welcome to SCOPE! It tells you how many samples your pathology AI study needs, on any device. Let's take a quick tour."
+    },
+    "preset": {
+      "title": "Start with a preset",
+      "text": "Type a marker or scenario (HER2, Gleason, prognosis…) and pick a preset. It fills in every field with values from the published literature and cites its sources. For this tour we load a prostate-cancer validation study.",
+      "tip": {
+        "label": "AI developers",
+        "text": "A preset is a defensible starting point. Adjust from there."
+      },
+      "narration": "Start with a preset: type a marker, like her two, and pick a scenario. Every field fills in with cited values."
+    },
+    "shyPreset": {
+      "title": "Presets follow you",
+      "text": "Once you scroll down, this slim bar appears at the top. Its menu switches presets from anywhere on the page.",
+      "narration": "Scroll down, and this bar keeps presets one tap away."
+    },
+    "phase": {
+      "title": "Phase",
+      "text": "Where is the AI in its life? **Training** or **fine-tuning** a model, **validating** it before clinical use, or **verifying** a manufacturer's claim in your own lab.",
+      "tip": {
+        "label": "Pathologists",
+        "text": "Checking a vendor's AI in your lab? Choose Verification: SaMD for software, IVD for a test kit."
+      },
+      "narration": "Study design starts with the phase: are you training, validating, or verifying an AI?"
+    },
+    "mode": {
+      "title": "Mode",
+      "text": "What the AI does. **Autonomous**: it issues results on its own. **Assistive**: a pathologist reads every case with its help. **Hybrid**: some cases go each way.",
+      "narration": "Mode: does the AI work alone, assist a pathologist, or both?"
+    },
+    "timing": {
+      "title": "Timing",
+      "text": "A first-time deployment, or ongoing monitoring after launch: periodic re-tests, or continuous case-by-case checks that catch performance drift.",
+      "narration": "Timing: first deployment, or ongoing monitoring to catch drift."
+    },
+    "style": {
+      "title": "Statistical style",
+      "text": "**FDA-style** asks “Can we prove it is good enough?” (a non-inferiority test). **CAP-style** asks “How precisely can we measure it?” (a confidence-interval estimate).",
+      "narration": "FDA style asks, is it good enough? CAP style asks, how precisely can we measure it?"
+    },
+    "outcome": {
+      "title": "Output type",
+      "text": "What the AI produces: one diagnosis, several labels, an ordered grade, a continuous score, or a time-to-event (survival) prediction.",
+      "narration": "Output type: what the AI produces, from a diagnosis to a survival prediction."
+    },
+    "sampling": {
+      "title": "Sampling design",
+      "text": "**Enriched**: deliberately collect extra rare cases. **Natural**: take cases at their real-world frequency. Natural sampling is simpler, but usually needs far more cases.",
+      "narration": "Sampling: enrich with rare cases, or take cases as they naturally come."
+    },
+    "perfMetric": {
+      "title": "Performance metric",
+      "text": "The yardstick the study is judged by: sensitivity and specificity, balanced accuracy, F1, AUROC and more. This preset uses AUROC.",
+      "narration": "Then, the metric your study is judged by…"
+    },
+    "multTest": {
+      "title": "Multiple-testing correction",
+      "text": "Testing several claims at once raises the odds of a lucky false positive. A correction keeps the overall error rate where you set it.",
+      "narration": "and a correction, shown when applicable, for testing several claims at once."
+    },
+    "inputs": {
+      "title": "§02 · Input parameters",
+      "text": "Only the fields your study design uses are shown. They appear and disappear as the design changes. **Reset** restores the preset's values.",
+      "tip": {
+        "label": "Biostatisticians",
+        "text": "α, power, margins and variance inputs map to the standard quantities, and every method is cited."
+      },
+      "narration": "Input parameters: only the fields your design needs appear."
+    },
+    "power": {
+      "title": "Power",
+      "text": "The chance your study succeeds if the AI really performs as expected. 0.90 means a 90% chance. More power needs more samples.",
+      "narration": "Power is your study's chance of success. More power means more samples."
+    },
+    "margin": {
+      "title": "Non-inferiority margin",
+      "text": "How much worse than the benchmark you would still accept (for an AUROC endpoint, the floor AUROC₀ below the anticipated AUROC₁). A tighter (smaller) margin makes a stronger claim and needs more samples.",
+      "narration": "The margin is how much worse than the benchmark you'd accept. Tighter margins need more samples."
+    },
+    "help": {
+      "title": "Definitions on demand",
+      "text": "Hover over or tap any **?** (or a symbol such as 1 − β) to open its glossary definition. Tap again, or anywhere else, to close it.",
+      "narration": "Hover or tap any question mark for a definition."
+    },
+    "stepper": {
+      "title": "Steppers, ranges & checks",
+      "text": "Type a value or use **−** and **+**. The note below explains the field and shows its allowed range. Out-of-range entries are kept but flagged, and no result appears until they are fixed.",
+      "narration": "Type a value, or use plus and minus. Out-of-range values are flagged, never silently changed."
+    },
+    "table": {
+      "title": "Per-class table",
+      "text": "One row per class, label, grade, bin or risk stratum. Name each row and set its prevalence and per-row targets. The title adapts: per-class, per-label, per-ordinal, per-bin or per-stratum.",
+      "tip": {
+        "label": "Biostatisticians new to pathology",
+        "text": "This is the case mix: the familiar prevalence and stratum-weight inputs."
+      },
+      "narration": "This table sets per-class values, like each class's prevalence."
+    },
+    "coverage": {
+      "title": "Coverage & Q",
+      "text": "A coverage below 1 lets the AI skip cases it is unsure about. More columns then appear: margin of error, target accuracy, and **Q**, the share of cases a person re-checks. In Hybrid mode, Q is the share routed to a pathologist.",
+      "narration": "Lower coverage, and more columns appear, like Q, the share of cases a person rechecks."
+    },
+    "uiConfig": {
+      "title": "§03 · Uncertainty intervals",
+      "text": "Every result comes with a range. Here, advanced users set how uncertain each input is. S.C.O.P.E. then re-runs the calculation hundreds of times to see how far the answer could move.",
+      "narration": "Every result comes with a range. Here, experts can tune the uncertainty behind it."
+    },
+    "stickyBar": {
+      "title": "Results stay in view",
+      "text": "This bar keeps the key numbers on screen while you change the design or inputs. Tap it to jump to the full results.",
+      "narration": "This bar keeps your key numbers in view while you adjust."
+    },
+    "perClassMin": {
+      "title": "§04 · Results: per-class minimum",
+      "text": "Results update the moment anything changes. The **per-class minimum** is the fewest cases each class needs for the statistics to hold.",
+      "narration": "Results update instantly. The per-class minimum is the fewest cases each class needs…"
+    },
+    "totalCohort": {
+      "title": "Total cohort & its range",
+      "text": "The number to plan around: all classes combined, after real-world losses such as dropouts. The **95% UI** range shows how far it could move if your assumptions are off. Its mark shows how it was computed (✓ exact, ~ quick estimate, = simulation).",
+      "narration": "and the total cohort is the number to plan around. The range below shows how much it could shift."
+    },
+    "opPoint": {
+      "title": "Operating-point summary",
+      "text": "Sensitivity, specificity and prevalence together pin down every other classic metric (PPV, NPV, F1, MCC and more). Each card shows its formula and confidence interval.",
+      "narration": "The operating-point summary translates your targets into other familiar metrics."
+    },
+    "activeFormula": {
+      "title": "Active formula",
+      "text": "The exact calculation being run, step by step, in plain text.",
+      "tip": {
+        "label": "Methods reviewers",
+        "text": "Every number on the cards can be traced from here."
+      },
+      "narration": "SCOPE always shows its work: here's the exact formula…"
+    },
+    "semantic": {
+      "title": "Semantic formula",
+      "text": "The same math, typeset with meaningful symbols so it reads like a textbook equation.",
+      "narration": "the same math in clear symbols…"
+    },
+    "semanticValues": {
+      "title": "Semantic formula with current values",
+      "text": "Your numbers plugged in, ending at the exact value on the result card, so anyone can check it.",
+      "narration": "and with your numbers plugged in."
+    },
+    "methodsFields": {
+      "title": "§05 · Justification & methods",
+      "text": "Optionally add your system's name, the reference standard and whether this is the primary endpoint. These only change the wording, never the numbers.",
+      "narration": "Next, SCOPE drafts your methods paragraph…"
+    },
+    "methodsOut": {
+      "title": "Your draft paragraph",
+      "text": "A ready-to-review sample-size justification for a protocol or paper. The copy button copies it, with its references, to the clipboard.",
+      "narration": "ready to review, and copy in one click."
+    },
+    "limited": {
+      "title": "§06 · Limited-sample scenario",
+      "text": "Have fewer samples than recommended? Enter what you actually have, and S.C.O.P.E. works backward to show what you can still claim.",
+      "narration": "Have fewer cases? This section works backward from what you have."
+    },
+    "shortfall": {
+      "title": "Enter what you have",
+      "text": "We just cut this class's **Available** count in half. The card now flags the shortfall and explains in plain words which claim is still defensible.",
+      "narration": "Let's halve this class's count. The card flags the shortfall, and explains what you can still claim."
+    },
+    "slider": {
+      "title": "Margin ↔ power trade-off",
+      "text": "With fewer samples, something has to give. The slider shows the margin you can claim (δ) and the power that comes with it.",
+      "narration": "This slider trades the margin you can claim against power."
+    },
+    "sliderMove": {
+      "title": "Trade a little power",
+      "text": "Accept **80%** power instead of 90% and watch δ shrink: with the same samples, you can claim a tighter margin.",
+      "narration": "Accept eighty percent power instead of ninety… and watch the margin tighten."
+    },
+    "glossary": {
+      "title": "§07 · Glossary",
+      "text": "Hundreds of terms, each explained in plain language. Expand them all, or open just the one you need.",
+      "tip": {
+        "label": "Students & newcomers",
+        "text": "New to statistics? Start here and with the ? icons."
+      },
+      "narration": "The glossary explains hundreds of terms in plain language."
+    },
+    "glossEntry": {
+      "title": "Inside an entry",
+      "text": "Entries follow one pattern: **What it is**, why it matters (or why the default works), its **effect on n** (the sample size), and **Read more** with a source link.",
+      "narration": "Each entry covers what it is, why it matters, its effect on sample size, and where to read more."
+    },
+    "patients": {
+      "title": "§08 · A note for patients",
+      "text": "A plain-language explanation of why study size matters to the people whose care these AI tools affect.",
+      "narration": "There's even a note for patients, on why these numbers matter."
+    },
+    "references": {
+      "title": "§09 · References",
+      "text": "Over 430 numbered references, each followed by a link to the source (PubMed, DOI or publisher).",
+      "narration": "Over four hundred thirty references, each linked to its source, back every method."
+    },
+    "safety": {
+      "title": "§10 · Safety notice",
+      "text": "S.C.O.P.E. is a planning aid. It does not replace review by a biostatistician, regulatory expert or laboratory director. Read this before relying on a result.",
+      "narration": "And remember: SCOPE supports planning, but doesn't replace a biostatistician's review."
+    },
+    "backTop": {
+      "title": "Back to the top",
+      "text": "Use this button, or tap **S.C.O.P.E.** in the top bar from anywhere, to return to the top of the page.",
+      "narration": "To jump back up, use this button… or tap SCOPE in the top bar, from anywhere."
+    },
+    "unitSave": {
+      "title": "Diagnostic unit & save/load",
+      "text": "The **diagnostic unit** sets what one sample means (part, slide, patch, cell, patient…). Presets pick the unit that fits the study. Beside it, **download** your whole setup as a file, or **upload** one to restore it.",
+      "narration": "The diagnostic unit sets what one sample means. Beside it, save your setup to a file, or load one."
+    },
+    "releaseNotes": {
+      "title": "Release notes",
+      "text": "Every version, newest first, with tagged fixes and features. The notes are large, so they load only when you open them and fold away with one click.",
+      "narration": "Release notes list every version, newest first, loading only when opened."
+    },
+    "annotations": {
+      "title": "Hide or show explanations",
+      "text": "This button hides most explanatory text for a compact view of just inputs and results. Tap it again to bring the explanations back.",
+      "narration": "This button hides the explanations for a compact view, and brings them back."
+    },
+    "toc": {
+      "title": "Table of contents",
+      "text": "The menu button opens this panel. Jump straight to any section; collapsed sections open automatically.",
+      "narration": "The menu opens the table of contents."
+    },
+    "readability": {
+      "title": "Readability mode",
+      "text": "Larger, higher-contrast text. It switches on automatically on phones. On bigger screens, turn it off to fit more on the page.",
+      "narration": "Readability mode enlarges text. It's on automatically on phones; turn it off on big screens to see more."
+    },
+    "liveCi": {
+      "title": "Live confidence intervals",
+      "text": "When on, the simulated ranges under each result keep updating in the background as you edit. Turn it off for snappier editing on slower devices.",
+      "narration": "/laɪv/ intervals keep the ranges updating as you work."
+    },
+    "tocSaveLoad": {
+      "title": "Save & load, here too",
+      "text": "The same download and upload buttons. A setup is saved as a small, checksummed **JSON** file that records every input and the results.",
+      "narration": "Save and load are here too, as a small JSON file."
+    },
+    "shareLink": {
+      "title": "Share a link",
+      "text": "Copies a link that rebuilds this exact setup. Paste it into an email, chat or text message.",
+      "tip": {
+        "label": "Regulators",
+        "text": "Open a submitter's link or value-set file and confirm the same cohort and interval."
+      },
+      "narration": "Copy a link to your exact setup, for an email, chat, or text."
+    },
+    "manual": {
+      "title": "User manual",
+      "text": "The full manual opens in a new tab, with reading paths for students, pathologists, AI developers, biostatisticians and regulators.",
+      "narration": "The manual has reading paths for every role, from pathologist to regulator."
+    },
+    "sharePreview": {
+      "title": "Review before you share",
+      "text": "Lists exactly which values a shared link will carry, and copies that link too.",
+      "narration": "And you can preview exactly what a shared link contains."
+    },
+    "finish": {
+      "title": "You're all set!",
+      "text": "Replay the tour any time with **Show me!**. Now pick a preset and explore. Every number updates as you go.",
+      "narration": "[excited] That's the tour! Replay it any time with Show me. Now pick a preset, and explore!"
+    }
+  },
+  "audio": {
+    "sources": [
+      {
+        "src": "scope-tour.m4a?v=f47fbbfcfa",
+        "type": "audio/mp4; codecs=\"mp4a.40.2\""
+      },
+      {
+        "src": "scope-tour.mp3?v=e34ac32861",
+        "type": "audio/mpeg"
+      }
+    ],
+    "voice": "ElevenLabs voice lxYfHSkYm1EzQzGhdbfc, model eleven_v4",
+    "segments": {
+      "welcome": [
+        0.12,
+        7.947
+      ],
+      "preset": [
+        8.467,
+        16.435
+      ],
+      "shyPreset": [
+        16.955,
+        20.914
+      ],
+      "phase": [
+        21.434,
+        27.646
+      ],
+      "mode": [
+        28.166,
+        33.226
+      ],
+      "timing": [
+        33.746,
+        38.643
+      ],
+      "style": [
+        39.163,
+        46.635
+      ],
+      "outcome": [
+        47.155,
+        53.055
+      ],
+      "sampling": [
+        53.575,
+        59.214
+      ],
+      "perfMetric": [
+        59.734,
+        62.646
+      ],
+      "multTest": [
+        63.166,
+        67.927
+      ],
+      "inputs": [
+        68.447,
+        72.703
+      ],
+      "power": [
+        73.223,
+        78.493
+      ],
+      "margin": [
+        79.013,
+        85.173
+      ],
+      "help": [
+        85.693,
+        88.86
+      ],
+      "stepper": [
+        89.38,
+        96.831
+      ],
+      "table": [
+        97.351,
+        101.826
+      ],
+      "coverage": [
+        102.346,
+        108.658
+      ],
+      "uiConfig": [
+        109.178,
+        115.052
+      ],
+      "stickyBar": [
+        115.572,
+        118.887
+      ],
+      "perClassMin": [
+        119.407,
+        125.702
+      ],
+      "totalCohort": [
+        126.222,
+        132.385
+      ],
+      "opPoint": [
+        132.905,
+        137.716
+      ],
+      "activeFormula": [
+        138.236,
+        141.906
+      ],
+      "semantic": [
+        142.426,
+        144.817
+      ],
+      "semanticValues": [
+        145.337,
+        147.325
+      ],
+      "methodsFields": [
+        147.845,
+        150.848
+      ],
+      "methodsOut": [
+        151.368,
+        154.432
+      ],
+      "limited": [
+        154.952,
+        159.419
+      ],
+      "shortfall": [
+        159.939,
+        166.126
+      ],
+      "slider": [
+        166.646,
+        170.22
+      ],
+      "sliderMove": [
+        170.74,
+        175.65
+      ],
+      "glossary": [
+        176.17,
+        180.026
+      ],
+      "glossEntry": [
+        180.546,
+        187.084
+      ],
+      "patients": [
+        187.604,
+        191.321
+      ],
+      "references": [
+        191.841,
+        197.316
+      ],
+      "safety": [
+        197.836,
+        203.848
+      ],
+      "backTop": [
+        204.368,
+        210.283
+      ],
+      "unitSave": [
+        210.803,
+        218.043
+      ],
+      "releaseNotes": [
+        218.563,
+        223.861
+      ],
+      "annotations": [
+        224.381,
+        229.147
+      ],
+      "toc": [
+        229.667,
+        232.154
+      ],
+      "readability": [
+        232.674,
+        240.138
+      ],
+      "liveCi": [
+        240.658,
+        243.982
+      ],
+      "tocSaveLoad": [
+        244.502,
+        248.362
+      ],
+      "shareLink": [
+        248.882,
+        253.484
+      ],
+      "manual": [
+        254.004,
+        259.031
+      ],
+      "sharePreview": [
+        259.551,
+        262.962
+      ],
+      "finish": [
+        263.482,
+        269.191
+      ]
+    },
+    "clipDir": "audio-segments/small",
+    "clipPadL": 0.12,
+    "clips": {
+      "welcome": "01-welcome",
+      "preset": "02-preset",
+      "shyPreset": "03-shyPreset",
+      "phase": "04-phase",
+      "mode": "05-mode",
+      "timing": "06-timing",
+      "style": "07-style",
+      "outcome": "08-outcome",
+      "sampling": "09-sampling",
+      "perfMetric": "10-perfMetric",
+      "multTest": "11-multTest",
+      "inputs": "12-inputs",
+      "power": "13-power",
+      "margin": "14-margin",
+      "help": "15-help",
+      "stepper": "16-stepper",
+      "table": "17-table",
+      "coverage": "18-coverage",
+      "uiConfig": "19-uiConfig",
+      "stickyBar": "20-stickyBar",
+      "perClassMin": "21-perClassMin",
+      "totalCohort": "22-totalCohort",
+      "opPoint": "23-opPoint",
+      "activeFormula": "24-activeFormula",
+      "semantic": "25-semantic",
+      "semanticValues": "26-semanticValues",
+      "methodsFields": "27-methodsFields",
+      "methodsOut": "28-methodsOut",
+      "limited": "29-limited",
+      "shortfall": "30-shortfall",
+      "slider": "31-slider",
+      "sliderMove": "32-sliderMove",
+      "glossary": "33-glossary",
+      "glossEntry": "34-glossEntry",
+      "patients": "35-patients",
+      "references": "36-references",
+      "safety": "37-safety",
+      "backTop": "38-backTop",
+      "unitSave": "39-unitSave",
+      "releaseNotes": "40-releaseNotes",
+      "annotations": "41-annotations",
+      "toc": "42-toc",
+      "readability": "43-readability",
+      "liveCi": "44-liveCi",
+      "tocSaveLoad": "45-tocSaveLoad",
+      "shareLink": "46-shareLink",
+      "manual": "47-manual",
+      "sharePreview": "48-sharePreview",
+      "finish": "49-finish"
+    },
+    "clipVersions": {
+      "welcome": "c966ff564c",
+      "preset": "7fc342b35b",
+      "shyPreset": "7bbf54b09b",
+      "phase": "61d8ad7d2e",
+      "mode": "522f9d08a3",
+      "timing": "733b92941e",
+      "style": "6103be96f3",
+      "outcome": "007d490924",
+      "sampling": "9a83618644",
+      "perfMetric": "df00d21d2d",
+      "multTest": "410ff148f1",
+      "inputs": "a743a7a0d5",
+      "power": "09dda95503",
+      "margin": "686c03e5b9",
+      "help": "174611d6e9",
+      "stepper": "74336944c9",
+      "table": "3a9a906f93",
+      "coverage": "024cc8c239",
+      "uiConfig": "42a9d60e63",
+      "stickyBar": "507ce6fcea",
+      "perClassMin": "81d8ff6cb2",
+      "totalCohort": "940ee5718a",
+      "opPoint": "1b47eb331d",
+      "activeFormula": "fcdf216e65",
+      "semantic": "9164df45f1",
+      "semanticValues": "6a258e17c3",
+      "methodsFields": "fa1450f8f1",
+      "methodsOut": "11d833a873",
+      "limited": "9a6e4fef91",
+      "shortfall": "18710c9c15",
+      "slider": "f2f2a349c3",
+      "sliderMove": "a895a7432a",
+      "glossary": "c8374a4d5d",
+      "glossEntry": "64df68ca13",
+      "patients": "05b5ed8ce3",
+      "references": "1244424633",
+      "safety": "2e9f15258a",
+      "backTop": "a9779c16a8",
+      "unitSave": "3a7c77658a",
+      "releaseNotes": "142f0e9620",
+      "annotations": "16274a802c",
+      "toc": "801779c6c3",
+      "readability": "0345f0c7af",
+      "liveCi": "dc5ea6f6d5",
+      "tocSaveLoad": "859c4a937d",
+      "shareLink": "fde43be7b7",
+      "manual": "af931612a4",
+      "sharePreview": "08bee66038",
+      "finish": "7ec48f8dc6"
+    },
+    "totalSeconds": 269.59
+  }
+}

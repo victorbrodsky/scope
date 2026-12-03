@@ -1,0 +1,8148 @@
+{
+  "pathology-ai-sample-size-calculator.html": {
+    "version": "93.360",
+    "readers": [
+      {
+        "J": 3,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "unattainable",
+        "N": null,
+        "best": 0.6399077156609768,
+        "N_hillis": null
+      },
+      {
+        "J": 3,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "unattainable",
+        "N": null,
+        "best": 0.6181862905261518,
+        "N_hillis": null
+      },
+      {
+        "J": 3,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "unattainable",
+        "N": null,
+        "best": 0.7003974974958882,
+        "N_hillis": null
+      },
+      {
+        "J": 3,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 159,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 3,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 3,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 712,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 3,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "unattainable",
+        "N": null,
+        "best": 0.6183874279311775,
+        "N_hillis": null
+      },
+      {
+        "J": 3,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "unattainable",
+        "N": null,
+        "best": 0.6182486367172341,
+        "N_hillis": null
+      },
+      {
+        "J": 3,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "unattainable",
+        "N": null,
+        "best": 0.6183180247962607,
+        "N_hillis": null
+      },
+      {
+        "J": 3,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "unattainable",
+        "N": null
+      },
+      {
+        "J": 4,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 410,
+        "best": null,
+        "N_hillis": 361
+      },
+      {
+        "J": 4,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 2747,
+        "best": null,
+        "N_hillis": 2747
+      },
+      {
+        "J": 4,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 1434,
+        "best": null,
+        "N_hillis": 1305
+      },
+      {
+        "J": 4,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 138,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 4,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 4,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 657,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 4,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 529,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 4,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 2114,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 4,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 1057,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 4,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "unattainable",
+        "N": null
+      },
+      {
+        "J": 5,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 222,
+        "best": null,
+        "N_hillis": 213
+      },
+      {
+        "J": 5,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 1076,
+        "best": null,
+        "N_hillis": 1076
+      },
+      {
+        "J": 5,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 972,
+        "best": null,
+        "N_hillis": 944
+      },
+      {
+        "J": 5,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 126,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 5,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 5,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 624,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 5,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 166,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 5,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 828,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 5,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 332,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 5,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "unattainable",
+        "N": null
+      },
+      {
+        "J": 6,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 173,
+        "best": null,
+        "N_hillis": 170
+      },
+      {
+        "J": 6,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 766,
+        "best": null,
+        "N_hillis": 766
+      },
+      {
+        "J": 6,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 825,
+        "best": null,
+        "N_hillis": 814
+      },
+      {
+        "J": 6,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 118,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 6,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 6,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 602,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 6,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 99,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 6,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 590,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 6,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 197,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 6,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "unattainable",
+        "N": null
+      },
+      {
+        "J": 7,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 150,
+        "best": null,
+        "N_hillis": 148
+      },
+      {
+        "J": 7,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 637,
+        "best": null,
+        "N_hillis": 637
+      },
+      {
+        "J": 7,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 750,
+        "best": null,
+        "N_hillis": 744
+      },
+      {
+        "J": 7,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 112,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 7,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 7,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 587,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 7,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 70,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 7,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 490,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 7,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 140,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 7,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "unattainable",
+        "N": null
+      },
+      {
+        "J": 8,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 135,
+        "best": null,
+        "N_hillis": 134
+      },
+      {
+        "J": 8,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 566,
+        "best": null,
+        "N_hillis": 566
+      },
+      {
+        "J": 8,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 703,
+        "best": null,
+        "N_hillis": 700
+      },
+      {
+        "J": 8,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 107,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 8,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 8,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 575,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 8,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 55,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 8,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 436,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 8,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 109,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 8,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "unattainable",
+        "N": null
+      },
+      {
+        "J": 9,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 126,
+        "best": null,
+        "N_hillis": 125
+      },
+      {
+        "J": 9,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 521,
+        "best": null,
+        "N_hillis": 521
+      },
+      {
+        "J": 9,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 672,
+        "best": null,
+        "N_hillis": 670
+      },
+      {
+        "J": 9,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 104,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 9,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 9,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 566,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 9,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 45,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 9,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 401,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 9,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 90,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 9,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "unattainable",
+        "N": null
+      },
+      {
+        "J": 10,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 119,
+        "best": null,
+        "N_hillis": 119
+      },
+      {
+        "J": 10,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 491,
+        "best": null,
+        "N_hillis": 491
+      },
+      {
+        "J": 10,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 649,
+        "best": null,
+        "N_hillis": 647
+      },
+      {
+        "J": 10,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 101,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 10,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 10,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 559,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 10,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 38,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 10,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 378,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 10,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 76,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 10,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "unattainable",
+        "N": null
+      },
+      {
+        "J": 11,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 114,
+        "best": null,
+        "N_hillis": 114
+      },
+      {
+        "J": 11,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 468,
+        "best": null,
+        "N_hillis": 468
+      },
+      {
+        "J": 11,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 631,
+        "best": null,
+        "N_hillis": 630
+      },
+      {
+        "J": 11,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 99,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 11,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 11,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 553,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 11,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 33,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 11,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 361,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 11,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 66,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 11,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "unattainable",
+        "N": null
+      },
+      {
+        "J": 12,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 110,
+        "best": null,
+        "N_hillis": 110
+      },
+      {
+        "J": 12,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 451,
+        "best": null,
+        "N_hillis": 451
+      },
+      {
+        "J": 12,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 617,
+        "best": null,
+        "N_hillis": 616
+      },
+      {
+        "J": 12,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 97,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 12,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 12,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 548,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 12,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 29,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 12,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 347,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 12,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 58,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 12,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "ok",
+        "N": 5238
+      },
+      {
+        "J": 13,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 107,
+        "best": null,
+        "N_hillis": 107
+      },
+      {
+        "J": 13,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 438,
+        "best": null,
+        "N_hillis": 438
+      },
+      {
+        "J": 13,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 606,
+        "best": null,
+        "N_hillis": 605
+      },
+      {
+        "J": 13,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 95,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 13,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 13,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 544,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 13,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 26,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 13,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 337,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 13,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 52,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 13,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "ok",
+        "N": 307
+      },
+      {
+        "J": 14,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 104,
+        "best": null,
+        "N_hillis": 104
+      },
+      {
+        "J": 14,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 427,
+        "best": null,
+        "N_hillis": 427
+      },
+      {
+        "J": 14,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 596,
+        "best": null,
+        "N_hillis": 596
+      },
+      {
+        "J": 14,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 94,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 14,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 14,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 540,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 14,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 24,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 14,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 329,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 14,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 47,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 14,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "ok",
+        "N": 159
+      },
+      {
+        "J": 15,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 102,
+        "best": null,
+        "N_hillis": 102
+      },
+      {
+        "J": 15,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 418,
+        "best": null,
+        "N_hillis": 418
+      },
+      {
+        "J": 15,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 589,
+        "best": null,
+        "N_hillis": 588
+      },
+      {
+        "J": 15,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 92,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 15,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 15,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 537,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 15,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 22,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 15,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 322,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 15,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 43,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 15,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "ok",
+        "N": 107
+      },
+      {
+        "J": 16,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 100,
+        "best": null,
+        "N_hillis": 100
+      },
+      {
+        "J": 16,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 411,
+        "best": null,
+        "N_hillis": 411
+      },
+      {
+        "J": 16,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 582,
+        "best": null,
+        "N_hillis": 581
+      },
+      {
+        "J": 16,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 91,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 16,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 16,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 534,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 16,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 20,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 16,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 316,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 16,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 40,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 16,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "ok",
+        "N": 81
+      },
+      {
+        "J": 17,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 99,
+        "best": null,
+        "N_hillis": 98
+      },
+      {
+        "J": 17,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 405,
+        "best": null,
+        "N_hillis": 405
+      },
+      {
+        "J": 17,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 576,
+        "best": null,
+        "N_hillis": 576
+      },
+      {
+        "J": 17,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 90,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 17,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 17,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 532,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 17,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 19,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 17,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 311,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 17,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 37,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 17,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "ok",
+        "N": 65
+      },
+      {
+        "J": 18,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 97,
+        "best": null,
+        "N_hillis": 97
+      },
+      {
+        "J": 18,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 399,
+        "best": null,
+        "N_hillis": 399
+      },
+      {
+        "J": 18,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 571,
+        "best": null,
+        "N_hillis": 571
+      },
+      {
+        "J": 18,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 90,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 18,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 18,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 530,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 18,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 18,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 18,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 307,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 18,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 35,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 18,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "ok",
+        "N": 54
+      },
+      {
+        "J": 19,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 96,
+        "best": null,
+        "N_hillis": 96
+      },
+      {
+        "J": 19,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 394,
+        "best": null,
+        "N_hillis": 394
+      },
+      {
+        "J": 19,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 566,
+        "best": null,
+        "N_hillis": 566
+      },
+      {
+        "J": 19,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 89,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 19,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 19,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 528,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 19,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 16,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 19,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 304,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 19,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 32,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 19,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "ok",
+        "N": 47
+      },
+      {
+        "J": 20,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 95,
+        "best": null,
+        "N_hillis": 95
+      },
+      {
+        "J": 20,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 390,
+        "best": null,
+        "N_hillis": 390
+      },
+      {
+        "J": 20,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 562,
+        "best": null,
+        "N_hillis": 562
+      },
+      {
+        "J": 20,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 88,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 20,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 20,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 526,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 20,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 15,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 20,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 300,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 20,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 30,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 20,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "ok",
+        "N": 41
+      },
+      {
+        "J": 21,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 94,
+        "best": null,
+        "N_hillis": 94
+      },
+      {
+        "J": 21,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 387,
+        "best": null,
+        "N_hillis": 387
+      },
+      {
+        "J": 21,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 559,
+        "best": null,
+        "N_hillis": 558
+      },
+      {
+        "J": 21,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 88,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 21,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 21,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 524,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 21,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 15,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 21,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 298,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 21,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 29,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 21,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "ok",
+        "N": 37
+      },
+      {
+        "J": 22,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 93,
+        "best": null,
+        "N_hillis": 93
+      },
+      {
+        "J": 22,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 383,
+        "best": null,
+        "N_hillis": 383
+      },
+      {
+        "J": 22,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 556,
+        "best": null,
+        "N_hillis": 555
+      },
+      {
+        "J": 22,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 87,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 22,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 22,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 523,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 22,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 14,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 22,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 295,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 22,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 27,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 22,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "ok",
+        "N": 33
+      },
+      {
+        "J": 23,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 92,
+        "best": null,
+        "N_hillis": 92
+      },
+      {
+        "J": 23,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 380,
+        "best": null,
+        "N_hillis": 380
+      },
+      {
+        "J": 23,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 553,
+        "best": null,
+        "N_hillis": 552
+      },
+      {
+        "J": 23,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 87,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 23,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 23,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 522,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 23,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 13,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 23,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 293,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 23,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 26,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 23,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "ok",
+        "N": 30
+      },
+      {
+        "J": 24,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 91,
+        "best": null,
+        "N_hillis": 91
+      },
+      {
+        "J": 24,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 378,
+        "best": null,
+        "N_hillis": 378
+      },
+      {
+        "J": 24,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 550,
+        "best": null,
+        "N_hillis": 550
+      },
+      {
+        "J": 24,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 86,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 24,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 24,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 520,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 24,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 13,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 24,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 291,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 24,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 25,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 24,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "ok",
+        "N": 28
+      },
+      {
+        "J": 25,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 91,
+        "best": null,
+        "N_hillis": 90
+      },
+      {
+        "J": 25,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 375,
+        "best": null,
+        "N_hillis": 375
+      },
+      {
+        "J": 25,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 548,
+        "best": null,
+        "N_hillis": 547
+      },
+      {
+        "J": 25,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 86,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 25,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 25,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 519,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 25,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 12,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 25,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 289,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 25,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 24,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 25,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "ok",
+        "N": 26
+      },
+      {
+        "J": 26,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 90,
+        "best": null,
+        "N_hillis": 90
+      },
+      {
+        "J": 26,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 373,
+        "best": null,
+        "N_hillis": 373
+      },
+      {
+        "J": 26,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 545,
+        "best": null,
+        "N_hillis": 545
+      },
+      {
+        "J": 26,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 85,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 26,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 26,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 518,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 26,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 12,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 26,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 287,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 26,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 23,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 26,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "ok",
+        "N": 24
+      },
+      {
+        "J": 27,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 89,
+        "best": null,
+        "N_hillis": 89
+      },
+      {
+        "J": 27,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 371,
+        "best": null,
+        "N_hillis": 371
+      },
+      {
+        "J": 27,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 543,
+        "best": null,
+        "N_hillis": 543
+      },
+      {
+        "J": 27,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 85,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 27,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 27,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 517,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 27,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 11,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 27,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 286,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 27,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 22,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 27,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "ok",
+        "N": 22
+      },
+      {
+        "J": 28,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 89,
+        "best": null,
+        "N_hillis": 89
+      },
+      {
+        "J": 28,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 369,
+        "best": null,
+        "N_hillis": 369
+      },
+      {
+        "J": 28,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 541,
+        "best": null,
+        "N_hillis": 541
+      },
+      {
+        "J": 28,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 85,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 28,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 28,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 517,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 28,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 11,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 28,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 284,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 28,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 21,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 28,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "ok",
+        "N": 21
+      },
+      {
+        "J": 29,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 88,
+        "best": null,
+        "N_hillis": 88
+      },
+      {
+        "J": 29,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 368,
+        "best": null,
+        "N_hillis": 368
+      },
+      {
+        "J": 29,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 540,
+        "best": null,
+        "N_hillis": 539
+      },
+      {
+        "J": 29,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 84,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 29,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 29,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 516,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 29,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 10,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 29,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 283,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 29,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 20,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 29,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "ok",
+        "N": 20
+      },
+      {
+        "J": 30,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 88,
+        "best": null,
+        "N_hillis": 88
+      },
+      {
+        "J": 30,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 366,
+        "best": null,
+        "N_hillis": 366
+      },
+      {
+        "J": 30,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 538,
+        "best": null,
+        "N_hillis": 538
+      },
+      {
+        "J": 30,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 84,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 30,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 30,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 515,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 30,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 10,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 30,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 282,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 30,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 19,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 30,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "ok",
+        "N": 19
+      },
+      {
+        "J": 3,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "unattainable",
+        "N": null
+      },
+      {
+        "J": 4,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 361
+      },
+      {
+        "J": 5,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 213
+      },
+      {
+        "J": 6,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 170
+      },
+      {
+        "J": 7,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 148
+      },
+      {
+        "J": 8,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 134
+      },
+      {
+        "J": 9,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 125
+      },
+      {
+        "J": 10,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 119
+      },
+      {
+        "J": 11,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 114
+      },
+      {
+        "J": 12,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 110
+      },
+      {
+        "J": 13,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 107
+      },
+      {
+        "J": 14,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 104
+      },
+      {
+        "J": 15,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 102
+      },
+      {
+        "J": 16,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 100
+      },
+      {
+        "J": 17,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 98
+      },
+      {
+        "J": 18,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 97
+      },
+      {
+        "J": 19,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 96
+      },
+      {
+        "J": 20,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 95
+      },
+      {
+        "J": 21,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 94
+      },
+      {
+        "J": 22,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 93
+      },
+      {
+        "J": 23,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 92
+      },
+      {
+        "J": 24,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 91
+      },
+      {
+        "J": 25,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 90
+      },
+      {
+        "J": 26,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 90
+      },
+      {
+        "J": 27,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 89
+      },
+      {
+        "J": 28,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 89
+      },
+      {
+        "J": 29,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 88
+      },
+      {
+        "J": 30,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 88
+      }
+    ],
+    "exactCheck": [
+      {
+        "design": "fully-crossed",
+        "J": 2,
+        "N_hillis": null,
+        "statusHillis": "unattainable",
+        "exactAtHillisN": null,
+        "sizeAtHillisN": null,
+        "N_exact": null,
+        "statusExact": "unattainable",
+        "exactAtN": null,
+        "hillisAtN": null,
+        "sizeAtN": null
+      },
+      {
+        "design": "fully-crossed",
+        "J": 3,
+        "N_hillis": null,
+        "statusHillis": "unattainable",
+        "exactAtHillisN": null,
+        "sizeAtHillisN": null,
+        "N_exact": null,
+        "statusExact": "unattainable",
+        "exactAtN": null,
+        "hillisAtN": null,
+        "sizeAtN": null
+      },
+      {
+        "design": "fully-crossed",
+        "J": 4,
+        "N_hillis": 361,
+        "statusHillis": "ok",
+        "exactAtHillisN": 0.7839766855229843,
+        "sizeAtHillisN": 0.06106805559668804,
+        "N_exact": 410,
+        "statusExact": "ok",
+        "exactAtN": 0.8001764722786193,
+        "hillisAtN": 0.8180578009474514,
+        "sizeAtN": 0.061560055485386775
+      },
+      {
+        "design": "fully-crossed",
+        "J": 5,
+        "N_hillis": 213,
+        "statusHillis": "ok",
+        "exactAtHillisN": 0.7905837849327683,
+        "sizeAtHillisN": 0.05504029638093376,
+        "N_exact": 222,
+        "statusExact": "ok",
+        "exactAtN": 0.8000325797322202,
+        "hillisAtN": 0.8100640980874285,
+        "sizeAtN": 0.05510496877376295
+      },
+      {
+        "design": "fully-crossed",
+        "J": 6,
+        "N_hillis": 170,
+        "statusHillis": "ok",
+        "exactAtHillisN": 0.7956666016713643,
+        "sizeAtHillisN": 0.05302447678973444,
+        "N_exact": 173,
+        "statusExact": "ok",
+        "exactAtN": 0.8004506701757236,
+        "hillisAtN": 0.806487327338263,
+        "sizeAtN": 0.05302661007046509
+      },
+      {
+        "design": "fully-crossed",
+        "J": 7,
+        "N_hillis": 148,
+        "statusHillis": "ok",
+        "exactAtHillisN": 0.7978737367374269,
+        "sizeAtHillisN": 0.052245564171307025,
+        "N_exact": 150,
+        "statusExact": "ok",
+        "exactAtN": 0.8018792696253577,
+        "hillisAtN": 0.8058546874860104,
+        "sizeAtN": 0.05223564384691741
+      },
+      {
+        "design": "fully-crossed",
+        "J": 8,
+        "N_hillis": 134,
+        "statusHillis": "ok",
+        "exactAtHillisN": 0.7977179186662808,
+        "sizeAtHillisN": 0.05196076191219446,
+        "N_exact": 135,
+        "statusExact": "ok",
+        "exactAtN": 0.8000649357054979,
+        "hillisAtN": 0.802880508530798,
+        "sizeAtN": 0.051951013538061815
+      },
+      {
+        "design": "fully-crossed",
+        "J": 9,
+        "N_hillis": 125,
+        "statusHillis": "ok",
+        "exactAtHillisN": 0.7985295838100352,
+        "sizeAtHillisN": 0.05188232044790121,
+        "N_exact": 126,
+        "statusExact": "ok",
+        "exactAtN": 0.8011292530936215,
+        "hillisAtN": 0.803275223343496,
+        "sizeAtN": 0.051868863714607034
+      },
+      {
+        "design": "fully-crossed",
+        "J": 10,
+        "N_hillis": 119,
+        "statusHillis": "ok",
+        "exactAtHillisN": 0.8005351112228861,
+        "sizeAtHillisN": 0.051889801712479165,
+        "N_exact": 119,
+        "statusExact": "ok",
+        "exactAtN": 0.8005351112228861,
+        "hillisAtN": 0.8022766959950169,
+        "sizeAtN": 0.051889801712479165
+      },
+      {
+        "design": "fully-crossed",
+        "J": 11,
+        "N_hillis": 114,
+        "statusHillis": "ok",
+        "exactAtHillisN": 0.8008845191975095,
+        "sizeAtHillisN": 0.051946986322308014,
+        "N_exact": 114,
+        "statusExact": "ok",
+        "exactAtN": 0.8008845191975095,
+        "hillisAtN": 0.8023607721096371,
+        "sizeAtN": 0.051946986322308014
+      },
+      {
+        "design": "fully-crossed",
+        "J": 12,
+        "N_hillis": 110,
+        "statusHillis": "ok",
+        "exactAtHillisN": 0.8009316978577239,
+        "sizeAtHillisN": 0.052022860814680265,
+        "N_exact": 110,
+        "statusExact": "ok",
+        "exactAtN": 0.8009316978577239,
+        "hillisAtN": 0.802232988596778,
+        "sizeAtN": 0.052022860814680265
+      }
+    ],
+    "exactPoints": [
+      {
+        "design": "fully-crossed",
+        "J": 4,
+        "c": 114,
+        "N": 734,
+        "exact": 0.8502769617432961,
+        "hillis": 0.8707103656785797,
+        "size": 0.06358236939742813
+      },
+      {
+        "design": "split-plot G=2",
+        "J": 4,
+        "c": 114,
+        "N": 600,
+        "exact": 0.7312576636351883,
+        "hillis": 0.7364232486792517,
+        "size": 0.06459345481574721
+      },
+      {
+        "design": "case-nested-test",
+        "J": 4,
+        "c": 114,
+        "N": 1305,
+        "exact": 0.7850002675241575,
+        "hillis": 0.8000018918439937,
+        "size": 0.05598059989901762
+      },
+      {
+        "design": "reader-nested",
+        "J": 4,
+        "c": 114,
+        "N": 400,
+        "exact": 0.8110263429414958,
+        "hillis": 0.815257591891934,
+        "size": 0.05396495012819535
+      },
+      {
+        "design": "fully-crossed (residual-scale fixture)",
+        "J": 4,
+        "c": 50,
+        "N": 141,
+        "exact": 0.7872343052032587,
+        "hillis": 0.8006891685856983,
+        "size": 0.054394693716089966
+      },
+      {
+        "design": "fully-crossed (residual-scale fixture)",
+        "J": 6,
+        "c": 50,
+        "N": 107,
+        "exact": 0.7969879947648155,
+        "hillis": 0.8008570718427573,
+        "size": 0.05233148866390378
+      },
+      {
+        "design": "fully-crossed (residual-scale fixture)",
+        "J": 10,
+        "c": 50,
+        "N": 90,
+        "exact": 0.8001205629788135,
+        "hillis": 0.8015159192232268,
+        "size": 0.05265121777872887
+      }
+    ],
+    "rileyPart1": [
+      {
+        "p": 30,
+        "R2adj": 0.7,
+        "mean": 165,
+        "sd": 18,
+        "res": {
+          "status": "ok",
+          "S": 0.9,
+          "delta": 0.05,
+          "mmoe": 1.1,
+          "p": 30,
+          "R2adj": 0.7,
+          "sd": 18,
+          "mean": 165,
+          "n_i": 206,
+          "iApplies": true,
+          "n_ii": 181,
+          "n_iii": 264,
+          "n_iv": 33,
+          "nRiley": 264,
+          "binding": "riley-c-residual-sd",
+          "S_at": 0.9199595986001723,
+          "delta_at": 0.03422053231939164,
+          "mmoe_at": 1.0998482198607495,
+          "ciHalfWidth": 1.1954762552274265,
+          "ciLo": 163.80452374477258,
+          "ciHi": 166.19547625522742,
+          "halfWidthTarget": 16.500000000000014
+        }
+      },
+      {
+        "p": 25,
+        "R2adj": 0.2,
+        "mean": 1.9,
+        "sd": 0.6,
+        "res": {
+          "status": "ok",
+          "S": 0.9,
+          "delta": 0.05,
+          "mmoe": 1.1,
+          "p": 25,
+          "R2adj": 0.2,
+          "sd": 0.6,
+          "mean": 1.9,
+          "n_i": 918,
+          "iApplies": true,
+          "n_ii": 401,
+          "n_iii": 259,
+          "n_iv": 38,
+          "nRiley": 918,
+          "binding": "riley-c-shrinkage",
+          "S_at": 0.9000957907313906,
+          "delta_at": 0.021810250817884406,
+          "mmoe_at": 1.0486683143785258,
+          "ciHalfWidth": 0.034762634292932415,
+          "ciLo": 1.8652373657070676,
+          "ciHi": 1.9347626342929323,
+          "halfWidthTarget": 0.19000000000000017
+        }
+      },
+      {
+        "p": 10,
+        "R2adj": 0.15,
+        "mean": 20,
+        "sd": 20,
+        "res": {
+          "status": "ok",
+          "S": 0.9,
+          "delta": 0.05,
+          "mmoe": 1.1,
+          "p": 10,
+          "R2adj": 0.15,
+          "sd": 20,
+          "mean": 20,
+          "n_i": 430,
+          "iApplies": true,
+          "n_ii": 171,
+          "n_iii": 244,
+          "n_iv": 330,
+          "nRiley": 430,
+          "binding": "riley-c-shrinkage",
+          "S_at": 0.9000313892147923,
+          "delta_at": 0.019813519813519812,
+          "mmoe_at": 1.072627734018328,
+          "ciHalfWidth": 1.747871974406977,
+          "ciLo": 18.252128025593024,
+          "ciHi": 21.747871974406976,
+          "halfWidthTarget": 2.0000000000000018
+        }
+      },
+      {
+        "p": 15,
+        "R2adj": 0.3,
+        "mean": 50,
+        "sd": 15,
+        "res": {
+          "status": "ok",
+          "S": 0.9,
+          "delta": 0.05,
+          "mmoe": 1.1,
+          "p": 15,
+          "R2adj": 0.3,
+          "sd": 15,
+          "mean": 50,
+          "n_i": 322,
+          "iApplies": true,
+          "n_ii": 211,
+          "n_iii": 249,
+          "n_iv": 30,
+          "nRiley": 322,
+          "binding": "riley-c-shrinkage",
+          "S_at": 0.9001988122322359,
+          "delta_at": 0.03271028037383177,
+          "mmoe_at": 1.0860428831321074,
+          "ciHalfWidth": 1.3761999706510013,
+          "ciLo": 48.623800029349,
+          "ciHi": 51.376199970651,
+          "halfWidthTarget": 5.000000000000004
+        }
+      },
+      {
+        "p": 5,
+        "R2adj": 0.5,
+        "mean": 10,
+        "sd": 20,
+        "res": {
+          "status": "ok",
+          "S": 0.9,
+          "delta": 0.05,
+          "mmoe": 1.1,
+          "p": 5,
+          "R2adj": 0.5,
+          "sd": 20,
+          "mean": 10,
+          "n_i": 36,
+          "iApplies": true,
+          "n_ii": 51,
+          "n_iii": 239,
+          "n_iv": 771,
+          "nRiley": 771,
+          "binding": "riley-c-intercept",
+          "S_at": 0.9944386698813847,
+          "delta_at": 0.003246753246753247,
+          "mmoe_at": 1.0527576788751094,
+          "ciHalfWidth": 0.9998239953287683,
+          "ciLo": 9.000176004671232,
+          "ciHi": 10.999823995328768,
+          "halfWidthTarget": 1.0000000000000009
+        }
+      },
+      {
+        "p": 25,
+        "R2adj": 0.2,
+        "mean": 0.2,
+        "sd": 0.6,
+        "res": {
+          "status": "ok",
+          "S": 0.9,
+          "delta": 0.05,
+          "mmoe": 1.1,
+          "p": 25,
+          "R2adj": 0.2,
+          "sd": 0.6,
+          "mean": 0.2,
+          "n_i": 918,
+          "iApplies": true,
+          "n_ii": 401,
+          "n_iii": 259,
+          "n_iv": 2769,
+          "nRiley": 2769,
+          "binding": "riley-c-intercept",
+          "S_at": 0.9642305687217583,
+          "delta_at": 0.0072254335260115606,
+          "mmoe_at": 1.0271845169697644,
+          "ciHalfWidth": 0.019997446005599395,
+          "ciLo": 0.18000255399440063,
+          "ciHi": 0.2199974460055994,
+          "halfWidthTarget": 0.020000000000000018
+        }
+      }
+    ],
+    "readerCalib": [
+      {
+        "R2": 0.7,
+        "nEval": 591,
+        "N": 623,
+        "J": 6,
+        "reads": 7476,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.8,
+        "nEval": 388,
+        "N": 409,
+        "J": 6,
+        "reads": 4908,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.9,
+        "nEval": 235,
+        "N": 248,
+        "J": 6,
+        "reads": 2976,
+        "binding": "resid"
+      }
+    ],
+    "table3": {
+      "lambda": 18.597728405954953,
+      "ddf": 6,
+      "power": 0.9453898956156692
+    },
+    "archer": [
+      {
+        "R2": 0.1,
+        "r2": 497.8530631619587,
+        "citl": 345.7312938624713,
+        "slope": 3458.3129386247124,
+        "resid": 235,
+        "nEval": 3459,
+        "binding": "slope"
+      },
+      {
+        "R2": 0.11,
+        "r2": 535.5362376094397,
+        "citl": 341.8898350417772,
+        "slope": 3109.089409470701,
+        "resid": 235,
+        "nEval": 3110,
+        "binding": "slope"
+      },
+      {
+        "R2": 0.12,
+        "r2": 571.1665364631418,
+        "citl": 338.04837622108306,
+        "slope": 2818.069801842358,
+        "resid": 235,
+        "nEval": 2819,
+        "binding": "slope"
+      },
+      {
+        "R2": 0.13,
+        "r2": 604.7808377277437,
+        "citl": 334.20691740038893,
+        "slope": 2571.822441541453,
+        "resid": 235,
+        "nEval": 2572,
+        "binding": "slope"
+      },
+      {
+        "R2": 0.14,
+        "r2": 636.416019407924,
+        "citl": 330.3654585796948,
+        "slope": 2360.7532755692478,
+        "resid": 235,
+        "nEval": 2361,
+        "binding": "slope"
+      },
+      {
+        "R2": 0.15,
+        "r2": 666.1089595083612,
+        "citl": 326.5239997590007,
+        "slope": 2177.826665060004,
+        "resid": 235,
+        "nEval": 2178,
+        "binding": "slope"
+      },
+      {
+        "R2": 0.16,
+        "r2": 693.8965360337342,
+        "citl": 322.68254093830654,
+        "slope": 2017.7658808644153,
+        "resid": 235,
+        "nEval": 2018,
+        "binding": "slope"
+      },
+      {
+        "R2": 0.17,
+        "r2": 719.8156269887216,
+        "citl": 318.8410821176124,
+        "slope": 1876.5357771624253,
+        "resid": 235,
+        "nEval": 1877,
+        "binding": "slope"
+      },
+      {
+        "R2": 0.18,
+        "r2": 743.9031103780022,
+        "citl": 314.9996232969183,
+        "slope": 1750.9979072051015,
+        "resid": 235,
+        "nEval": 1751,
+        "binding": "slope"
+      },
+      {
+        "R2": 0.19,
+        "r2": 766.1958642062543,
+        "citl": 311.15816447622416,
+        "slope": 1638.6745498748637,
+        "resid": 235,
+        "nEval": 1639,
+        "binding": "slope"
+      },
+      {
+        "R2": 0.2,
+        "r2": 786.730766478157,
+        "citl": 307.31670565553003,
+        "slope": 1537.58352827765,
+        "resid": 235,
+        "nEval": 1538,
+        "binding": "slope"
+      },
+      {
+        "R2": 0.21,
+        "r2": 805.5446951983884,
+        "citl": 303.4752468348359,
+        "slope": 1446.1202230230278,
+        "resid": 235,
+        "nEval": 1447,
+        "binding": "slope"
+      },
+      {
+        "R2": 0.22,
+        "r2": 822.6745283716277,
+        "citl": 299.63378801414177,
+        "slope": 1362.9717637006443,
+        "resid": 235,
+        "nEval": 1363,
+        "binding": "slope"
+      },
+      {
+        "R2": 0.23,
+        "r2": 838.1571440025531,
+        "citl": 295.79232919344764,
+        "slope": 1287.0536051889026,
+        "resid": 235,
+        "nEval": 1288,
+        "binding": "slope"
+      },
+      {
+        "R2": 0.24,
+        "r2": 852.0294200958438,
+        "citl": 291.9508703727535,
+        "slope": 1217.4619598864729,
+        "resid": 235,
+        "nEval": 1218,
+        "binding": "slope"
+      },
+      {
+        "R2": 0.25,
+        "r2": 864.3282346561781,
+        "citl": 288.1094115520594,
+        "slope": 1153.4376462082373,
+        "resid": 235,
+        "nEval": 1154,
+        "binding": "slope"
+      },
+      {
+        "R2": 0.26,
+        "r2": 875.0904656882348,
+        "citl": 284.2679527313653,
+        "slope": 1094.3382797360202,
+        "resid": 235,
+        "nEval": 1095,
+        "binding": "slope"
+      },
+      {
+        "R2": 0.27,
+        "r2": 884.3529911966923,
+        "citl": 280.4264939106712,
+        "slope": 1039.6166441135965,
+        "resid": 235,
+        "nEval": 1040,
+        "binding": "slope"
+      },
+      {
+        "R2": 0.28,
+        "r2": 892.1526891862297,
+        "citl": 276.58503508997705,
+        "slope": 988.8036967499177,
+        "resid": 235,
+        "nEval": 989,
+        "binding": "slope"
+      },
+      {
+        "R2": 0.29,
+        "r2": 898.5264376615254,
+        "citl": 272.7435762692829,
+        "slope": 941.495090583734,
+        "resid": 235,
+        "nEval": 942,
+        "binding": "slope"
+      },
+      {
+        "R2": 0.3,
+        "r2": 903.5111146272579,
+        "citl": 268.9021174485888,
+        "slope": 897.3403914952958,
+        "resid": 235,
+        "nEval": 904,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.31,
+        "r2": 907.1435980881064,
+        "citl": 265.06065862789467,
+        "slope": 856.0343826706278,
+        "resid": 235,
+        "nEval": 908,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.32,
+        "r2": 909.4607660487492,
+        "citl": 261.21919980720054,
+        "slope": 817.3099993975014,
+        "resid": 235,
+        "nEval": 910,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.33,
+        "r2": 910.4994965138649,
+        "citl": 257.3777409865064,
+        "slope": 780.9325484439586,
+        "resid": 235,
+        "nEval": 911,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.34,
+        "r2": 910.296667488132,
+        "citl": 253.53628216581222,
+        "slope": 746.6949475465065,
+        "resid": 235,
+        "nEval": 911,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.35,
+        "r2": 908.88915697623,
+        "citl": 249.69482334511815,
+        "slope": 714.4137809860518,
+        "resid": 235,
+        "nEval": 909,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.36,
+        "r2": 906.3138429828366,
+        "citl": 245.85336452442402,
+        "slope": 683.9260125678445,
+        "resid": 235,
+        "nEval": 907,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.37,
+        "r2": 902.6076035126309,
+        "citl": 242.0119057037299,
+        "slope": 655.0862316317023,
+        "resid": 235,
+        "nEval": 903,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.38,
+        "r2": 897.8073165702915,
+        "citl": 238.1704468830358,
+        "slope": 627.7643339027255,
+        "resid": 235,
+        "nEval": 898,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.39,
+        "r2": 891.9498601604971,
+        "citl": 234.32898806234166,
+        "slope": 601.8435591342093,
+        "resid": 235,
+        "nEval": 892,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.4,
+        "r2": 885.0721122879263,
+        "citl": 230.48752924164754,
+        "slope": 577.2188231041187,
+        "resid": 235,
+        "nEval": 886,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.41,
+        "r2": 877.210950957258,
+        "citl": 226.64607042095344,
+        "slope": 553.7952937096425,
+        "resid": 235,
+        "nEval": 878,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.42,
+        "r2": 868.4032541731706,
+        "citl": 222.8046116002593,
+        "slope": 531.4871704768078,
+        "resid": 235,
+        "nEval": 869,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.43,
+        "r2": 858.6858999403427,
+        "citl": 218.96315277956518,
+        "slope": 510.2166343710817,
+        "resid": 235,
+        "nEval": 859,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.44,
+        "r2": 848.0957662634531,
+        "citl": 215.12169395887105,
+        "slope": 489.91294081561597,
+        "resid": 235,
+        "nEval": 849,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.45,
+        "r2": 836.6697311471805,
+        "citl": 211.28023513817692,
+        "slope": 470.51163364039303,
+        "resid": 235,
+        "nEval": 837,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.46,
+        "r2": 824.4446725962034,
+        "citl": 207.43877631748276,
+        "slope": 451.95386155974506,
+        "resid": 235,
+        "nEval": 825,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.47,
+        "r2": 811.4574686152007,
+        "citl": 203.59731749678866,
+        "slope": 434.1857819080609,
+        "resid": 235,
+        "nEval": 812,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.48,
+        "r2": 797.744997208851,
+        "citl": 199.75585867609453,
+        "slope": 417.15803890853016,
+        "resid": 235,
+        "nEval": 798,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.49,
+        "r2": 783.3441363818329,
+        "citl": 195.9143998554004,
+        "slope": 400.82530582734773,
+        "resid": 235,
+        "nEval": 784,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.5,
+        "r2": 768.291764138825,
+        "citl": 192.07294103470628,
+        "slope": 385.1458820694125,
+        "resid": 235,
+        "nEval": 769,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.51,
+        "r2": 752.624758484506,
+        "citl": 188.23148221401215,
+        "slope": 370.08133767453353,
+        "resid": 235,
+        "nEval": 753,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.52,
+        "r2": 736.3799974235548,
+        "citl": 184.39002339331802,
+        "slope": 355.59619883330384,
+        "resid": 235,
+        "nEval": 737,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.53,
+        "r2": 719.5943589606496,
+        "citl": 180.5485645726239,
+        "slope": 341.65766900495066,
+        "resid": 235,
+        "nEval": 720,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.54,
+        "r2": 702.3047211004695,
+        "citl": 176.70710575192976,
+        "slope": 328.23538102209204,
+        "resid": 235,
+        "nEval": 703,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.55,
+        "r2": 684.5479618476929,
+        "citl": 172.86564693123563,
+        "slope": 315.30117623861014,
+        "resid": 235,
+        "nEval": 685,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.56,
+        "r2": 666.3609592069987,
+        "citl": 169.0241881105415,
+        "slope": 302.8289073402526,
+        "resid": 235,
+        "nEval": 667,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.57,
+        "r2": 647.7805911830656,
+        "citl": 165.18272928984743,
+        "slope": 290.794261912013,
+        "resid": 235,
+        "nEval": 648,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.58,
+        "r2": 628.8437357805717,
+        "citl": 161.3412704691533,
+        "slope": 279.1746042571608,
+        "resid": 235,
+        "nEval": 629,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.59,
+        "r2": 609.5872710041963,
+        "citl": 157.49981164845914,
+        "slope": 267.94883330247313,
+        "resid": 235,
+        "nEval": 610,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.6,
+        "r2": 590.0480748586176,
+        "citl": 153.65835282776501,
+        "slope": 257.09725471294166,
+        "resid": 235,
+        "nEval": 591,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.61,
+        "r2": 570.2630253485146,
+        "citl": 149.81689400707089,
+        "slope": 246.60146558536206,
+        "resid": 235,
+        "nEval": 571,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.62,
+        "r2": 550.2690004785658,
+        "citl": 145.97543518637676,
+        "slope": 236.44425030060765,
+        "resid": 235,
+        "nEval": 551,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.63,
+        "r2": 530.1028782534498,
+        "citl": 142.13397636568266,
+        "slope": 226.6094862947343,
+        "resid": 235,
+        "nEval": 531,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.64,
+        "r2": 509.8015366778456,
+        "citl": 138.29251754498853,
+        "slope": 217.0820586640445,
+        "resid": 235,
+        "nEval": 510,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.65,
+        "r2": 489.4018537564314,
+        "citl": 134.4510587242944,
+        "slope": 207.84778265276054,
+        "resid": 235,
+        "nEval": 490,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.66,
+        "r2": 468.94070749388624,
+        "citl": 130.60959990360027,
+        "slope": 198.89333318727307,
+        "resid": 235,
+        "nEval": 469,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.67,
+        "r2": 448.4549758948886,
+        "citl": 126.76814108290611,
+        "slope": 190.20618072075536,
+        "resid": 235,
+        "nEval": 449,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.68,
+        "r2": 427.9815369641172,
+        "citl": 122.926682262212,
+        "slope": 181.774532738547,
+        "resid": 235,
+        "nEval": 428,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.69,
+        "r2": 407.55726870625085,
+        "citl": 119.08522344151791,
+        "slope": 173.58728035002594,
+        "resid": 235,
+        "nEval": 408,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.7,
+        "r2": 387.21904912596784,
+        "citl": 115.24376462082378,
+        "slope": 165.63394945831968,
+        "resid": 235,
+        "nEval": 388,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.71,
+        "r2": 367.0037562279471,
+        "citl": 111.40230580012965,
+        "slope": 157.9046560565206,
+        "resid": 235,
+        "nEval": 368,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.72,
+        "r2": 346.94826801686713,
+        "citl": 107.56084697943552,
+        "slope": 150.39006524921598,
+        "resid": 235,
+        "nEval": 347,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.73,
+        "r2": 327.08946249740677,
+        "citl": 103.71938815874138,
+        "slope": 143.08135364211148,
+        "resid": 235,
+        "nEval": 328,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.74,
+        "r2": 307.46421767424465,
+        "citl": 99.87792933804727,
+        "slope": 135.97017478114492,
+        "resid": 235,
+        "nEval": 308,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.75,
+        "r2": 288.1094115520593,
+        "citl": 96.03647051735314,
+        "slope": 129.04862735647083,
+        "resid": 235,
+        "nEval": 289,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.76,
+        "r2": 269.06192213552964,
+        "citl": 92.19501169665901,
+        "slope": 122.30922591665656,
+        "resid": 235,
+        "nEval": 270,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.77,
+        "r2": 250.358627429334,
+        "citl": 88.35355287596488,
+        "slope": 115.74487386488944,
+        "resid": 235,
+        "nEval": 251,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.78,
+        "r2": 232.03640543815132,
+        "citl": 84.51209405527075,
+        "slope": 109.34883853239837,
+        "resid": 235,
+        "nEval": 235,
+        "binding": "resid"
+      },
+      {
+        "R2": 0.79,
+        "r2": 214.1321341666601,
+        "citl": 80.67063523457662,
+        "slope": 103.11472814503368,
+        "resid": 235,
+        "nEval": 235,
+        "binding": "resid"
+      },
+      {
+        "R2": 0.8,
+        "r2": 196.6826916195391,
+        "citl": 76.8291764138825,
+        "slope": 97.0364705173531,
+        "resid": 235,
+        "nEval": 235,
+        "binding": "resid"
+      },
+      {
+        "R2": 0.81,
+        "r2": 179.72495580146696,
+        "citl": 72.98771759318835,
+        "slope": 91.10829332492388,
+        "resid": 235,
+        "nEval": 235,
+        "binding": "resid"
+      },
+      {
+        "R2": 0.82,
+        "r2": 163.2958047171225,
+        "citl": 69.14625877249428,
+        "slope": 85.32470582011496,
+        "resid": 235,
+        "nEval": 235,
+        "binding": "resid"
+      },
+      {
+        "R2": 0.83,
+        "r2": 147.432116371184,
+        "citl": 65.30479995180015,
+        "slope": 79.68048186963873,
+        "resid": 235,
+        "nEval": 235,
+        "binding": "resid"
+      },
+      {
+        "R2": 0.84,
+        "r2": 132.1707687683304,
+        "citl": 61.46334113110602,
+        "slope": 74.17064420369763,
+        "resid": 235,
+        "nEval": 235,
+        "binding": "resid"
+      },
+      {
+        "R2": 0.85,
+        "r2": 117.54863991324024,
+        "citl": 57.62188231041189,
+        "slope": 68.79044977695516,
+        "resid": 235,
+        "nEval": 235,
+        "binding": "resid"
+      },
+      {
+        "R2": 0.86,
+        "r2": 103.60260781059229,
+        "citl": 53.78042348971776,
+        "slope": 63.535376150834594,
+        "resid": 235,
+        "nEval": 235,
+        "binding": "resid"
+      },
+      {
+        "R2": 0.87,
+        "r2": 90.36955046506515,
+        "citl": 49.93896466902363,
+        "slope": 58.40110881496969,
+        "resid": 235,
+        "nEval": 235,
+        "binding": "resid"
+      },
+      {
+        "R2": 0.88,
+        "r2": 77.88634588133752,
+        "citl": 46.097505848329504,
+        "slope": 53.3835293731017,
+        "resid": 235,
+        "nEval": 235,
+        "binding": "resid"
+      },
+      {
+        "R2": 0.89,
+        "r2": 66.18987206408804,
+        "citl": 42.256047027635375,
+        "slope": 48.478704525432995,
+        "resid": 235,
+        "nEval": 235,
+        "binding": "resid"
+      },
+      {
+        "R2": 0.9,
+        "r2": 55.31700701799537,
+        "citl": 38.41458820694125,
+        "slope": 43.68287578549027,
+        "resid": 235,
+        "nEval": 235,
+        "binding": "resid"
+      },
+      {
+        "R2": 0.91,
+        "r2": 45.3046287477382,
+        "citl": 34.57312938624712,
+        "slope": 38.99244987499682,
+        "resid": 235,
+        "nEval": 235,
+        "binding": "resid"
+      },
+      {
+        "R2": 0.92,
+        "r2": 36.18961525799517,
+        "citl": 30.73167056555299,
+        "slope": 34.403989745166285,
+        "resid": 235,
+        "nEval": 235,
+        "binding": "resid"
+      },
+      {
+        "R2": 0.93,
+        "r2": 28.008844553444963,
+        "citl": 26.890211744858856,
+        "slope": 29.91420617726758,
+        "resid": 235,
+        "nEval": 235,
+        "binding": "resid"
+      },
+      {
+        "R2": 0.94,
+        "r2": 20.799194638766306,
+        "citl": 23.048752924164774,
+        "slope": 25.519949919324223,
+        "resid": 235,
+        "nEval": 235,
+        "binding": "resid"
+      },
+      {
+        "R2": 0.95,
+        "r2": 14.597543518637698,
+        "citl": 19.207294103470645,
+        "slope": 21.21820431944278,
+        "resid": 235,
+        "nEval": 235,
+        "binding": "resid"
+      }
+    ],
+    "archerDefault": {
+      "ok": true,
+      "rows": [
+        {
+          "key": "r2",
+          "n": 387.2190491259676,
+          "need": 388,
+          "R2": 0.7000000000000001
+        },
+        {
+          "key": "citl",
+          "n": 115.24376462082374,
+          "need": 116,
+          "R2": 0.7000000000000001
+        },
+        {
+          "key": "slope",
+          "n": 165.6339494583196,
+          "need": 166,
+          "R2": 0.7000000000000001
+        },
+        {
+          "key": "resid",
+          "n": 235,
+          "need": 235,
+          "R2": null,
+          "base": 234
+        }
+      ],
+      "nEval": 388,
+      "binding": "r2",
+      "R2obs": 0.8,
+      "R2lo": 0.7000000000000001,
+      "R2hi": 0.9,
+      "rhoRef": 1
+    },
+    "archerExamples": [
+      {
+        "id": "eq7 R2 0.5",
+        "paper": 768.9,
+        "scope": 768.9350249903885
+      },
+      {
+        "id": "eq7 R2 0.3",
+        "paper": 905,
+        "scope": 904.2675893886966
+      },
+      {
+        "id": "eq7 R2 0.8",
+        "paper": 197,
+        "scope": 196.84736639753936
+      },
+      {
+        "id": "eq7 R2 0.9",
+        "paper": 55.4,
+        "scope": 55.36332179930794
+      },
+      {
+        "id": "eq10 R2 0.5",
+        "paper": 30.76,
+        "scope": 30.757400999615534
+      },
+      {
+        "id": "eq10 R2 0.4",
+        "paper": 36.91,
+        "scope": 36.90888119953864
+      },
+      {
+        "id": "eq10 Hudda 0.9",
+        "paper": 22.3,
+        "scope": 22.249999999999993
+      },
+      {
+        "id": "eq10 Hudda 0.8",
+        "paper": 45,
+        "scope": 44.499999999999986
+      },
+      {
+        "id": "eq13 R2 0.5",
+        "paper": 385.47,
+        "scope": 385.4675124951942
+      },
+      {
+        "id": "eq13 Hudda 0.9",
+        "paper": 43.72,
+        "scope": 43.71861249946602
+      },
+      {
+        "id": "eq14 MMOE 1.1",
+        "paper": 234,
+        "scope": 234
+      },
+      {
+        "id": "eq14 MMOE(176)",
+        "paper": 1.12,
+        "scope": 1.116989864848923
+      },
+      {
+        "id": "Hudda Table 1 total",
+        "paper": 235,
+        "scope": 235
+      }
+    ],
+    "charts": [
+      {
+        "rho": 0.02,
+        "method": "cusum",
+        "arl0": 732.5304589917379,
+        "arl1": 18.906913485688587,
+        "sim0": 727.00535,
+        "mcse0": 5.052526977767548,
+        "sim1": 18.8863,
+        "mcse1": 0.08058901051322073,
+        "limit": "H=842"
+      },
+      {
+        "rho": 0.02,
+        "method": "ewma",
+        "arl0": 730.0000001627944,
+        "arl1": 18.468774059686673,
+        "sim0": 731.63355,
+        "mcse0": 5.091419122231038,
+        "sim1": 18.42745,
+        "mcse1": 0.08849893685731486,
+        "limit": "LCL=0.9009"
+      },
+      {
+        "rho": 0.02,
+        "method": "eprocess",
+        "arl0": 1105.1609581140965,
+        "arl1": 22.713595136728273,
+        "sim0": 1112.47425,
+        "mcse0": 7.778685461364721,
+        "sim1": 22.66525,
+        "mcse1": 0.07932121167679551,
+        "limit": "A=730"
+      },
+      {
+        "rho": 0.1,
+        "method": "cusum",
+        "arl0": 731.1006167049441,
+        "arl1": 26.656760416243014,
+        "sim0": 725.72255,
+        "mcse0": 5.059500492002632,
+        "sim1": 26.74735,
+        "mcse1": 0.11259010124728995,
+        "limit": "H=920"
+      },
+      {
+        "rho": 0.1,
+        "method": "ewma",
+        "arl0": 730.000000007016,
+        "arl1": 33.57993336545393,
+        "sim0": 732.28185,
+        "mcse0": 5.17553351506189,
+        "sim1": 33.59125,
+        "mcse1": 0.19059179854305114,
+        "limit": "LCL=0.8783"
+      },
+      {
+        "rho": 0.1,
+        "method": "eprocess",
+        "arl0": 977.544624026561,
+        "arl1": 31.771610603248224,
+        "sim0": 972.3109,
+        "mcse0": 6.678890799530975,
+        "sim1": 31.91415,
+        "mcse1": 0.11047420055775467,
+        "limit": "A=730"
+      },
+      {
+        "rho": 0.4,
+        "method": "cusum",
+        "arl0": 731.3795567335378,
+        "arl1": 43.061243714298506,
+        "sim0": 729.0246,
+        "mcse0": 4.992081208748711,
+        "sim1": 42.8766,
+        "mcse1": 0.19955337286550678,
+        "limit": "H=1538"
+      },
+      {
+        "rho": 0.4,
+        "method": "ewma",
+        "arl0": 730.0459516904339,
+        "arl1": 73.23933860955019,
+        "sim0": 727.74905,
+        "mcse0": 5.093212716322074,
+        "sim1": 74.18545,
+        "mcse1": 0.47816721752424113,
+        "limit": "LCL=0.8224"
+      },
+      {
+        "rho": 0.4,
+        "method": "eprocess",
+        "arl0": 929.9620448420209,
+        "arl1": 52.91080773970636,
+        "sim0": 939.38085,
+        "mcse0": 6.337774931327546,
+        "sim1": 52.85135,
+        "mcse1": 0.1917328418891115,
+        "limit": "A=730"
+      }
+    ],
+    "chartsUnit": {
+      "arl0": 738.9825770234744,
+      "arl1": 89.86674361295302,
+      "note": "one unit per part (the per-unit chart)"
+    }
+  },
+  "index.html": {
+    "version": "93.360",
+    "readers": [
+      {
+        "J": 3,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "unattainable",
+        "N": null,
+        "best": 0.6399077156609768,
+        "N_hillis": null
+      },
+      {
+        "J": 3,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "unattainable",
+        "N": null,
+        "best": 0.6181862905261518,
+        "N_hillis": null
+      },
+      {
+        "J": 3,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "unattainable",
+        "N": null,
+        "best": 0.7003974974958882,
+        "N_hillis": null
+      },
+      {
+        "J": 3,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 159,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 3,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 3,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 712,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 3,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "unattainable",
+        "N": null,
+        "best": 0.6183874279311775,
+        "N_hillis": null
+      },
+      {
+        "J": 3,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "unattainable",
+        "N": null,
+        "best": 0.6182486367172341,
+        "N_hillis": null
+      },
+      {
+        "J": 3,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "unattainable",
+        "N": null,
+        "best": 0.6183180247962607,
+        "N_hillis": null
+      },
+      {
+        "J": 3,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "unattainable",
+        "N": null
+      },
+      {
+        "J": 4,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 410,
+        "best": null,
+        "N_hillis": 361
+      },
+      {
+        "J": 4,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 2747,
+        "best": null,
+        "N_hillis": 2747
+      },
+      {
+        "J": 4,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 1434,
+        "best": null,
+        "N_hillis": 1305
+      },
+      {
+        "J": 4,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 138,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 4,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 4,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 657,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 4,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 529,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 4,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 2114,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 4,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 1057,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 4,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "unattainable",
+        "N": null
+      },
+      {
+        "J": 5,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 222,
+        "best": null,
+        "N_hillis": 213
+      },
+      {
+        "J": 5,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 1076,
+        "best": null,
+        "N_hillis": 1076
+      },
+      {
+        "J": 5,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 972,
+        "best": null,
+        "N_hillis": 944
+      },
+      {
+        "J": 5,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 126,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 5,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 5,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 624,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 5,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 166,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 5,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 828,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 5,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 332,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 5,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "unattainable",
+        "N": null
+      },
+      {
+        "J": 6,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 173,
+        "best": null,
+        "N_hillis": 170
+      },
+      {
+        "J": 6,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 766,
+        "best": null,
+        "N_hillis": 766
+      },
+      {
+        "J": 6,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 825,
+        "best": null,
+        "N_hillis": 814
+      },
+      {
+        "J": 6,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 118,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 6,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 6,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 602,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 6,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 99,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 6,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 590,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 6,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 197,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 6,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "unattainable",
+        "N": null
+      },
+      {
+        "J": 7,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 150,
+        "best": null,
+        "N_hillis": 148
+      },
+      {
+        "J": 7,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 637,
+        "best": null,
+        "N_hillis": 637
+      },
+      {
+        "J": 7,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 750,
+        "best": null,
+        "N_hillis": 744
+      },
+      {
+        "J": 7,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 112,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 7,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 7,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 587,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 7,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 70,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 7,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 490,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 7,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 140,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 7,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "unattainable",
+        "N": null
+      },
+      {
+        "J": 8,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 135,
+        "best": null,
+        "N_hillis": 134
+      },
+      {
+        "J": 8,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 566,
+        "best": null,
+        "N_hillis": 566
+      },
+      {
+        "J": 8,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 703,
+        "best": null,
+        "N_hillis": 700
+      },
+      {
+        "J": 8,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 107,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 8,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 8,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 575,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 8,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 55,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 8,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 436,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 8,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 109,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 8,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "unattainable",
+        "N": null
+      },
+      {
+        "J": 9,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 126,
+        "best": null,
+        "N_hillis": 125
+      },
+      {
+        "J": 9,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 521,
+        "best": null,
+        "N_hillis": 521
+      },
+      {
+        "J": 9,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 672,
+        "best": null,
+        "N_hillis": 670
+      },
+      {
+        "J": 9,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 104,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 9,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 9,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 566,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 9,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 45,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 9,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 401,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 9,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 90,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 9,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "unattainable",
+        "N": null
+      },
+      {
+        "J": 10,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 119,
+        "best": null,
+        "N_hillis": 119
+      },
+      {
+        "J": 10,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 491,
+        "best": null,
+        "N_hillis": 491
+      },
+      {
+        "J": 10,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 649,
+        "best": null,
+        "N_hillis": 647
+      },
+      {
+        "J": 10,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 101,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 10,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 10,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 559,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 10,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 38,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 10,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 378,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 10,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 76,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 10,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "unattainable",
+        "N": null
+      },
+      {
+        "J": 11,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 114,
+        "best": null,
+        "N_hillis": 114
+      },
+      {
+        "J": 11,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 468,
+        "best": null,
+        "N_hillis": 468
+      },
+      {
+        "J": 11,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 631,
+        "best": null,
+        "N_hillis": 630
+      },
+      {
+        "J": 11,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 99,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 11,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 11,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 553,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 11,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 33,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 11,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 361,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 11,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 66,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 11,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "unattainable",
+        "N": null
+      },
+      {
+        "J": 12,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 110,
+        "best": null,
+        "N_hillis": 110
+      },
+      {
+        "J": 12,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 451,
+        "best": null,
+        "N_hillis": 451
+      },
+      {
+        "J": 12,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 617,
+        "best": null,
+        "N_hillis": 616
+      },
+      {
+        "J": 12,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 97,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 12,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 12,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 548,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 12,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 29,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 12,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 347,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 12,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 58,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 12,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "ok",
+        "N": 5238
+      },
+      {
+        "J": 13,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 107,
+        "best": null,
+        "N_hillis": 107
+      },
+      {
+        "J": 13,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 438,
+        "best": null,
+        "N_hillis": 438
+      },
+      {
+        "J": 13,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 606,
+        "best": null,
+        "N_hillis": 605
+      },
+      {
+        "J": 13,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 95,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 13,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 13,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 544,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 13,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 26,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 13,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 337,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 13,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 52,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 13,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "ok",
+        "N": 307
+      },
+      {
+        "J": 14,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 104,
+        "best": null,
+        "N_hillis": 104
+      },
+      {
+        "J": 14,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 427,
+        "best": null,
+        "N_hillis": 427
+      },
+      {
+        "J": 14,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 596,
+        "best": null,
+        "N_hillis": 596
+      },
+      {
+        "J": 14,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 94,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 14,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 14,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 540,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 14,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 24,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 14,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 329,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 14,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 47,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 14,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "ok",
+        "N": 159
+      },
+      {
+        "J": 15,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 102,
+        "best": null,
+        "N_hillis": 102
+      },
+      {
+        "J": 15,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 418,
+        "best": null,
+        "N_hillis": 418
+      },
+      {
+        "J": 15,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 589,
+        "best": null,
+        "N_hillis": 588
+      },
+      {
+        "J": 15,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 92,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 15,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 15,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 537,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 15,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 22,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 15,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 322,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 15,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 43,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 15,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "ok",
+        "N": 107
+      },
+      {
+        "J": 16,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 100,
+        "best": null,
+        "N_hillis": 100
+      },
+      {
+        "J": 16,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 411,
+        "best": null,
+        "N_hillis": 411
+      },
+      {
+        "J": 16,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 582,
+        "best": null,
+        "N_hillis": 581
+      },
+      {
+        "J": 16,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 91,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 16,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 16,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 534,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 16,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 20,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 16,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 316,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 16,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 40,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 16,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "ok",
+        "N": 81
+      },
+      {
+        "J": 17,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 99,
+        "best": null,
+        "N_hillis": 98
+      },
+      {
+        "J": 17,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 405,
+        "best": null,
+        "N_hillis": 405
+      },
+      {
+        "J": 17,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 576,
+        "best": null,
+        "N_hillis": 576
+      },
+      {
+        "J": 17,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 90,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 17,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 17,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 532,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 17,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 19,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 17,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 311,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 17,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 37,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 17,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "ok",
+        "N": 65
+      },
+      {
+        "J": 18,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 97,
+        "best": null,
+        "N_hillis": 97
+      },
+      {
+        "J": 18,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 399,
+        "best": null,
+        "N_hillis": 399
+      },
+      {
+        "J": 18,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 571,
+        "best": null,
+        "N_hillis": 571
+      },
+      {
+        "J": 18,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 90,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 18,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 18,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 530,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 18,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 18,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 18,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 307,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 18,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 35,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 18,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "ok",
+        "N": 54
+      },
+      {
+        "J": 19,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 96,
+        "best": null,
+        "N_hillis": 96
+      },
+      {
+        "J": 19,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 394,
+        "best": null,
+        "N_hillis": 394
+      },
+      {
+        "J": 19,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 566,
+        "best": null,
+        "N_hillis": 566
+      },
+      {
+        "J": 19,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 89,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 19,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 19,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 528,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 19,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 16,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 19,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 304,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 19,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 32,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 19,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "ok",
+        "N": 47
+      },
+      {
+        "J": 20,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 95,
+        "best": null,
+        "N_hillis": 95
+      },
+      {
+        "J": 20,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 390,
+        "best": null,
+        "N_hillis": 390
+      },
+      {
+        "J": 20,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 562,
+        "best": null,
+        "N_hillis": 562
+      },
+      {
+        "J": 20,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 88,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 20,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 20,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 526,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 20,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 15,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 20,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 300,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 20,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 30,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 20,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "ok",
+        "N": 41
+      },
+      {
+        "J": 21,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 94,
+        "best": null,
+        "N_hillis": 94
+      },
+      {
+        "J": 21,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 387,
+        "best": null,
+        "N_hillis": 387
+      },
+      {
+        "J": 21,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 559,
+        "best": null,
+        "N_hillis": 558
+      },
+      {
+        "J": 21,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 88,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 21,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 21,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 524,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 21,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 15,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 21,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 298,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 21,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 29,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 21,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "ok",
+        "N": 37
+      },
+      {
+        "J": 22,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 93,
+        "best": null,
+        "N_hillis": 93
+      },
+      {
+        "J": 22,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 383,
+        "best": null,
+        "N_hillis": 383
+      },
+      {
+        "J": 22,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 556,
+        "best": null,
+        "N_hillis": 555
+      },
+      {
+        "J": 22,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 87,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 22,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 22,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 523,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 22,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 14,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 22,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 295,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 22,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 27,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 22,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "ok",
+        "N": 33
+      },
+      {
+        "J": 23,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 92,
+        "best": null,
+        "N_hillis": 92
+      },
+      {
+        "J": 23,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 380,
+        "best": null,
+        "N_hillis": 380
+      },
+      {
+        "J": 23,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 553,
+        "best": null,
+        "N_hillis": 552
+      },
+      {
+        "J": 23,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 87,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 23,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 23,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 522,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 23,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 13,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 23,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 293,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 23,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 26,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 23,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "ok",
+        "N": 30
+      },
+      {
+        "J": 24,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 91,
+        "best": null,
+        "N_hillis": 91
+      },
+      {
+        "J": 24,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 378,
+        "best": null,
+        "N_hillis": 378
+      },
+      {
+        "J": 24,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 550,
+        "best": null,
+        "N_hillis": 550
+      },
+      {
+        "J": 24,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 86,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 24,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 24,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 520,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 24,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 13,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 24,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 291,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 24,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 25,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 24,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "ok",
+        "N": 28
+      },
+      {
+        "J": 25,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 91,
+        "best": null,
+        "N_hillis": 90
+      },
+      {
+        "J": 25,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 375,
+        "best": null,
+        "N_hillis": 375
+      },
+      {
+        "J": 25,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 548,
+        "best": null,
+        "N_hillis": 547
+      },
+      {
+        "J": 25,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 86,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 25,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 25,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 519,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 25,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 12,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 25,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 289,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 25,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 24,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 25,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "ok",
+        "N": 26
+      },
+      {
+        "J": 26,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 90,
+        "best": null,
+        "N_hillis": 90
+      },
+      {
+        "J": 26,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 373,
+        "best": null,
+        "N_hillis": 373
+      },
+      {
+        "J": 26,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 545,
+        "best": null,
+        "N_hillis": 545
+      },
+      {
+        "J": 26,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 85,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 26,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 26,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 518,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 26,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 12,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 26,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 287,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 26,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 23,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 26,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "ok",
+        "N": 24
+      },
+      {
+        "J": 27,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 89,
+        "best": null,
+        "N_hillis": 89
+      },
+      {
+        "J": 27,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 371,
+        "best": null,
+        "N_hillis": 371
+      },
+      {
+        "J": 27,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 543,
+        "best": null,
+        "N_hillis": 543
+      },
+      {
+        "J": 27,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 85,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 27,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 27,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 517,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 27,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 11,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 27,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 286,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 27,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 22,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 27,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "ok",
+        "N": 22
+      },
+      {
+        "J": 28,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 89,
+        "best": null,
+        "N_hillis": 89
+      },
+      {
+        "J": 28,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 369,
+        "best": null,
+        "N_hillis": 369
+      },
+      {
+        "J": 28,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 541,
+        "best": null,
+        "N_hillis": 541
+      },
+      {
+        "J": 28,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 85,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 28,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 28,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 517,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 28,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 11,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 28,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 284,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 28,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 21,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 28,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "ok",
+        "N": 21
+      },
+      {
+        "J": 29,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 88,
+        "best": null,
+        "N_hillis": 88
+      },
+      {
+        "J": 29,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 368,
+        "best": null,
+        "N_hillis": 368
+      },
+      {
+        "J": 29,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 540,
+        "best": null,
+        "N_hillis": 539
+      },
+      {
+        "J": 29,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 84,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 29,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 29,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 516,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 29,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 10,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 29,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 283,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 29,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 20,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 29,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "ok",
+        "N": 20
+      },
+      {
+        "J": 30,
+        "inference": "random",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 88,
+        "best": null,
+        "N_hillis": 88
+      },
+      {
+        "J": 30,
+        "inference": "random",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 366,
+        "best": null,
+        "N_hillis": 366
+      },
+      {
+        "J": 30,
+        "inference": "random",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 538,
+        "best": null,
+        "N_hillis": 538
+      },
+      {
+        "J": 30,
+        "inference": "fixed",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 84,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 30,
+        "inference": "fixed",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 327,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 30,
+        "inference": "fixed",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 515,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 30,
+        "inference": "fixed-cases",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 10,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 30,
+        "inference": "fixed-cases",
+        "design": "case-nested-reader",
+        "status": "ok",
+        "N": 282,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 30,
+        "inference": "fixed-cases",
+        "design": "case-nested-test",
+        "status": "ok",
+        "N": 19,
+        "best": null,
+        "N_hillis": null
+      },
+      {
+        "J": 30,
+        "inference": "fixed-cases",
+        "design": "reader-nested",
+        "status": "ok",
+        "N": 19
+      },
+      {
+        "J": 3,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "unattainable",
+        "N": null
+      },
+      {
+        "J": 4,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 361
+      },
+      {
+        "J": 5,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 213
+      },
+      {
+        "J": 6,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 170
+      },
+      {
+        "J": 7,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 148
+      },
+      {
+        "J": 8,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 134
+      },
+      {
+        "J": 9,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 125
+      },
+      {
+        "J": 10,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 119
+      },
+      {
+        "J": 11,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 114
+      },
+      {
+        "J": 12,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 110
+      },
+      {
+        "J": 13,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 107
+      },
+      {
+        "J": 14,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 104
+      },
+      {
+        "J": 15,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 102
+      },
+      {
+        "J": 16,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 100
+      },
+      {
+        "J": 17,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 98
+      },
+      {
+        "J": 18,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 97
+      },
+      {
+        "J": 19,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 96
+      },
+      {
+        "J": 20,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 95
+      },
+      {
+        "J": 21,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 94
+      },
+      {
+        "J": 22,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 93
+      },
+      {
+        "J": 23,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 92
+      },
+      {
+        "J": 24,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 91
+      },
+      {
+        "J": 25,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 90
+      },
+      {
+        "J": 26,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 90
+      },
+      {
+        "J": 27,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 89
+      },
+      {
+        "J": 28,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 89
+      },
+      {
+        "J": 29,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 88
+      },
+      {
+        "J": 30,
+        "inference": "random-hillis",
+        "design": "fully-crossed",
+        "status": "ok",
+        "N": 88
+      }
+    ],
+    "exactCheck": [
+      {
+        "design": "fully-crossed",
+        "J": 2,
+        "N_hillis": null,
+        "statusHillis": "unattainable",
+        "exactAtHillisN": null,
+        "sizeAtHillisN": null,
+        "N_exact": null,
+        "statusExact": "unattainable",
+        "exactAtN": null,
+        "hillisAtN": null,
+        "sizeAtN": null
+      },
+      {
+        "design": "fully-crossed",
+        "J": 3,
+        "N_hillis": null,
+        "statusHillis": "unattainable",
+        "exactAtHillisN": null,
+        "sizeAtHillisN": null,
+        "N_exact": null,
+        "statusExact": "unattainable",
+        "exactAtN": null,
+        "hillisAtN": null,
+        "sizeAtN": null
+      },
+      {
+        "design": "fully-crossed",
+        "J": 4,
+        "N_hillis": 361,
+        "statusHillis": "ok",
+        "exactAtHillisN": 0.7839766855229843,
+        "sizeAtHillisN": 0.06106805559668804,
+        "N_exact": 410,
+        "statusExact": "ok",
+        "exactAtN": 0.8001764722786193,
+        "hillisAtN": 0.8180578009474514,
+        "sizeAtN": 0.061560055485386775
+      },
+      {
+        "design": "fully-crossed",
+        "J": 5,
+        "N_hillis": 213,
+        "statusHillis": "ok",
+        "exactAtHillisN": 0.7905837849327683,
+        "sizeAtHillisN": 0.05504029638093376,
+        "N_exact": 222,
+        "statusExact": "ok",
+        "exactAtN": 0.8000325797322202,
+        "hillisAtN": 0.8100640980874285,
+        "sizeAtN": 0.05510496877376295
+      },
+      {
+        "design": "fully-crossed",
+        "J": 6,
+        "N_hillis": 170,
+        "statusHillis": "ok",
+        "exactAtHillisN": 0.7956666016713643,
+        "sizeAtHillisN": 0.05302447678973444,
+        "N_exact": 173,
+        "statusExact": "ok",
+        "exactAtN": 0.8004506701757236,
+        "hillisAtN": 0.806487327338263,
+        "sizeAtN": 0.05302661007046509
+      },
+      {
+        "design": "fully-crossed",
+        "J": 7,
+        "N_hillis": 148,
+        "statusHillis": "ok",
+        "exactAtHillisN": 0.7978737367374269,
+        "sizeAtHillisN": 0.052245564171307025,
+        "N_exact": 150,
+        "statusExact": "ok",
+        "exactAtN": 0.8018792696253577,
+        "hillisAtN": 0.8058546874860104,
+        "sizeAtN": 0.05223564384691741
+      },
+      {
+        "design": "fully-crossed",
+        "J": 8,
+        "N_hillis": 134,
+        "statusHillis": "ok",
+        "exactAtHillisN": 0.7977179186662808,
+        "sizeAtHillisN": 0.05196076191219446,
+        "N_exact": 135,
+        "statusExact": "ok",
+        "exactAtN": 0.8000649357054979,
+        "hillisAtN": 0.802880508530798,
+        "sizeAtN": 0.051951013538061815
+      },
+      {
+        "design": "fully-crossed",
+        "J": 9,
+        "N_hillis": 125,
+        "statusHillis": "ok",
+        "exactAtHillisN": 0.7985295838100352,
+        "sizeAtHillisN": 0.05188232044790121,
+        "N_exact": 126,
+        "statusExact": "ok",
+        "exactAtN": 0.8011292530936215,
+        "hillisAtN": 0.803275223343496,
+        "sizeAtN": 0.051868863714607034
+      },
+      {
+        "design": "fully-crossed",
+        "J": 10,
+        "N_hillis": 119,
+        "statusHillis": "ok",
+        "exactAtHillisN": 0.8005351112228861,
+        "sizeAtHillisN": 0.051889801712479165,
+        "N_exact": 119,
+        "statusExact": "ok",
+        "exactAtN": 0.8005351112228861,
+        "hillisAtN": 0.8022766959950169,
+        "sizeAtN": 0.051889801712479165
+      },
+      {
+        "design": "fully-crossed",
+        "J": 11,
+        "N_hillis": 114,
+        "statusHillis": "ok",
+        "exactAtHillisN": 0.8008845191975095,
+        "sizeAtHillisN": 0.051946986322308014,
+        "N_exact": 114,
+        "statusExact": "ok",
+        "exactAtN": 0.8008845191975095,
+        "hillisAtN": 0.8023607721096371,
+        "sizeAtN": 0.051946986322308014
+      },
+      {
+        "design": "fully-crossed",
+        "J": 12,
+        "N_hillis": 110,
+        "statusHillis": "ok",
+        "exactAtHillisN": 0.8009316978577239,
+        "sizeAtHillisN": 0.052022860814680265,
+        "N_exact": 110,
+        "statusExact": "ok",
+        "exactAtN": 0.8009316978577239,
+        "hillisAtN": 0.802232988596778,
+        "sizeAtN": 0.052022860814680265
+      }
+    ],
+    "exactPoints": [
+      {
+        "design": "fully-crossed",
+        "J": 4,
+        "c": 114,
+        "N": 734,
+        "exact": 0.8502769617432961,
+        "hillis": 0.8707103656785797,
+        "size": 0.06358236939742813
+      },
+      {
+        "design": "split-plot G=2",
+        "J": 4,
+        "c": 114,
+        "N": 600,
+        "exact": 0.7312576636351883,
+        "hillis": 0.7364232486792517,
+        "size": 0.06459345481574721
+      },
+      {
+        "design": "case-nested-test",
+        "J": 4,
+        "c": 114,
+        "N": 1305,
+        "exact": 0.7850002675241575,
+        "hillis": 0.8000018918439937,
+        "size": 0.05598059989901762
+      },
+      {
+        "design": "reader-nested",
+        "J": 4,
+        "c": 114,
+        "N": 400,
+        "exact": 0.8110263429414958,
+        "hillis": 0.815257591891934,
+        "size": 0.05396495012819535
+      },
+      {
+        "design": "fully-crossed (residual-scale fixture)",
+        "J": 4,
+        "c": 50,
+        "N": 141,
+        "exact": 0.7872343052032587,
+        "hillis": 0.8006891685856983,
+        "size": 0.054394693716089966
+      },
+      {
+        "design": "fully-crossed (residual-scale fixture)",
+        "J": 6,
+        "c": 50,
+        "N": 107,
+        "exact": 0.7969879947648155,
+        "hillis": 0.8008570718427573,
+        "size": 0.05233148866390378
+      },
+      {
+        "design": "fully-crossed (residual-scale fixture)",
+        "J": 10,
+        "c": 50,
+        "N": 90,
+        "exact": 0.8001205629788135,
+        "hillis": 0.8015159192232268,
+        "size": 0.05265121777872887
+      }
+    ],
+    "rileyPart1": [
+      {
+        "p": 30,
+        "R2adj": 0.7,
+        "mean": 165,
+        "sd": 18,
+        "res": {
+          "status": "ok",
+          "S": 0.9,
+          "delta": 0.05,
+          "mmoe": 1.1,
+          "p": 30,
+          "R2adj": 0.7,
+          "sd": 18,
+          "mean": 165,
+          "n_i": 206,
+          "iApplies": true,
+          "n_ii": 181,
+          "n_iii": 264,
+          "n_iv": 33,
+          "nRiley": 264,
+          "binding": "riley-c-residual-sd",
+          "S_at": 0.9199595986001723,
+          "delta_at": 0.03422053231939164,
+          "mmoe_at": 1.0998482198607495,
+          "ciHalfWidth": 1.1954762552274265,
+          "ciLo": 163.80452374477258,
+          "ciHi": 166.19547625522742,
+          "halfWidthTarget": 16.500000000000014
+        }
+      },
+      {
+        "p": 25,
+        "R2adj": 0.2,
+        "mean": 1.9,
+        "sd": 0.6,
+        "res": {
+          "status": "ok",
+          "S": 0.9,
+          "delta": 0.05,
+          "mmoe": 1.1,
+          "p": 25,
+          "R2adj": 0.2,
+          "sd": 0.6,
+          "mean": 1.9,
+          "n_i": 918,
+          "iApplies": true,
+          "n_ii": 401,
+          "n_iii": 259,
+          "n_iv": 38,
+          "nRiley": 918,
+          "binding": "riley-c-shrinkage",
+          "S_at": 0.9000957907313906,
+          "delta_at": 0.021810250817884406,
+          "mmoe_at": 1.0486683143785258,
+          "ciHalfWidth": 0.034762634292932415,
+          "ciLo": 1.8652373657070676,
+          "ciHi": 1.9347626342929323,
+          "halfWidthTarget": 0.19000000000000017
+        }
+      },
+      {
+        "p": 10,
+        "R2adj": 0.15,
+        "mean": 20,
+        "sd": 20,
+        "res": {
+          "status": "ok",
+          "S": 0.9,
+          "delta": 0.05,
+          "mmoe": 1.1,
+          "p": 10,
+          "R2adj": 0.15,
+          "sd": 20,
+          "mean": 20,
+          "n_i": 430,
+          "iApplies": true,
+          "n_ii": 171,
+          "n_iii": 244,
+          "n_iv": 330,
+          "nRiley": 430,
+          "binding": "riley-c-shrinkage",
+          "S_at": 0.9000313892147923,
+          "delta_at": 0.019813519813519812,
+          "mmoe_at": 1.072627734018328,
+          "ciHalfWidth": 1.747871974406977,
+          "ciLo": 18.252128025593024,
+          "ciHi": 21.747871974406976,
+          "halfWidthTarget": 2.0000000000000018
+        }
+      },
+      {
+        "p": 15,
+        "R2adj": 0.3,
+        "mean": 50,
+        "sd": 15,
+        "res": {
+          "status": "ok",
+          "S": 0.9,
+          "delta": 0.05,
+          "mmoe": 1.1,
+          "p": 15,
+          "R2adj": 0.3,
+          "sd": 15,
+          "mean": 50,
+          "n_i": 322,
+          "iApplies": true,
+          "n_ii": 211,
+          "n_iii": 249,
+          "n_iv": 30,
+          "nRiley": 322,
+          "binding": "riley-c-shrinkage",
+          "S_at": 0.9001988122322359,
+          "delta_at": 0.03271028037383177,
+          "mmoe_at": 1.0860428831321074,
+          "ciHalfWidth": 1.3761999706510013,
+          "ciLo": 48.623800029349,
+          "ciHi": 51.376199970651,
+          "halfWidthTarget": 5.000000000000004
+        }
+      },
+      {
+        "p": 5,
+        "R2adj": 0.5,
+        "mean": 10,
+        "sd": 20,
+        "res": {
+          "status": "ok",
+          "S": 0.9,
+          "delta": 0.05,
+          "mmoe": 1.1,
+          "p": 5,
+          "R2adj": 0.5,
+          "sd": 20,
+          "mean": 10,
+          "n_i": 36,
+          "iApplies": true,
+          "n_ii": 51,
+          "n_iii": 239,
+          "n_iv": 771,
+          "nRiley": 771,
+          "binding": "riley-c-intercept",
+          "S_at": 0.9944386698813847,
+          "delta_at": 0.003246753246753247,
+          "mmoe_at": 1.0527576788751094,
+          "ciHalfWidth": 0.9998239953287683,
+          "ciLo": 9.000176004671232,
+          "ciHi": 10.999823995328768,
+          "halfWidthTarget": 1.0000000000000009
+        }
+      },
+      {
+        "p": 25,
+        "R2adj": 0.2,
+        "mean": 0.2,
+        "sd": 0.6,
+        "res": {
+          "status": "ok",
+          "S": 0.9,
+          "delta": 0.05,
+          "mmoe": 1.1,
+          "p": 25,
+          "R2adj": 0.2,
+          "sd": 0.6,
+          "mean": 0.2,
+          "n_i": 918,
+          "iApplies": true,
+          "n_ii": 401,
+          "n_iii": 259,
+          "n_iv": 2769,
+          "nRiley": 2769,
+          "binding": "riley-c-intercept",
+          "S_at": 0.9642305687217583,
+          "delta_at": 0.0072254335260115606,
+          "mmoe_at": 1.0271845169697644,
+          "ciHalfWidth": 0.019997446005599395,
+          "ciLo": 0.18000255399440063,
+          "ciHi": 0.2199974460055994,
+          "halfWidthTarget": 0.020000000000000018
+        }
+      }
+    ],
+    "readerCalib": [
+      {
+        "R2": 0.7,
+        "nEval": 591,
+        "N": 623,
+        "J": 6,
+        "reads": 7476,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.8,
+        "nEval": 388,
+        "N": 409,
+        "J": 6,
+        "reads": 4908,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.9,
+        "nEval": 235,
+        "N": 248,
+        "J": 6,
+        "reads": 2976,
+        "binding": "resid"
+      }
+    ],
+    "table3": {
+      "lambda": 18.597728405954953,
+      "ddf": 6,
+      "power": 0.9453898956156692
+    },
+    "archer": [
+      {
+        "R2": 0.1,
+        "r2": 497.8530631619587,
+        "citl": 345.7312938624713,
+        "slope": 3458.3129386247124,
+        "resid": 235,
+        "nEval": 3459,
+        "binding": "slope"
+      },
+      {
+        "R2": 0.11,
+        "r2": 535.5362376094397,
+        "citl": 341.8898350417772,
+        "slope": 3109.089409470701,
+        "resid": 235,
+        "nEval": 3110,
+        "binding": "slope"
+      },
+      {
+        "R2": 0.12,
+        "r2": 571.1665364631418,
+        "citl": 338.04837622108306,
+        "slope": 2818.069801842358,
+        "resid": 235,
+        "nEval": 2819,
+        "binding": "slope"
+      },
+      {
+        "R2": 0.13,
+        "r2": 604.7808377277437,
+        "citl": 334.20691740038893,
+        "slope": 2571.822441541453,
+        "resid": 235,
+        "nEval": 2572,
+        "binding": "slope"
+      },
+      {
+        "R2": 0.14,
+        "r2": 636.416019407924,
+        "citl": 330.3654585796948,
+        "slope": 2360.7532755692478,
+        "resid": 235,
+        "nEval": 2361,
+        "binding": "slope"
+      },
+      {
+        "R2": 0.15,
+        "r2": 666.1089595083612,
+        "citl": 326.5239997590007,
+        "slope": 2177.826665060004,
+        "resid": 235,
+        "nEval": 2178,
+        "binding": "slope"
+      },
+      {
+        "R2": 0.16,
+        "r2": 693.8965360337342,
+        "citl": 322.68254093830654,
+        "slope": 2017.7658808644153,
+        "resid": 235,
+        "nEval": 2018,
+        "binding": "slope"
+      },
+      {
+        "R2": 0.17,
+        "r2": 719.8156269887216,
+        "citl": 318.8410821176124,
+        "slope": 1876.5357771624253,
+        "resid": 235,
+        "nEval": 1877,
+        "binding": "slope"
+      },
+      {
+        "R2": 0.18,
+        "r2": 743.9031103780022,
+        "citl": 314.9996232969183,
+        "slope": 1750.9979072051015,
+        "resid": 235,
+        "nEval": 1751,
+        "binding": "slope"
+      },
+      {
+        "R2": 0.19,
+        "r2": 766.1958642062543,
+        "citl": 311.15816447622416,
+        "slope": 1638.6745498748637,
+        "resid": 235,
+        "nEval": 1639,
+        "binding": "slope"
+      },
+      {
+        "R2": 0.2,
+        "r2": 786.730766478157,
+        "citl": 307.31670565553003,
+        "slope": 1537.58352827765,
+        "resid": 235,
+        "nEval": 1538,
+        "binding": "slope"
+      },
+      {
+        "R2": 0.21,
+        "r2": 805.5446951983884,
+        "citl": 303.4752468348359,
+        "slope": 1446.1202230230278,
+        "resid": 235,
+        "nEval": 1447,
+        "binding": "slope"
+      },
+      {
+        "R2": 0.22,
+        "r2": 822.6745283716277,
+        "citl": 299.63378801414177,
+        "slope": 1362.9717637006443,
+        "resid": 235,
+        "nEval": 1363,
+        "binding": "slope"
+      },
+      {
+        "R2": 0.23,
+        "r2": 838.1571440025531,
+        "citl": 295.79232919344764,
+        "slope": 1287.0536051889026,
+        "resid": 235,
+        "nEval": 1288,
+        "binding": "slope"
+      },
+      {
+        "R2": 0.24,
+        "r2": 852.0294200958438,
+        "citl": 291.9508703727535,
+        "slope": 1217.4619598864729,
+        "resid": 235,
+        "nEval": 1218,
+        "binding": "slope"
+      },
+      {
+        "R2": 0.25,
+        "r2": 864.3282346561781,
+        "citl": 288.1094115520594,
+        "slope": 1153.4376462082373,
+        "resid": 235,
+        "nEval": 1154,
+        "binding": "slope"
+      },
+      {
+        "R2": 0.26,
+        "r2": 875.0904656882348,
+        "citl": 284.2679527313653,
+        "slope": 1094.3382797360202,
+        "resid": 235,
+        "nEval": 1095,
+        "binding": "slope"
+      },
+      {
+        "R2": 0.27,
+        "r2": 884.3529911966923,
+        "citl": 280.4264939106712,
+        "slope": 1039.6166441135965,
+        "resid": 235,
+        "nEval": 1040,
+        "binding": "slope"
+      },
+      {
+        "R2": 0.28,
+        "r2": 892.1526891862297,
+        "citl": 276.58503508997705,
+        "slope": 988.8036967499177,
+        "resid": 235,
+        "nEval": 989,
+        "binding": "slope"
+      },
+      {
+        "R2": 0.29,
+        "r2": 898.5264376615254,
+        "citl": 272.7435762692829,
+        "slope": 941.495090583734,
+        "resid": 235,
+        "nEval": 942,
+        "binding": "slope"
+      },
+      {
+        "R2": 0.3,
+        "r2": 903.5111146272579,
+        "citl": 268.9021174485888,
+        "slope": 897.3403914952958,
+        "resid": 235,
+        "nEval": 904,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.31,
+        "r2": 907.1435980881064,
+        "citl": 265.06065862789467,
+        "slope": 856.0343826706278,
+        "resid": 235,
+        "nEval": 908,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.32,
+        "r2": 909.4607660487492,
+        "citl": 261.21919980720054,
+        "slope": 817.3099993975014,
+        "resid": 235,
+        "nEval": 910,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.33,
+        "r2": 910.4994965138649,
+        "citl": 257.3777409865064,
+        "slope": 780.9325484439586,
+        "resid": 235,
+        "nEval": 911,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.34,
+        "r2": 910.296667488132,
+        "citl": 253.53628216581222,
+        "slope": 746.6949475465065,
+        "resid": 235,
+        "nEval": 911,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.35,
+        "r2": 908.88915697623,
+        "citl": 249.69482334511815,
+        "slope": 714.4137809860518,
+        "resid": 235,
+        "nEval": 909,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.36,
+        "r2": 906.3138429828366,
+        "citl": 245.85336452442402,
+        "slope": 683.9260125678445,
+        "resid": 235,
+        "nEval": 907,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.37,
+        "r2": 902.6076035126309,
+        "citl": 242.0119057037299,
+        "slope": 655.0862316317023,
+        "resid": 235,
+        "nEval": 903,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.38,
+        "r2": 897.8073165702915,
+        "citl": 238.1704468830358,
+        "slope": 627.7643339027255,
+        "resid": 235,
+        "nEval": 898,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.39,
+        "r2": 891.9498601604971,
+        "citl": 234.32898806234166,
+        "slope": 601.8435591342093,
+        "resid": 235,
+        "nEval": 892,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.4,
+        "r2": 885.0721122879263,
+        "citl": 230.48752924164754,
+        "slope": 577.2188231041187,
+        "resid": 235,
+        "nEval": 886,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.41,
+        "r2": 877.210950957258,
+        "citl": 226.64607042095344,
+        "slope": 553.7952937096425,
+        "resid": 235,
+        "nEval": 878,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.42,
+        "r2": 868.4032541731706,
+        "citl": 222.8046116002593,
+        "slope": 531.4871704768078,
+        "resid": 235,
+        "nEval": 869,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.43,
+        "r2": 858.6858999403427,
+        "citl": 218.96315277956518,
+        "slope": 510.2166343710817,
+        "resid": 235,
+        "nEval": 859,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.44,
+        "r2": 848.0957662634531,
+        "citl": 215.12169395887105,
+        "slope": 489.91294081561597,
+        "resid": 235,
+        "nEval": 849,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.45,
+        "r2": 836.6697311471805,
+        "citl": 211.28023513817692,
+        "slope": 470.51163364039303,
+        "resid": 235,
+        "nEval": 837,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.46,
+        "r2": 824.4446725962034,
+        "citl": 207.43877631748276,
+        "slope": 451.95386155974506,
+        "resid": 235,
+        "nEval": 825,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.47,
+        "r2": 811.4574686152007,
+        "citl": 203.59731749678866,
+        "slope": 434.1857819080609,
+        "resid": 235,
+        "nEval": 812,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.48,
+        "r2": 797.744997208851,
+        "citl": 199.75585867609453,
+        "slope": 417.15803890853016,
+        "resid": 235,
+        "nEval": 798,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.49,
+        "r2": 783.3441363818329,
+        "citl": 195.9143998554004,
+        "slope": 400.82530582734773,
+        "resid": 235,
+        "nEval": 784,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.5,
+        "r2": 768.291764138825,
+        "citl": 192.07294103470628,
+        "slope": 385.1458820694125,
+        "resid": 235,
+        "nEval": 769,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.51,
+        "r2": 752.624758484506,
+        "citl": 188.23148221401215,
+        "slope": 370.08133767453353,
+        "resid": 235,
+        "nEval": 753,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.52,
+        "r2": 736.3799974235548,
+        "citl": 184.39002339331802,
+        "slope": 355.59619883330384,
+        "resid": 235,
+        "nEval": 737,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.53,
+        "r2": 719.5943589606496,
+        "citl": 180.5485645726239,
+        "slope": 341.65766900495066,
+        "resid": 235,
+        "nEval": 720,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.54,
+        "r2": 702.3047211004695,
+        "citl": 176.70710575192976,
+        "slope": 328.23538102209204,
+        "resid": 235,
+        "nEval": 703,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.55,
+        "r2": 684.5479618476929,
+        "citl": 172.86564693123563,
+        "slope": 315.30117623861014,
+        "resid": 235,
+        "nEval": 685,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.56,
+        "r2": 666.3609592069987,
+        "citl": 169.0241881105415,
+        "slope": 302.8289073402526,
+        "resid": 235,
+        "nEval": 667,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.57,
+        "r2": 647.7805911830656,
+        "citl": 165.18272928984743,
+        "slope": 290.794261912013,
+        "resid": 235,
+        "nEval": 648,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.58,
+        "r2": 628.8437357805717,
+        "citl": 161.3412704691533,
+        "slope": 279.1746042571608,
+        "resid": 235,
+        "nEval": 629,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.59,
+        "r2": 609.5872710041963,
+        "citl": 157.49981164845914,
+        "slope": 267.94883330247313,
+        "resid": 235,
+        "nEval": 610,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.6,
+        "r2": 590.0480748586176,
+        "citl": 153.65835282776501,
+        "slope": 257.09725471294166,
+        "resid": 235,
+        "nEval": 591,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.61,
+        "r2": 570.2630253485146,
+        "citl": 149.81689400707089,
+        "slope": 246.60146558536206,
+        "resid": 235,
+        "nEval": 571,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.62,
+        "r2": 550.2690004785658,
+        "citl": 145.97543518637676,
+        "slope": 236.44425030060765,
+        "resid": 235,
+        "nEval": 551,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.63,
+        "r2": 530.1028782534498,
+        "citl": 142.13397636568266,
+        "slope": 226.6094862947343,
+        "resid": 235,
+        "nEval": 531,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.64,
+        "r2": 509.8015366778456,
+        "citl": 138.29251754498853,
+        "slope": 217.0820586640445,
+        "resid": 235,
+        "nEval": 510,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.65,
+        "r2": 489.4018537564314,
+        "citl": 134.4510587242944,
+        "slope": 207.84778265276054,
+        "resid": 235,
+        "nEval": 490,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.66,
+        "r2": 468.94070749388624,
+        "citl": 130.60959990360027,
+        "slope": 198.89333318727307,
+        "resid": 235,
+        "nEval": 469,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.67,
+        "r2": 448.4549758948886,
+        "citl": 126.76814108290611,
+        "slope": 190.20618072075536,
+        "resid": 235,
+        "nEval": 449,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.68,
+        "r2": 427.9815369641172,
+        "citl": 122.926682262212,
+        "slope": 181.774532738547,
+        "resid": 235,
+        "nEval": 428,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.69,
+        "r2": 407.55726870625085,
+        "citl": 119.08522344151791,
+        "slope": 173.58728035002594,
+        "resid": 235,
+        "nEval": 408,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.7,
+        "r2": 387.21904912596784,
+        "citl": 115.24376462082378,
+        "slope": 165.63394945831968,
+        "resid": 235,
+        "nEval": 388,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.71,
+        "r2": 367.0037562279471,
+        "citl": 111.40230580012965,
+        "slope": 157.9046560565206,
+        "resid": 235,
+        "nEval": 368,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.72,
+        "r2": 346.94826801686713,
+        "citl": 107.56084697943552,
+        "slope": 150.39006524921598,
+        "resid": 235,
+        "nEval": 347,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.73,
+        "r2": 327.08946249740677,
+        "citl": 103.71938815874138,
+        "slope": 143.08135364211148,
+        "resid": 235,
+        "nEval": 328,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.74,
+        "r2": 307.46421767424465,
+        "citl": 99.87792933804727,
+        "slope": 135.97017478114492,
+        "resid": 235,
+        "nEval": 308,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.75,
+        "r2": 288.1094115520593,
+        "citl": 96.03647051735314,
+        "slope": 129.04862735647083,
+        "resid": 235,
+        "nEval": 289,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.76,
+        "r2": 269.06192213552964,
+        "citl": 92.19501169665901,
+        "slope": 122.30922591665656,
+        "resid": 235,
+        "nEval": 270,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.77,
+        "r2": 250.358627429334,
+        "citl": 88.35355287596488,
+        "slope": 115.74487386488944,
+        "resid": 235,
+        "nEval": 251,
+        "binding": "r2"
+      },
+      {
+        "R2": 0.78,
+        "r2": 232.03640543815132,
+        "citl": 84.51209405527075,
+        "slope": 109.34883853239837,
+        "resid": 235,
+        "nEval": 235,
+        "binding": "resid"
+      },
+      {
+        "R2": 0.79,
+        "r2": 214.1321341666601,
+        "citl": 80.67063523457662,
+        "slope": 103.11472814503368,
+        "resid": 235,
+        "nEval": 235,
+        "binding": "resid"
+      },
+      {
+        "R2": 0.8,
+        "r2": 196.6826916195391,
+        "citl": 76.8291764138825,
+        "slope": 97.0364705173531,
+        "resid": 235,
+        "nEval": 235,
+        "binding": "resid"
+      },
+      {
+        "R2": 0.81,
+        "r2": 179.72495580146696,
+        "citl": 72.98771759318835,
+        "slope": 91.10829332492388,
+        "resid": 235,
+        "nEval": 235,
+        "binding": "resid"
+      },
+      {
+        "R2": 0.82,
+        "r2": 163.2958047171225,
+        "citl": 69.14625877249428,
+        "slope": 85.32470582011496,
+        "resid": 235,
+        "nEval": 235,
+        "binding": "resid"
+      },
+      {
+        "R2": 0.83,
+        "r2": 147.432116371184,
+        "citl": 65.30479995180015,
+        "slope": 79.68048186963873,
+        "resid": 235,
+        "nEval": 235,
+        "binding": "resid"
+      },
+      {
+        "R2": 0.84,
+        "r2": 132.1707687683304,
+        "citl": 61.46334113110602,
+        "slope": 74.17064420369763,
+        "resid": 235,
+        "nEval": 235,
+        "binding": "resid"
+      },
+      {
+        "R2": 0.85,
+        "r2": 117.54863991324024,
+        "citl": 57.62188231041189,
+        "slope": 68.79044977695516,
+        "resid": 235,
+        "nEval": 235,
+        "binding": "resid"
+      },
+      {
+        "R2": 0.86,
+        "r2": 103.60260781059229,
+        "citl": 53.78042348971776,
+        "slope": 63.535376150834594,
+        "resid": 235,
+        "nEval": 235,
+        "binding": "resid"
+      },
+      {
+        "R2": 0.87,
+        "r2": 90.36955046506515,
+        "citl": 49.93896466902363,
+        "slope": 58.40110881496969,
+        "resid": 235,
+        "nEval": 235,
+        "binding": "resid"
+      },
+      {
+        "R2": 0.88,
+        "r2": 77.88634588133752,
+        "citl": 46.097505848329504,
+        "slope": 53.3835293731017,
+        "resid": 235,
+        "nEval": 235,
+        "binding": "resid"
+      },
+      {
+        "R2": 0.89,
+        "r2": 66.18987206408804,
+        "citl": 42.256047027635375,
+        "slope": 48.478704525432995,
+        "resid": 235,
+        "nEval": 235,
+        "binding": "resid"
+      },
+      {
+        "R2": 0.9,
+        "r2": 55.31700701799537,
+        "citl": 38.41458820694125,
+        "slope": 43.68287578549027,
+        "resid": 235,
+        "nEval": 235,
+        "binding": "resid"
+      },
+      {
+        "R2": 0.91,
+        "r2": 45.3046287477382,
+        "citl": 34.57312938624712,
+        "slope": 38.99244987499682,
+        "resid": 235,
+        "nEval": 235,
+        "binding": "resid"
+      },
+      {
+        "R2": 0.92,
+        "r2": 36.18961525799517,
+        "citl": 30.73167056555299,
+        "slope": 34.403989745166285,
+        "resid": 235,
+        "nEval": 235,
+        "binding": "resid"
+      },
+      {
+        "R2": 0.93,
+        "r2": 28.008844553444963,
+        "citl": 26.890211744858856,
+        "slope": 29.91420617726758,
+        "resid": 235,
+        "nEval": 235,
+        "binding": "resid"
+      },
+      {
+        "R2": 0.94,
+        "r2": 20.799194638766306,
+        "citl": 23.048752924164774,
+        "slope": 25.519949919324223,
+        "resid": 235,
+        "nEval": 235,
+        "binding": "resid"
+      },
+      {
+        "R2": 0.95,
+        "r2": 14.597543518637698,
+        "citl": 19.207294103470645,
+        "slope": 21.21820431944278,
+        "resid": 235,
+        "nEval": 235,
+        "binding": "resid"
+      }
+    ],
+    "archerDefault": {
+      "ok": true,
+      "rows": [
+        {
+          "key": "r2",
+          "n": 387.2190491259676,
+          "need": 388,
+          "R2": 0.7000000000000001
+        },
+        {
+          "key": "citl",
+          "n": 115.24376462082374,
+          "need": 116,
+          "R2": 0.7000000000000001
+        },
+        {
+          "key": "slope",
+          "n": 165.6339494583196,
+          "need": 166,
+          "R2": 0.7000000000000001
+        },
+        {
+          "key": "resid",
+          "n": 235,
+          "need": 235,
+          "R2": null,
+          "base": 234
+        }
+      ],
+      "nEval": 388,
+      "binding": "r2",
+      "R2obs": 0.8,
+      "R2lo": 0.7000000000000001,
+      "R2hi": 0.9,
+      "rhoRef": 1
+    },
+    "archerExamples": [
+      {
+        "id": "eq7 R2 0.5",
+        "paper": 768.9,
+        "scope": 768.9350249903885
+      },
+      {
+        "id": "eq7 R2 0.3",
+        "paper": 905,
+        "scope": 904.2675893886966
+      },
+      {
+        "id": "eq7 R2 0.8",
+        "paper": 197,
+        "scope": 196.84736639753936
+      },
+      {
+        "id": "eq7 R2 0.9",
+        "paper": 55.4,
+        "scope": 55.36332179930794
+      },
+      {
+        "id": "eq10 R2 0.5",
+        "paper": 30.76,
+        "scope": 30.757400999615534
+      },
+      {
+        "id": "eq10 R2 0.4",
+        "paper": 36.91,
+        "scope": 36.90888119953864
+      },
+      {
+        "id": "eq10 Hudda 0.9",
+        "paper": 22.3,
+        "scope": 22.249999999999993
+      },
+      {
+        "id": "eq10 Hudda 0.8",
+        "paper": 45,
+        "scope": 44.499999999999986
+      },
+      {
+        "id": "eq13 R2 0.5",
+        "paper": 385.47,
+        "scope": 385.4675124951942
+      },
+      {
+        "id": "eq13 Hudda 0.9",
+        "paper": 43.72,
+        "scope": 43.71861249946602
+      },
+      {
+        "id": "eq14 MMOE 1.1",
+        "paper": 234,
+        "scope": 234
+      },
+      {
+        "id": "eq14 MMOE(176)",
+        "paper": 1.12,
+        "scope": 1.116989864848923
+      },
+      {
+        "id": "Hudda Table 1 total",
+        "paper": 235,
+        "scope": 235
+      }
+    ],
+    "charts": [
+      {
+        "rho": 0.02,
+        "method": "cusum",
+        "arl0": 732.5304589917379,
+        "arl1": 18.906913485688587,
+        "sim0": 727.00535,
+        "mcse0": 5.052526977767548,
+        "sim1": 18.8863,
+        "mcse1": 0.08058901051322073,
+        "limit": "H=842"
+      },
+      {
+        "rho": 0.02,
+        "method": "ewma",
+        "arl0": 730.0000001627944,
+        "arl1": 18.468774059686673,
+        "sim0": 731.63355,
+        "mcse0": 5.091419122231038,
+        "sim1": 18.42745,
+        "mcse1": 0.08849893685731486,
+        "limit": "LCL=0.9009"
+      },
+      {
+        "rho": 0.02,
+        "method": "eprocess",
+        "arl0": 1105.1609581140965,
+        "arl1": 22.713595136728273,
+        "sim0": 1112.47425,
+        "mcse0": 7.778685461364721,
+        "sim1": 22.66525,
+        "mcse1": 0.07932121167679551,
+        "limit": "A=730"
+      },
+      {
+        "rho": 0.1,
+        "method": "cusum",
+        "arl0": 731.1006167049441,
+        "arl1": 26.656760416243014,
+        "sim0": 725.72255,
+        "mcse0": 5.059500492002632,
+        "sim1": 26.74735,
+        "mcse1": 0.11259010124728995,
+        "limit": "H=920"
+      },
+      {
+        "rho": 0.1,
+        "method": "ewma",
+        "arl0": 730.000000007016,
+        "arl1": 33.57993336545393,
+        "sim0": 732.28185,
+        "mcse0": 5.17553351506189,
+        "sim1": 33.59125,
+        "mcse1": 0.19059179854305114,
+        "limit": "LCL=0.8783"
+      },
+      {
+        "rho": 0.1,
+        "method": "eprocess",
+        "arl0": 977.544624026561,
+        "arl1": 31.771610603248224,
+        "sim0": 972.3109,
+        "mcse0": 6.678890799530975,
+        "sim1": 31.91415,
+        "mcse1": 0.11047420055775467,
+        "limit": "A=730"
+      },
+      {
+        "rho": 0.4,
+        "method": "cusum",
+        "arl0": 731.3795567335378,
+        "arl1": 43.061243714298506,
+        "sim0": 729.0246,
+        "mcse0": 4.992081208748711,
+        "sim1": 42.8766,
+        "mcse1": 0.19955337286550678,
+        "limit": "H=1538"
+      },
+      {
+        "rho": 0.4,
+        "method": "ewma",
+        "arl0": 730.0459516904339,
+        "arl1": 73.23933860955019,
+        "sim0": 727.74905,
+        "mcse0": 5.093212716322074,
+        "sim1": 74.18545,
+        "mcse1": 0.47816721752424113,
+        "limit": "LCL=0.8224"
+      },
+      {
+        "rho": 0.4,
+        "method": "eprocess",
+        "arl0": 929.9620448420209,
+        "arl1": 52.91080773970636,
+        "sim0": 939.38085,
+        "mcse0": 6.337774931327546,
+        "sim1": 52.85135,
+        "mcse1": 0.1917328418891115,
+        "limit": "A=730"
+      }
+    ],
+    "chartsUnit": {
+      "arl0": 738.9825770234744,
+      "arl1": 89.86674361295302,
+      "note": "one unit per part (the per-unit chart)"
+    }
+  }
+}

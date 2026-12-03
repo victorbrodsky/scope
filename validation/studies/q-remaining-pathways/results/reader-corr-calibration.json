@@ -1,0 +1,18 @@
+{
+  "n": 240,
+  "J": 6,
+  "n_sim": 20000,
+  "rho_reader": 0.40563073,
+  "rho_reader_se": 0.00156179,
+  "var_d_times_n_minus_3": 1.14727007,
+  "mrr_factor": 1.15027596,
+  "mean_estimated_var_d_times_n_minus_3": 1.1249319,
+  "w1": 0.07621312,
+  "w2": 0.07621312,
+  "wa": 0.8,
+  "corr_AA": 0.97648049,
+  "corr_UU": 0.74364914,
+  "corr_AU_other": 0.7825,
+  "mean_d": 0.21697575,
+  "dz": 0.21606668
+}

@@ -1,0 +1,15 @@
+                cov datasets max_rel_diff_F max_abs_diff_F max_rel_diff_ddf
+jackknife jackknife      240      2.801e-13      2.274e-13        3.505e-14
+unbiased   unbiased      240      2.813e-13      2.274e-13        3.265e-14
+          max_abs_diff_p_rrrc max_rel_diff_X2 max_abs_diff_X2
+jackknife           4.552e-15       2.803e-13       9.592e-14
+unbiased            4.552e-15       2.813e-13       6.750e-14
+          max_abs_diff_p_frrc max_abs_diff_cov_entry
+jackknife           4.663e-15               3.99e-17
+unbiased            4.441e-15               0.00e+00
+          datasets_with_zero_difference largest_F_of_mrmcaov_there
+jackknife                             1                  1.600e-30
+unbiased                              1                  1.661e-30
+          decisions_differing_at_0.05
+jackknife                           0
+unbiased                            0

@@ -1,0 +1,12 @@
+"design_id","interval","nPos","nNeg","anticipated_value","half_width_at_anticipated","W","tolerance","criterion_met","half_width_exact_form","scope_printed_half_width","scope_printed_half_width_exact_form","printed_values_agree"
+"BA-C1","Price-Bonett interval",47,47,0.95,0.0499668265289612,0.05,5e-04,TRUE,NA,NA,NA,NA
+"BA-C2","Price-Bonett interval",31,124,0.95,0.0498564888396401,0.05,5e-04,TRUE,NA,NA,NA,NA
+"MCC-C1","Fisher-z interval",156,155,0.9,0.0499416034708328,0.05,5e-04,TRUE,NA,NA,NA,NA
+"MCC-C2","Fisher-z interval",119.6,478.4,0.855447221739163,0.0499776978792952,0.05,5e-04,TRUE,NA,NA,NA,NA
+"F1-C1","logit interval",45,45,0.95,0.0498648125952492,0.05,5e-04,TRUE,NA,NA,NA,NA
+"F1-C2","logit interval",47,188,0.95,0.0499481461570877,0.05,5e-04,TRUE,NA,NA,NA,NA
+"AUROC-C1","DeLong logit interval, SCOPE's multipliers",64,64,0.97,0.047597725123014,0.05,5e-04,TRUE,NA,0.0496820842098229,NA,NA
+"AUROC-C2","DeLong logit interval, SCOPE's multipliers",54,216,0.97,0.0481801255332645,0.05,5e-04,TRUE,NA,0.049475329408013,NA,NA
+"AUPRC-C1","jackknife logit interval, SCOPE's multipliers",141,141,0.97,0.047586532474973,0.05,5e-04,TRUE,NA,0.0496798252963819,NA,NA
+"AUPRC-C2","jackknife logit interval, SCOPE's multipliers",151,604,0.97,0.0474011325346935,0.05,5e-04,TRUE,NA,0.0499944642468991,NA,NA
+"AUPRC-C3","jackknife logit interval, SCOPE's multipliers",186,186,0.9,0.0481533684725729,0.05,5e-04,TRUE,NA,0.0491756600916262,NA,NA

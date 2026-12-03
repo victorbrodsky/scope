@@ -1,0 +1,6 @@
+groups 126, already done 0, to walk 4, build index.html, leafEvery 12, conc 2, targets mode
+  assistive|prognostic-time-to-event|validation: 12 pathways (0 leaf), 20 s  [total 22, 0 min]
+  hybrid|prognostic-time-to-event|validation: 12 pathways (0 leaf), 21 s  [total 24, 0 min]
+  assistive|prognostic-time-to-event|verification-samd: 12 pathways (0 leaf), 18 s  [total 44, 1 min]
+  hybrid|prognostic-time-to-event|verification-samd: 12 pathways (0 leaf), 18 s  [total 48, 1 min]
+walk finished in 40 s, 48 pathways

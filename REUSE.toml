@@ -1,0 +1,159 @@
+# The license and copyright of every file in this repository, in machine-readable form (REUSE Specification 3.3,
+# https://reuse.software/spec-3.3/). `reuse lint` checks it (the workflow .github/workflows/reuse.yml runs it on every push).
+#
+# Reading this file: when several annotations match a file, the LAST one applies. The order is therefore:
+#   1. everything: code (AGPL-3.0-only, with the additional terms in NOTICE);
+#   2. documentation: CC-BY-SA-4.0;
+#   3. the paper's manuscript, supplement, cover letter, figures, tables and equations: not licensed (LicenseRef-SCOPE-Manuscript);
+#   4. code inside documentation folders: back to AGPL-3.0-only;
+#   5. the S.C.O.P.E. names and logos (LicenseRef-SCOPE-Trademarks), alone or inside a code or documentation file;
+#   6. third-party material, under its own license.
+# README.md and NOTICE explain the licenses in plain words; TRADEMARKS.md is the trademark policy.
+
+version = 1
+SPDX-PackageName = "S.C.O.P.E."
+SPDX-PackageSupplier = "Victor Brodsky"
+SPDX-PackageDownloadLocation = "https://github.com/victorbrodsky/scope"
+
+# 1. Code: the calculator, the guided tour's program, the MCP server, the test suite, the test data and every script.
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Victor Brodsky, MD"
+SPDX-License-Identifier = "AGPL-3.0-only"
+
+# 2. Documentation: the manual, the release notes, the feature lists, the hand-offs, the notes, the AI-assistant connectors' texts,
+#    the guided tour's narration text and audio, and every Markdown file.
+[[annotations]]
+path = [
+  "**/*.md",
+  "manual/**",
+  "feature-lists/**",
+  "context-hand-off-notes-and-roadmaps/**",
+  "review-summaries/**",
+  "development-notes/**",
+  "integrations/**",
+  "tour/scope-tour.json",
+  "tour/scope-tour-narration.json",
+  "tour/scope-tour.m4a",
+  "tour/scope-tour.mp3",
+  "tour/scope-tour-audio-clips.zip",
+  "tour/audio-segments/**",
+  "scope-release-notes.json",
+  "llms.txt",
+  "CITATION.cff",
+  "NOTICE",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Victor Brodsky, MD"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+# 3. The paper itself (its rights are settled with the journal).
+[[annotations]]
+path = [
+  "development-notes/publication*/manuscript/**",
+  "development-notes/publication*/supplement/**",
+  "development-notes/publication*/cover-letter/**",
+  "development-notes/publication*/figures/**",
+  "development-notes/publication*/tables/**",
+  "development-notes/publication*/equations/**",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Victor Brodsky, MD"
+SPDX-License-Identifier = "LicenseRef-SCOPE-Manuscript"
+
+# 4. Code kept inside the documentation folders: scripts, build templates and the copies of the calculator.
+[[annotations]]
+path = [
+  "**/*.py",
+  "**/*.R",
+  "**/*.r",
+  "**/*.sh",
+  "**/*.js",
+  "**/*.mjs",
+  "**/*.cjs",
+  "**/*.ts",
+  "**/*.mts",
+  "**/*.lua",
+  "**/*.c",
+  "**/*.tex",
+  "**/*.css",
+  "**/Dockerfile",
+  "**/Caddyfile",
+  "**/*.dockerignore",
+  "**/*.gitignore",
+  "**/.gitignore",
+  "**/.dockerignore",
+  "**/*.yml",
+  "**/*.yaml",
+  "development-notes/publication*/freeze/calculator-*/**",
+  "development-notes/publication*/build/**",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Victor Brodsky, MD"
+SPDX-License-Identifier = "AGPL-3.0-only"
+
+# 5a. Logo files: not licensed (trademarks).
+[[annotations]]
+path = [
+  "scope-homepage-og.png",
+  "scope-homepage-neon-og.png",
+  "**/integrations/assets/**",
+  "**/integrations/*/assets/**",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Victor Brodsky, MD"
+SPDX-License-Identifier = "LicenseRef-SCOPE-Trademarks"
+
+# 5b. Code that embeds the favicon (the calculator, its minified build and their frozen copies; the listing pages' generator).
+[[annotations]]
+path = [
+  "pathology-ai-sample-size-calculator.html",
+  "index.html",
+  "development-notes/publication*/freeze/calculator-*/*.html",
+  "**/integrations/listing/build_html.py",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Victor Brodsky, MD"
+SPDX-License-Identifier = "AGPL-3.0-only AND LicenseRef-SCOPE-Trademarks"
+
+# 5c. Documentation pages that embed the favicon (the connectors' listing pages).
+[[annotations]]
+path = "**/integrations/listing/*.html"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Victor Brodsky, MD"
+SPDX-License-Identifier = "CC-BY-SA-4.0 AND LicenseRef-SCOPE-Trademarks"
+
+# 6a. The acorn parser, vendored by a legacy test (MIT).
+[[annotations]]
+path = "test-scripts/legacy-scope-test-scripts-v92.14/mc-refactor-pre-tests/node_modules/acorn/**"
+precedence = "override"
+SPDX-FileCopyrightText = "2012-2022 by various contributors (see AUTHORS)"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "test-scripts/legacy-scope-test-scripts-v92.14/mc-refactor-pre-tests/node_modules/acorn-walk/**"
+precedence = "override"
+SPDX-FileCopyrightText = "2012-2020 by various contributors (see AUTHORS)"
+SPDX-License-Identifier = "MIT"
+
+# 6b. The AMA citation style of the Citation Style Language project.
+[[annotations]]
+path = "**/american-medical-association.csl"
+precedence = "override"
+SPDX-FileCopyrightText = "Julian Onions and the contributors to the Citation Style Language styles"
+SPDX-License-Identifier = "CC-BY-SA-3.0"
+
+# 6c. Word reference documents derived from pandoc's default reference.docx.
+[[annotations]]
+path = "development-notes/publication*/build/templates/*.docx"
+precedence = "override"
+SPDX-FileCopyrightText = ["2006-2024 John MacFarlane", "2026 Victor Brodsky, MD"]
+SPDX-License-Identifier = "GPL-2.0-or-later"
+
+# 6d. Bibliographic metadata cached from Crossref (abstracts belong to their publishers).
+[[annotations]]
+path = "**/crossref-cache/**"
+precedence = "override"
+SPDX-FileCopyrightText = "Crossref and the publishers of the cited works"
+SPDX-License-Identifier = "LicenseRef-Crossref-Metadata"

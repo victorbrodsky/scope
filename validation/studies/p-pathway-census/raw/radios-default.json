@@ -1,0 +1,1373 @@
+{
+ "version": "93.360",
+ "groups": [
+  {
+   "name": "phase",
+   "section": "section-01",
+   "grp": null,
+   "title": null,
+   "options": [
+    {
+     "value": "training-wsi",
+     "label": "Training (WSI classification)",
+     "description": "Build a model from scratch on whole-slide images, using an inverse power-law learning curve; illustrative SCOPE defaults (α=6.85, β=0.66; Campanella 2019 studied the effect of training-set size but re",
+     "checked": false,
+     "disabled": false,
+     "visible": true
+    },
+    {
+     "value": "training-cnn",
+     "label": "Training (CNN; Radiology-derived)",
+     "description": "Train a convolutional network from scratch on medical images; SCOPE defaults (α=78.5, β=1.17) back-calculated to approximately reproduce the learning-curve predictions of Cho 2015 (CT images); the pap",
+     "checked": false,
+     "disabled": false,
+     "visible": true
+    },
+    {
+     "value": "fine-tuning-imagenet",
+     "label": "Fine-tuning (ImageNet pretrained)",
+     "description": "Adapt an ImageNet-pretrained backbone (ResNet, ViT, etc., trained on 1.4M natural images) to your task. Keeps the SCOPE whole-slide learning-curve constants (αLC=6.85, βLC=0.66, illustrative) with pre",
+     "checked": false,
+     "disabled": false,
+     "visible": true
+    },
+    {
+     "value": "fine-tuning-foundation",
+     "label": "Fine-tuning (Pathology Foundation Model)",
+     "description": "Adapt a pathology-pretrained foundation model (UNI, Virchow, Phikon: self-supervised on millions of WSI patches) to your task. Substitutes flatter learning-curve constants (αLC=0.5, βLC=0.5) and τ=1.0",
+     "checked": false,
+     "disabled": false,
+     "visible": true
+    },
+    {
+     "value": "validation",
+     "label": "Validation",
+     "description": "Prove device performs as intended (FDA submission)",
+     "checked": true,
+     "disabled": false,
+     "visible": true
+    },
+    {
+     "value": "verification-samd",
+     "label": "Verification of a SaMD",
+     "description": "Confirm manufacturer claim in your lab for Software as a Medical Device (e.g. a whole-slide image classifier that reports a category; this is a calculator design category, not a regulatory one: FDA re",
+     "checked": false,
+     "disabled": false,
+     "visible": true
+    },
+    {
+     "value": "verification-ivd",
+     "label": "Verification of an IVD",
+     "description": "Confirm manufacturer claim in your lab for an In Vitro Diagnostic (e.g. a specimen-level binary result or a quantitative measurement). For a binary result CLSI EP12-A2 asks for at least 50 positive + ",
+     "checked": false,
+     "disabled": false,
+     "visible": true
+    }
+   ]
+  },
+  {
+   "name": "mode",
+   "section": "section-01",
+   "grp": null,
+   "title": null,
+   "options": [
+    {
+     "value": "autonomous",
+     "label": "Autonomous (Standalone)",
+     "description": "AI issuing actionable output without expert confirmation for at least a fraction of samples.",
+     "checked": true,
+     "disabled": false,
+     "visible": true
+    },
+    {
+     "value": "assistive",
+     "label": "Assistive/Augmentative (Concurrent-read & Computer Assisted Detection, Quantification, Diagnosis CADe/CADq/CADx)",
+     "description": "Expectation of expert review for all AI output.",
+     "checked": false,
+     "disabled": false,
+     "visible": true
+    },
+    {
+     "value": "hybrid",
+     "label": "Hybrid (Autonomous for some, Assistive for others)",
+     "description": "",
+     "checked": false,
+     "disabled": false,
+     "visible": true
+    }
+   ]
+  },
+  {
+   "name": "timing",
+   "section": "section-01",
+   "grp": null,
+   "title": null,
+   "options": [
+    {
+     "value": "initial",
+     "label": "Initial deployment",
+     "description": "First-time establishment of AI performance prior to clinical deployment, or whenever a substantive change requires re-establishment: new laboratory site, new scanner model, new staining vendor, new pa",
+     "checked": true,
+     "disabled": false,
+     "visible": true
+    },
+    {
+     "value": "periodic",
+     "label": "Periodic ongoing performance monitoring",
+     "description": "Scheduled batch re-testing of deployed AI vs. ground truth to detect drift from the initial validation/verification level. Background: Finlayson 2021 (dataset shift; monitor model accuracy and calibra",
+     "checked": false,
+     "disabled": false,
+     "visible": true
+    },
+    {
+     "value": "continuous",
+     "label": "Continuous ongoing performance monitoring",
+     "description": "Sequential / SPC drift detection with every incoming specimen (or every Nth at fs). Requires real-time ground truth; each chart's limit is calibrated to the ARL0 target. Layered surveillance (a SCOPE ",
+     "checked": false,
+     "disabled": false,
+     "visible": true
+    }
+   ]
+  },
+  {
+   "name": "continuousMethod",
+   "section": "section-01",
+   "grp": null,
+   "title": null,
+   "options": [
+    {
+     "value": "cusum",
+     "label": "CUSUM",
+     "description": "Cumulative Sum control chart (Page 1954). The default because it detects a known shift fastest at a given false-alarm rate (Moustakides 1986). Detects small persistent shifts faster than fixed-sample ",
+     "checked": true,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "sprt",
+     "label": "SPRT",
+     "description": "Sequential Probability Ratio Test (Wald 1945). Reports Wald approximations to the expected number of observations to a decision (ASN) under each simple hypothesis; boundary overshoot is ignored, and t",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "ewma",
+     "label": "EWMA",
+     "description": "Exponentially-Weighted Moving Average control chart (Roberts 1959). The smoothing parameter λ controls memory (default 0.10; effective memory ≈ (2 − λ)/λ specimens, 19 at λ = 0.10). Robust to gradual ",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "eprocess",
+     "label": "Confidence-sequence (e-process)",
+     "description": "Modern anytime-valid sequential inference framework (Howard 2021, Ramdas 2023). Planned here as the Shiryaev–Roberts e-detector (Shin 2024): its in-control run length is at least the ARL0 target by co",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    }
+   ]
+  },
+  {
+   "name": "style",
+   "section": "section-01",
+   "grp": null,
+   "title": null,
+   "options": [
+    {
+     "value": "fda",
+     "label": "Testing route (\"FDA-style\")",
+     "description": "Non-inferiority hypothesis test with power; α=0.025 one-sided default; Se/Sp against the reference standard. For an imperfect reference, enter its error rates (εSe, εSp) in Input parameters.",
+     "checked": false,
+     "disabled": false,
+     "visible": true
+    },
+    {
+     "value": "cap-imperfect",
+     "label": "Estimation route (\"CAP-style\") with an imperfect reference",
+     "description": "CI half-width with CAP/CLSI minimum-case floor; Se/Sp corrected for the reference's stated error rates and the cohort sized for the corrected estimates (reference-error model)",
+     "checked": true,
+     "disabled": false,
+     "visible": true
+    },
+    {
+     "value": "cap-gold",
+     "label": "Estimation route (\"CAP-style\") assuming a gold-standard reference",
+     "description": "CI half-width with CAP/CLSI minimum-case floor; the reference is treated as error-free (its error rates are not read); use when the reference is panel-adjudicated or objectively confirmed",
+     "checked": false,
+     "disabled": false,
+     "visible": true
+    }
+   ]
+  },
+  {
+   "name": "outcome",
+   "section": "section-01",
+   "grp": null,
+   "title": null,
+   "options": [
+    {
+     "value": "single",
+     "label": "Single-label",
+     "description": "One of N mutually exclusive diagnoses per part",
+     "checked": true,
+     "disabled": false,
+     "visible": true
+    },
+    {
+     "value": "multi",
+     "label": "Multi-label",
+     "description": "One or more co-occurring findings per part",
+     "checked": false,
+     "disabled": false,
+     "visible": true
+    },
+    {
+     "value": "ordinal",
+     "label": "Ordinal (weighted κ)",
+     "description": "Graded scales where order matters and adjacent levels are more similar than distant ones, e.g. Gleason 3+3 / 3+4 / 4+3 / 4+4, Bloom-Richardson 1/2/3, HER2 0/1+/2+/3+. Sample size via a test of the wei",
+     "checked": false,
+     "disabled": false,
+     "visible": true
+    },
+    {
+     "value": "cont-segmented",
+     "label": "Continuous (binned into K ranges; Bland-Altman agreement)",
+     "description": "% positive cells, IHC intensity, etc, sized per quantification range. FDA style: each bin is sized so the exact confidence limits of the limits of agreement stay within the clinical tolerance (Carkeet",
+     "checked": false,
+     "disabled": false,
+     "visible": true
+    },
+    {
+     "value": "cont-correlation",
+     "label": "Continuous",
+     "description": "Whole measuring range (% positive cells, IHC intensity, etc.) against the reference measurement. Default claim: Pearson correlation with the reference (Fisher z; Mukaka 2012). Alternative under Input ",
+     "checked": false,
+     "disabled": false,
+     "visible": true
+    },
+    {
+     "value": "prognostic-time-to-event",
+     "label": "Prognostic (time-to-event/survival) prediction",
+     "description": "Validation of a prognostic AI predicting an outcome over time (recurrence, metastasis, death). Cohort driven by a user-specified events-per-parameter floor (Peduzzi 1996 lineage), a paired comparison ",
+     "checked": false,
+     "disabled": false,
+     "visible": true
+    }
+   ]
+  },
+  {
+   "name": "sampling",
+   "section": "section-01",
+   "grp": null,
+   "title": null,
+   "options": [
+    {
+     "value": "enriched",
+     "label": "Enriched (balanced)",
+     "description": "Oversample rare classes; apply Inverse Probability Weighting (IPW) post-hoc",
+     "checked": true,
+     "disabled": false,
+     "visible": true
+    },
+    {
+     "value": "natural",
+     "label": "Natural prevalence",
+     "description": "Reflects local clinical case-mix as is",
+     "checked": false,
+     "disabled": false,
+     "visible": true
+    }
+   ]
+  },
+  {
+   "name": "perfMetric",
+   "section": "section-01",
+   "grp": null,
+   "title": null,
+   "options": [
+    {
+     "value": "sesp",
+     "label": "Sensitivity & Specificity - Joint (Se & Sp)",
+     "description": "Reported in FDA decision summaries of pathology AI; the FDA 2007 guidance recommends reporting them as a pair. Two scores; with two classes they form one claim (both must pass), with three or more cla",
+     "checked": true,
+     "disabled": false,
+     "visible": true
+    },
+    {
+     "value": "ba",
+     "label": "Balanced Accuracy: (Se + Sp) / 2",
+     "description": "Single composite score averaging Se and Sp. Brodersen 2010.",
+     "checked": false,
+     "disabled": false,
+     "visible": true
+    },
+    {
+     "value": "mcc",
+     "label": "Matthews Correlation Coefficient (MCC)",
+     "description": "−1 to +1 confusion-matrix correlation; robust to class imbalance. Chicco-Jurman 2020.",
+     "checked": false,
+     "disabled": false,
+     "visible": true
+    },
+    {
+     "value": "f1",
+     "label": "F1 score",
+     "description": "Harmonic mean of precision and recall; positive-class-focused. Goutte-Gaussier 2005.",
+     "checked": false,
+     "disabled": false,
+     "visible": true
+    },
+    {
+     "value": "auroc",
+     "label": "Area Under the Receiver Operating Characteristic (AUROC) Curve",
+     "description": "Threshold-independent discrimination; ROC-based endpoints are listed among likely candidates in FDA's 2022 radiology CADe guidance. Hanley-McNeil 1982.",
+     "checked": false,
+     "disabled": false,
+     "visible": true
+    },
+    {
+     "value": "auprc",
+     "label": "Area Under the Precision-Recall Curve (AUPRC)",
+     "description": "Robust to extreme class imbalance; recommended when ppos < 10%. Boyd-Eng-Page 2013.",
+     "checked": false,
+     "disabled": false,
+     "visible": true
+    },
+    {
+     "value": "tdauc",
+     "label": "Time-dependent Area Under the Curve (tdAUC)",
+     "description": "Evaluate accuracy of ranking individuals based on risk of an event at or by a point in time. Heagerty-Zheng 2005.",
+     "checked": false,
+     "disabled": true,
+     "visible": true
+    },
+    {
+     "value": "c-index",
+     "label": "Concordance index (Harrell's C-index)",
+     "description": "Probability that for two randomly chosen patients, the one who experiences the event first has the higher predicted risk. Preferred training-target metric for prognostic AI, complementary to tdAUC; Ha",
+     "checked": false,
+     "disabled": true,
+     "visible": true
+    }
+   ]
+  },
+  {
+   "name": "prognosticEndpoint",
+   "section": "section-01",
+   "grp": "grp_endpoint_choice",
+   "title": null,
+   "options": [
+    {
+     "value": "delta-c",
+     "label": "ΔC-statistic",
+     "description": "Uno 2011 paired C-statistic framework (the default endpoint for prognostic-assistive validation).",
+     "checked": true,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "delta-idi",
+     "label": "ΔIDI (Integrated Discrimination Improvement)",
+     "description": "The gain in the average predicted-risk gap between events and non-events (Pencina 2008; Uno 2013 for censored survival data).",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "delta-nri",
+     "label": "ΔNRI (Net Reclassification Index)",
+     "description": "The net share of patients moved to a more correct risk category (Pencina 2008; Uno 2013 for censored survival data).",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "delta-tdauc",
+     "label": "Time-dependent ΔAUC (Heagerty-Zheng)",
+     "description": "Time-specific discrimination at horizon t*, per Heagerty-Zheng 2005.",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "mgmt-decision",
+     "label": "Management-decision reader study (McNemar)",
+     "description": "Oncologists make treatment recommendations with vs without AI; sized via McNemar 1947 paired proportion test on discordant pairs.",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    }
+   ]
+  },
+  {
+   "name": "multTest",
+   "section": "section-01",
+   "grp": null,
+   "title": null,
+   "options": [
+    {
+     "value": "bonferroni",
+     "label": "Bonferroni",
+     "description": "Strict family-wise error control: αeff = α / N. Most conservative, and the largest sample size.",
+     "checked": true,
+     "disabled": false,
+     "visible": true
+    },
+    {
+     "value": "bh-fdr",
+     "label": "Benjamini-Hochberg False Discovery Rate (FDR)",
+     "description": "Controls the false discovery rate for independent or positively dependent claims. Class, label and bin claims are sized so that each reaches the target power under the step-up procedure itself (a CAP ",
+     "checked": false,
+     "disabled": false,
+     "visible": true
+    },
+    {
+     "value": "holm",
+     "label": "Holm step-down",
+     "description": "Family-wise error control like Bonferroni but uniformly more powerful. Sequentially rejective: the k-th smallest p-value is tested at α / (N − k + 1) once the smaller ones are rejected. A powered desi",
+     "checked": false,
+     "disabled": false,
+     "visible": true
+    },
+    {
+     "value": "by-fdr",
+     "label": "Benjamini-Yekutieli False Discovery Rate (FDR)",
+     "description": "Benjamini-Hochberg with every threshold divided by HK = Σ 1/k, valid under any dependence. Class, label and bin claims are sized so that each reaches the target power under the BY step-up procedure (a",
+     "checked": false,
+     "disabled": false,
+     "visible": true
+    }
+   ]
+  },
+  {
+   "name": "estimationTarget",
+   "section": "section-02",
+   "grp": "grp_estimationTarget",
+   "title": "Estimation precision target ?π-target",
+   "options": [
+    {
+     "value": "halfwidth",
+     "label": "Two-sided CI half-width (± W)",
+     "description": "Default: size so the reported CI for Se and Sp (level 1 − αCI, 95% by default) is no wider than ±W around the estimate.",
+     "checked": true,
+     "disabled": false,
+     "visible": true
+    },
+    {
+     "value": "lowerbound",
+     "label": "Lower confidence bound ≥ minimum acceptable",
+     "description": "Size so the one-sided lower confidence limit of Se and Sp (level 1 − αCI) stays at or above a minimum acceptable value (Flahault 2005).",
+     "checked": false,
+     "disabled": false,
+     "visible": true
+    }
+   ]
+  },
+  {
+   "name": "capWidthObjective",
+   "section": "section-02",
+   "grp": "grp_capWidthObjective",
+   "title": "Half-width objective ? OW",
+   "options": [
+    {
+     "value": "expected",
+     "label": "Expected half-width ≤ W",
+     "description": "Default: the half-width at the anticipated Se and Sp is at most W. The reported half-width is random, so a study of this size reaches ±W in only part of studies; Results show how often.",
+     "checked": true,
+     "disabled": false,
+     "visible": true
+    },
+    {
+     "value": "assurance",
+     "label": "Half-width ≤ W with assurance",
+     "description": "Size so that both reported half-widths (Se and Sp) are at most W in at least a chosen share of studies, A* (Kupper & Hafner 1989). Needs more cases.",
+     "checked": false,
+     "disabled": false,
+     "visible": true
+    }
+   ]
+  },
+  {
+   "name": "seSpAnalysisInterval",
+   "section": "section-02",
+   "grp": "grp_seSpAnalysisInterval",
+   "title": "Se/Sp analysis interval ?CIrule",
+   "options": [
+    {
+     "value": "wilson",
+     "label": "Wilson score (score test)",
+     "description": "Default except for a drift check: the cohort is the smallest n at which the one-sided score test at p0 = Se − δ (the lower one-sided Wilson limit clearing p0) reaches the target per-endpoint power. α ",
+     "checked": true,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "exact",
+     "label": "Exact Clopper-Pearson (exact binomial test)",
+     "description": "The cohort is the smallest n at which the exact one-sided binomial test, whose actual null rejection probability is at most α, reaches the target power. Matches a Clopper-Pearson report; discrete and ",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    }
+   ]
+  },
+  {
+   "name": "f1VarBound",
+   "section": "section-02",
+   "grp": "grp_F1_varBound",
+   "title": "F1 variance bound ?VF1",
+   "options": [
+    {
+     "value": "delta",
+     "label": "",
+     "description": "",
+     "checked": true,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "conservative",
+     "label": "",
+     "description": "",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    }
+   ]
+  },
+  {
+   "name": "auprcVarianceModel",
+   "section": "section-02",
+   "grp": "grp_auprcVarianceModel",
+   "title": "AUPRC variance model ? VAUPRC",
+   "options": [
+    {
+     "value": "binormal",
+     "label": "Binormal scores, checked by simulation",
+     "description": "The variance of the AUPRC estimate when the AI's scores are normal within each class, at the anticipated AUPRC and prevalence; the planned test or interval is then simulated at the planned counts. Def",
+     "checked": true,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "boyd",
+     "label": "Boyd-Eng-Page bound",
+     "description": "1 / [AUPRC (1 − AUPRC)] per positive case. It counts only the positives, so it is larger than the variance of the estimate: a conservative plan.",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    }
+   ]
+  },
+  {
+   "name": "metricEstimand",
+   "section": "section-02",
+   "grp": "grp_metricEstimand",
+   "title": "Metric estimand ? πe",
+   "options": [
+    {
+     "value": "study",
+     "label": "At the study's case mix",
+     "description": "The metric as it is computed on the study's cases (half of them positive under enriched sampling). Default.",
+     "checked": true,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "target",
+     "label": "At the target prevalence",
+     "description": "The metric recomputed at the target prevalence above, from the estimated sensitivity and specificity (MCC, F1) or ROC curve (AUPRC), so the estimate describes the intended-use population. Enter the an",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    }
+   ]
+  },
+  {
+   "name": "assistiveSamplingDesign",
+   "section": "section-02",
+   "grp": "grp_assistiveSamplingDesign",
+   "title": "Assistive vs Autonomous sampling design ?",
+   "options": [
+    {
+     "value": "natural",
+     "label": "Natural workflow routing",
+     "description": "Cases flow at Qi: each autonomous claim needs its Autonomous cohort at the routed share (1−Qi)·ccov,i, the reader claim needs NMRMC divided by the share of the cohort routed to readers (Σ pjQj for sin",
+     "checked": true,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "enriched",
+     "label": "Enriched (arm-stratified)",
+     "description": "Cases are pre-assigned to arms; N = the autonomous collection (the Autonomous cohort, each class quota ÷ ccov) + the reader collection NMRMC. Avoids Q-inflation at extreme routing probabilities.",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    }
+   ]
+  },
+  {
+   "name": "tradeoffSpacing",
+   "section": "section-02",
+   "grp": "grp_tradeoff_spacing",
+   "title": "Tradeoff table spacing ?",
+   "options": [
+    {
+     "value": "log",
+     "label": "Logarithmic (wide)",
+     "description": "N ranges from 0.25× to 3× the forward-calculated cohort. Useful for exploring extremes: what if the trial is much smaller or much larger than planned?",
+     "checked": true,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "linear",
+     "label": "Linear (narrow)",
+     "description": "N ranges from 0.5× to 1.5× the forward-calculated cohort. Useful for exploring gradation near the target: how sensitive is achievable Δ to small cohort changes?",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    }
+   ]
+  },
+  {
+   "name": "mrmcDesign",
+   "section": "section-02",
+   "grp": "grp_mrmc_design",
+   "title": "Reader-case design ? Design",
+   "options": [
+    {
+     "value": "fully-crossed",
+     "label": "Fully crossed",
+     "description": "Every reader sees every case (aided and unaided). The greatest statistical power for a given number of cases (FDA 2022 CADe guidance, which also accepts non-fully crossed designs); requires the larges",
+     "checked": true,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "reader-nested",
+     "label": "Reader-nested-in-test",
+     "description": "Different readers read the AI-aided and the unaided cases: J readers per modality, 2J readers in all, each reading every case once in their own modality (Hillis-Schartz 2018 design 2). Needs the reade",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "split-plot",
+     "label": "Paired split-plot",
+     "description": "The readers are split into G blocks and each block reads its own N/G cases, with and without AI (Obuchowski, Gallas & Hillis 2012; Chen, Gong & Gallas 2018). Fewer reads per reader, more cases.",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "case-nested-reader",
+     "label": "Case-nested within reader",
+     "description": "Each reader reads their own N/J cases, with and without AI (Hillis 2014, design 4): two reads per case, the fewest reads per reader, the most cases.",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "case-nested-test",
+     "label": "Case-nested within test",
+     "description": "Each case is read under one condition only (N/2 cases with AI, N/2 without), and every reader reads every case once (Hillis 2014, design 3). No reader sees a case twice, so no memory washout is needed",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    }
+   ]
+  },
+  {
+   "name": "readerInference",
+   "section": "section-02",
+   "grp": "grp_readerInference",
+   "title": "Reader inference ? InfR",
+   "options": [
+    {
+     "value": "random",
+     "label": "Random readers (generalize to all readers)",
+     "description": "The claim is about readers like these. The reader-by-AI variance σ²TR enters and the test uses the Hillis degrees of freedom (Hillis model M1).",
+     "checked": true,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "fixed",
+     "label": "Fixed readers (these readers only)",
+     "description": "The claim is only about the readers in the study. σ²TR drops out and the test is a χ² test (Hillis model M2): fewer cases, a narrower claim.",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "fixed-cases",
+     "label": "Random readers, fixed cases (this case set only)",
+     "description": "The claim is about readers like these reading this case set. The case-sampling covariances leave the variance and the test is a paired F test with J − 1 degrees of freedom (Hillis model M3).",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    }
+   ]
+  },
+  {
+   "name": "readerPowerMethod",
+   "section": "section-02",
+   "grp": "grp_readerPowerMethod",
+   "title": "Power of the planned reader test ? Mpow",
+   "options": [
+    {
+     "value": "exact",
+     "label": "Integrated (model-based) power",
+     "description": "The study's analysis estimates the reader-by-AI mean square and the case covariances from its own data. SCOPE computes the power of that analysis under the Obuchowski-Rockette model, integrating over ",
+     "checked": true,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "hillis",
+     "label": "Hillis approximation (published programs)",
+     "description": "Power from the expected mean squares with the Hillis degrees of freedom, as in the Hillis-Schartz program, RJafroc and MRMCaov. Slightly optimistic, most with few readers: a study planned at 80% has a",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    }
+   ]
+  },
+  {
+   "name": "mrmcCovEstimator",
+   "section": "section-02",
+   "grp": "grp_mrmcCovEstimator",
+   "title": "Covariance estimator of the pilot components ? Est",
+   "options": [
+    {
+     "value": "unstated",
+     "label": "Not stated",
+     "description": "",
+     "checked": true,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "jackknife",
+     "label": "Jackknife",
+     "description": "",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "bootstrap",
+     "label": "Bootstrap",
+     "description": "",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "unbiased",
+     "label": "Unbiased (U-statistic)",
+     "description": "",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "delong",
+     "label": "DeLong",
+     "description": "",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "other",
+     "label": "Other (name it in the provenance)",
+     "description": "",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    }
+   ]
+  },
+  {
+   "name": "readerSpClaim",
+   "section": "section-02",
+   "grp": "grp_readerSpClaim",
+   "title": "Specificity claim of the reader study HSp ?",
+   "options": [
+    {
+     "value": "noninferiority",
+     "label": "Non-inferiority",
+     "description": "Aided specificity is not worse than unaided by more than the margin δSp (sized at no true change). The usual claim for AI assistance, which raises sensitivity.",
+     "checked": true,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "superiority",
+     "label": "Superiority",
+     "description": "Aided specificity must also improve by ΔSp.",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    }
+   ]
+  },
+  {
+   "name": "segReaderVarSource",
+   "section": "section-02",
+   "grp": "grp_segReaderVarSource",
+   "title": "Reader variance components from ? σ² source",
+   "options": [
+    {
+     "value": "derived",
+     "label": "Derived from the error model",
+     "description": "Built from δMAE, CVR and λR, with normal reader errors in each bin.",
+     "checked": true,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "pilot",
+     "label": "A pilot reader study on the MAE scale",
+     "description": "Your pilot MRMC variance components, scaled to each bin by its unaided error.",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    }
+   ]
+  },
+  {
+   "name": "nbCriterion",
+   "section": "section-02",
+   "grp": "grp_nbCriterion",
+   "title": "Net-benefit precision criterion ? NB",
+   "options": [
+    {
+     "value": "off",
+     "label": "Not sized",
+     "description": "Clinical utility is not part of the sample-size claim.",
+     "checked": true,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "on",
+     "label": "Size the net benefit at a risk threshold",
+     "description": "Adds the precision of the standardized net benefit at the decision threshold pt (Riley 2021 eq 13).",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    }
+   ]
+  },
+  {
+   "name": "extValidationType",
+   "section": "section-02",
+   "grp": "grp_ext_validation_type",
+   "title": "Validation cohort design ?Dval",
+   "options": [
+    {
+     "value": "independent",
+     "label": "Independent cohort",
+     "description": "Validation dataset is separate from the model-development data; default. Transportability is limited to the populations, sites and procedures represented in it.",
+     "checked": true,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "internal-external",
+     "label": "Held-out random split (not internal-external cross-validation)",
+     "description": "Validation dataset is a held-out split of the model-development data (for example, Esteva 2022 held out 20% of the patients of the same five randomized trials, a split chosen so that the NCCN risk gro",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    }
+   ]
+  },
+  {
+   "name": "perStratumCriteriaScope",
+   "section": "section-02",
+   "grp": "grp_perStratumCriteriaScope",
+   "title": "Per-stratum criteria scope ?Scrit",
+   "options": [
+    {
+     "value": "discrimination-floor",
+     "label": "Discrimination + events floor",
+     "description": "Every stratum is sized for its discrimination test (time-dependent AUC, FDA style only) and the per-stratum events floor (10 × Ppred events, a SCOPE operational floor, not a Riley 2022 rule). The pool",
+     "checked": true,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "full-composite",
+     "label": "Full composite (per-stratum calibration)",
+     "description": "Every stratum is also independently sized to reach the target calibration-slope and O/E half-widths on its own. The most rigorous per-subgroup design. Produces a much larger cohort (3 to 5 times in th",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    }
+   ]
+  },
+  {
+   "name": "aggMethod",
+   "section": "section-02",
+   "grp": "grp_aggMethod",
+   "title": "Multi-class aggregation ?agg",
+   "options": [
+    {
+     "value": "macro",
+     "label": "Class-specific (macro)",
+     "description": "Each class's one-vs-rest requirement is sized separately and the largest binds the cohort. Default.",
+     "checked": true,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "micro",
+     "label": "Pooled (micro)",
+     "description": "One AUC over the pooled scores of all classes. Reports unavailable: its variance needs a joint score model.",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "weighted",
+     "label": "Prevalence-weighted",
+     "description": "Per-class AUC weighted by prevalence. Reports unavailable: its bound needs assumptions the calculator does not encode.",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    }
+   ]
+  },
+  {
+   "name": "correlationEstimand",
+   "section": "section-02",
+   "grp": "grp_correlationEstimand",
+   "title": "Continuous claim ?",
+   "options": [
+    {
+     "value": "pearson",
+     "label": "Correlation with the reference (Pearson r)",
+     "description": "Does the AI's value rise and fall with the reference? A test of the Pearson correlation on the Fisher z scale. Default.",
+     "checked": true,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "calibration",
+     "label": "Calibration and R² (Archer 2021)",
+     "description": "Does the AI's value predict the reference? Four precision criteria: how much of the reference's spread it explains (R²), whether it is too high or too low on average (calibration-in-the-large), whethe",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "reader-bias",
+     "label": "Difference in mean signed error (reader study)",
+     "description": "Tests whether the average signed measurement error differs with and without AI. A difference does not by itself show better calibration, a smaller absolute error, or a larger R².",
+     "checked": false,
+     "disabled": true,
+     "visible": false
+    }
+   ]
+  },
+  {
+   "name": "auditSemantics",
+   "section": "section-02",
+   "grp": "grp_auditSemantics",
+   "title": "Audit semantics ? audit-sem",
+   "options": [
+    {
+     "value": "qc-only",
+     "label": "QC-only: audit is downstream, does not remove cases from AI's autonomous claim",
+     "description": "Audit defined by Audit Sample QA Rescreen Quota is treated as post-market QC/drift monitoring; the AI's decision on audited cases remains part of its autonomous claim. Effective Coverage = Target cove",
+     "checked": true,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "committed-only",
+     "label": "Committed-autonomous-only: audited cases excluded from pivotal validation subset",
+     "description": "Audited cases defined by Audit Sample QA Rescreen Quota are excluded from the AI-alone validation subset, narrowing the pivotal claim. More conservative design. Effective coverage = Target coverage ra",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    }
+   ]
+  },
+  {
+   "name": "coPrimaryFramework",
+   "section": "section-02",
+   "grp": "grp_coPrimaryFramework",
+   "title": "Co-primary error control ? α-rule",
+   "options": [
+    {
+     "value": "bonferroni",
+     "label": "Bonferroni-adjusted (α split across N endpoints)",
+     "description": "Strict family-wise control: splits α across the N co-primary class, label or bin claims (αeff = α / N; the Multiple-testing correction selector then chooses how). Most conservative, largest cohort. De",
+     "checked": true,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "iut",
+     "label": "Intersection-union test (each endpoint at full α)",
+     "description": "Tests each co-primary at the full one-sided α (Berger 1982): the joint claim passes only if every endpoint passes, so family-wise error is already controlled at α with no split, a smaller, exactly-val",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    }
+   ]
+  },
+  {
+   "name": "hybridAlphaFamily",
+   "section": "section-02",
+   "grp": "grp_hybridAlphaFamily",
+   "title": "Hybrid error-control family ? α-family",
+   "options": [
+    {
+     "value": "all",
+     "label": "All workflow claims (α / Kactive)",
+     "description": "Every active autonomous and reader-assisted claim is tested at α / Kactive (Bonferroni), so the family-wise error across the whole workflow is at most α. The strictest choice; the cohort grows where t",
+     "checked": true,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "per-arm",
+     "label": "Separate family per arm",
+     "description": "The reader-assisted claims form their own Bonferroni family (α / Kreader) and each autonomous claim keeps the level the autonomous design uses on its own. Family-wise error is controlled within each a",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    }
+   ]
+  },
+  {
+   "name": "hybridWorkflowClaim",
+   "section": "section-02",
+   "grp": "grp_hybridWorkflowClaim",
+   "title": "End-to-end workflow claim ? E2E",
+   "options": [
+    {
+     "value": "report",
+     "label": "Report its power",
+     "description": "State the combined workflow's sensitivity and specificity against the reference and the power (or half-width) the planned cohort gives them; the cohort is set by the arms.",
+     "checked": true,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "size",
+     "label": "Size it as a co-primary claim",
+     "description": "Also require the end-to-end claim to reach the target power (or W); the cohort is the larger of the arms' and the claim's requirement.",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    }
+   ]
+  },
+  {
+   "name": "calibrationScheme",
+   "section": "section-02",
+   "grp": "grp_calibrationScheme",
+   "title": "Calibration scheme ?",
+   "options": [
+    {
+     "value": "split",
+     "label": "Dedicated held-out calibration split",
+     "description": "Default: reserve separate cases for calibration; the fraction (pcalib) and floor (ncal,min) below apply.",
+     "checked": true,
+     "disabled": false,
+     "visible": true
+    },
+    {
+     "value": "cvplus",
+     "label": "Cross-conformal (CV+ / jackknife+)",
+     "description": "Reuse all cases for both model fitting and calibration via cross-validation; no cases set aside, so no calibration inflation; its worst-case coverage guarantee is 1 − 2α rather than 1 − α (Barber 2021",
+     "checked": false,
+     "disabled": false,
+     "visible": true
+    }
+   ]
+  },
+  {
+   "name": "periodicObjective",
+   "section": "section-02",
+   "grp": "grp_periodicObjective",
+   "title": "Periodic check objective ? Ocheck",
+   "options": [
+    {
+     "value": "detect",
+     "label": "Detect a drift of Δdrift",
+     "description": "Size each check so a drop of Δdrift raises a drift alarm with the target power.",
+     "checked": true,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "reestimate",
+     "label": "Re-estimate to ± W",
+     "description": "Size each check like the initial study, so its reported interval is no wider than ±W; no drift-detection claim.",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "reestablish",
+     "label": "Re-establish the claim at Δdrift",
+     "description": "Re-test the validated claim at the drift margin; an unchanged AI fails an endpoint check with probability up to β = 1 − power.",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    }
+   ]
+  },
+  {
+   "name": "continuousObjective",
+   "section": "section-02",
+   "grp": "grp_continuousObjective",
+   "title": "Continuous window objective ? Owindow",
+   "options": [
+    {
+     "value": "validate",
+     "label": "Validate the in-control values",
+     "description": "Size W as the validation that establishes the values the charts start from (the Phase I reference).",
+     "checked": true,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "windowDrift",
+     "label": "Re-test the last W cases for drift",
+     "description": "Size W as the fixed-sample test one periodic check runs, applied to the most recent W cases.",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    }
+   ]
+  },
+  {
+   "name": "chartLimits",
+   "section": "section-02",
+   "grp": "grp_chartLimits",
+   "title": "Chart limits ? Lchart",
+   "options": [
+    {
+     "value": "estimate",
+     "label": "At the Phase I estimates",
+     "description": "Calibrate each limit to ARL0 at the validated values; the ARL0 a laboratory attains varies around the target with its validation sample.",
+     "checked": true,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "guaranteed",
+     "label": "Guaranteed with probability pG",
+     "description": "Raise each limit so ARL0 is at least the target with probability pG over the validation sample (bootstrap-adjusted limits); detection is slower.",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    }
+   ]
+  },
+  {
+   "name": "stratifiedMaintenance",
+   "section": "section-02",
+   "grp": "grp_stratifiedMaintenance",
+   "title": "Class-stratified window maintenance ?",
+   "options": [
+    {
+     "value": "on",
+     "label": "On",
+     "description": "FIFO-by-class (recommended for clinical AI). When a new specimen arrives, drop the oldest specimen of the same class to preserve per-class window composition. Critical for imbalanced cohorts: prevents",
+     "checked": true,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "off",
+     "label": "Off",
+     "description": "Naive FIFO. Drop the oldest specimen overall regardless of class. Acceptable only when the cohort is well-balanced and class composition is stable. Strongly discouraged for imbalanced clinical AI (typ",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    }
+   ]
+  },
+  {
+   "name": "classEnrichment",
+   "section": "section-02",
+   "grp": "grp_classEnrichment",
+   "title": "Class-enrichment strategy ?",
+   "options": [
+    {
+     "value": "preserve",
+     "label": "Preserve composition",
+     "description": "Rigid FIFO-by-class. When a new minority-class specimen arrives, drop the oldest specimen of the same class. Cohort composition is preserved over time exactly. Recommended for regulatory submissions b",
+     "checked": true,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "enrich",
+     "label": "Enrich when imbalanced",
+     "description": "Enrich-then-FIFO-when-balanced. When a new minority-class specimen arrives AND the class is below target enrichment, drop oldest majority-class specimen instead. Cohort gradually drifts toward target ",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    }
+   ]
+  },
+  {
+   "name": "agingStrategy",
+   "section": "section-02",
+   "grp": "grp_agingStrategy",
+   "title": "Aging strategy (weight by specimen age) ?",
+   "options": [
+    {
+     "value": "hardFIFO",
+     "label": "Hard FIFO",
+     "description": "All specimens in window weighted equally. Drops oldest when full. Every specimen is either fully in or fully out, the simplest rule to document and audit. The SCOPE default.",
+     "checked": true,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "ewmaWeight",
+     "label": "EWMA exponential weighting",
+     "description": "Older specimens contribute less, with decreasing weight (1−λ)age. No hard expulsion; older data informs the prior with decreasing weight. Better for trend detection than step-change detection. Increas",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    }
+   ]
+  },
+  {
+   "name": "trainingLabels",
+   "section": "section-02",
+   "grp": "grp_trainingLabels",
+   "title": "Training labels ? Ltrain",
+   "options": [
+    {
+     "value": "part",
+     "label": "One label per part",
+     "description": "Slide-level (weakly supervised) labels: the learning curve counts labelled parts, so patches give no extra credit.",
+     "checked": true,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "tile",
+     "label": "Labels on patches",
+     "description": "Annotated patches or regions: each part counts through its labelled patches and the patch correlation, never more than 1/ρpatch patches' worth.",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    }
+   ]
+  },
+  {
+   "name": "agreementStudyType",
+   "section": "section-02",
+   "grp": "grp_agreementStudyType",
+   "title": "Agreement study type ?study",
+   "options": [
+    {
+     "value": "ai-vs-reference",
+     "label": "AI vs reference standard",
+     "description": "Two rating sources: the AI's outputs vs a single reference-standard rater (or a rater consensus treated as one). This is the weighted Cohen's κw test of the primary design (Cantor 1996).This is the pr",
+     "checked": true,
+     "disabled": false,
+     "visible": true
+    },
+    {
+     "value": "inter-rater-fleiss",
+     "label": "Inter-rater reliability study (3+ raters, Fleiss κ)",
+     "description": "Adds a separate agreement sub-study; the primary design and its Results are unchanged. J ≥ 3 symmetric raters (or AI-as-one-of-J-raters) with no designated reference standard. The subject-level sample",
+     "checked": false,
+     "disabled": false,
+     "visible": true
+    }
+   ]
+  },
+  {
+   "name": "designBalance",
+   "section": "section-02",
+   "grp": "grp_designBalance",
+   "title": "Design balance ?bal",
+   "options": [
+    {
+     "value": "balanced",
+     "label": "Balanced: all raters rate all cases",
+     "description": "Fully-crossed design; every rater rates every subject. This is the domain of the kappaSize goodness-of-fit forms used here. Common default: used in most reference-standard construction studies.",
+     "checked": true,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "unbalanced",
+     "label": "Unbalanced: variable ratings per subject",
+     "description": "Different subjects rated by different subsets of raters (missing ratings). Not implemented: a matched subject-level simulation is required, so unbalanced designs report an unsupported status.",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    }
+   ]
+  },
+  {
+   "name": "kappaWeight",
+   "section": "section-02",
+   "grp": "grp_kappaWeight",
+   "title": "Weight scheme ?wij",
+   "options": [
+    {
+     "value": "quadratic",
+     "label": "Quadratic",
+     "description": "wij = 1 − (i−j)² / (k−1)². Penalizes larger disagreements more heavily. Pathology default, used for Gleason, Bloom-Richardson, Allred, HER2 grading studies. Approximately equal to the intraclass corre",
+     "checked": true,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "linear",
+     "label": "Linear",
+     "description": "wij = 1 − |i−j| / (k−1). Penalizes in proportion to grade distance (a two-level miss counts twice an adjacent one, a gentler penalty than quadratic). Use when the clinical cost of a disagreement grows",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    }
+   ]
+  },
+  {
+   "name": "ordinalAgreementModel",
+   "section": "section-02",
+   "grp": "grp_ordinalAgreementModel",
+   "title": "Disagreement pattern ? Pκ",
+   "options": [
+    {
+     "value": "latent",
+     "label": "Mostly between adjacent grades",
+     "description": "A graded scale: the AI's grade and the reference grade are cuts of two closely correlated underlying scores, so most disagreements are one grade apart (latent-normal table). Default.",
+     "checked": true,
+     "disabled": false,
+     "visible": false
+    },
+    {
+     "value": "mixture",
+     "label": "Spread across all grades",
+     "description": "Disagreements fall on any grade as chance would (diagonal-mixture table): a conservative worst case, for scales whose categories are not ordered in practice.",
+     "checked": false,
+     "disabled": false,
+     "visible": false
+    }
+   ]
+  }
+ ]
+}

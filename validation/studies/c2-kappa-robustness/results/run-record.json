@@ -1,0 +1,23 @@
+{
+ "study": "c2",
+ "round": "r6",
+ "registration_tag": "prereg-93.36-r6",
+ "scope": "the whole study",
+ "protocol": "validation/c2-kappa-robustness/protocol.md",
+ "protocol_sha256_registered": "3085667ad10be25ffea7eb1588a1950b685acede98c38dfe611a97b7f8e93000",
+ "protocol_sha256_at_start": "3085667ad10be25ffea7eb1588a1950b685acede98c38dfe611a97b7f8e93000",
+ "deviation_sections": 0,
+ "first_registration": null,
+ "build_sha256": {
+  "readable": "af45e6a915097546f9d5e6563dee278c0a62e1528b221b284e992824460b7278",
+  "minified": "21be6acb6befb14739bd5eabb42bf7043dfd3199db5275b3a8302b13e5f9dc74"
+ },
+ "started_utc": "2026-12-03T02:58:24Z",
+ "finished_utc": "2026-12-03T03:57:50Z",
+ "git_commit": "41da29dfa924cca0af86f52e3a2bf7976ee9a89e",
+ "software": {
+  "R": "Rscript (R) version 4.6.1 (2026-06-24)",
+  "node": "v24.20.0",
+  "python": "3.15.1"
+ }
+}

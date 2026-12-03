@@ -1,0 +1,3 @@
+"check","evaluable_cohort","exact","simulated","mcse","n_sim","z"
+"covered-case accuracy claim of the rare class, natural sampling (design q4d), power",8396,0.800051833124037,0.799555,0.000895172614569391,200000,-0.555530317083323
+"periodic drift check, CAP-style (design q10h), type I error",353,0.05,0.04931,0.000484141115275288,200000,-1.41585012587752

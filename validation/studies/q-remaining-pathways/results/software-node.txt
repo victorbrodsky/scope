@@ -1,0 +1,5 @@
+exploratory (after the results were seen): exploratory_checks.R and exploratory_reader_level.R (200,000 simulated studies per cell, seeds 20261123 + cell index)
+SCOPE values: scope_values.js, scope_functions.js, hybrid_identities.js, hybrid_prognostic_corrections.js (Playwright from validation/node_modules, Chromium; SCOPE_VERSION 93.360, tag v93.360)
+readable build pathology-ai-sample-size-calculator.html, SHA-256 862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341
+minified build index.html, SHA-256 5b412123f17272a36cfa3e01b18695a34c8bae7fcbee50b05f6a8ef4100f66e7 (freeze/manifest-v93.360.tsv, commit 2138b365)
+node v24.20.0 playwright 1.63.0

@@ -1,0 +1,16 @@
+The S.C.O.P.E. marks
+
+"S.C.O.P.E.", "SCOPE" (as the name of this software and service), "Sample,
+Cadence, and Offset Parameter Estimator" and the S.C.O.P.E. logos (the
+masthead logotype, the favicon, the share images and the connector icons)
+are trademarks of Victor Brodsky.
+
+They are not licensed under the code license
+(the GNU Affero General Public License, version 3)
+or under the Creative Commons Attribution-ShareAlike 4.0 license, and no
+copyright license is granted for the logo files. They may be used only as the S.C.O.P.E. trademark policy allows:
+TRADEMARKS.md in https://github.com/victorbrodsky/scope.
+
+A file marked with this identifier together with another license (an SPDX
+expression with AND) is licensed under that other license, except for the
+marks and logos it contains.

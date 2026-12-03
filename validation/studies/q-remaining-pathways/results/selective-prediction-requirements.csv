@@ -1,0 +1,18 @@
+design_id,primary_family,primary_metric,expected_count_total_before_whole_number_rule,expected_count_total_whole_numbers,primary_total,covered_claims_total,coverage_precision_total,total,card,set_by
+q4a-sp-one-row,planned at the expected covered count,,241,241,241,1527,1582,1582,"1,582",coverage-rate precision
+q4b-sp-two-rows,planned at the expected covered count,,241,241,241,1962,1582,1962,"1,962",covered-case claims
+q4c-sp-two-rows-fda-power90,sesp,,843,843,887,2437,1582,2437,"2,438",covered-case claims
+q4d-sp-natural-cap-0.1-0.9,planned at the expected covered count,,1201,1202,1202,9722,7909,9722,"9,723",covered-case claims
+q4e-sp-natural-fda-0.3-0.7,sesp,,1404,1404,1479,4104,2637,4104,"4,105",covered-case claims
+q4f-sp-fda-margin-0.02,sesp,,4317,4317,4426,2437,1582,4426,"4,426",primary claim
+q4g-sp-cap-lower-limit,sesp,,519,519,556,160,144,556,556,primary claim
+q4h-sp-binned-tolerance,planned at the expected covered count,,142,144,144,885,570,885,886,covered-case claims
+q4i-sp-binned-default-precision,planned at the expected covered count,,142,144,144,885,1582,1582,"1,582",coverage-rate precision
+q4j-sp-metric-ba-fda,metric,ba,423,423,443,200,144,443,444,primary claim
+q4k-sp-bin-loa-fda,bin,,148,148,149,93,144,149,150,primary claim
+q4l-sp-metric-mcc-fda,metric,mcc,423,423,443,200,144,443,444,primary claim
+q4m-sp-metric-f1-fda,metric,f1,448,448,454,200,144,454,454,primary claim
+q4n-sp-expected-auroc-fda,planned at the expected covered count,,355,357,357,200,144,357,358,primary claim
+q4o-sp-expected-drift-sesp-fda,drift,,735,735,777,182,131,777,778,primary claim
+q4p-sp-metric-ba-fda-natural,metric,ba,561,561,561,328,240,561,562,primary claim
+q4q-sp-expected-auroc-fda-natural,planned at the expected covered count,,554,555,555,328,240,555,556,primary claim

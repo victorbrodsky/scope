@@ -1,0 +1,23 @@
+{
+ "study": "d2",
+ "round": "r6",
+ "registration_tag": "prereg-93.36-r6",
+ "scope": "the whole study",
+ "protocol": "validation/d2-auprc-robustness/protocol.md",
+ "protocol_sha256_registered": "0ae2bc0b239626e2f662582e2464cc05705ad947b572a16635d51422fa99cd15",
+ "protocol_sha256_at_start": "0ae2bc0b239626e2f662582e2464cc05705ad947b572a16635d51422fa99cd15",
+ "deviation_sections": 0,
+ "first_registration": null,
+ "build_sha256": {
+  "readable": "af45e6a915097546f9d5e6563dee278c0a62e1528b221b284e992824460b7278",
+  "minified": "21be6acb6befb14739bd5eabb42bf7043dfd3199db5275b3a8302b13e5f9dc74"
+ },
+ "started_utc": "2026-12-03T04:14:53Z",
+ "finished_utc": "2026-12-03T04:42:05Z",
+ "git_commit": "048365c682f6df16c967ab636fd6a784da901372",
+ "software": {
+  "R": "Rscript (R) version 4.6.1 (2026-06-24)",
+  "node": "v24.20.0",
+  "python": "3.15.1"
+ }
+}

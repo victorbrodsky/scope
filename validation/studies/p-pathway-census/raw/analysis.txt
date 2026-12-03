@@ -1,0 +1,839 @@
+pathways 8988 primary 1983
+distinct (status, Total, formula-200, methods-200): 946
+distinct (status, Total, formula-200): 786
+distinct Totals: 511
+
+=== A. One radio varied (the other nine equal): share of value pairs with identical status, Total and Active formula (first 200 chars)
+
+-- phase: pairs 8274, identical 2803
+    ('autonomous', 'multi', 'continuous') 392/1632 e.g. ('verification-samd', 'verification-ivd', '426', 'verification-samd|autonomous|continuous|cusum|fda|multi|enriched|sesp|n/a|bonferroni')
+    ('autonomous', 'single', 'continuous') 288/1632 e.g. ('verification-samd', 'verification-ivd', '268', 'verification-samd|autonomous|continuous|cusum|fda|single|enriched|sesp|n/a|bonferroni')
+    ('autonomous', 'multi', 'periodic') 192/408 e.g. ('verification-samd', 'verification-ivd', '672', 'verification-samd|autonomous|periodic|n/a|fda|multi|enriched|sesp|n/a|bonferroni')
+    ('autonomous', 'single', 'periodic') 176/408 e.g. ('verification-samd', 'verification-ivd', '450', 'verification-samd|autonomous|periodic|n/a|fda|single|enriched|sesp|n/a|bonferroni')
+    ('assistive', 'single', 'continuous') 168/264 e.g. ('verification-samd', 'verification-ivd', '446', 'verification-samd|assistive|continuous|cusum|fda|single|enriched|sesp|n/a|n/a')
+    ('assistive', 'multi', 'continuous') 160/240 e.g. ('verification-samd', 'verification-ivd', '632', 'verification-samd|assistive|continuous|cusum|fda|multi|enriched|sesp|n/a|n/a')
+    ('assistive', 'prognostic-time-to-event', 'continuous') 136/272 e.g. ('validation', 'verification-samd', '53,698', 'validation|assistive|continuous|cusum|cap-gold|prognostic-time-to-event|enriched|n/a|delta-c|bonferroni')
+    ('autonomous', 'multi', 'initial') 98/408 e.g. ('verification-samd', 'verification-ivd', '426', 'verification-samd|autonomous|initial|n/a|fda|multi|enriched|sesp|n/a|bonferroni')
+    ('autonomous', 'cont-segmented', 'continuous') 96/288 e.g. ('verification-samd', 'verification-ivd', '244', 'verification-samd|autonomous|continuous|cusum|fda|cont-segmented|enriched|n/a|n/a|bonferroni')
+    ('hybrid', 'prognostic-time-to-event', 'continuous') 96/272 e.g. ('validation', 'verification-samd', '114,370', 'validation|hybrid|continuous|cusum|cap-gold|prognostic-time-to-event|enriched|n/a|delta-c|bonferroni')
+    ('hybrid', 'multi', 'continuous') 92/288 e.g. ('verification-samd', 'verification-ivd', '1,888', 'verification-samd|hybrid|continuous|cusum|fda|multi|enriched|sesp|n/a|n/a')
+    ('hybrid', 'single', 'continuous') 88/312 e.g. ('verification-samd', 'verification-ivd', '1,264', 'verification-samd|hybrid|continuous|cusum|fda|single|enriched|sesp|n/a|n/a')
+    ('autonomous', 'single', 'initial') 72/408 e.g. ('verification-samd', 'verification-ivd', '268', 'verification-samd|autonomous|initial|n/a|fda|single|enriched|sesp|n/a|bonferroni')
+    ('autonomous', 'cont-segmented', 'periodic') 56/72 e.g. ('verification-samd', 'verification-ivd', '188', 'verification-samd|autonomous|periodic|n/a|fda|cont-segmented|enriched|n/a|n/a|bonferroni')
+    ('hybrid', 'single', 'periodic') 50/78 e.g. ('verification-samd', 'verification-ivd', '1,264', 'verification-samd|hybrid|periodic|n/a|fda|single|enriched|sesp|n/a|n/a')
+    ('hybrid', 'multi', 'periodic') 46/72 e.g. ('verification-samd', 'verification-ivd', '1,888', 'verification-samd|hybrid|periodic|n/a|fda|multi|enriched|sesp|n/a|n/a')
+    ('assistive', 'single', 'initial') 42/66 e.g. ('verification-samd', 'verification-ivd', '446', 'verification-samd|assistive|initial|n/a|fda|single|enriched|sesp|n/a|n/a')
+    ('assistive', 'single', 'periodic') 42/66 e.g. ('verification-samd', 'verification-ivd', '446', 'verification-samd|assistive|periodic|n/a|fda|single|enriched|sesp|n/a|n/a')
+    ('assistive', 'multi', 'initial') 40/60 e.g. ('verification-samd', 'verification-ivd', '632', 'verification-samd|assistive|initial|n/a|fda|multi|enriched|sesp|n/a|n/a')
+    ('assistive', 'multi', 'periodic') 40/60 e.g. ('verification-samd', 'verification-ivd', '632', 'verification-samd|assistive|periodic|n/a|fda|multi|enriched|sesp|n/a|n/a')
+    ('assistive', 'prognostic-time-to-event', 'initial') 34/68 e.g. ('validation', 'verification-samd', '53,698', 'validation|assistive|initial|n/a|cap-gold|prognostic-time-to-event|enriched|n/a|delta-c|bonferroni')
+    ('assistive', 'ordinal', 'continuous') 32/48 e.g. ('verification-samd', 'verification-ivd', '447', 'verification-samd|assistive|continuous|cusum|fda|ordinal|enriched|n/a|n/a|n/a')
+    ('assistive', 'cont-segmented', 'continuous') 32/48 e.g. ('verification-samd', 'verification-ivd', '724', 'verification-samd|assistive|continuous|cusum|fda|cont-segmented|enriched|n/a|n/a|n/a')
+    ('hybrid', 'ordinal', 'continuous') 32/48 e.g. ('verification-samd', 'verification-ivd', '1,266', 'verification-samd|hybrid|continuous|cusum|fda|ordinal|enriched|n/a|n/a|n/a')
+    ('hybrid', 'cont-segmented', 'continuous') 32/48 e.g. ('verification-samd', 'verification-ivd', '2,156', 'verification-samd|hybrid|continuous|cusum|fda|cont-segmented|enriched|n/a|n/a|n/a')
+    ('autonomous', 'ordinal', 'continuous') 24/72 e.g. ('verification-samd', 'verification-ivd', '96', 'verification-samd|autonomous|continuous|cusum|fda|ordinal|enriched|n/a|n/a|n/a')
+    ('autonomous', 'cont-segmented', 'initial') 24/72 e.g. ('verification-samd', 'verification-ivd', '244', 'verification-samd|autonomous|initial|n/a|fda|cont-segmented|enriched|n/a|n/a|bonferroni')
+    ('hybrid', 'prognostic-time-to-event', 'initial') 24/68 e.g. ('validation', 'verification-samd', '114,370', 'validation|hybrid|initial|n/a|cap-gold|prognostic-time-to-event|enriched|n/a|delta-c|bonferroni')
+    ('hybrid', 'multi', 'initial') 23/72 e.g. ('verification-samd', 'verification-ivd', '1,888', 'verification-samd|hybrid|initial|n/a|fda|multi|enriched|sesp|n/a|n/a')
+    ('hybrid', 'single', 'initial') 22/78 e.g. ('verification-samd', 'verification-ivd', '1,264', 'verification-samd|hybrid|initial|n/a|fda|single|enriched|sesp|n/a|n/a')
+    ('assistive', 'cont-correlation', 'continuous') 16/24 e.g. ('verification-samd', 'verification-ivd', '167', 'verification-samd|assistive|continuous|cusum|fda|cont-correlation|n/a|n/a|n/a|n/a')
+    ('hybrid', 'cont-correlation', 'continuous') 16/24 e.g. ('verification-samd', 'verification-ivd', '452', 'verification-samd|hybrid|continuous|cusum|fda|cont-correlation|n/a|n/a|n/a|n/a')
+    ('autonomous', 'cont-correlation', 'continuous') 12/36 e.g. ('verification-samd', 'verification-ivd', '43', 'verification-samd|autonomous|continuous|cusum|fda|cont-correlation|n/a|n/a|n/a|n/a')
+    ('autonomous', 'ordinal', 'periodic') 10/18 e.g. ('verification-samd', 'verification-ivd', '726', 'verification-samd|autonomous|periodic|n/a|fda|ordinal|enriched|n/a|n/a|n/a')
+    ('assistive', 'ordinal', 'initial') 8/12 e.g. ('verification-samd', 'verification-ivd', '447', 'verification-samd|assistive|initial|n/a|fda|ordinal|enriched|n/a|n/a|n/a')
+    ('assistive', 'ordinal', 'periodic') 8/12 e.g. ('verification-samd', 'verification-ivd', '447', 'verification-samd|assistive|periodic|n/a|fda|ordinal|enriched|n/a|n/a|n/a')
+    ('assistive', 'cont-segmented', 'initial') 8/12 e.g. ('verification-samd', 'verification-ivd', '724', 'verification-samd|assistive|initial|n/a|fda|cont-segmented|enriched|n/a|n/a|n/a')
+    ('assistive', 'cont-segmented', 'periodic') 8/12 e.g. ('verification-samd', 'verification-ivd', '724', 'verification-samd|assistive|periodic|n/a|fda|cont-segmented|enriched|n/a|n/a|n/a')
+    ('hybrid', 'ordinal', 'initial') 8/12 e.g. ('verification-samd', 'verification-ivd', '1,266', 'verification-samd|hybrid|initial|n/a|fda|ordinal|enriched|n/a|n/a|n/a')
+    ('hybrid', 'ordinal', 'periodic') 8/12 e.g. ('verification-samd', 'verification-ivd', '1,775', 'verification-samd|hybrid|periodic|n/a|fda|ordinal|enriched|n/a|n/a|n/a')
+
+-- mode: pairs 1832, identical 0
+
+-- timing: pairs 1251, identical 174
+    ('assistive', 'validation', 'single') 22/22 e.g. ('initial', 'periodic', '704', 'validation|assistive|initial|n/a|fda|single|enriched|sesp|n/a|n/a')
+    ('assistive', 'verification SaMD', 'single') 22/22 e.g. ('initial', 'periodic', '446', 'verification-samd|assistive|initial|n/a|fda|single|enriched|sesp|n/a|n/a')
+    ('assistive', 'verification IVD', 'single') 22/22 e.g. ('initial', 'periodic', '446', 'verification-ivd|assistive|initial|n/a|fda|single|enriched|sesp|n/a|n/a')
+    ('assistive', 'validation', 'multi') 20/20 e.g. ('initial', 'periodic', '1,090', 'validation|assistive|initial|n/a|fda|multi|enriched|sesp|n/a|n/a')
+    ('assistive', 'verification SaMD', 'multi') 20/20 e.g. ('initial', 'periodic', '632', 'verification-samd|assistive|initial|n/a|fda|multi|enriched|sesp|n/a|n/a')
+    ('assistive', 'verification IVD', 'multi') 20/20 e.g. ('initial', 'periodic', '632', 'verification-ivd|assistive|initial|n/a|fda|multi|enriched|sesp|n/a|n/a')
+    ('assistive', 'validation', 'ordinal') 4/4 e.g. ('initial', 'periodic', '705', 'validation|assistive|initial|n/a|fda|ordinal|enriched|n/a|n/a|n/a')
+    ('assistive', 'verification SaMD', 'ordinal') 4/4 e.g. ('initial', 'periodic', '447', 'verification-samd|assistive|initial|n/a|fda|ordinal|enriched|n/a|n/a|n/a')
+    ('assistive', 'verification IVD', 'ordinal') 4/4 e.g. ('initial', 'periodic', '447', 'verification-ivd|assistive|initial|n/a|fda|ordinal|enriched|n/a|n/a|n/a')
+    ('assistive', 'validation', 'cont-segmented') 4/4 e.g. ('initial', 'periodic', '1,246', 'validation|assistive|initial|n/a|fda|cont-segmented|enriched|n/a|n/a|n/a')
+    ('assistive', 'verification SaMD', 'cont-segmented') 4/4 e.g. ('initial', 'periodic', '724', 'verification-samd|assistive|initial|n/a|fda|cont-segmented|enriched|n/a|n/a|n/a')
+    ('assistive', 'verification IVD', 'cont-segmented') 4/4 e.g. ('initial', 'periodic', '724', 'verification-ivd|assistive|initial|n/a|fda|cont-segmented|enriched|n/a|n/a|n/a')
+    ('hybrid', 'validation', 'cont-segmented') 4/4 e.g. ('initial', 'periodic', '5,100', 'validation|hybrid|initial|n/a|fda|cont-segmented|enriched|n/a|n/a|n/a')
+    ('hybrid', 'verification SaMD', 'cont-segmented') 4/4 e.g. ('initial', 'periodic', '2,156', 'verification-samd|hybrid|initial|n/a|fda|cont-segmented|enriched|n/a|n/a|n/a')
+    ('hybrid', 'verification IVD', 'cont-segmented') 4/4 e.g. ('initial', 'periodic', '2,156', 'verification-ivd|hybrid|initial|n/a|fda|cont-segmented|enriched|n/a|n/a|n/a')
+    ('assistive', 'validation', 'cont-correlation') 2/2 e.g. ('initial', 'periodic', '256', 'validation|assistive|initial|n/a|fda|cont-correlation|n/a|n/a|n/a|n/a')
+    ('assistive', 'verification SaMD', 'cont-correlation') 2/2 e.g. ('initial', 'periodic', '167', 'verification-samd|assistive|initial|n/a|fda|cont-correlation|n/a|n/a|n/a|n/a')
+    ('assistive', 'verification IVD', 'cont-correlation') 2/2 e.g. ('initial', 'periodic', '167', 'verification-ivd|assistive|initial|n/a|fda|cont-correlation|n/a|n/a|n/a|n/a')
+    ('hybrid', 'validation', 'cont-correlation') 2/2 e.g. ('initial', 'periodic', '732', 'validation|hybrid|initial|n/a|fda|cont-correlation|n/a|n/a|n/a|n/a')
+    ('hybrid', 'verification SaMD', 'cont-correlation') 2/2 e.g. ('initial', 'periodic', '452', 'verification-samd|hybrid|initial|n/a|fda|cont-correlation|n/a|n/a|n/a|n/a')
+    ('hybrid', 'verification IVD', 'cont-correlation') 2/2 e.g. ('initial', 'periodic', '452', 'verification-ivd|hybrid|initial|n/a|fda|cont-correlation|n/a|n/a|n/a|n/a')
+
+-- continuousMethod: pairs 9222, identical 9222
+    ('autonomous', 'validation', 'single', 'continuous') 816/816 e.g. ('cusum', 'sprt', '674', 'validation|autonomous|continuous|cusum|fda|single|enriched|sesp|n/a|bonferroni')
+    ('autonomous', 'verification SaMD', 'single', 'continuous') 816/816 e.g. ('cusum', 'sprt', '268', 'verification-samd|autonomous|continuous|cusum|fda|single|enriched|sesp|n/a|bonferroni')
+    ('autonomous', 'verification IVD', 'single', 'continuous') 816/816 e.g. ('cusum', 'sprt', '268', 'verification-ivd|autonomous|continuous|cusum|fda|single|enriched|sesp|n/a|bonferroni')
+    ('autonomous', 'validation', 'multi', 'continuous') 816/816 e.g. ('cusum', 'sprt', '1,038', 'validation|autonomous|continuous|cusum|fda|multi|enriched|sesp|n/a|bonferroni')
+    ('autonomous', 'verification SaMD', 'multi', 'continuous') 816/816 e.g. ('cusum', 'sprt', '426', 'verification-samd|autonomous|continuous|cusum|fda|multi|enriched|sesp|n/a|bonferroni')
+    ('autonomous', 'verification IVD', 'multi', 'continuous') 816/816 e.g. ('cusum', 'sprt', '426', 'verification-ivd|autonomous|continuous|cusum|fda|multi|enriched|sesp|n/a|bonferroni')
+    ('assistive', 'validation', 'prognostic-time-to-event', 'continuous') 408/408 e.g. ('cusum', 'sprt', '69,273', 'validation|assistive|continuous|cusum|fda|prognostic-time-to-event|enriched|n/a|delta-c|bonferroni')
+    ('assistive', 'verification SaMD', 'prognostic-time-to-event', 'continuous') 408/408 e.g. ('cusum', 'sprt', '53,698', 'verification-samd|assistive|continuous|cusum|fda|prognostic-time-to-event|enriched|n/a|delta-c|bonferroni')
+    ('hybrid', 'validation', 'prognostic-time-to-event', 'continuous') 408/408 e.g. ('cusum', 'sprt', '146,486', 'validation|hybrid|continuous|cusum|fda|prognostic-time-to-event|enriched|n/a|delta-c|bonferroni')
+    ('hybrid', 'verification SaMD', 'prognostic-time-to-event', 'continuous') 408/408 e.g. ('cusum', 'sprt', '114,370', 'verification-samd|hybrid|continuous|cusum|fda|prognostic-time-to-event|enriched|n/a|delta-c|bonferroni')
+    ('hybrid', 'validation', 'single', 'continuous') 156/156 e.g. ('cusum', 'sprt', '2,178', 'validation|hybrid|continuous|cusum|fda|single|enriched|sesp|n/a|n/a')
+    ('hybrid', 'verification SaMD', 'single', 'continuous') 156/156 e.g. ('cusum', 'sprt', '1,264', 'verification-samd|hybrid|continuous|cusum|fda|single|enriched|sesp|n/a|n/a')
+    ('hybrid', 'verification IVD', 'single', 'continuous') 156/156 e.g. ('cusum', 'sprt', '1,264', 'verification-ivd|hybrid|continuous|cusum|fda|single|enriched|sesp|n/a|n/a')
+    ('autonomous', 'validation', 'cont-segmented', 'continuous') 144/144 e.g. ('cusum', 'sprt', '120', 'validation|autonomous|continuous|cusum|fda|cont-segmented|enriched|n/a|n/a|bonferroni')
+    ('autonomous', 'verification SaMD', 'cont-segmented', 'continuous') 144/144 e.g. ('cusum', 'sprt', '244', 'verification-samd|autonomous|continuous|cusum|fda|cont-segmented|enriched|n/a|n/a|bonferroni')
+    ('autonomous', 'verification IVD', 'cont-segmented', 'continuous') 144/144 e.g. ('cusum', 'sprt', '244', 'verification-ivd|autonomous|continuous|cusum|fda|cont-segmented|enriched|n/a|n/a|bonferroni')
+    ('hybrid', 'validation', 'multi', 'continuous') 144/144 e.g. ('cusum', 'sprt', '4,466', 'validation|hybrid|continuous|cusum|fda|multi|enriched|sesp|n/a|n/a')
+    ('hybrid', 'verification SaMD', 'multi', 'continuous') 144/144 e.g. ('cusum', 'sprt', '1,888', 'verification-samd|hybrid|continuous|cusum|fda|multi|enriched|sesp|n/a|n/a')
+    ('hybrid', 'verification IVD', 'multi', 'continuous') 144/144 e.g. ('cusum', 'sprt', '1,888', 'verification-ivd|hybrid|continuous|cusum|fda|multi|enriched|sesp|n/a|n/a')
+    ('assistive', 'validation', 'single', 'continuous') 132/132 e.g. ('cusum', 'sprt', '704', 'validation|assistive|continuous|cusum|fda|single|enriched|sesp|n/a|n/a')
+    ('assistive', 'verification SaMD', 'single', 'continuous') 132/132 e.g. ('cusum', 'sprt', '446', 'verification-samd|assistive|continuous|cusum|fda|single|enriched|sesp|n/a|n/a')
+    ('assistive', 'verification IVD', 'single', 'continuous') 132/132 e.g. ('cusum', 'sprt', '446', 'verification-ivd|assistive|continuous|cusum|fda|single|enriched|sesp|n/a|n/a')
+    ('assistive', 'validation', 'multi', 'continuous') 120/120 e.g. ('cusum', 'sprt', '1,090', 'validation|assistive|continuous|cusum|fda|multi|enriched|sesp|n/a|n/a')
+    ('assistive', 'verification SaMD', 'multi', 'continuous') 120/120 e.g. ('cusum', 'sprt', '632', 'verification-samd|assistive|continuous|cusum|fda|multi|enriched|sesp|n/a|n/a')
+    ('assistive', 'verification IVD', 'multi', 'continuous') 120/120 e.g. ('cusum', 'sprt', '632', 'verification-ivd|assistive|continuous|cusum|fda|multi|enriched|sesp|n/a|n/a')
+    ('autonomous', 'validation', 'prognostic-time-to-event', 'continuous') 60/60 e.g. ('cusum', 'sprt', '7,688', 'validation|autonomous|continuous|cusum|fda|prognostic-time-to-event|enriched|n/a|n/a|bonferroni')
+    ('autonomous', 'validation', 'ordinal', 'continuous') 36/36 e.g. ('cusum', 'sprt', '105', 'validation|autonomous|continuous|cusum|fda|ordinal|enriched|n/a|n/a|n/a')
+    ('autonomous', 'verification SaMD', 'ordinal', 'continuous') 36/36 e.g. ('cusum', 'sprt', '96', 'verification-samd|autonomous|continuous|cusum|fda|ordinal|enriched|n/a|n/a|n/a')
+    ('autonomous', 'verification IVD', 'ordinal', 'continuous') 36/36 e.g. ('cusum', 'sprt', '96', 'verification-ivd|autonomous|continuous|cusum|fda|ordinal|enriched|n/a|n/a|n/a')
+    ('autonomous', 'verification SaMD', 'prognostic-time-to-event', 'continuous') 24/24 e.g. ('cusum', 'sprt', '1,554', 'verification-samd|autonomous|continuous|cusum|fda|prognostic-time-to-event|enriched|n/a|n/a|n/a')
+    ('assistive', 'validation', 'ordinal', 'continuous') 24/24 e.g. ('cusum', 'sprt', '705', 'validation|assistive|continuous|cusum|fda|ordinal|enriched|n/a|n/a|n/a')
+    ('assistive', 'verification SaMD', 'ordinal', 'continuous') 24/24 e.g. ('cusum', 'sprt', '447', 'verification-samd|assistive|continuous|cusum|fda|ordinal|enriched|n/a|n/a|n/a')
+    ('assistive', 'verification IVD', 'ordinal', 'continuous') 24/24 e.g. ('cusum', 'sprt', '447', 'verification-ivd|assistive|continuous|cusum|fda|ordinal|enriched|n/a|n/a|n/a')
+    ('assistive', 'validation', 'cont-segmented', 'continuous') 24/24 e.g. ('cusum', 'sprt', '1,246', 'validation|assistive|continuous|cusum|fda|cont-segmented|enriched|n/a|n/a|n/a')
+    ('assistive', 'verification SaMD', 'cont-segmented', 'continuous') 24/24 e.g. ('cusum', 'sprt', '724', 'verification-samd|assistive|continuous|cusum|fda|cont-segmented|enriched|n/a|n/a|n/a')
+    ('assistive', 'verification IVD', 'cont-segmented', 'continuous') 24/24 e.g. ('cusum', 'sprt', '724', 'verification-ivd|assistive|continuous|cusum|fda|cont-segmented|enriched|n/a|n/a|n/a')
+    ('hybrid', 'validation', 'ordinal', 'continuous') 24/24 e.g. ('cusum', 'sprt', '2,178', 'validation|hybrid|continuous|cusum|fda|ordinal|enriched|n/a|n/a|n/a')
+    ('hybrid', 'verification SaMD', 'ordinal', 'continuous') 24/24 e.g. ('cusum', 'sprt', '1,266', 'verification-samd|hybrid|continuous|cusum|fda|ordinal|enriched|n/a|n/a|n/a')
+    ('hybrid', 'verification IVD', 'ordinal', 'continuous') 24/24 e.g. ('cusum', 'sprt', '1,266', 'verification-ivd|hybrid|continuous|cusum|fda|ordinal|enriched|n/a|n/a|n/a')
+    ('hybrid', 'validation', 'cont-segmented', 'continuous') 24/24 e.g. ('cusum', 'sprt', '5,100', 'validation|hybrid|continuous|cusum|fda|cont-segmented|enriched|n/a|n/a|n/a')
+
+-- style: pairs 7008, identical 2246
+    ('autonomous', 'verification SaMD', 'single', 'continuous') 160/512 e.g. ('cap-imperfect', 'cap-gold', '176', 'verification-samd|autonomous|continuous|cusum|cap-imperfect|single|enriched|sesp|n/a|bonferroni')
+    ('autonomous', 'verification IVD', 'single', 'continuous') 160/512 e.g. ('cap-imperfect', 'cap-gold', '176', 'verification-ivd|autonomous|continuous|cusum|cap-imperfect|single|enriched|sesp|n/a|bonferroni')
+    ('autonomous', 'verification SaMD', 'multi', 'continuous') 160/512 e.g. ('cap-imperfect', 'cap-gold', '286', 'verification-samd|autonomous|continuous|cusum|cap-imperfect|multi|enriched|sesp|n/a|bonferroni')
+    ('autonomous', 'verification IVD', 'multi', 'continuous') 160/512 e.g. ('cap-imperfect', 'cap-gold', '286', 'verification-ivd|autonomous|continuous|cusum|cap-imperfect|multi|enriched|sesp|n/a|bonferroni')
+    ('assistive', 'verification SaMD', 'prognostic-time-to-event', 'continuous') 136/136 e.g. ('fda', 'cap-gold', '53,698', 'verification-samd|assistive|continuous|cusum|fda|prognostic-time-to-event|enriched|n/a|delta-c|bonferroni')
+    ('hybrid', 'verification SaMD', 'prognostic-time-to-event', 'continuous') 136/136 e.g. ('fda', 'cap-gold', '114,370', 'verification-samd|hybrid|continuous|cusum|fda|prognostic-time-to-event|enriched|n/a|delta-c|bonferroni')
+    ('autonomous', 'verification IVD', 'multi', 'periodic') 112/128 e.g. ('cap-imperfect', 'cap-gold', '672', 'verification-ivd|autonomous|periodic|n/a|cap-imperfect|multi|enriched|sesp|n/a|bonferroni')
+    ('autonomous', 'verification SaMD', 'single', 'periodic') 96/128 e.g. ('cap-imperfect', 'cap-gold', '450', 'verification-samd|autonomous|periodic|n/a|cap-imperfect|single|enriched|sesp|n/a|bonferroni')
+    ('autonomous', 'verification IVD', 'single', 'periodic') 96/128 e.g. ('cap-imperfect', 'cap-gold', '450', 'verification-ivd|autonomous|periodic|n/a|cap-imperfect|single|enriched|sesp|n/a|bonferroni')
+    ('autonomous', 'verification SaMD', 'multi', 'periodic') 96/128 e.g. ('cap-imperfect', 'cap-gold', '672', 'verification-samd|autonomous|periodic|n/a|cap-imperfect|multi|enriched|sesp|n/a|bonferroni')
+    ('assistive', 'verification SaMD', 'single', 'continuous') 56/56 e.g. ('fda', 'cap-imperfect', '446', 'verification-samd|assistive|continuous|cusum|fda|single|enriched|sesp|n/a|n/a')
+    ('assistive', 'verification IVD', 'single', 'continuous') 56/56 e.g. ('fda', 'cap-imperfect', '446', 'verification-ivd|assistive|continuous|cusum|fda|single|enriched|sesp|n/a|n/a')
+    ('autonomous', 'verification SaMD', 'single', 'initial') 40/128 e.g. ('cap-imperfect', 'cap-gold', '176', 'verification-samd|autonomous|initial|n/a|cap-imperfect|single|enriched|sesp|n/a|bonferroni')
+    ('autonomous', 'verification IVD', 'single', 'initial') 40/128 e.g. ('cap-imperfect', 'cap-gold', '176', 'verification-ivd|autonomous|initial|n/a|cap-imperfect|single|enriched|sesp|n/a|bonferroni')
+    ('autonomous', 'verification SaMD', 'multi', 'initial') 40/128 e.g. ('cap-imperfect', 'cap-gold', '286', 'verification-samd|autonomous|initial|n/a|cap-imperfect|multi|enriched|sesp|n/a|bonferroni')
+    ('autonomous', 'verification IVD', 'multi', 'initial') 40/128 e.g. ('cap-imperfect', 'cap-gold', '286', 'verification-ivd|autonomous|initial|n/a|cap-imperfect|multi|enriched|sesp|n/a|bonferroni')
+    ('assistive', 'verification SaMD', 'multi', 'continuous') 40/40 e.g. ('fda', 'cap-gold', '632', 'verification-samd|assistive|continuous|cusum|fda|multi|enriched|sesp|n/a|n/a')
+    ('assistive', 'verification IVD', 'multi', 'continuous') 40/40 e.g. ('fda', 'cap-gold', '632', 'verification-ivd|assistive|continuous|cusum|fda|multi|enriched|sesp|n/a|n/a')
+    ('assistive', 'verification SaMD', 'prognostic-time-to-event', 'initial') 34/34 e.g. ('fda', 'cap-gold', '53,698', 'verification-samd|assistive|initial|n/a|fda|prognostic-time-to-event|enriched|n/a|delta-c|bonferroni')
+    ('hybrid', 'verification SaMD', 'prognostic-time-to-event', 'initial') 34/34 e.g. ('fda', 'cap-gold', '114,370', 'verification-samd|hybrid|initial|n/a|fda|prognostic-time-to-event|enriched|n/a|delta-c|bonferroni')
+    ('autonomous', 'validation', 'cont-segmented', 'continuous') 32/96 e.g. ('cap-imperfect', 'cap-gold', '114', 'validation|autonomous|continuous|cusum|cap-imperfect|cont-segmented|enriched|n/a|n/a|bonferroni')
+    ('autonomous', 'verification SaMD', 'cont-segmented', 'continuous') 32/96 e.g. ('cap-imperfect', 'cap-gold', '104', 'verification-samd|autonomous|continuous|cusum|cap-imperfect|cont-segmented|enriched|n/a|n/a|bonferroni')
+    ('autonomous', 'verification IVD', 'cont-segmented', 'continuous') 32/96 e.g. ('cap-imperfect', 'cap-gold', '104', 'verification-ivd|autonomous|continuous|cusum|cap-imperfect|cont-segmented|enriched|n/a|n/a|bonferroni')
+    ('autonomous', 'verification SaMD', 'cont-segmented', 'periodic') 24/24 e.g. ('fda', 'cap-imperfect', '188', 'verification-samd|autonomous|periodic|n/a|fda|cont-segmented|enriched|n/a|n/a|bonferroni')
+    ('autonomous', 'verification IVD', 'cont-segmented', 'periodic') 24/24 e.g. ('fda', 'cap-imperfect', '188', 'verification-ivd|autonomous|periodic|n/a|fda|cont-segmented|enriched|n/a|n/a|bonferroni')
+    ('assistive', 'verification SaMD', 'single', 'initial') 14/14 e.g. ('fda', 'cap-imperfect', '446', 'verification-samd|assistive|initial|n/a|fda|single|enriched|sesp|n/a|n/a')
+    ('assistive', 'verification SaMD', 'single', 'periodic') 14/14 e.g. ('fda', 'cap-imperfect', '446', 'verification-samd|assistive|periodic|n/a|fda|single|enriched|sesp|n/a|n/a')
+    ('assistive', 'verification IVD', 'single', 'initial') 14/14 e.g. ('fda', 'cap-imperfect', '446', 'verification-ivd|assistive|initial|n/a|fda|single|enriched|sesp|n/a|n/a')
+    ('assistive', 'verification IVD', 'single', 'periodic') 14/14 e.g. ('fda', 'cap-imperfect', '446', 'verification-ivd|assistive|periodic|n/a|fda|single|enriched|sesp|n/a|n/a')
+    ('hybrid', 'verification SaMD', 'single', 'periodic') 14/16 e.g. ('fda', 'cap-imperfect', '1,264', 'verification-samd|hybrid|periodic|n/a|fda|single|enriched|sesp|n/a|n/a')
+    ('hybrid', 'verification IVD', 'single', 'periodic') 14/16 e.g. ('fda', 'cap-imperfect', '1,264', 'verification-ivd|hybrid|periodic|n/a|fda|single|enriched|sesp|n/a|n/a')
+    ('autonomous', 'verification SaMD', 'cont-correlation', 'continuous') 12/12 e.g. ('fda', 'cap-imperfect', '43', 'verification-samd|autonomous|continuous|cusum|fda|cont-correlation|n/a|n/a|n/a|n/a')
+    ('autonomous', 'verification IVD', 'cont-correlation', 'continuous') 12/12 e.g. ('fda', 'cap-imperfect', '43', 'verification-ivd|autonomous|continuous|cusum|fda|cont-correlation|n/a|n/a|n/a|n/a')
+    ('hybrid', 'verification SaMD', 'multi', 'periodic') 12/12 e.g. ('fda', 'cap-gold', '1,888', 'verification-samd|hybrid|periodic|n/a|fda|multi|enriched|sesp|n/a|n/a')
+    ('assistive', 'verification SaMD', 'multi', 'initial') 10/10 e.g. ('fda', 'cap-gold', '632', 'verification-samd|assistive|initial|n/a|fda|multi|enriched|sesp|n/a|n/a')
+    ('assistive', 'verification SaMD', 'multi', 'periodic') 10/10 e.g. ('fda', 'cap-gold', '632', 'verification-samd|assistive|periodic|n/a|fda|multi|enriched|sesp|n/a|n/a')
+    ('assistive', 'verification IVD', 'multi', 'initial') 10/10 e.g. ('fda', 'cap-gold', '632', 'verification-ivd|assistive|initial|n/a|fda|multi|enriched|sesp|n/a|n/a')
+    ('assistive', 'verification IVD', 'multi', 'periodic') 10/10 e.g. ('fda', 'cap-gold', '632', 'verification-ivd|assistive|periodic|n/a|fda|multi|enriched|sesp|n/a|n/a')
+    ('hybrid', 'verification IVD', 'multi', 'periodic') 10/12 e.g. ('fda', 'cap-gold', '1,888', 'verification-ivd|hybrid|periodic|n/a|fda|multi|enriched|sesp|n/a|n/a')
+    ('autonomous', 'verification SaMD', 'ordinal', 'continuous') 8/24 e.g. ('cap-imperfect', 'cap-gold', '96', 'verification-samd|autonomous|continuous|cusum|cap-imperfect|ordinal|enriched|n/a|n/a|n/a')
+
+-- outcome: pairs 3502, identical 185
+    ('autonomous', 'validation', 'continuous') 52/584 e.g. ('single', 'multi', '244', 'validation|autonomous|continuous|cusum|cap-imperfect|single|enriched|ba|n/a|bh-fdr')
+    ('autonomous', 'verification SaMD', 'continuous') 48/560 e.g. ('single', 'multi', '100', 'verification-samd|autonomous|continuous|cusum|cap-imperfect|single|enriched|ba|n/a|bh-fdr')
+    ('autonomous', 'verification IVD', 'continuous') 48/544 e.g. ('single', 'multi', '106', 'verification-ivd|autonomous|continuous|cusum|cap-imperfect|single|enriched|ba|n/a|bh-fdr')
+    ('autonomous', 'validation', 'initial') 13/146 e.g. ('single', 'multi', '244', 'validation|autonomous|initial|n/a|cap-imperfect|single|enriched|ba|n/a|bh-fdr')
+    ('autonomous', 'verification SaMD', 'initial') 12/140 e.g. ('single', 'multi', '100', 'verification-samd|autonomous|initial|n/a|cap-imperfect|single|enriched|ba|n/a|bh-fdr')
+    ('autonomous', 'verification IVD', 'initial') 12/136 e.g. ('single', 'multi', '106', 'verification-ivd|autonomous|initial|n/a|cap-imperfect|single|enriched|ba|n/a|bh-fdr')
+
+-- sampling: pairs 4429, identical 1457
+    ('autonomous', 'verification SaMD', 'single', 'continuous') 80/272 e.g. ('enriched', 'natural', '268', 'verification-samd|autonomous|continuous|cusum|fda|single|enriched|sesp|n/a|bonferroni')
+    ('autonomous', 'verification IVD', 'single', 'continuous') 80/272 e.g. ('enriched', 'natural', '268', 'verification-ivd|autonomous|continuous|cusum|fda|single|enriched|sesp|n/a|bonferroni')
+    ('autonomous', 'validation', 'single', 'continuous') 64/272 e.g. ('enriched', 'natural', '674', 'validation|autonomous|continuous|cusum|fda|single|enriched|sesp|n/a|bonferroni')
+    ('autonomous', 'validation', 'cont-segmented', 'continuous') 48/48 e.g. ('enriched', 'natural', '120', 'validation|autonomous|continuous|cusum|fda|cont-segmented|enriched|n/a|n/a|bonferroni')
+    ('autonomous', 'verification SaMD', 'cont-segmented', 'continuous') 48/48 e.g. ('enriched', 'natural', '244', 'verification-samd|autonomous|continuous|cusum|fda|cont-segmented|enriched|n/a|n/a|bonferroni')
+    ('autonomous', 'verification IVD', 'cont-segmented', 'continuous') 48/48 e.g. ('enriched', 'natural', '244', 'verification-ivd|autonomous|continuous|cusum|fda|cont-segmented|enriched|n/a|n/a|bonferroni')
+    ('assistive', 'validation', 'single', 'continuous') 44/44 e.g. ('enriched', 'natural', '704', 'validation|assistive|continuous|cusum|fda|single|enriched|sesp|n/a|n/a')
+    ('assistive', 'verification SaMD', 'single', 'continuous') 44/44 e.g. ('enriched', 'natural', '446', 'verification-samd|assistive|continuous|cusum|fda|single|enriched|sesp|n/a|n/a')
+    ('assistive', 'verification IVD', 'single', 'continuous') 44/44 e.g. ('enriched', 'natural', '446', 'verification-ivd|assistive|continuous|cusum|fda|single|enriched|sesp|n/a|n/a')
+    ('assistive', 'validation', 'multi', 'continuous') 40/40 e.g. ('enriched', 'natural', '1,090', 'validation|assistive|continuous|cusum|fda|multi|enriched|sesp|n/a|n/a')
+    ('assistive', 'verification SaMD', 'multi', 'continuous') 40/40 e.g. ('enriched', 'natural', '632', 'verification-samd|assistive|continuous|cusum|fda|multi|enriched|sesp|n/a|n/a')
+    ('assistive', 'verification IVD', 'multi', 'continuous') 40/40 e.g. ('enriched', 'natural', '632', 'verification-ivd|assistive|continuous|cusum|fda|multi|enriched|sesp|n/a|n/a')
+    ('autonomous', 'verification IVD', 'multi', 'continuous') 36/272 e.g. ('enriched', 'natural', '186', 'verification-ivd|autonomous|continuous|cusum|fda|multi|enriched|auprc|n/a|bh-fdr')
+    ('autonomous', 'validation', 'multi', 'continuous') 32/272 e.g. ('enriched', 'natural', '306', 'validation|autonomous|continuous|cusum|cap-imperfect|multi|enriched|ba|n/a|bonferroni')
+    ('autonomous', 'verification SaMD', 'multi', 'continuous') 32/272 e.g. ('enriched', 'natural', '124', 'verification-samd|autonomous|continuous|cusum|cap-imperfect|multi|enriched|ba|n/a|bonferroni')
+    ('autonomous', 'verification SaMD', 'single', 'periodic') 24/68 e.g. ('enriched', 'natural', '450', 'verification-samd|autonomous|periodic|n/a|fda|single|enriched|sesp|n/a|bonferroni')
+    ('autonomous', 'verification IVD', 'single', 'periodic') 24/68 e.g. ('enriched', 'natural', '450', 'verification-ivd|autonomous|periodic|n/a|fda|single|enriched|sesp|n/a|bonferroni')
+    ('autonomous', 'validation', 'single', 'periodic') 20/68 e.g. ('enriched', 'natural', '588', 'validation|autonomous|periodic|n/a|fda|single|enriched|sesp|n/a|bonferroni')
+    ('autonomous', 'verification SaMD', 'single', 'initial') 20/68 e.g. ('enriched', 'natural', '268', 'verification-samd|autonomous|initial|n/a|fda|single|enriched|sesp|n/a|bonferroni')
+    ('autonomous', 'verification IVD', 'single', 'initial') 20/68 e.g. ('enriched', 'natural', '268', 'verification-ivd|autonomous|initial|n/a|fda|single|enriched|sesp|n/a|bonferroni')
+    ('autonomous', 'validation', 'single', 'initial') 16/68 e.g. ('enriched', 'natural', '674', 'validation|autonomous|initial|n/a|fda|single|enriched|sesp|n/a|bonferroni')
+    ('autonomous', 'validation', 'multi', 'periodic') 12/68 e.g. ('enriched', 'natural', '276', 'validation|autonomous|periodic|n/a|fda|multi|enriched|ba|n/a|bonferroni')
+    ('autonomous', 'verification SaMD', 'multi', 'periodic') 12/68 e.g. ('enriched', 'natural', '218', 'verification-samd|autonomous|periodic|n/a|fda|multi|enriched|ba|n/a|bonferroni')
+    ('autonomous', 'verification IVD', 'multi', 'periodic') 12/68 e.g. ('enriched', 'natural', '218', 'verification-ivd|autonomous|periodic|n/a|fda|multi|enriched|ba|n/a|bonferroni')
+    ('autonomous', 'validation', 'ordinal', 'continuous') 12/12 e.g. ('enriched', 'natural', '105', 'validation|autonomous|continuous|cusum|fda|ordinal|enriched|n/a|n/a|n/a')
+    ('autonomous', 'verification SaMD', 'ordinal', 'continuous') 12/12 e.g. ('enriched', 'natural', '96', 'verification-samd|autonomous|continuous|cusum|fda|ordinal|enriched|n/a|n/a|n/a')
+    ('autonomous', 'verification IVD', 'ordinal', 'continuous') 12/12 e.g. ('enriched', 'natural', '96', 'verification-ivd|autonomous|continuous|cusum|fda|ordinal|enriched|n/a|n/a|n/a')
+    ('autonomous', 'validation', 'cont-segmented', 'initial') 12/12 e.g. ('enriched', 'natural', '120', 'validation|autonomous|initial|n/a|fda|cont-segmented|enriched|n/a|n/a|bonferroni')
+    ('autonomous', 'validation', 'cont-segmented', 'periodic') 12/12 e.g. ('enriched', 'natural', '244', 'validation|autonomous|periodic|n/a|fda|cont-segmented|enriched|n/a|n/a|bonferroni')
+    ('autonomous', 'verification SaMD', 'cont-segmented', 'initial') 12/12 e.g. ('enriched', 'natural', '244', 'verification-samd|autonomous|initial|n/a|fda|cont-segmented|enriched|n/a|n/a|bonferroni')
+    ('autonomous', 'verification SaMD', 'cont-segmented', 'periodic') 12/12 e.g. ('enriched', 'natural', '188', 'verification-samd|autonomous|periodic|n/a|fda|cont-segmented|enriched|n/a|n/a|bonferroni')
+    ('autonomous', 'verification IVD', 'cont-segmented', 'initial') 12/12 e.g. ('enriched', 'natural', '244', 'verification-ivd|autonomous|initial|n/a|fda|cont-segmented|enriched|n/a|n/a|bonferroni')
+    ('autonomous', 'verification IVD', 'cont-segmented', 'periodic') 12/12 e.g. ('enriched', 'natural', '188', 'verification-ivd|autonomous|periodic|n/a|fda|cont-segmented|enriched|n/a|n/a|bonferroni')
+    ('hybrid', 'validation', 'single', 'continuous') 12/52 e.g. ('enriched', 'natural', '2,178', 'validation|hybrid|continuous|cusum|fda|single|enriched|auroc|n/a|n/a')
+    ('hybrid', 'verification SaMD', 'single', 'continuous') 12/52 e.g. ('enriched', 'natural', '1,264', 'verification-samd|hybrid|continuous|cusum|fda|single|enriched|auroc|n/a|n/a')
+    ('hybrid', 'verification IVD', 'single', 'continuous') 12/52 e.g. ('enriched', 'natural', '1,264', 'verification-ivd|hybrid|continuous|cusum|fda|single|enriched|auroc|n/a|n/a')
+    ('hybrid', 'validation', 'multi', 'continuous') 12/48 e.g. ('enriched', 'natural', '4,466', 'validation|hybrid|continuous|cusum|fda|multi|enriched|auroc|n/a|n/a')
+    ('hybrid', 'verification SaMD', 'multi', 'continuous') 12/48 e.g. ('enriched', 'natural', '1,888', 'verification-samd|hybrid|continuous|cusum|fda|multi|enriched|auroc|n/a|n/a')
+    ('hybrid', 'verification IVD', 'multi', 'continuous') 12/48 e.g. ('enriched', 'natural', '1,888', 'verification-ivd|hybrid|continuous|cusum|fda|multi|enriched|auroc|n/a|n/a')
+    ('assistive', 'validation', 'single', 'initial') 11/11 e.g. ('enriched', 'natural', '704', 'validation|assistive|initial|n/a|fda|single|enriched|sesp|n/a|n/a')
+
+-- perfMetric: pairs 15128, identical 1444
+    ('assistive', 'validation', 'single', 'continuous') 160/160 e.g. ('sesp', 'ba', '704', 'validation|assistive|continuous|cusum|fda|single|enriched|sesp|n/a|n/a')
+    ('assistive', 'verification SaMD', 'single', 'continuous') 160/160 e.g. ('sesp', 'ba', '446', 'verification-samd|assistive|continuous|cusum|fda|single|enriched|sesp|n/a|n/a')
+    ('assistive', 'verification IVD', 'single', 'continuous') 160/160 e.g. ('sesp', 'ba', '446', 'verification-ivd|assistive|continuous|cusum|fda|single|enriched|sesp|n/a|n/a')
+    ('assistive', 'validation', 'multi', 'continuous') 160/160 e.g. ('sesp', 'ba', '1,090', 'validation|assistive|continuous|cusum|fda|multi|enriched|sesp|n/a|n/a')
+    ('assistive', 'verification SaMD', 'multi', 'continuous') 160/160 e.g. ('sesp', 'ba', '632', 'verification-samd|assistive|continuous|cusum|fda|multi|enriched|sesp|n/a|n/a')
+    ('assistive', 'verification IVD', 'multi', 'continuous') 160/160 e.g. ('sesp', 'ba', '632', 'verification-ivd|assistive|continuous|cusum|fda|multi|enriched|sesp|n/a|n/a')
+    ('assistive', 'validation', 'single', 'initial') 40/40 e.g. ('sesp', 'ba', '704', 'validation|assistive|initial|n/a|fda|single|enriched|sesp|n/a|n/a')
+    ('assistive', 'validation', 'single', 'periodic') 40/40 e.g. ('sesp', 'ba', '704', 'validation|assistive|periodic|n/a|fda|single|enriched|sesp|n/a|n/a')
+    ('assistive', 'verification SaMD', 'single', 'initial') 40/40 e.g. ('sesp', 'ba', '446', 'verification-samd|assistive|initial|n/a|fda|single|enriched|sesp|n/a|n/a')
+    ('assistive', 'verification SaMD', 'single', 'periodic') 40/40 e.g. ('sesp', 'ba', '446', 'verification-samd|assistive|periodic|n/a|fda|single|enriched|sesp|n/a|n/a')
+    ('assistive', 'verification IVD', 'single', 'initial') 40/40 e.g. ('sesp', 'ba', '446', 'verification-ivd|assistive|initial|n/a|fda|single|enriched|sesp|n/a|n/a')
+    ('assistive', 'verification IVD', 'single', 'periodic') 40/40 e.g. ('sesp', 'ba', '446', 'verification-ivd|assistive|periodic|n/a|fda|single|enriched|sesp|n/a|n/a')
+    ('assistive', 'validation', 'multi', 'initial') 40/40 e.g. ('sesp', 'ba', '1,090', 'validation|assistive|initial|n/a|fda|multi|enriched|sesp|n/a|n/a')
+    ('assistive', 'validation', 'multi', 'periodic') 40/40 e.g. ('sesp', 'ba', '1,090', 'validation|assistive|periodic|n/a|fda|multi|enriched|sesp|n/a|n/a')
+    ('assistive', 'verification SaMD', 'multi', 'initial') 40/40 e.g. ('sesp', 'ba', '632', 'verification-samd|assistive|initial|n/a|fda|multi|enriched|sesp|n/a|n/a')
+    ('assistive', 'verification SaMD', 'multi', 'periodic') 40/40 e.g. ('sesp', 'ba', '632', 'verification-samd|assistive|periodic|n/a|fda|multi|enriched|sesp|n/a|n/a')
+    ('assistive', 'verification IVD', 'multi', 'initial') 40/40 e.g. ('sesp', 'ba', '632', 'verification-ivd|assistive|initial|n/a|fda|multi|enriched|sesp|n/a|n/a')
+    ('assistive', 'verification IVD', 'multi', 'periodic') 40/40 e.g. ('sesp', 'ba', '632', 'verification-ivd|assistive|periodic|n/a|fda|multi|enriched|sesp|n/a|n/a')
+    ('n/a', 'training (from scratch)', 'prognostic-time-to-event', 'n/a') 2/4 e.g. ('tdauc', 'c-index', '2,625', 'training-wsi|n/a|n/a|n/a|n/a|prognostic-time-to-event|enriched|tdauc|n/a|n/a')
+    ('n/a', 'fine-tuning', 'prognostic-time-to-event', 'n/a') 2/4 e.g. ('tdauc', 'c-index', '2,625', 'fine-tuning-imagenet|n/a|n/a|n/a|n/a|prognostic-time-to-event|enriched|tdauc|n/a|n/a')
+
+-- prognosticEndpoint: pairs 1920, identical 0
+
+-- multTest: pairs 9972, identical 4267
+    ('autonomous', 'validation', 'single', 'continuous') 816/816 e.g. ('bonferroni', 'bh-fdr', '674', 'validation|autonomous|continuous|cusum|fda|single|enriched|sesp|n/a|bonferroni')
+    ('autonomous', 'verification SaMD', 'single', 'continuous') 816/816 e.g. ('bonferroni', 'bh-fdr', '268', 'verification-samd|autonomous|continuous|cusum|fda|single|enriched|sesp|n/a|bonferroni')
+    ('autonomous', 'verification IVD', 'single', 'continuous') 816/816 e.g. ('bonferroni', 'bh-fdr', '268', 'verification-ivd|autonomous|continuous|cusum|fda|single|enriched|sesp|n/a|bonferroni')
+    ('autonomous', 'validation', 'single', 'initial') 204/204 e.g. ('bonferroni', 'bh-fdr', '674', 'validation|autonomous|initial|n/a|fda|single|enriched|sesp|n/a|bonferroni')
+    ('autonomous', 'validation', 'single', 'periodic') 204/204 e.g. ('bonferroni', 'bh-fdr', '588', 'validation|autonomous|periodic|n/a|fda|single|enriched|sesp|n/a|bonferroni')
+    ('autonomous', 'verification SaMD', 'single', 'initial') 204/204 e.g. ('bonferroni', 'bh-fdr', '268', 'verification-samd|autonomous|initial|n/a|fda|single|enriched|sesp|n/a|bonferroni')
+    ('autonomous', 'verification SaMD', 'single', 'periodic') 204/204 e.g. ('bonferroni', 'bh-fdr', '450', 'verification-samd|autonomous|periodic|n/a|fda|single|enriched|sesp|n/a|bonferroni')
+    ('autonomous', 'verification IVD', 'single', 'initial') 204/204 e.g. ('bonferroni', 'bh-fdr', '268', 'verification-ivd|autonomous|initial|n/a|fda|single|enriched|sesp|n/a|bonferroni')
+    ('autonomous', 'verification IVD', 'single', 'periodic') 204/204 e.g. ('bonferroni', 'bh-fdr', '450', 'verification-ivd|autonomous|periodic|n/a|fda|single|enriched|sesp|n/a|bonferroni')
+    ('autonomous', 'verification SaMD', 'multi', 'continuous') 96/816 e.g. ('bh-fdr', 'holm', '248', 'verification-samd|autonomous|continuous|cusum|fda|multi|enriched|ba|n/a|bh-fdr')
+    ('autonomous', 'validation', 'multi', 'continuous') 92/816 e.g. ('bh-fdr', 'holm', '356', 'validation|autonomous|continuous|cusum|fda|multi|enriched|ba|n/a|bh-fdr')
+    ('autonomous', 'verification IVD', 'multi', 'continuous') 92/816 e.g. ('bh-fdr', 'holm', '248', 'verification-ivd|autonomous|continuous|cusum|fda|multi|enriched|ba|n/a|bh-fdr')
+    ('hybrid', 'validation', 'prognostic-time-to-event', 'continuous') 36/384 e.g. ('bh-fdr', 'holm', '218,952', 'validation|hybrid|continuous|cusum|fda|prognostic-time-to-event|natural|n/a|delta-c|bh-fdr')
+    ('assistive', 'validation', 'prognostic-time-to-event', 'continuous') 32/384 e.g. ('bh-fdr', 'holm', '109,476', 'validation|assistive|continuous|cusum|fda|prognostic-time-to-event|natural|n/a|delta-c|bh-fdr')
+    ('assistive', 'verification SaMD', 'prognostic-time-to-event', 'continuous') 32/384 e.g. ('bh-fdr', 'holm', '81,828', 'verification-samd|assistive|continuous|cusum|fda|prognostic-time-to-event|natural|n/a|delta-c|bh-fdr')
+    ('hybrid', 'verification SaMD', 'prognostic-time-to-event', 'continuous') 32/384 e.g. ('bh-fdr', 'holm', '163,656', 'verification-samd|hybrid|continuous|cusum|fda|prognostic-time-to-event|natural|n/a|delta-c|bh-fdr')
+    ('autonomous', 'verification SaMD', 'multi', 'initial') 24/204 e.g. ('bh-fdr', 'holm', '248', 'verification-samd|autonomous|initial|n/a|fda|multi|enriched|ba|n/a|bh-fdr')
+    ('autonomous', 'validation', 'cont-segmented', 'continuous') 24/144 e.g. ('bh-fdr', 'holm', '102', 'validation|autonomous|continuous|cusum|fda|cont-segmented|enriched|n/a|n/a|bh-fdr')
+    ('autonomous', 'validation', 'multi', 'initial') 23/204 e.g. ('bh-fdr', 'holm', '356', 'validation|autonomous|initial|n/a|fda|multi|enriched|ba|n/a|bh-fdr')
+    ('autonomous', 'verification IVD', 'multi', 'initial') 23/204 e.g. ('bh-fdr', 'holm', '248', 'verification-ivd|autonomous|initial|n/a|fda|multi|enriched|ba|n/a|bh-fdr')
+    ('autonomous', 'verification SaMD', 'cont-segmented', 'continuous') 16/144 e.g. ('bonferroni', 'holm', '104', 'verification-samd|autonomous|continuous|cusum|cap-imperfect|cont-segmented|enriched|n/a|n/a|bonferroni')
+    ('autonomous', 'verification IVD', 'cont-segmented', 'continuous') 16/144 e.g. ('bonferroni', 'holm', '104', 'verification-ivd|autonomous|continuous|cusum|cap-imperfect|cont-segmented|enriched|n/a|n/a|bonferroni')
+    ('hybrid', 'validation', 'prognostic-time-to-event', 'initial') 9/96 e.g. ('bh-fdr', 'holm', '218,952', 'validation|hybrid|initial|n/a|fda|prognostic-time-to-event|natural|n/a|delta-c|bh-fdr')
+    ('autonomous', 'validation', 'prognostic-time-to-event', 'continuous') 8/48 e.g. ('bh-fdr', 'holm', '6,735', 'validation|autonomous|continuous|cusum|fda|prognostic-time-to-event|enriched|n/a|n/a|bh-fdr')
+    ('assistive', 'validation', 'prognostic-time-to-event', 'initial') 8/96 e.g. ('bh-fdr', 'holm', '109,476', 'validation|assistive|initial|n/a|fda|prognostic-time-to-event|natural|n/a|delta-c|bh-fdr')
+    ('assistive', 'verification SaMD', 'prognostic-time-to-event', 'initial') 8/96 e.g. ('bh-fdr', 'holm', '81,828', 'verification-samd|assistive|initial|n/a|fda|prognostic-time-to-event|natural|n/a|delta-c|bh-fdr')
+    ('hybrid', 'verification SaMD', 'prognostic-time-to-event', 'initial') 8/96 e.g. ('bh-fdr', 'holm', '163,656', 'verification-samd|hybrid|initial|n/a|fda|prognostic-time-to-event|natural|n/a|delta-c|bh-fdr')
+    ('autonomous', 'validation', 'cont-segmented', 'initial') 6/36 e.g. ('bh-fdr', 'holm', '102', 'validation|autonomous|initial|n/a|fda|cont-segmented|enriched|n/a|n/a|bh-fdr')
+    ('autonomous', 'verification SaMD', 'cont-segmented', 'initial') 4/36 e.g. ('bonferroni', 'holm', '104', 'verification-samd|autonomous|initial|n/a|cap-imperfect|cont-segmented|enriched|n/a|n/a|bonferroni')
+    ('autonomous', 'verification IVD', 'cont-segmented', 'initial') 4/36 e.g. ('bonferroni', 'holm', '104', 'verification-ivd|autonomous|initial|n/a|cap-imperfect|cont-segmented|enriched|n/a|n/a|bonferroni')
+    ('autonomous', 'validation', 'prognostic-time-to-event', 'initial') 2/12 e.g. ('bh-fdr', 'holm', '6,735', 'validation|autonomous|initial|n/a|fda|prognostic-time-to-event|enriched|n/a|n/a|bh-fdr')
+
+=== B. Opening of the methods paragraph (first 70 characters) by phase group and mode
+    ('fine-tuning', 'n/a', 'n/a', 'To train the artificial intelligence (AI) classifier for multi-label c') 4
+    ('fine-tuning', 'n/a', 'n/a', 'To train the artificial intelligence (AI) classifier for single-label ') 4
+    ('fine-tuning', 'n/a', 'n/a', 'To train the artificial intelligence (AI) grading model for ordinal gr') 4
+    ('fine-tuning', 'n/a', 'n/a', 'To train the artificial intelligence (AI) quantification model for con') 6
+    ('fine-tuning', 'n/a', 'n/a', 'To train the artificial intelligence (AI) risk-stratification model fo') 8
+    ('training (from scratch)', 'n/a', 'n/a', 'To train the artificial intelligence (AI) classifier for multi-label c') 4
+    ('training (from scratch)', 'n/a', 'n/a', 'To train the artificial intelligence (AI) classifier for single-label ') 4
+    ('training (from scratch)', 'n/a', 'n/a', 'To train the artificial intelligence (AI) grading model for ordinal gr') 4
+    ('training (from scratch)', 'n/a', 'n/a', 'To train the artificial intelligence (AI) quantification model for con') 6
+    ('training (from scratch)', 'n/a', 'n/a', 'To train the artificial intelligence (AI) risk-stratification model fo') 8
+    ('validation', 'assistive', 'continuous', 'To evaluate whether adding the artificial intelligence (AI) risk-strat') 272
+    ('validation', 'assistive', 'continuous', 'To evaluate whether assistance from the artificial intelligence (AI) c') 168
+    ('validation', 'assistive', 'continuous', 'To evaluate whether assistance from the artificial intelligence (AI) g') 16
+    ('validation', 'assistive', 'continuous', 'To evaluate whether assistance from the artificial intelligence (AI) q') 24
+    ('validation', 'assistive', 'initial', 'To evaluate whether adding the artificial intelligence (AI) risk-strat') 68
+    ('validation', 'assistive', 'initial', 'To evaluate whether assistance from the artificial intelligence (AI) c') 42
+    ('validation', 'assistive', 'initial', 'To evaluate whether assistance from the artificial intelligence (AI) g') 4
+    ('validation', 'assistive', 'initial', 'To evaluate whether assistance from the artificial intelligence (AI) q') 6
+    ('validation', 'assistive', 'periodic', 'To evaluate whether assistance from the artificial intelligence (AI) c') 42
+    ('validation', 'assistive', 'periodic', 'To evaluate whether assistance from the artificial intelligence (AI) g') 4
+    ('validation', 'assistive', 'periodic', 'To evaluate whether assistance from the artificial intelligence (AI) q') 6
+    ('validation', 'autonomous', 'continuous', 'To validate the artificial intelligence (AI) classifier, an autonomous') 1088
+    ('validation', 'autonomous', 'continuous', 'To validate the artificial intelligence (AI) grading model, an autonom') 24
+    ('validation', 'autonomous', 'continuous', 'To validate the artificial intelligence (AI) quantification model, an ') 108
+    ('validation', 'autonomous', 'continuous', 'To validate the artificial intelligence (AI) risk-stratification model') 40
+    ('validation', 'autonomous', 'initial', 'To validate the artificial intelligence (AI) classifier, an autonomous') 272
+    ('validation', 'autonomous', 'initial', 'To validate the artificial intelligence (AI) grading model, an autonom') 6
+    ('validation', 'autonomous', 'initial', 'To validate the artificial intelligence (AI) quantification model, an ') 27
+    ('validation', 'autonomous', 'initial', 'To validate the artificial intelligence (AI) risk-stratification model') 10
+    ('validation', 'autonomous', 'periodic', 'To validate the artificial intelligence (AI) classifier, an autonomous') 272
+    ('validation', 'autonomous', 'periodic', 'To validate the artificial intelligence (AI) grading model, an autonom') 6
+    ('validation', 'autonomous', 'periodic', 'To validate the artificial intelligence (AI) quantification model, an ') 27
+    ('validation', 'hybrid', 'continuous', 'To size a hybrid deferral workflow in which the artificial intelligenc') 512
+    ('validation', 'hybrid', 'initial', 'To size a hybrid deferral workflow in which the artificial intelligenc') 128
+    ('validation', 'hybrid', 'periodic', 'To size a hybrid deferral workflow in which the artificial intelligenc') 60
+    ('verification IVD', 'assistive', 'continuous', 'To verify, in a local verification study, whether assistance from the ') 208
+    ('verification IVD', 'assistive', 'initial', 'To verify, in a local verification study, whether assistance from the ') 52
+    ('verification IVD', 'assistive', 'periodic', 'To verify, in a local verification study, whether assistance from the ') 52
+    ('verification IVD', 'autonomous', 'continuous', 'To verify the artificial intelligence (AI) classifier, an autonomous m') 544
+    ('verification IVD', 'autonomous', 'continuous', 'To verify the artificial intelligence (AI) classifier, an autonomous s') 544
+    ('verification IVD', 'autonomous', 'continuous', 'To verify the artificial intelligence (AI) grading model, an autonomou') 24
+    ('verification IVD', 'autonomous', 'continuous', 'To verify the artificial intelligence (AI) quantification model, an au') 108
+    ('verification IVD', 'autonomous', 'initial', 'To verify the artificial intelligence (AI) classifier, an autonomous m') 136
+    ('verification IVD', 'autonomous', 'initial', 'To verify the artificial intelligence (AI) classifier, an autonomous s') 136
+    ('verification IVD', 'autonomous', 'initial', 'To verify the artificial intelligence (AI) grading model, an autonomou') 6
+    ('verification IVD', 'autonomous', 'initial', 'To verify the artificial intelligence (AI) quantification model, an au') 27
+    ('verification IVD', 'autonomous', 'periodic', 'To verify the artificial intelligence (AI) classifier, an autonomous m') 136
+    ('verification IVD', 'autonomous', 'periodic', 'To verify the artificial intelligence (AI) classifier, an autonomous s') 136
+    ('verification IVD', 'autonomous', 'periodic', 'To verify the artificial intelligence (AI) grading model, an autonomou') 6
+    ('verification IVD', 'autonomous', 'periodic', 'To verify the artificial intelligence (AI) quantification model, an au') 27
+    ('verification IVD', 'hybrid', 'continuous', 'To verify, in a local verification study, a hybrid deferral workflow i') 240
+    ('verification IVD', 'hybrid', 'initial', 'To verify, in a local verification study, a hybrid deferral workflow i') 60
+    ('verification IVD', 'hybrid', 'periodic', 'To verify, in a local verification study, a hybrid deferral workflow i') 60
+    ('verification SaMD', 'assistive', 'continuous', 'To verify, in a local verification study, whether adding the artificia') 272
+    ('verification SaMD', 'assistive', 'continuous', 'To verify, in a local verification study, whether assistance from the ') 208
+    ('verification SaMD', 'assistive', 'initial', 'To verify, in a local verification study, whether adding the artificia') 68
+    ('verification SaMD', 'assistive', 'initial', 'To verify, in a local verification study, whether assistance from the ') 52
+    ('verification SaMD', 'assistive', 'periodic', 'To verify, in a local verification study, whether assistance from the ') 52
+    ('verification SaMD', 'autonomous', 'continuous', 'To verify the artificial intelligence (AI) classifier, an autonomous m') 544
+    ('verification SaMD', 'autonomous', 'continuous', 'To verify the artificial intelligence (AI) classifier, an autonomous s') 544
+    ('verification SaMD', 'autonomous', 'continuous', 'To verify the artificial intelligence (AI) grading model, an autonomou') 24
+    ('verification SaMD', 'autonomous', 'continuous', 'To verify the artificial intelligence (AI) quantification model, an au') 108
+    ('verification SaMD', 'autonomous', 'continuous', 'To verify the artificial intelligence (AI) risk-stratification model, ') 16
+    ('verification SaMD', 'autonomous', 'initial', 'To verify the artificial intelligence (AI) classifier, an autonomous m') 136
+    ('verification SaMD', 'autonomous', 'initial', 'To verify the artificial intelligence (AI) classifier, an autonomous s') 136
+    ('verification SaMD', 'autonomous', 'initial', 'To verify the artificial intelligence (AI) grading model, an autonomou') 6
+    ('verification SaMD', 'autonomous', 'initial', 'To verify the artificial intelligence (AI) quantification model, an au') 27
+    ('verification SaMD', 'autonomous', 'initial', 'To verify the artificial intelligence (AI) risk-stratification model, ') 4
+    ('verification SaMD', 'autonomous', 'periodic', 'To verify the artificial intelligence (AI) classifier, an autonomous m') 136
+    ('verification SaMD', 'autonomous', 'periodic', 'To verify the artificial intelligence (AI) classifier, an autonomous s') 136
+    ('verification SaMD', 'autonomous', 'periodic', 'To verify the artificial intelligence (AI) grading model, an autonomou') 6
+    ('verification SaMD', 'autonomous', 'periodic', 'To verify the artificial intelligence (AI) quantification model, an au') 27
+    ('verification SaMD', 'hybrid', 'continuous', 'To verify, in a local verification study, a hybrid deferral workflow i') 512
+    ('verification SaMD', 'hybrid', 'initial', 'To verify, in a local verification study, a hybrid deferral workflow i') 128
+    ('verification SaMD', 'hybrid', 'periodic', 'To verify, in a local verification study, a hybrid deferral workflow i') 60
+
+=== C. Total label and unit by mode, outcome, phase group, timing
+    ('assistive', 'cont-correlation', 'validation', 'continuous', 'Window W (all cases)', 'cohort, post-inflation') 8
+    ('assistive', 'cont-correlation', 'validation', 'initial', 'Total cases (paired-r)', 'cohort, post-inflation') 2
+    ('assistive', 'cont-correlation', 'validation', 'periodic', 'Total cases per re-validation (paired-r)', 'cohort, post-inflation') 2
+    ('assistive', 'cont-correlation', 'verification IVD', 'continuous', 'Window W (all cases)', 'cohort, post-inflation') 8
+    ('assistive', 'cont-correlation', 'verification IVD', 'initial', 'Total cases (paired-r)', 'cohort, post-inflation') 2
+    ('assistive', 'cont-correlation', 'verification IVD', 'periodic', 'Total cases per re-verification (paired-r)', 'cohort, post-inflation') 2
+    ('assistive', 'cont-correlation', 'verification SaMD', 'continuous', 'Window W (all cases)', 'cohort, post-inflation') 8
+    ('assistive', 'cont-correlation', 'verification SaMD', 'initial', 'Total cases (paired-r)', 'cohort, post-inflation') 2
+    ('assistive', 'cont-correlation', 'verification SaMD', 'periodic', 'Total cases per re-verification (paired-r)', 'cohort, post-inflation') 2
+    ('assistive', 'cont-segmented', 'validation', 'continuous', 'Window W (all cases)', 'distinct specimens, read by 6 readers') 16
+    ('assistive', 'cont-segmented', 'validation', 'initial', 'Total cohort (cases)', 'distinct specimens, read by 6 readers') 4
+    ('assistive', 'cont-segmented', 'validation', 'periodic', 'Total cohort per re-validation (cases)', 'distinct specimens, read by 6 readers') 4
+    ('assistive', 'cont-segmented', 'verification IVD', 'continuous', 'Window W (all cases)', 'distinct specimens, read by 6 readers') 16
+    ('assistive', 'cont-segmented', 'verification IVD', 'initial', 'Total cohort (cases)', 'distinct specimens, read by 6 readers') 4
+    ('assistive', 'cont-segmented', 'verification IVD', 'periodic', 'Total cohort per re-verification (cases)', 'distinct specimens, read by 6 readers') 4
+    ('assistive', 'cont-segmented', 'verification SaMD', 'continuous', 'Window W (all cases)', 'distinct specimens, read by 6 readers') 16
+    ('assistive', 'cont-segmented', 'verification SaMD', 'initial', 'Total cohort (cases)', 'distinct specimens, read by 6 readers') 4
+    ('assistive', 'cont-segmented', 'verification SaMD', 'periodic', 'Total cohort per re-verification (cases)', 'distinct specimens, read by 6 readers') 4
+    ('assistive', 'multi', 'validation', 'continuous', 'Window W (all cases)', 'L=2 labels × J=6 readers') 80
+    ('assistive', 'multi', 'validation', 'initial', 'Total cases (multi-label MRMC)', 'L=2 labels × J=6 readers') 20
+    ('assistive', 'multi', 'validation', 'periodic', 'Total cases per re-validation (multi-label MRMC)', 'L=2 labels × J=6 readers') 20
+    ('assistive', 'multi', 'verification IVD', 'continuous', 'Window W (all cases)', 'L=2 labels × J=6 readers') 80
+    ('assistive', 'multi', 'verification IVD', 'initial', 'Total cases (multi-label MRMC)', 'L=2 labels × J=6 readers') 20
+    ('assistive', 'multi', 'verification IVD', 'periodic', 'Total cases per re-verification (multi-label MRMC)', 'L=2 labels × J=6 readers') 20
+    ('assistive', 'multi', 'verification SaMD', 'continuous', 'Window W (all cases)', 'L=2 labels × J=6 readers') 80
+    ('assistive', 'multi', 'verification SaMD', 'initial', 'Total cases (multi-label MRMC)', 'L=2 labels × J=6 readers') 20
+    ('assistive', 'multi', 'verification SaMD', 'periodic', 'Total cases per re-verification (multi-label MRMC)', 'L=2 labels × J=6 readers') 20
+    ('assistive', 'ordinal', 'validation', 'continuous', 'Window W (all cases)', 'distinct specimens, read by 6 readers') 16
+    ('assistive', 'ordinal', 'validation', 'initial', 'Total cohort (cases)', 'distinct specimens, read by 6 readers') 4
+    ('assistive', 'ordinal', 'validation', 'periodic', 'Total cohort per re-validation (cases)', 'distinct specimens, read by 6 readers') 4
+    ('assistive', 'ordinal', 'verification IVD', 'continuous', 'Window W (all cases)', 'distinct specimens, read by 6 readers') 16
+    ('assistive', 'ordinal', 'verification IVD', 'initial', 'Total cohort (cases)', 'distinct specimens, read by 6 readers') 4
+    ('assistive', 'ordinal', 'verification IVD', 'periodic', 'Total cohort per re-verification (cases)', 'distinct specimens, read by 6 readers') 4
+    ('assistive', 'ordinal', 'verification SaMD', 'continuous', 'Window W (all cases)', 'distinct specimens, read by 6 readers') 16
+    ('assistive', 'ordinal', 'verification SaMD', 'initial', 'Total cohort (cases)', 'distinct specimens, read by 6 readers') 4
+    ('assistive', 'ordinal', 'verification SaMD', 'periodic', 'Total cohort per re-verification (cases)', 'distinct specimens, read by 6 readers') 4
+    ('assistive', 'prognostic-time-to-event', 'validation', 'continuous', 'Patients required', 'at event rate 18.3%') 272
+    ('assistive', 'prognostic-time-to-event', 'validation', 'initial', 'Patients required', 'at event rate 18.3%') 68
+    ('assistive', 'prognostic-time-to-event', 'verification SaMD', 'continuous', 'Patients required', 'at event rate 18.3%') 272
+    ('assistive', 'prognostic-time-to-event', 'verification SaMD', 'initial', 'Patients required', 'at event rate 18.3%') 68
+    ('assistive', 'single', 'validation', 'continuous', 'Window W (all cases)', 'read by 6 readers') 88
+    ('assistive', 'single', 'validation', 'initial', 'Total cases (MRMC)', 'read by 6 readers') 22
+    ('assistive', 'single', 'validation', 'periodic', 'Total cases per re-validation (MRMC)', 'read by 6 readers') 22
+    ('assistive', 'single', 'verification IVD', 'continuous', 'Window W (all cases)', 'read by 6 readers') 88
+    ('assistive', 'single', 'verification IVD', 'initial', 'Total cases (MRMC)', 'read by 6 readers') 22
+    ('assistive', 'single', 'verification IVD', 'periodic', 'Total cases per re-verification (MRMC)', 'read by 6 readers') 22
+    ('assistive', 'single', 'verification SaMD', 'continuous', 'Window W (all cases)', 'read by 6 readers') 88
+    ('assistive', 'single', 'verification SaMD', 'initial', 'Total cases (MRMC)', 'read by 6 readers') 22
+    ('assistive', 'single', 'verification SaMD', 'periodic', 'Total cases per re-verification (MRMC)', 'read by 6 readers') 22
+    ('autonomous', 'cont-correlation', 'validation', 'continuous', 'Window W (all cases)', 'cohort, post-inflation') 12
+    ('autonomous', 'cont-correlation', 'validation', 'initial', 'Total cohort (parts)', 'cohort, post-inflation') 3
+    ('autonomous', 'cont-correlation', 'validation', 'periodic', 'Total cohort per re-validation', 'cohort, post-inflation') 3
+    ('autonomous', 'cont-correlation', 'verification IVD', 'continuous', 'Window W (all cases)', 'cohort, post-inflation') 12
+    ('autonomous', 'cont-correlation', 'verification IVD', 'initial', 'Total cohort (parts)', 'cohort, post-inflation') 3
+    ('autonomous', 'cont-correlation', 'verification IVD', 'periodic', 'Total cohort per re-verification', 'cohort, post-inflation') 3
+    ('autonomous', 'cont-correlation', 'verification SaMD', 'continuous', 'Window W (all cases)', 'cohort, post-inflation') 12
+    ('autonomous', 'cont-correlation', 'verification SaMD', 'initial', 'Total cohort (parts)', 'cohort, post-inflation') 3
+    ('autonomous', 'cont-correlation', 'verification SaMD', 'periodic', 'Total cohort per re-verification', 'cohort, post-inflation') 3
+    ('autonomous', 'cont-segmented', 'validation', 'continuous', 'Window W (all bins)', 'max over all bins (single unstratified cohort, rarest bin dr') 48
+    ('autonomous', 'cont-segmented', 'validation', 'continuous', 'Window W (all bins)', 'sum over all bins (single balanced cohort, Σ_k n_k)') 32
+    ('autonomous', 'cont-segmented', 'validation', 'continuous', 'Window W (all bins)', 'sum over all bins (single balanced cohort, Σ_k n_k), after i') 16
+    ('autonomous', 'cont-segmented', 'validation', 'initial', 'Total cohort (parts)', 'max over all bins (single unstratified cohort, rarest bin dr') 12
+    ('autonomous', 'cont-segmented', 'validation', 'initial', 'Total cohort (parts)', 'sum over all bins (single balanced cohort, Σ_k n_k)') 8
+    ('autonomous', 'cont-segmented', 'validation', 'initial', 'Total cohort (parts)', 'sum over all bins (single balanced cohort, Σ_k n_k), after i') 4
+    ('autonomous', 'cont-segmented', 'validation', 'periodic', 'Total cohort per re-validation', 'max over all bins (single unstratified cohort, rarest bin dr') 12
+    ('autonomous', 'cont-segmented', 'validation', 'periodic', 'Total cohort per re-validation', 'sum over all bins (single balanced cohort, Σ_k n_k)') 12
+    ('autonomous', 'cont-segmented', 'verification IVD', 'continuous', 'Window W (all bins)', 'max over all bins (single unstratified cohort, rarest bin dr') 48
+    ('autonomous', 'cont-segmented', 'verification IVD', 'continuous', 'Window W (all bins)', 'sum over all bins (single balanced cohort, Σ_k n_k)') 32
+    ('autonomous', 'cont-segmented', 'verification IVD', 'continuous', 'Window W (all bins)', 'sum over all bins (single balanced cohort, Σ_k n_k), after D') 16
+    ('autonomous', 'cont-segmented', 'verification IVD', 'initial', 'Total cohort (parts)', 'max over all bins (single unstratified cohort, rarest bin dr') 12
+    ('autonomous', 'cont-segmented', 'verification IVD', 'initial', 'Total cohort (parts)', 'sum over all bins (single balanced cohort, Σ_k n_k)') 8
+    ('autonomous', 'cont-segmented', 'verification IVD', 'initial', 'Total cohort (parts)', 'sum over all bins (single balanced cohort, Σ_k n_k), after D') 4
+    ('autonomous', 'cont-segmented', 'verification IVD', 'periodic', 'Total cohort per re-verification', 'max over all bins (single unstratified cohort, rarest bin dr') 12
+    ('autonomous', 'cont-segmented', 'verification IVD', 'periodic', 'Total cohort per re-verification', 'sum over all bins (single balanced cohort, Σ_k n_k)') 12
+    ('autonomous', 'cont-segmented', 'verification SaMD', 'continuous', 'Window W (all bins)', 'max over all bins (single unstratified cohort, rarest bin dr') 48
+    ('autonomous', 'cont-segmented', 'verification SaMD', 'continuous', 'Window W (all bins)', 'sum over all bins (single balanced cohort, Σ_k n_k)') 32
+    ('autonomous', 'cont-segmented', 'verification SaMD', 'continuous', 'Window W (all bins)', 'sum over all bins (single balanced cohort, Σ_k n_k), after D') 16
+    ('autonomous', 'cont-segmented', 'verification SaMD', 'initial', 'Total cohort (parts)', 'max over all bins (single unstratified cohort, rarest bin dr') 12
+    ('autonomous', 'cont-segmented', 'verification SaMD', 'initial', 'Total cohort (parts)', 'sum over all bins (single balanced cohort, Σ_k n_k)') 8
+    ('autonomous', 'cont-segmented', 'verification SaMD', 'initial', 'Total cohort (parts)', 'sum over all bins (single balanced cohort, Σ_k n_k), after D') 4
+    ('autonomous', 'cont-segmented', 'verification SaMD', 'periodic', 'Total cohort per re-verification', 'max over all bins (single unstratified cohort, rarest bin dr') 12
+    ('autonomous', 'cont-segmented', 'verification SaMD', 'periodic', 'Total cohort per re-verification', 'sum over all bins (single balanced cohort, Σ_k n_k)') 12
+    ('autonomous', 'multi', 'validation', 'continuous', 'Window W (all labels)', 'cohort after DEFF, attrition, calibration reservation') 544
+    ('autonomous', 'multi', 'validation', 'initial', 'Total cohort (parts)', 'cohort after DEFF, attrition, calibration reservation') 136
+    ('autonomous', 'multi', 'validation', 'periodic', 'Total cohort per re-validation', 'cohort after DEFF, attrition') 136
+    ('autonomous', 'multi', 'verification IVD', 'continuous', 'Window W (all labels)', 'cohort after DEFF, attrition') 544
+    ('autonomous', 'multi', 'verification IVD', 'initial', 'Total cohort (parts)', 'cohort after DEFF, attrition') 136
+    ('autonomous', 'multi', 'verification IVD', 'periodic', 'Total cohort per re-verification', 'cohort after DEFF, attrition') 136
+    ('autonomous', 'multi', 'verification SaMD', 'continuous', 'Window W (all labels)', 'cohort after DEFF, attrition') 544
+    ('autonomous', 'multi', 'verification SaMD', 'initial', 'Total cohort (parts)', 'cohort after DEFF, attrition') 136
+    ('autonomous', 'multi', 'verification SaMD', 'periodic', 'Total cohort per re-verification', 'cohort after DEFF, attrition') 136
+    ('autonomous', 'ordinal', 'validation', 'continuous', 'Window W (all levels)', 'parts to actually procure (after δ_drop dropout inflation)') 24
+    ('autonomous', 'ordinal', 'validation', 'initial', 'Total cohort (parts)', 'parts to actually procure (after δ_drop dropout inflation)') 6
+    ('autonomous', 'ordinal', 'validation', 'periodic', 'Total cohort per re-validation', 'parts to actually procure (after δ_drop dropout inflation)') 6
+    ('autonomous', 'ordinal', 'verification IVD', 'continuous', 'Window W (all levels)', 'parts to actually procure (after δ_drop dropout inflation)') 24
+    ('autonomous', 'ordinal', 'verification IVD', 'initial', 'Total cohort (parts)', 'parts to actually procure (after δ_drop dropout inflation)') 6
+    ('autonomous', 'ordinal', 'verification IVD', 'periodic', 'Total cohort per re-verification', 'parts to actually procure (after δ_drop dropout inflation)') 6
+    ('autonomous', 'ordinal', 'verification SaMD', 'continuous', 'Window W (all levels)', 'parts to actually procure (after δ_drop dropout inflation)') 24
+    ('autonomous', 'ordinal', 'verification SaMD', 'initial', 'Total cohort (parts)', 'parts to actually procure (after δ_drop dropout inflation)') 6
+    ('autonomous', 'ordinal', 'verification SaMD', 'periodic', 'Total cohort per re-verification', 'parts to actually procure (after δ_drop dropout inflation)') 6
+    ('autonomous', 'prognostic-time-to-event', 'validation', 'continuous', 'Patients', 'all strata combined, post-inflation') 40
+    ('autonomous', 'prognostic-time-to-event', 'validation', 'initial', 'Patients', 'all strata combined, post-inflation') 10
+    ('autonomous', 'prognostic-time-to-event', 'verification SaMD', 'continuous', 'Patients', 'all strata combined, post-inflation') 16
+    ('autonomous', 'prognostic-time-to-event', 'verification SaMD', 'initial', 'Patients', 'all strata combined, post-inflation') 4
+    ('autonomous', 'single', 'validation', 'continuous', 'Window W (all classes)', 'cohort after DEFF, attrition, calibration reservation') 544
+    ('autonomous', 'single', 'validation', 'initial', 'Total cohort (parts)', 'cohort after DEFF, attrition, calibration reservation') 136
+    ('autonomous', 'single', 'validation', 'periodic', 'Total cohort per re-validation', 'cohort after DEFF, attrition') 136
+    ('autonomous', 'single', 'verification IVD', 'continuous', 'Window W (all classes)', 'cohort after DEFF, attrition') 544
+    ('autonomous', 'single', 'verification IVD', 'initial', 'Total cohort (parts)', 'cohort after DEFF, attrition') 136
+    ('autonomous', 'single', 'verification IVD', 'periodic', 'Total cohort per re-verification', 'cohort after DEFF, attrition') 136
+    ('autonomous', 'single', 'verification SaMD', 'continuous', 'Window W (all classes)', 'cohort after DEFF, attrition') 544
+    ('autonomous', 'single', 'verification SaMD', 'initial', 'Total cohort (parts)', 'cohort after DEFF, attrition') 136
+    ('autonomous', 'single', 'verification SaMD', 'periodic', 'Total cohort per re-verification', 'cohort after DEFF, attrition') 136
+    ('hybrid', 'cont-correlation', 'validation', 'continuous', 'Window W (all cases)', 'both arms combined') 8
+    ('hybrid', 'cont-correlation', 'validation', 'initial', 'Total cohort (cases)', 'both arms combined') 2
+    ('hybrid', 'cont-correlation', 'validation', 'periodic', 'Total cohort per re-validation (cases)', 'both arms combined') 2
+    ('hybrid', 'cont-correlation', 'verification IVD', 'continuous', 'Window W (all cases)', 'both arms combined') 8
+    ('hybrid', 'cont-correlation', 'verification IVD', 'initial', 'Total cohort (cases)', 'both arms combined') 2
+    ('hybrid', 'cont-correlation', 'verification IVD', 'periodic', 'Total cohort per re-verification (cases)', 'both arms combined') 2
+    ('hybrid', 'cont-correlation', 'verification SaMD', 'continuous', 'Window W (all cases)', 'both arms combined') 8
+    ('hybrid', 'cont-correlation', 'verification SaMD', 'initial', 'Total cohort (cases)', 'both arms combined') 2
+    ('hybrid', 'cont-correlation', 'verification SaMD', 'periodic', 'Total cohort per re-verification (cases)', 'both arms combined') 2
+    ('hybrid', 'cont-segmented', 'validation', 'continuous', 'Window W (all cases)', 'both arms combined') 16
+    ('hybrid', 'cont-segmented', 'validation', 'initial', 'Total cohort (cases)', 'both arms combined') 4
+    ('hybrid', 'cont-segmented', 'validation', 'periodic', 'Total cohort per re-validation (cases)', 'both arms combined') 4
+    ('hybrid', 'cont-segmented', 'verification IVD', 'continuous', 'Window W (all cases)', 'both arms combined') 16
+    ('hybrid', 'cont-segmented', 'verification IVD', 'initial', 'Total cohort (cases)', 'both arms combined') 4
+    ('hybrid', 'cont-segmented', 'verification IVD', 'periodic', 'Total cohort per re-verification (cases)', 'both arms combined') 4
+    ('hybrid', 'cont-segmented', 'verification SaMD', 'continuous', 'Window W (all cases)', 'both arms combined') 16
+    ('hybrid', 'cont-segmented', 'verification SaMD', 'initial', 'Total cohort (cases)', 'both arms combined') 4
+    ('hybrid', 'cont-segmented', 'verification SaMD', 'periodic', 'Total cohort per re-verification (cases)', 'both arms combined') 4
+    ('hybrid', 'multi', 'validation', 'continuous', 'Window W (all cases)', 'both arms combined (binding row #1 of 2)') 96
+    ('hybrid', 'multi', 'validation', 'initial', 'Total cohort (cases)', 'both arms combined (binding row #1 of 2)') 24
+    ('hybrid', 'multi', 'validation', 'periodic', 'Total cohort per re-validation (cases)', 'both arms combined (binding row #1 of 2)') 24
+    ('hybrid', 'multi', 'verification IVD', 'continuous', 'Window W (all cases)', 'both arms combined (binding row #1 of 2)') 96
+    ('hybrid', 'multi', 'verification IVD', 'initial', 'Total cohort (cases)', 'both arms combined (binding row #1 of 2)') 24
+    ('hybrid', 'multi', 'verification IVD', 'periodic', 'Total cohort per re-verification (cases)', 'both arms combined (binding row #1 of 2)') 24
+    ('hybrid', 'multi', 'verification SaMD', 'continuous', 'Window W (all cases)', 'both arms combined (binding row #1 of 2)') 96
+    ('hybrid', 'multi', 'verification SaMD', 'initial', 'Total cohort (cases)', 'both arms combined (binding row #1 of 2)') 24
+    ('hybrid', 'multi', 'verification SaMD', 'periodic', 'Total cohort per re-verification (cases)', 'both arms combined (binding row #1 of 2)') 24
+    ('hybrid', 'ordinal', 'validation', 'continuous', 'Window W (all cases)', 'both arms combined') 16
+    ('hybrid', 'ordinal', 'validation', 'initial', 'Total cohort (cases)', 'both arms combined') 4
+    ('hybrid', 'ordinal', 'validation', 'periodic', 'Total cohort per re-validation (cases)', 'both arms combined') 4
+    ('hybrid', 'ordinal', 'verification IVD', 'continuous', 'Window W (all cases)', 'both arms combined') 16
+    ('hybrid', 'ordinal', 'verification IVD', 'initial', 'Total cohort (cases)', 'both arms combined') 4
+    ('hybrid', 'ordinal', 'verification IVD', 'periodic', 'Total cohort per re-verification (cases)', 'both arms combined') 4
+    ('hybrid', 'ordinal', 'verification SaMD', 'continuous', 'Window W (all cases)', 'both arms combined') 16
+    ('hybrid', 'ordinal', 'verification SaMD', 'initial', 'Total cohort (cases)', 'both arms combined') 4
+    ('hybrid', 'ordinal', 'verification SaMD', 'periodic', 'Total cohort per re-verification (cases)', 'both arms combined') 4
+    ('hybrid', 'prognostic-time-to-event', 'validation', 'continuous', 'Total patients (Prognostic Hybrid)', 'all strata combined, post-inflation') 272
+    ('hybrid', 'prognostic-time-to-event', 'validation', 'initial', 'Total patients (Prognostic Hybrid)', 'all strata combined, post-inflation') 68
+    ('hybrid', 'prognostic-time-to-event', 'verification SaMD', 'continuous', 'Total patients (Prognostic Hybrid)', 'all strata combined, post-inflation') 272
+    ('hybrid', 'prognostic-time-to-event', 'verification SaMD', 'initial', 'Total patients (Prognostic Hybrid)', 'all strata combined, post-inflation') 68
+    ('hybrid', 'single', 'validation', 'continuous', 'Window W (all cases)', 'both arms combined (binding row #1 of 2)') 104
+    ('hybrid', 'single', 'validation', 'initial', 'Total cohort (cases)', 'both arms combined (binding row #1 of 2)') 26
+    ('hybrid', 'single', 'validation', 'periodic', 'Total cohort per re-validation (cases)', 'both arms combined (binding row #1 of 2)') 26
+    ('hybrid', 'single', 'verification IVD', 'continuous', 'Window W (all cases)', 'both arms combined (binding row #1 of 2)') 104
+    ('hybrid', 'single', 'verification IVD', 'initial', 'Total cohort (cases)', 'both arms combined (binding row #1 of 2)') 26
+    ('hybrid', 'single', 'verification IVD', 'periodic', 'Total cohort per re-verification (cases)', 'both arms combined (binding row #1 of 2)') 26
+    ('hybrid', 'single', 'verification SaMD', 'continuous', 'Window W (all cases)', 'both arms combined (binding row #1 of 2)') 104
+    ('hybrid', 'single', 'verification SaMD', 'initial', 'Total cohort (cases)', 'both arms combined (binding row #1 of 2)') 26
+    ('hybrid', 'single', 'verification SaMD', 'periodic', 'Total cohort per re-verification (cases)', 'both arms combined (binding row #1 of 2)') 26
+    ('n/a', 'cont-correlation', 'fine-tuning', 'n/a', 'Total cohort (parts)', 'continuous-output training set') 2
+    ('n/a', 'cont-correlation', 'training (from scratch)', 'n/a', 'Total cohort (parts)', 'continuous-output training set') 2
+    ('n/a', 'cont-segmented', 'fine-tuning', 'n/a', 'Total cohort (parts)', '2 bins × per-bin minimum') 2
+    ('n/a', 'cont-segmented', 'fine-tuning', 'n/a', 'Total cohort (parts)', 'cohort driven by binding bin (natural prevalence)') 2
+    ('n/a', 'cont-segmented', 'training (from scratch)', 'n/a', 'Total cohort (parts)', '2 bins × per-bin minimum') 2
+    ('n/a', 'cont-segmented', 'training (from scratch)', 'n/a', 'Total cohort (parts)', 'cohort driven by binding bin (natural prevalence)') 2
+    ('n/a', 'multi', 'fine-tuning', 'n/a', 'Total cohort (parts)', '2 labels × per-label minimum ÷ L_per_part = 1.67 × n_label (') 2
+    ('n/a', 'multi', 'fine-tuning', 'n/a', 'Total cohort (parts)', 'cohort under natural sampling, driven by rarest label (prev ') 2
+    ('n/a', 'multi', 'training (from scratch)', 'n/a', 'Total cohort (parts)', '2 labels × per-label minimum ÷ L_per_part = 1.67 × n_label (') 2
+    ('n/a', 'multi', 'training (from scratch)', 'n/a', 'Total cohort (parts)', 'cohort under natural sampling, driven by rarest label (prev ') 2
+    ('n/a', 'ordinal', 'fine-tuning', 'n/a', 'Total cohort (parts)', '3 levels × per-level minimum') 2
+    ('n/a', 'ordinal', 'fine-tuning', 'n/a', 'Total cohort (parts)', 'cohort driven by binding (rarest-prevalence) level') 2
+    ('n/a', 'ordinal', 'training (from scratch)', 'n/a', 'Total cohort (parts)', '3 levels × per-level minimum') 2
+    ('n/a', 'ordinal', 'training (from scratch)', 'n/a', 'Total cohort (parts)', 'cohort driven by binding (rarest-prevalence) level') 2
+    ('n/a', 'prognostic-time-to-event', 'fine-tuning', 'n/a', 'Training patients (total)', 'positives (240) + non-events (1,215) = 1,455') 4
+    ('n/a', 'prognostic-time-to-event', 'fine-tuning', 'n/a', 'Training patients (total)', 'positives (240) + non-events (2,385) = 2,625') 4
+    ('n/a', 'prognostic-time-to-event', 'training (from scratch)', 'n/a', 'Training patients (total)', 'positives (240) + non-events (1,215) = 1,455') 4
+    ('n/a', 'prognostic-time-to-event', 'training (from scratch)', 'n/a', 'Training patients (total)', 'positives (240) + non-events (2,385) = 2,625') 4
+    ('n/a', 'single', 'fine-tuning', 'n/a', 'Total cohort (parts)', '2 classes × per-class minimum') 2
+    ('n/a', 'single', 'fine-tuning', 'n/a', 'Total cohort (parts)', 'cohort under natural sampling, driven by rarest class (prev ') 2
+    ('n/a', 'single', 'training (from scratch)', 'n/a', 'Total cohort (parts)', '2 classes × per-class minimum') 2
+    ('n/a', 'single', 'training (from scratch)', 'n/a', 'Total cohort (parts)', 'cohort under natural sampling, driven by rarest class (prev ') 2
+
+=== D. Phase table data (Autonomous, enriched sampling; Se/Sp or the outcome's own metric; chart method and correction at their first option)
+
+## training-wsi / initial
+   single                     fda            not offered
+   single                     cap-imperfect  not offered
+   single                     cap-gold       not offered
+   multi                      fda            not offered
+   multi                      cap-imperfect  not offered
+   multi                      cap-gold       not offered
+   ordinal                    fda            not offered
+   ordinal                    cap-imperfect  not offered
+   ordinal                    cap-gold       not offered
+   cont-segmented             fda            not offered
+   cont-segmented             cap-imperfect  not offered
+   cont-segmented             cap-gold       not offered
+   cont-correlation           fda            not offered
+   cont-correlation           cap-imperfect  not offered
+   cont-correlation           cap-gold       not offered
+   prognostic-time-to-event   fda            not offered
+   prognostic-time-to-event   cap-imperfect  not offered
+   prognostic-time-to-event   cap-gold       not offered
+
+## training-cnn / initial
+   single                     fda            not offered
+   single                     cap-imperfect  not offered
+   single                     cap-gold       not offered
+   multi                      fda            not offered
+   multi                      cap-imperfect  not offered
+   multi                      cap-gold       not offered
+   ordinal                    fda            not offered
+   ordinal                    cap-imperfect  not offered
+   ordinal                    cap-gold       not offered
+   cont-segmented             fda            not offered
+   cont-segmented             cap-imperfect  not offered
+   cont-segmented             cap-gold       not offered
+   cont-correlation           fda            not offered
+   cont-correlation           cap-imperfect  not offered
+   cont-correlation           cap-gold       not offered
+   prognostic-time-to-event   fda            not offered
+   prognostic-time-to-event   cap-imperfect  not offered
+   prognostic-time-to-event   cap-gold       not offered
+
+## fine-tuning-imagenet / initial
+   single                     fda            not offered
+   single                     cap-imperfect  not offered
+   single                     cap-gold       not offered
+   multi                      fda            not offered
+   multi                      cap-imperfect  not offered
+   multi                      cap-gold       not offered
+   ordinal                    fda            not offered
+   ordinal                    cap-imperfect  not offered
+   ordinal                    cap-gold       not offered
+   cont-segmented             fda            not offered
+   cont-segmented             cap-imperfect  not offered
+   cont-segmented             cap-gold       not offered
+   cont-correlation           fda            not offered
+   cont-correlation           cap-imperfect  not offered
+   cont-correlation           cap-gold       not offered
+   prognostic-time-to-event   fda            not offered
+   prognostic-time-to-event   cap-imperfect  not offered
+   prognostic-time-to-event   cap-gold       not offered
+
+## fine-tuning-foundation / initial
+   single                     fda            not offered
+   single                     cap-imperfect  not offered
+   single                     cap-gold       not offered
+   multi                      fda            not offered
+   multi                      cap-imperfect  not offered
+   multi                      cap-gold       not offered
+   ordinal                    fda            not offered
+   ordinal                    cap-imperfect  not offered
+   ordinal                    cap-gold       not offered
+   cont-segmented             fda            not offered
+   cont-segmented             cap-imperfect  not offered
+   cont-segmented             cap-gold       not offered
+   cont-correlation           fda            not offered
+   cont-correlation           cap-imperfect  not offered
+   cont-correlation           cap-gold       not offered
+   prognostic-time-to-event   fda            not offered
+   prognostic-time-to-event   cap-imperfect  not offered
+   prognostic-time-to-event   cap-gold       not offered
+
+## validation / initial
+   single                     fda            ok                  674 | Total cohort (parts) | sesp | Exact one-sided binomial design || n_TP = min{ n : rule clears p0 = Se − δ = 0.900 at α_eff = 0.0250 and P(X ≥ c | Se = 0.95) ≥ 0.90 } [Wilson score rule (one-sided score test at p0)] →
+   single                     cap-imperfect  ok                  350 | Total cohort (parts) | sesp | Wilson half-width; Imperfect-reference correction || reference-error model (AI and reference errors independent given the true condition; Staquet et al. 1981): a = 1 − ε_Se = 0.950, b = 1 − ε_Sp = 0.950;
+   single                     cap-gold       ok                  194 | Total cohort (parts) | sesp | Wilson half-width || n_TP = max(30, min{ n : W_Wilson(Se = 0.95, n) ≤ 0.05 }) with W_Wilson = z·√(Se(1−Se)·n + z²/4) / (n + z²), z = 1.960 ≈ 83; n_TN = min{ n : W_Wilson(S
+   multi                      fda            ok                1,038 | Total cohort (parts) | sesp | Exact one-sided binomial design || n_TP = min{ n : rule clears p0 = Se − δ = 0.900 at α_eff = 0.0125 and P(X ≥ c | Se = 0.95) ≥ 0.90 } [Wilson score rule (one-sided score test at p0)] →
+   multi                      cap-imperfect  ok                  572 | Total cohort (parts) | sesp | Wilson half-width; Imperfect-reference correction || reference-error model (AI and reference errors independent given the true condition; Staquet et al. 1981): a = 1 − ε_Se = 0.950, b = 1 − ε_Sp = 0.950;
+   multi                      cap-gold       ok                  314 | Total cohort (parts) | sesp | Wilson half-width || n_TP = max(30, min{ n : W_Wilson(Se = 0.95, n) ≤ 0.05 }) with W_Wilson = z·√(Se(1−Se)·n + z²/4) / (n + z²), z = 2.241 ≈ 109; n_TN = min{ n : W_Wilson(
+   ordinal                    fda            ok                  105 | Total cohort (parts) | n/a | Ordinal weighted κ || V_0, V_1 at the latent-normal (threshold) planning table; n_LS = (z_α √V_0 + z_β √V_1)² / (κ_w − κ_0)² = (1.960 · √0.754 + 1.282 · √0.165)² / (0.8 − 0
+   ordinal                    cap-imperfect  ok                  105 | Total cohort (parts) | n/a | Ordinal weighted κ; Grade-error correction of a graded output || V_0, V_1 at the latent-normal (threshold) planning table; n_LS = (z_{α/2} √V_0 + z_β √V_1)² / (κ_w − κ_0)² = (1.960 · √0.826 + 0.842 · √0.213)² / (0.8
+   ordinal                    cap-gold       ok                  105 | Total cohort (parts) | n/a | Ordinal weighted κ || V_0, V_1 at the latent-normal (threshold) planning table; n_LS = (z_{α/2} √V_0 + z_β √V_1)² / (κ_w − κ_0)² = (1.960 · √0.754 + 0.842 · √0.165)² / (0.8
+   cont-segmented             fda            ok                  120 | Total cohort (parts) | n/a | Binned agreement (limits of agreement, TOST) || n_k = min{ n : P(x̄ − k·s > −Δ and x̄ + k·s < Δ) ≥ 1 − β }, k = t_{1−α, n−1}(z_γ·√n)/√n (the exact one-sided confidence limits of the two limits of ag
+   cont-segmented             cap-imperfect  ok                  114 | Total cohort (parts) | n/a | Mean precision and drift (t) || Per-bin n_k = max(n_floor, min{n : t_97.5%,n−1 · σ_d,k / √n ≤ W_bias}), the smallest count whose t interval for the mean AI-minus-reference difference
+   cont-segmented             cap-gold       ok                  114 | Total cohort (parts) | n/a | Mean precision and drift (t) || Per-bin n_k = max(n_floor, min{n : t_97.5%,n−1 · σ_d,k / √n ≤ W_bias}), the smallest count whose t interval for the mean AI-minus-reference difference
+   cont-correlation           fda            ok                   64 | Total cohort (parts) | n/a | Correlation (Fisher-z) || Pearson r (Fisher z): n = ((z_α + z_β) / (F(ρ_target) − F(ρ_threshold)))² + 3 = ((1.960 + 1.282) / 0.5756)² + 3 = 34.71 ; minimums on evaluable parts:
+   cont-correlation           cap-imperfect  ok                   64 | Total cohort (parts) | n/a | Correlation (Fisher-z) || Pearson r (Fisher z): n = ((z_α + z_β) / (F(ρ_target) − F(ρ_threshold)))² + 3 = ((1.960 + 0.842) / 0.5756)² + 3 = 26.69 ; minimums on evaluable parts:
+   cont-correlation           cap-gold       ok                   64 | Total cohort (parts) | n/a | Correlation (Fisher-z) || Pearson r (Fisher z): n = ((z_α + z_β) / (F(ρ_target) − F(ρ_threshold)))² + 3 = ((1.960 + 0.842) / 0.5756)² + 3 = 26.69 ; minimums on evaluable parts:
+   prognostic-time-to-event   fda            ok                7,688 | Patients | n/a | Calibration slope at the horizon; O/E ratio; C-statistic precision; Paired tdAUC test || n_events ≥ max(EPV_min · K, (z_α+z_β)² · σ²_Δ(approx.,paired) / δ², n_T · q (horizon calibration slope of Riley 2022, SCOPE closed-form robust varianc
+   prognostic-time-to-event   cap-imperfect  not offered
+   prognostic-time-to-event   cap-gold       ok                5,007 | Patients | n/a | Calibration slope at the horizon; O/E ratio; C-statistic precision || n_events ≥ max(EPV_min · K, n_T · q (horizon calibration slope of Riley 2022, SCOPE closed-form robust variance V₁₁: n_T = V₁₁ · z²_95%CI / w_slope² =
+
+## verification-samd / initial
+   single                     fda            ok                  268 | Total cohort (parts) | sesp | Exact one-sided binomial design || n_TP = min{ n : rule clears p0 = Se − δ = 0.880 at α_eff = 0.0250 and P(X ≥ c | Se = 0.95) ≥ 0.80 } [Wilson score rule (one-sided score test at p0)] →
+   single                     cap-imperfect  ok                  176 | Total cohort (parts) | sesp | Wilson half-width || n_TP = max(30, min{ n : W_Wilson(Se = 0.95, n) ≤ 0.05 }) with W_Wilson = z·√(Se(1−Se)·n + z²/4) / (n + z²), z = 1.960 ≈ 83; n_TN = min{ n : W_Wilson(S
+   single                     cap-gold       ok                  176 | Total cohort (parts) | sesp | Wilson half-width || n_TP = max(30, min{ n : W_Wilson(Se = 0.95, n) ≤ 0.05 }) with W_Wilson = z·√(Se(1−Se)·n + z²/4) / (n + z²), z = 1.960 ≈ 83; n_TN = min{ n : W_Wilson(S
+   multi                      fda            ok                  426 | Total cohort (parts) | sesp | Exact one-sided binomial design || n_TP = min{ n : rule clears p0 = Se − δ = 0.880 at α_eff = 0.0125 and P(X ≥ c | Se = 0.95) ≥ 0.80 } [Wilson score rule (one-sided score test at p0)] →
+   multi                      cap-imperfect  ok                  286 | Total cohort (parts) | sesp | Wilson half-width || n_TP = max(30, min{ n : W_Wilson(Se = 0.95, n) ≤ 0.05 }) with W_Wilson = z·√(Se(1−Se)·n + z²/4) / (n + z²), z = 2.241 ≈ 109; n_TN = min{ n : W_Wilson(
+   multi                      cap-gold       ok                  286 | Total cohort (parts) | sesp | Wilson half-width || n_TP = max(30, min{ n : W_Wilson(Se = 0.95, n) ≤ 0.05 }) with W_Wilson = z·√(Se(1−Se)·n + z²/4) / (n + z²), z = 2.241 ≈ 109; n_TN = min{ n : W_Wilson(
+   ordinal                    fda            ok                   96 | Total cohort (parts) | n/a | Ordinal weighted κ || V_0, V_1 at the latent-normal (threshold) planning table; n_LS = (z_α √V_0 + z_β √V_1)² / (κ_w − κ_0)² = (1.960 · √0.754 + 0.842 · √0.165)² / (0.8 − 0
+   ordinal                    cap-imperfect  ok                   96 | Total cohort (parts) | n/a | Ordinal weighted κ; Grade-error correction of a graded output || V_0, V_1 at the latent-normal (threshold) planning table; n_LS = (z_{α/2} √V_0 + z_β √V_1)² / (κ_w − κ_0)² = (1.960 · √0.754 + 0.842 · √0.165)² / (0.8
+   ordinal                    cap-gold       ok                   96 | Total cohort (parts) | n/a | Ordinal weighted κ || V_0, V_1 at the latent-normal (threshold) planning table; n_LS = (z_{α/2} √V_0 + z_β √V_1)² / (κ_w − κ_0)² = (1.960 · √0.754 + 0.842 · √0.165)² / (0.8
+   cont-segmented             fda            ok                  244 | Total cohort (parts) | n/a | Binned agreement (limits of agreement, TOST) || Per-bin n_k = max(n_floor, n_bias) with the per-unit floor n_floor = 30, n_bias = min{ n : P(x̄ + k·s < δ and x̄ − k·s > −δ) ≥ 1 − β }, k = t_{1−α, n−
+   cont-segmented             cap-imperfect  ok                  104 | Total cohort (parts) | n/a | Mean precision and drift (t) || Per-bin n_k = max(n_floor, min{n : t_97.5%,n−1 · σ_d,k / √n ≤ W_bias}), the smallest count whose t interval for the mean AI-minus-reference difference
+   cont-segmented             cap-gold       ok                  104 | Total cohort (parts) | n/a | Mean precision and drift (t) || Per-bin n_k = max(n_floor, min{n : t_97.5%,n−1 · σ_d,k / √n ≤ W_bias}), the smallest count whose t interval for the mean AI-minus-reference difference
+   cont-correlation           fda            ok                   43 | Total cohort (parts) | n/a | Correlation (Fisher-z) || Pearson r (Fisher z): n = ((z_α + z_β) / (F(ρ_target) − F(ρ_threshold)))² + 3 = ((1.960 + 0.842) / 0.5756)² + 3 = 26.69 ; minimums on evaluable parts:
+   cont-correlation           cap-imperfect  ok                   43 | Total cohort (parts) | n/a | Correlation (Fisher-z) || Pearson r (Fisher z): n = ((z_α + z_β) / (F(ρ_target) − F(ρ_threshold)))² + 3 = ((1.960 + 0.842) / 0.5756)² + 3 = 26.69 ; minimums on evaluable parts:
+   cont-correlation           cap-gold       ok                   43 | Total cohort (parts) | n/a | Correlation (Fisher-z) || Pearson r (Fisher z): n = ((z_α + z_β) / (F(ρ_target) − F(ρ_threshold)))² + 3 = ((1.960 + 0.842) / 0.5756)² + 3 = 26.69 ; minimums on evaluable parts:
+   prognostic-time-to-event   fda            ok                1,554 | Patients | n/a | O/E ratio; Verification minimum for a prognostic model || n_events ≥ max(EPV_min · K, [S(τ)²·H(τ)/F(τ)²] · π_T·(1 − C) · z²_95%CI / asinh(w_OE)² = 4.7260 · 0.1833·(1 − 0.10) · 1.960² / asinh(0.30)² = 34.26 → 
+   prognostic-time-to-event   cap-imperfect  not offered
+   prognostic-time-to-event   cap-gold       ok                1,554 | Patients | n/a | O/E ratio; Verification minimum for a prognostic model || n_events ≥ max(EPV_min · K, [S(τ)²·H(τ)/F(τ)²] · π_T·(1 − C) · z²_95%CI / asinh(w_OE)² = 4.7260 · 0.1833·(1 − 0.10) · 1.960² / asinh(0.30)² = 34.26 → 
+
+## verification-ivd / initial
+   single                     fda            ok                  268 | Total cohort (parts) | sesp | Exact one-sided binomial design || n_TP = min{ n : rule clears p0 = Se − δ = 0.880 at α_eff = 0.0250 and P(X ≥ c | Se = 0.95) ≥ 0.80 } [Wilson score rule (one-sided score test at p0)] →
+   single                     cap-imperfect  ok                  176 | Total cohort (parts) | sesp | Wilson half-width || n_TP = max(50, min{ n : W_Wilson(Se = 0.95, n) ≤ 0.05 }) with W_Wilson = z·√(Se(1−Se)·n + z²/4) / (n + z²), z = 1.960 ≈ 83; n_TN = min{ n : W_Wilson(S
+   single                     cap-gold       ok                  176 | Total cohort (parts) | sesp | Wilson half-width || n_TP = max(50, min{ n : W_Wilson(Se = 0.95, n) ≤ 0.05 }) with W_Wilson = z·√(Se(1−Se)·n + z²/4) / (n + z²), z = 1.960 ≈ 83; n_TN = min{ n : W_Wilson(S
+   multi                      fda            ok                  426 | Total cohort (parts) | sesp | Exact one-sided binomial design || n_TP = min{ n : rule clears p0 = Se − δ = 0.880 at α_eff = 0.0125 and P(X ≥ c | Se = 0.95) ≥ 0.80 } [Wilson score rule (one-sided score test at p0)] →
+   multi                      cap-imperfect  ok                  286 | Total cohort (parts) | sesp | Wilson half-width || n_TP = max(50, min{ n : W_Wilson(Se = 0.95, n) ≤ 0.05 }) with W_Wilson = z·√(Se(1−Se)·n + z²/4) / (n + z²), z = 2.241 ≈ 109; n_TN = min{ n : W_Wilson(
+   multi                      cap-gold       ok                  286 | Total cohort (parts) | sesp | Wilson half-width || n_TP = max(50, min{ n : W_Wilson(Se = 0.95, n) ≤ 0.05 }) with W_Wilson = z·√(Se(1−Se)·n + z²/4) / (n + z²), z = 2.241 ≈ 109; n_TN = min{ n : W_Wilson(
+   ordinal                    fda            ok                   96 | Total cohort (parts) | n/a | Ordinal weighted κ || V_0, V_1 at the latent-normal (threshold) planning table; n_LS = (z_α √V_0 + z_β √V_1)² / (κ_w − κ_0)² = (1.960 · √0.754 + 0.842 · √0.165)² / (0.8 − 0
+   ordinal                    cap-imperfect  ok                   96 | Total cohort (parts) | n/a | Ordinal weighted κ; Grade-error correction of a graded output || V_0, V_1 at the latent-normal (threshold) planning table; n_LS = (z_{α/2} √V_0 + z_β √V_1)² / (κ_w − κ_0)² = (1.960 · √0.754 + 0.842 · √0.165)² / (0.8
+   ordinal                    cap-gold       ok                   96 | Total cohort (parts) | n/a | Ordinal weighted κ || V_0, V_1 at the latent-normal (threshold) planning table; n_LS = (z_{α/2} √V_0 + z_β √V_1)² / (κ_w − κ_0)² = (1.960 · √0.754 + 0.842 · √0.165)² / (0.8
+   cont-segmented             fda            ok                  244 | Total cohort (parts) | n/a | Binned agreement (limits of agreement, TOST) || Per-bin n_k = max(n_floor, n_bias) with the per-unit floor n_floor = 30, n_bias = min{ n : P(x̄ + k·s < δ and x̄ − k·s > −δ) ≥ 1 − β }, k = t_{1−α, n−
+   cont-segmented             cap-imperfect  ok                  104 | Total cohort (parts) | n/a | Mean precision and drift (t) || Per-bin n_k = max(n_floor, min{n : t_97.5%,n−1 · σ_d,k / √n ≤ W_bias}), the smallest count whose t interval for the mean AI-minus-reference difference
+   cont-segmented             cap-gold       ok                  104 | Total cohort (parts) | n/a | Mean precision and drift (t) || Per-bin n_k = max(n_floor, min{n : t_97.5%,n−1 · σ_d,k / √n ≤ W_bias}), the smallest count whose t interval for the mean AI-minus-reference difference
+   cont-correlation           fda            ok                   43 | Total cohort (parts) | n/a | Correlation (Fisher-z) || Pearson r (Fisher z): n = ((z_α + z_β) / (F(ρ_target) − F(ρ_threshold)))² + 3 = ((1.960 + 0.842) / 0.5756)² + 3 = 26.69 ; minimums on evaluable parts:
+   cont-correlation           cap-imperfect  ok                   43 | Total cohort (parts) | n/a | Correlation (Fisher-z) || Pearson r (Fisher z): n = ((z_α + z_β) / (F(ρ_target) − F(ρ_threshold)))² + 3 = ((1.960 + 0.842) / 0.5756)² + 3 = 26.69 ; minimums on evaluable parts:
+   cont-correlation           cap-gold       ok                   43 | Total cohort (parts) | n/a | Correlation (Fisher-z) || Pearson r (Fisher z): n = ((z_α + z_β) / (F(ρ_target) − F(ρ_threshold)))² + 3 = ((1.960 + 0.842) / 0.5756)² + 3 = 26.69 ; minimums on evaluable parts:
+   prognostic-time-to-event   fda            not offered
+   prognostic-time-to-event   cap-imperfect  not offered
+   prognostic-time-to-event   cap-gold       not offered
+
+## validation / periodic
+   single                     fda            ok                  588 | Total cohort per re-validation | sesp | Exact one-sided binomial design || n_TP = min{ n : alarm at ≥ c misses, P(misses ≥ c | 1 − Se = 0.050) ≤ α_eff = 0.0250 and P(misses ≥ c | 1 − Se + Δ_drift = 0.100) ≥ 0.90 } [exact bino
+   single                     cap-imperfect  ok                  788 | Total cohort per re-validation | sesp | Exact one-sided binomial design; Imperfect-reference correction || reference-error model (AI and reference errors independent given the true condition; Staquet et al. 1981): a = 1 − ε_Se = 0.950, b = 1 − ε_Sp = 0.950;
+   single                     cap-gold       ok                  450 | Total cohort per re-validation | sesp | Exact one-sided binomial design || n_TP = max(30, min{ n : P(U(X, n) < Se = 0.95 | Se − Δ_drift = 0.900) ≥ 0.80 }) [exact Clopper-Pearson upper limit = exact one-sided binomial test at 
+   multi                      fda            ok                  884 | Total cohort per re-validation | sesp | Exact one-sided binomial design || n_TP = min{ n : alarm at ≥ c misses, P(misses ≥ c | 1 − Se = 0.050) ≤ α_eff = 0.0125 and P(misses ≥ c | 1 − Se + Δ_drift = 0.100) ≥ 0.90 } [exact bino
+   multi                      cap-imperfect  ok                1,178 | Total cohort per re-validation | sesp | Exact one-sided binomial design; Imperfect-reference correction || reference-error model (AI and reference errors independent given the true condition; Staquet et al. 1981): a = 1 − ε_Se = 0.950, b = 1 − ε_Sp = 0.950;
+   multi                      cap-gold       ok                  672 | Total cohort per re-validation | sesp | Exact one-sided binomial design || n_TP = max(30, min{ n : P(U(X, n) < Se = 0.95 | Se − Δ_drift = 0.900) ≥ 0.80 }) [exact Clopper-Pearson upper limit = exact one-sided binomial test at 
+   ordinal                    fda            ok                  969 | Total cohort per re-validation | n/a | Ordinal weighted κ || V_0, V_1 at the latent-normal (threshold) planning table; n_LS = (z_α √V_0 + z_β √V_1)² / Δ_drift² (drift test: V_0 = V(κ_w = 0.8), no drift; V_1 = V(
+   ordinal                    cap-imperfect  ok                  885 | Total cohort per re-validation | n/a | Ordinal weighted κ; Grade-error correction of a graded output || V_0, V_1 at the latent-normal (threshold) planning table; n_LS = (z_{α/2} √V_0 + z_β √V_1)² / Δ_drift² (drift test: V_0 = V(κ_w = 0.8), no drift; V_1 
+   ordinal                    cap-gold       ok                  726 | Total cohort per re-validation | n/a | Ordinal weighted κ || V_0, V_1 at the latent-normal (threshold) planning table; n_LS = (z_{α/2} √V_0 + z_β √V_1)² / Δ_drift² (drift test: V_0 = V(κ_w = 0.8), no drift; V_1 
+   cont-segmented             fda            ok                  244 | Total cohort per re-validation | n/a | Mean precision and drift (t) || Per-bin check n_k = max(n_floor, min{n : P(|T| > t_97.5%,n−1) ≥ 1 − β}, T noncentral t with n − 1 degrees of freedom and noncentrality Δ_drift,bias·√n
+   cont-segmented             cap-imperfect  ok                  188 | Total cohort per re-validation | n/a | Mean precision and drift (t) || Per-bin check n_k = max(n_floor, min{n : P(|T| > t_97.5%,n−1) ≥ 1 − β}, T noncentral t with n − 1 degrees of freedom and noncentrality Δ_drift,bias·√n
+   cont-segmented             cap-gold       ok                  188 | Total cohort per re-validation | n/a | Mean precision and drift (t) || Per-bin check n_k = max(n_floor, min{n : P(|T| > t_97.5%,n−1) ≥ 1 − β}, T noncentral t with n − 1 degrees of freedom and noncentrality Δ_drift,bias·√n
+   cont-correlation           fda            ok                   89 | Total cohort per re-validation | n/a | Correlation (Fisher-z) || Pearson r (Fisher z): n = ((z_α + z_β) / (F(ρ_target) − F(ρ_threshold)))² + 3 = ((1.960 + 1.282) / 0.3596)² + 3 = 84.27 ; minimums on evaluable parts:
+   cont-correlation           cap-imperfect  ok                   68 | Total cohort per re-validation | n/a | Correlation (Fisher-z) || Pearson r (Fisher z): n = ((z_α + z_β) / (F(ρ_target) − F(ρ_threshold)))² + 3 = ((1.960 + 0.842) / 0.3596)² + 3 = 63.71 ; minimums on evaluable parts:
+   cont-correlation           cap-gold       ok                   68 | Total cohort per re-validation | n/a | Correlation (Fisher-z) || Pearson r (Fisher z): n = ((z_α + z_β) / (F(ρ_target) − F(ρ_threshold)))² + 3 = ((1.960 + 0.842) / 0.3596)² + 3 = 63.71 ; minimums on evaluable parts:
+   prognostic-time-to-event   fda            not offered
+   prognostic-time-to-event   cap-imperfect  not offered
+   prognostic-time-to-event   cap-gold       not offered
+
+## validation / continuous
+   single                     fda            ok                  674 | Window W (all classes) | sesp | Exact one-sided binomial design || n_TP = min{ n : rule clears p0 = Se − δ = 0.900 at α_eff = 0.0250 and P(X ≥ c | Se = 0.95) ≥ 0.90 } [Wilson score rule (one-sided score test at p0)] →
+   single                     cap-imperfect  ok                  350 | Window W (all classes) | sesp | Wilson half-width; Imperfect-reference correction || reference-error model (AI and reference errors independent given the true condition; Staquet et al. 1981): a = 1 − ε_Se = 0.950, b = 1 − ε_Sp = 0.950;
+   single                     cap-gold       ok                  194 | Window W (all classes) | sesp | Wilson half-width || n_TP = max(30, min{ n : W_Wilson(Se = 0.95, n) ≤ 0.05 }) with W_Wilson = z·√(Se(1−Se)·n + z²/4) / (n + z²), z = 1.960 ≈ 83; n_TN = min{ n : W_Wilson(S
+   multi                      fda            ok                1,038 | Window W (all labels) | sesp | Exact one-sided binomial design || n_TP = min{ n : rule clears p0 = Se − δ = 0.900 at α_eff = 0.0125 and P(X ≥ c | Se = 0.95) ≥ 0.90 } [Wilson score rule (one-sided score test at p0)] →
+   multi                      cap-imperfect  ok                  572 | Window W (all labels) | sesp | Wilson half-width; Imperfect-reference correction || reference-error model (AI and reference errors independent given the true condition; Staquet et al. 1981): a = 1 − ε_Se = 0.950, b = 1 − ε_Sp = 0.950;
+   multi                      cap-gold       ok                  314 | Window W (all labels) | sesp | Wilson half-width || n_TP = max(30, min{ n : W_Wilson(Se = 0.95, n) ≤ 0.05 }) with W_Wilson = z·√(Se(1−Se)·n + z²/4) / (n + z²), z = 2.241 ≈ 109; n_TN = min{ n : W_Wilson(
+   ordinal                    fda            ok                  105 | Window W (all levels) | n/a | Ordinal weighted κ || V_0, V_1 at the latent-normal (threshold) planning table; n_LS = (z_α √V_0 + z_β √V_1)² / (κ_w − κ_0)² = (1.960 · √0.754 + 1.282 · √0.165)² / (0.8 − 0
+   ordinal                    cap-imperfect  ok                  105 | Window W (all levels) | n/a | Ordinal weighted κ; Grade-error correction of a graded output || V_0, V_1 at the latent-normal (threshold) planning table; n_LS = (z_{α/2} √V_0 + z_β √V_1)² / (κ_w − κ_0)² = (1.960 · √0.826 + 0.842 · √0.213)² / (0.8
+   ordinal                    cap-gold       ok                  105 | Window W (all levels) | n/a | Ordinal weighted κ || V_0, V_1 at the latent-normal (threshold) planning table; n_LS = (z_{α/2} √V_0 + z_β √V_1)² / (κ_w − κ_0)² = (1.960 · √0.754 + 0.842 · √0.165)² / (0.8
+   cont-segmented             fda            ok                  120 | Window W (all bins) | n/a | Binned agreement (limits of agreement, TOST) || n_k = min{ n : P(x̄ − k·s > −Δ and x̄ + k·s < Δ) ≥ 1 − β }, k = t_{1−α, n−1}(z_γ·√n)/√n (the exact one-sided confidence limits of the two limits of ag
+   cont-segmented             cap-imperfect  ok                  114 | Window W (all bins) | n/a | Mean precision and drift (t) || Per-bin n_k = max(n_floor, min{n : t_97.5%,n−1 · σ_d,k / √n ≤ W_bias}), the smallest count whose t interval for the mean AI-minus-reference difference
+   cont-segmented             cap-gold       ok                  114 | Window W (all bins) | n/a | Mean precision and drift (t) || Per-bin n_k = max(n_floor, min{n : t_97.5%,n−1 · σ_d,k / √n ≤ W_bias}), the smallest count whose t interval for the mean AI-minus-reference difference
+   cont-correlation           fda            ok                   64 | Window W (all cases) | n/a | Correlation (Fisher-z) || Pearson r (Fisher z): n = ((z_α + z_β) / (F(ρ_target) − F(ρ_threshold)))² + 3 = ((1.960 + 1.282) / 0.5756)² + 3 = 34.71 ; minimums on evaluable parts:
+   cont-correlation           cap-imperfect  ok                   64 | Window W (all cases) | n/a | Correlation (Fisher-z) || Pearson r (Fisher z): n = ((z_α + z_β) / (F(ρ_target) − F(ρ_threshold)))² + 3 = ((1.960 + 0.842) / 0.5756)² + 3 = 26.69 ; minimums on evaluable parts:
+   cont-correlation           cap-gold       ok                   64 | Window W (all cases) | n/a | Correlation (Fisher-z) || Pearson r (Fisher z): n = ((z_α + z_β) / (F(ρ_target) − F(ρ_threshold)))² + 3 = ((1.960 + 0.842) / 0.5756)² + 3 = 26.69 ; minimums on evaluable parts:
+   prognostic-time-to-event   fda            ok                7,688 | Patients | n/a | Calibration slope at the horizon; O/E ratio; C-statistic precision; Paired tdAUC test || n_events ≥ max(EPV_min · K, (z_α+z_β)² · σ²_Δ(approx.,paired) / δ², n_T · q (horizon calibration slope of Riley 2022, SCOPE closed-form robust varianc
+   prognostic-time-to-event   cap-imperfect  not offered
+   prognostic-time-to-event   cap-gold       ok                5,007 | Patients | n/a | Calibration slope at the horizon; O/E ratio; C-statistic precision || n_events ≥ max(EPV_min · K, n_T · q (horizon calibration slope of Riley 2022, SCOPE closed-form robust variance V₁₁: n_T = V₁₁ · z²_95%CI / w_slope² =
+
+## verification-samd / periodic
+   single                     fda            ok                  450 | Total cohort per re-verification | sesp | Exact one-sided binomial design || n_TP = min{ n : alarm at ≥ c misses, P(misses ≥ c | 1 − Se = 0.050) ≤ α_eff = 0.0250 and P(misses ≥ c | 1 − Se + Δ_drift = 0.100) ≥ 0.80 } [exact bino
+   single                     cap-imperfect  ok                  450 | Total cohort per re-verification | sesp | Exact one-sided binomial design || n_TP = max(30, min{ n : P(U(X, n) < Se = 0.95 | Se − Δ_drift = 0.900) ≥ 0.80 }) [exact Clopper-Pearson upper limit = exact one-sided binomial test at 
+   single                     cap-gold       ok                  450 | Total cohort per re-verification | sesp | Exact one-sided binomial design || n_TP = max(30, min{ n : P(U(X, n) < Se = 0.95 | Se − Δ_drift = 0.900) ≥ 0.80 }) [exact Clopper-Pearson upper limit = exact one-sided binomial test at 
+   multi                      fda            ok                  672 | Total cohort per re-verification | sesp | Exact one-sided binomial design || n_TP = min{ n : alarm at ≥ c misses, P(misses ≥ c | 1 − Se = 0.050) ≤ α_eff = 0.0125 and P(misses ≥ c | 1 − Se + Δ_drift = 0.100) ≥ 0.80 } [exact bino
+   multi                      cap-imperfect  ok                  672 | Total cohort per re-verification | sesp | Exact one-sided binomial design || n_TP = max(30, min{ n : P(U(X, n) < Se = 0.95 | Se − Δ_drift = 0.900) ≥ 0.80 }) [exact Clopper-Pearson upper limit = exact one-sided binomial test at 
+   multi                      cap-gold       ok                  672 | Total cohort per re-verification | sesp | Exact one-sided binomial design || n_TP = max(30, min{ n : P(U(X, n) < Se = 0.95 | Se − Δ_drift = 0.900) ≥ 0.80 }) [exact Clopper-Pearson upper limit = exact one-sided binomial test at 
+   ordinal                    fda            ok                  726 | Total cohort per re-verification | n/a | Ordinal weighted κ || V_0, V_1 at the latent-normal (threshold) planning table; n_LS = (z_α √V_0 + z_β √V_1)² / Δ_drift² (drift test: V_0 = V(κ_w = 0.8), no drift; V_1 = V(
+   ordinal                    cap-imperfect  ok                  726 | Total cohort per re-verification | n/a | Ordinal weighted κ; Grade-error correction of a graded output || V_0, V_1 at the latent-normal (threshold) planning table; n_LS = (z_{α/2} √V_0 + z_β √V_1)² / Δ_drift² (drift test: V_0 = V(κ_w = 0.8), no drift; V_1 
+   ordinal                    cap-gold       ok                  726 | Total cohort per re-verification | n/a | Ordinal weighted κ || V_0, V_1 at the latent-normal (threshold) planning table; n_LS = (z_{α/2} √V_0 + z_β √V_1)² / Δ_drift² (drift test: V_0 = V(κ_w = 0.8), no drift; V_1 
+   cont-segmented             fda            ok                  188 | Total cohort per re-verification | n/a | Mean precision and drift (t) || Per-bin check n_k = max(n_floor, min{n : P(|T| > t_97.5%,n−1) ≥ 1 − β}, T noncentral t with n − 1 degrees of freedom and noncentrality Δ_drift,bias·√n
+   cont-segmented             cap-imperfect  ok                  188 | Total cohort per re-verification | n/a | Mean precision and drift (t) || Per-bin check n_k = max(n_floor, min{n : P(|T| > t_97.5%,n−1) ≥ 1 − β}, T noncentral t with n − 1 degrees of freedom and noncentrality Δ_drift,bias·√n
+   cont-segmented             cap-gold       ok                  188 | Total cohort per re-verification | n/a | Mean precision and drift (t) || Per-bin check n_k = max(n_floor, min{n : P(|T| > t_97.5%,n−1) ≥ 1 − β}, T noncentral t with n − 1 degrees of freedom and noncentrality Δ_drift,bias·√n
+   cont-correlation           fda            ok                   68 | Total cohort per re-verification | n/a | Correlation (Fisher-z) || Pearson r (Fisher z): n = ((z_α + z_β) / (F(ρ_target) − F(ρ_threshold)))² + 3 = ((1.960 + 0.842) / 0.3596)² + 3 = 63.71 ; minimums on evaluable parts:
+   cont-correlation           cap-imperfect  ok                   68 | Total cohort per re-verification | n/a | Correlation (Fisher-z) || Pearson r (Fisher z): n = ((z_α + z_β) / (F(ρ_target) − F(ρ_threshold)))² + 3 = ((1.960 + 0.842) / 0.3596)² + 3 = 63.71 ; minimums on evaluable parts:
+   cont-correlation           cap-gold       ok                   68 | Total cohort per re-verification | n/a | Correlation (Fisher-z) || Pearson r (Fisher z): n = ((z_α + z_β) / (F(ρ_target) − F(ρ_threshold)))² + 3 = ((1.960 + 0.842) / 0.3596)² + 3 = 63.71 ; minimums on evaluable parts:
+   prognostic-time-to-event   fda            not offered
+   prognostic-time-to-event   cap-imperfect  not offered
+   prognostic-time-to-event   cap-gold       not offered
+
+## verification-ivd / periodic
+   single                     fda            ok                  450 | Total cohort per re-verification | sesp | Exact one-sided binomial design || n_TP = min{ n : alarm at ≥ c misses, P(misses ≥ c | 1 − Se = 0.050) ≤ α_eff = 0.0250 and P(misses ≥ c | 1 − Se + Δ_drift = 0.100) ≥ 0.80 } [exact bino
+   single                     cap-imperfect  ok                  450 | Total cohort per re-verification | sesp | Exact one-sided binomial design || n_TP = max(50, min{ n : P(U(X, n) < Se = 0.95 | Se − Δ_drift = 0.900) ≥ 0.80 }) [exact Clopper-Pearson upper limit = exact one-sided binomial test at 
+   single                     cap-gold       ok                  450 | Total cohort per re-verification | sesp | Exact one-sided binomial design || n_TP = max(50, min{ n : P(U(X, n) < Se = 0.95 | Se − Δ_drift = 0.900) ≥ 0.80 }) [exact Clopper-Pearson upper limit = exact one-sided binomial test at 
+   multi                      fda            ok                  672 | Total cohort per re-verification | sesp | Exact one-sided binomial design || n_TP = min{ n : alarm at ≥ c misses, P(misses ≥ c | 1 − Se = 0.050) ≤ α_eff = 0.0125 and P(misses ≥ c | 1 − Se + Δ_drift = 0.100) ≥ 0.80 } [exact bino
+   multi                      cap-imperfect  ok                  672 | Total cohort per re-verification | sesp | Exact one-sided binomial design || n_TP = max(50, min{ n : P(U(X, n) < Se = 0.95 | Se − Δ_drift = 0.900) ≥ 0.80 }) [exact Clopper-Pearson upper limit = exact one-sided binomial test at 
+   multi                      cap-gold       ok                  672 | Total cohort per re-verification | sesp | Exact one-sided binomial design || n_TP = max(50, min{ n : P(U(X, n) < Se = 0.95 | Se − Δ_drift = 0.900) ≥ 0.80 }) [exact Clopper-Pearson upper limit = exact one-sided binomial test at 
+   ordinal                    fda            ok                  726 | Total cohort per re-verification | n/a | Ordinal weighted κ || V_0, V_1 at the latent-normal (threshold) planning table; n_LS = (z_α √V_0 + z_β √V_1)² / Δ_drift² (drift test: V_0 = V(κ_w = 0.8), no drift; V_1 = V(
+   ordinal                    cap-imperfect  ok                  726 | Total cohort per re-verification | n/a | Ordinal weighted κ; Grade-error correction of a graded output || V_0, V_1 at the latent-normal (threshold) planning table; n_LS = (z_{α/2} √V_0 + z_β √V_1)² / Δ_drift² (drift test: V_0 = V(κ_w = 0.8), no drift; V_1 
+   ordinal                    cap-gold       ok                  726 | Total cohort per re-verification | n/a | Ordinal weighted κ || V_0, V_1 at the latent-normal (threshold) planning table; n_LS = (z_{α/2} √V_0 + z_β √V_1)² / Δ_drift² (drift test: V_0 = V(κ_w = 0.8), no drift; V_1 
+   cont-segmented             fda            ok                  188 | Total cohort per re-verification | n/a | Mean precision and drift (t) || Per-bin check n_k = max(n_floor, min{n : P(|T| > t_97.5%,n−1) ≥ 1 − β}, T noncentral t with n − 1 degrees of freedom and noncentrality Δ_drift,bias·√n
+   cont-segmented             cap-imperfect  ok                  188 | Total cohort per re-verification | n/a | Mean precision and drift (t) || Per-bin check n_k = max(n_floor, min{n : P(|T| > t_97.5%,n−1) ≥ 1 − β}, T noncentral t with n − 1 degrees of freedom and noncentrality Δ_drift,bias·√n
+   cont-segmented             cap-gold       ok                  188 | Total cohort per re-verification | n/a | Mean precision and drift (t) || Per-bin check n_k = max(n_floor, min{n : P(|T| > t_97.5%,n−1) ≥ 1 − β}, T noncentral t with n − 1 degrees of freedom and noncentrality Δ_drift,bias·√n
+   cont-correlation           fda            ok                   68 | Total cohort per re-verification | n/a | Correlation (Fisher-z) || Pearson r (Fisher z): n = ((z_α + z_β) / (F(ρ_target) − F(ρ_threshold)))² + 3 = ((1.960 + 0.842) / 0.3596)² + 3 = 63.71 ; minimums on evaluable parts:
+   cont-correlation           cap-imperfect  ok                   68 | Total cohort per re-verification | n/a | Correlation (Fisher-z) || Pearson r (Fisher z): n = ((z_α + z_β) / (F(ρ_target) − F(ρ_threshold)))² + 3 = ((1.960 + 0.842) / 0.3596)² + 3 = 63.71 ; minimums on evaluable parts:
+   cont-correlation           cap-gold       ok                   68 | Total cohort per re-verification | n/a | Correlation (Fisher-z) || Pearson r (Fisher z): n = ((z_α + z_β) / (F(ρ_target) − F(ρ_threshold)))² + 3 = ((1.960 + 0.842) / 0.3596)² + 3 = 63.71 ; minimums on evaluable parts:
+   prognostic-time-to-event   fda            not offered
+   prognostic-time-to-event   cap-imperfect  not offered
+   prognostic-time-to-event   cap-gold       not offered
+
+## verification-samd / continuous
+   single                     fda            ok                  268 | Window W (all classes) | sesp | Exact one-sided binomial design || n_TP = min{ n : rule clears p0 = Se − δ = 0.880 at α_eff = 0.0250 and P(X ≥ c | Se = 0.95) ≥ 0.80 } [Wilson score rule (one-sided score test at p0)] →
+   single                     cap-imperfect  ok                  176 | Window W (all classes) | sesp | Wilson half-width || n_TP = max(30, min{ n : W_Wilson(Se = 0.95, n) ≤ 0.05 }) with W_Wilson = z·√(Se(1−Se)·n + z²/4) / (n + z²), z = 1.960 ≈ 83; n_TN = min{ n : W_Wilson(S
+   single                     cap-gold       ok                  176 | Window W (all classes) | sesp | Wilson half-width || n_TP = max(30, min{ n : W_Wilson(Se = 0.95, n) ≤ 0.05 }) with W_Wilson = z·√(Se(1−Se)·n + z²/4) / (n + z²), z = 1.960 ≈ 83; n_TN = min{ n : W_Wilson(S
+   multi                      fda            ok                  426 | Window W (all labels) | sesp | Exact one-sided binomial design || n_TP = min{ n : rule clears p0 = Se − δ = 0.880 at α_eff = 0.0125 and P(X ≥ c | Se = 0.95) ≥ 0.80 } [Wilson score rule (one-sided score test at p0)] →
+   multi                      cap-imperfect  ok                  286 | Window W (all labels) | sesp | Wilson half-width || n_TP = max(30, min{ n : W_Wilson(Se = 0.95, n) ≤ 0.05 }) with W_Wilson = z·√(Se(1−Se)·n + z²/4) / (n + z²), z = 2.241 ≈ 109; n_TN = min{ n : W_Wilson(
+   multi                      cap-gold       ok                  286 | Window W (all labels) | sesp | Wilson half-width || n_TP = max(30, min{ n : W_Wilson(Se = 0.95, n) ≤ 0.05 }) with W_Wilson = z·√(Se(1−Se)·n + z²/4) / (n + z²), z = 2.241 ≈ 109; n_TN = min{ n : W_Wilson(
+   ordinal                    fda            ok                   96 | Window W (all levels) | n/a | Ordinal weighted κ || V_0, V_1 at the latent-normal (threshold) planning table; n_LS = (z_α √V_0 + z_β √V_1)² / (κ_w − κ_0)² = (1.960 · √0.754 + 0.842 · √0.165)² / (0.8 − 0
+   ordinal                    cap-imperfect  ok                   96 | Window W (all levels) | n/a | Ordinal weighted κ; Grade-error correction of a graded output || V_0, V_1 at the latent-normal (threshold) planning table; n_LS = (z_{α/2} √V_0 + z_β √V_1)² / (κ_w − κ_0)² = (1.960 · √0.754 + 0.842 · √0.165)² / (0.8
+   ordinal                    cap-gold       ok                   96 | Window W (all levels) | n/a | Ordinal weighted κ || V_0, V_1 at the latent-normal (threshold) planning table; n_LS = (z_{α/2} √V_0 + z_β √V_1)² / (κ_w − κ_0)² = (1.960 · √0.754 + 0.842 · √0.165)² / (0.8
+   cont-segmented             fda            ok                  244 | Window W (all bins) | n/a | Binned agreement (limits of agreement, TOST) || Per-bin n_k = max(n_floor, n_bias) with the per-unit floor n_floor = 30, n_bias = min{ n : P(x̄ + k·s < δ and x̄ − k·s > −δ) ≥ 1 − β }, k = t_{1−α, n−
+   cont-segmented             cap-imperfect  ok                  104 | Window W (all bins) | n/a | Mean precision and drift (t) || Per-bin n_k = max(n_floor, min{n : t_97.5%,n−1 · σ_d,k / √n ≤ W_bias}), the smallest count whose t interval for the mean AI-minus-reference difference
+   cont-segmented             cap-gold       ok                  104 | Window W (all bins) | n/a | Mean precision and drift (t) || Per-bin n_k = max(n_floor, min{n : t_97.5%,n−1 · σ_d,k / √n ≤ W_bias}), the smallest count whose t interval for the mean AI-minus-reference difference
+   cont-correlation           fda            ok                   43 | Window W (all cases) | n/a | Correlation (Fisher-z) || Pearson r (Fisher z): n = ((z_α + z_β) / (F(ρ_target) − F(ρ_threshold)))² + 3 = ((1.960 + 0.842) / 0.5756)² + 3 = 26.69 ; minimums on evaluable parts:
+   cont-correlation           cap-imperfect  ok                   43 | Window W (all cases) | n/a | Correlation (Fisher-z) || Pearson r (Fisher z): n = ((z_α + z_β) / (F(ρ_target) − F(ρ_threshold)))² + 3 = ((1.960 + 0.842) / 0.5756)² + 3 = 26.69 ; minimums on evaluable parts:
+   cont-correlation           cap-gold       ok                   43 | Window W (all cases) | n/a | Correlation (Fisher-z) || Pearson r (Fisher z): n = ((z_α + z_β) / (F(ρ_target) − F(ρ_threshold)))² + 3 = ((1.960 + 0.842) / 0.5756)² + 3 = 26.69 ; minimums on evaluable parts:
+   prognostic-time-to-event   fda            ok                1,554 | Patients | n/a | O/E ratio; Verification minimum for a prognostic model || n_events ≥ max(EPV_min · K, [S(τ)²·H(τ)/F(τ)²] · π_T·(1 − C) · z²_95%CI / asinh(w_OE)² = 4.7260 · 0.1833·(1 − 0.10) · 1.960² / asinh(0.30)² = 34.26 → 
+   prognostic-time-to-event   cap-imperfect  not offered
+   prognostic-time-to-event   cap-gold       ok                1,554 | Patients | n/a | O/E ratio; Verification minimum for a prognostic model || n_events ≥ max(EPV_min · K, [S(τ)²·H(τ)/F(τ)²] · π_T·(1 − C) · z²_95%CI / asinh(w_OE)² = 4.7260 · 0.1833·(1 − 0.10) · 1.960² / asinh(0.30)² = 34.26 → 
+
+=== E. Role table data (validation, initial timing, enriched sampling, first metric or endpoint, first correction)
+   autonomous single                     fda            ok                  674 | Total cohort (parts) | cohort after DEFF, attrition, calibratio | Exact one-sided binomial design || n_TP = min{ n : rule clears p0 = Se − δ = 0.900 at α_eff = 0.0250 and P(X ≥ c | Se = 0.95) ≥ 0.90 } [Wilson score rule (one-sided 
+   autonomous single                     cap-imperfect  ok                  350 | Total cohort (parts) | cohort after DEFF, attrition, calibratio | Wilson half-width; Imperfect-reference correction || reference-error model (AI and reference errors independent given the true condition; Staquet et al. 1981): a = 1 − ε_Se = 0.950, b
+   autonomous single                     cap-gold       ok                  194 | Total cohort (parts) | cohort after DEFF, attrition, calibratio | Wilson half-width || n_TP = max(30, min{ n : W_Wilson(Se = 0.95, n) ≤ 0.05 }) with W_Wilson = z·√(Se(1−Se)·n + z²/4) / (n + z²), z = 1.960 ≈ 83; n_TN =
+   autonomous multi                      fda            ok                1,038 | Total cohort (parts) | cohort after DEFF, attrition, calibratio | Exact one-sided binomial design || n_TP = min{ n : rule clears p0 = Se − δ = 0.900 at α_eff = 0.0125 and P(X ≥ c | Se = 0.95) ≥ 0.90 } [Wilson score rule (one-sided 
+   autonomous multi                      cap-imperfect  ok                  572 | Total cohort (parts) | cohort after DEFF, attrition, calibratio | Wilson half-width; Imperfect-reference correction || reference-error model (AI and reference errors independent given the true condition; Staquet et al. 1981): a = 1 − ε_Se = 0.950, b
+   autonomous multi                      cap-gold       ok                  314 | Total cohort (parts) | cohort after DEFF, attrition, calibratio | Wilson half-width || n_TP = max(30, min{ n : W_Wilson(Se = 0.95, n) ≤ 0.05 }) with W_Wilson = z·√(Se(1−Se)·n + z²/4) / (n + z²), z = 2.241 ≈ 109; n_TN 
+   autonomous ordinal                    fda            ok                  105 | Total cohort (parts) | parts to actually procure (after δ_drop  | Ordinal weighted κ || V_0, V_1 at the latent-normal (threshold) planning table; n_LS = (z_α √V_0 + z_β √V_1)² / (κ_w − κ_0)² = (1.960 · √0.754 + 1.282 ·
+   autonomous ordinal                    cap-imperfect  ok                  105 | Total cohort (parts) | parts to actually procure (after δ_drop  | Ordinal weighted κ; Grade-error correction of a graded output || V_0, V_1 at the latent-normal (threshold) planning table; n_LS = (z_{α/2} √V_0 + z_β √V_1)² / (κ_w − κ_0)² = (1.960 · √0.826 + 0.8
+   autonomous ordinal                    cap-gold       ok                  105 | Total cohort (parts) | parts to actually procure (after δ_drop  | Ordinal weighted κ || V_0, V_1 at the latent-normal (threshold) planning table; n_LS = (z_{α/2} √V_0 + z_β √V_1)² / (κ_w − κ_0)² = (1.960 · √0.754 + 0.8
+   autonomous cont-segmented             fda            ok                  120 | Total cohort (parts) | sum over all bins (single balanced cohor | Binned agreement (limits of agreement, TOST) || n_k = min{ n : P(x̄ − k·s > −Δ and x̄ + k·s < Δ) ≥ 1 − β }, k = t_{1−α, n−1}(z_γ·√n)/√n (the exact one-sided confidence limits of 
+   autonomous cont-segmented             cap-imperfect  ok                  114 | Total cohort (parts) | sum over all bins (single balanced cohor | Mean precision and drift (t) || Per-bin n_k = max(n_floor, min{n : t_97.5%,n−1 · σ_d,k / √n ≤ W_bias}), the smallest count whose t interval for the mean AI-minus-
+   autonomous cont-segmented             cap-gold       ok                  114 | Total cohort (parts) | sum over all bins (single balanced cohor | Mean precision and drift (t) || Per-bin n_k = max(n_floor, min{n : t_97.5%,n−1 · σ_d,k / √n ≤ W_bias}), the smallest count whose t interval for the mean AI-minus-
+   autonomous cont-correlation           fda            ok                   64 | Total cohort (parts) | cohort, post-inflation | Correlation (Fisher-z) || Pearson r (Fisher z): n = ((z_α + z_β) / (F(ρ_target) − F(ρ_threshold)))² + 3 = ((1.960 + 1.282) / 0.5756)² + 3 = 34.71 ; minimums
+   autonomous cont-correlation           cap-imperfect  ok                   64 | Total cohort (parts) | cohort, post-inflation | Correlation (Fisher-z) || Pearson r (Fisher z): n = ((z_α + z_β) / (F(ρ_target) − F(ρ_threshold)))² + 3 = ((1.960 + 0.842) / 0.5756)² + 3 = 26.69 ; minimums
+   autonomous cont-correlation           cap-gold       ok                   64 | Total cohort (parts) | cohort, post-inflation | Correlation (Fisher-z) || Pearson r (Fisher z): n = ((z_α + z_β) / (F(ρ_target) − F(ρ_threshold)))² + 3 = ((1.960 + 0.842) / 0.5756)² + 3 = 26.69 ; minimums
+   autonomous prognostic-time-to-event   fda            ok                7,688 | Patients | all strata combined, post-inflation | Calibration slope at the horizon; O/E ratio; C-statistic precision; Paired tdAUC test || n_events ≥ max(EPV_min · K, (z_α+z_β)² · σ²_Δ(approx.,paired) / δ², n_T · q (horizon calibration slope of Riley 2022, SCOPE closed
+   autonomous prognostic-time-to-event   cap-imperfect  not offered
+   autonomous prognostic-time-to-event   cap-gold       ok                5,007 | Patients | all strata combined, post-inflation | Calibration slope at the horizon; O/E ratio; C-statistic precision || n_events ≥ max(EPV_min · K, n_T · q (horizon calibration slope of Riley 2022, SCOPE closed-form robust variance V₁₁: n_T = V₁₁ · z
+   assistive  single                     fda            ok                  704 | Total cases (MRMC) | read by 6 readers | Reader study, exact power of the planned analysis || Neval = min{ N : Pint(N) ≥ 1 − β } (searched from NH), NH = min{ N : PH(N) ≥ 1 − β }, PH(N) = P(F1, ddfH(λ(N)) > F1−α; 1, ddfH) (t
+   assistive  single                     cap-imperfect  ok                  550 | Total cases (MRMC) | read by 6 readers | Reader study, exact power of the planned analysis || Neval = min{ N : Pint(N) ≥ 1 − β } (searched from NH), NH = min{ N : PH(N) ≥ 1 − β }, PH(N) = P(F1, ddfH(λ(N)) > F1−α; 1, ddfH) (t
+   assistive  single                     cap-gold       ok                  446 | Total cases (MRMC) | read by 6 readers | Reader study, exact power of the planned analysis || Neval = min{ N : Pint(N) ≥ 1 − β } (searched from NH), NH = min{ N : PH(N) ≥ 1 − β }, PH(N) = P(F1, ddfH(λ(N)) > F1−α; 1, ddfH) (t
+   assistive  multi                      fda            ok                1,090 | Total cases (multi-label MRMC) | L=2 labels × J=6 readers | Reader study, exact power of the planned analysis || Multi-label reader study (Obuchowski-Rockette per label, Hillis 2007 ddfH; each label tested on all N cases):N_label,ℓ = MRMC_base
+   assistive  multi                      cap-imperfect  not offered
+   assistive  multi                      cap-gold       ok                  632 | Total cases (multi-label MRMC) | L=2 labels × J=6 readers | Reader study, exact power of the planned analysis || Multi-label reader study (Obuchowski-Rockette per label, Hillis 2007 ddfH; each label tested on all N cases):N_label,ℓ = MRMC_base
+   assistive  ordinal                    fda            ok                  705 | Total cohort (cases) | distinct specimens, read by 6 readers | Reader study, exact power of the planned analysis || Weighted-κ reader-averaged MRMC (Obuchowski-Rockette with κw as the figure of merit):Neval = min{ N : Pint(N) ≥ 1 − β } (searched 
+   assistive  ordinal                    cap-imperfect  not offered
+   assistive  ordinal                    cap-gold       ok                  447 | Total cohort (cases) | distinct specimens, read by 6 readers | Reader study, exact power of the planned analysis || Weighted-κ reader-averaged MRMC (Obuchowski-Rockette with κw as the figure of merit):Neval = min{ N : Pint(N) ≥ 1 − β } (searched 
+   assistive  cont-segmented             fda            ok                1,246 | Total cohort (cases) | distinct specimens, read by 6 readers | Binned reader study (mean absolute error) || Continuous-binned Assistive (per-bin Obuchowski-Rockette):N_bin,i = the smallest evaluable case count whose Obuchowski-Rockette te
+   assistive  cont-segmented             cap-imperfect  not offered
+   assistive  cont-segmented             cap-gold       ok                  724 | Total cohort (cases) | distinct specimens, read by 6 readers | Binned reader study (mean absolute error) || Continuous-binned Assistive (per-bin Obuchowski-Rockette):N_bin,i = the smallest evaluable case count whose Obuchowski-Rockette te
+   assistive  cont-correlation           fda            ok                  256 | Total cases (paired-r) | cohort, post-inflation | Correlation (Fisher-z) || Cont-correlation Assistive (Meng-Rosenthal 1992 / Steiger 1980; Obuchowski-Rockette / Hillis 2007 random readers):z(r) = 0.5·ln((1
+   assistive  cont-correlation           cap-imperfect  not offered
+   assistive  cont-correlation           cap-gold       ok                  167 | Total cases (paired-r) | cohort, post-inflation | Correlation (Fisher-z) || Cont-correlation Assistive (Meng-Rosenthal 1992 / Steiger 1980; Obuchowski-Rockette / Hillis 2007 random readers):z(r) = 0.5·ln((1
+   assistive  prognostic-time-to-event   fda            ok               69,273 | Patients required | at event rate 18.3% | Uno C and risk-reclassification endpoints || Var(Δ̂C) = Vu + Va − 2ρC√(VuVa), V = C(1 − C) (per event, the paired-difference identity)= 0.2275 + 0.2176 − 2 × 0.70 × √(0.2275 ×
+   assistive  prognostic-time-to-event   cap-imperfect  not offered
+   assistive  prognostic-time-to-event   cap-gold       ok               53,698 | Patients required | at event rate 18.3% | Uno C and risk-reclassification endpoints || Var(Δ̂C) = Vu + Va − 2ρC√(VuVa), V = C(1 − C) (per event, the paired-difference identity)= 0.2275 + 0.2176 − 2 × 0.70 × √(0.2275 ×
+   hybrid     single                     fda            ok                2,178 | Total cohort (cases) | both arms combined (binding row #1 of 2) | Exact one-sided binomial design; Reader study, exact power of the planned analysis || Hybrid mode (natural workflow routing):Autonomous arm (one claim, the Autonomous design's own): its class quotas Nauto · sj (Nauto
+   hybrid     single                     cap-imperfect  ok                1,674 | Total cohort (cases) | both arms combined (binding row #1 of 2) | Wilson half-width; Imperfect-reference correction; Reader study, exact power of the planned analysis || Hybrid mode (natural workflow routing):Autonomous arm (one claim, the Autonomous design's own): its class quotas Nauto · sj (Nauto
+   hybrid     single                     cap-gold       ok                1,264 | Total cohort (cases) | both arms combined (binding row #1 of 2) | Wilson half-width; Reader study, exact power of the planned analysis || Hybrid mode (natural workflow routing):Autonomous arm (one claim, the Autonomous design's own): its class quotas Nauto · sj (Nauto
+   hybrid     multi                      fda            ok                4,466 | Total cohort (cases) | both arms combined (binding row #1 of 2) | Exact one-sided binomial design; Reader study, exact power of the planned analysis || Hybrid mode (natural workflow routing):Autonomous arm (2 claims, one per label): Nauto,i = Nauto · (Ci / ai) / maxj Cj, aj = (1 − 
+   hybrid     multi                      cap-imperfect  not offered
+   hybrid     multi                      cap-gold       ok                1,888 | Total cohort (cases) | both arms combined (binding row #1 of 2) | Wilson half-width; Reader study, exact power of the planned analysis || Hybrid mode (natural workflow routing):Autonomous arm (2 claims, one per label): Nauto,i = Nauto · (Ci / ai) / maxj Cj, aj = (1 − 
+   hybrid     ordinal                    fda            ok                2,178 | Total cohort (cases) | both arms combined | Ordinal weighted κ; Reader study, exact power of the planned analysis || Hybrid ordinal: two-arm workflow (natural sampling):Autonomous arm: weighted-κw baseline · Assistive arm: reader-averaged κw (Obuc
+   hybrid     ordinal                    cap-imperfect  not offered
+   hybrid     ordinal                    cap-gold       ok                1,266 | Total cohort (cases) | both arms combined | Ordinal weighted κ; Reader study, exact power of the planned analysis || Hybrid ordinal: two-arm workflow (natural sampling):Autonomous arm: weighted-κw baseline · Assistive arm: reader-averaged κw (Obuc
+   hybrid     cont-segmented             fda            ok                5,100 | Total cohort (cases) | both arms combined | Binned agreement (limits of agreement, TOST); Binned reader study (mean absolute error) || Hybrid cont-segmented: two-arm workflow (natural sampling):Autonomous arm: the Autonomous per-bin limits-of-agreement design (FDA-
+   hybrid     cont-segmented             cap-imperfect  not offered
+   hybrid     cont-segmented             cap-gold       ok                2,156 | Total cohort (cases) | both arms combined | Mean precision and drift (t); Binned reader study (mean absolute error) || Hybrid cont-segmented: two-arm workflow (natural sampling):Autonomous arm: the Autonomous per-bin precision design for the mean AI
+   hybrid     cont-correlation           fda            ok                  732 | Total cohort (cases) | both arms combined | Correlation (Fisher-z) || Hybrid cont-correlation: two-arm workflow (natural sampling):Autonomous arm: Fisher-z test of the AI-reference correlation (Lachin
+   hybrid     cont-correlation           cap-imperfect  not offered
+   hybrid     cont-correlation           cap-gold       ok                  452 | Total cohort (cases) | both arms combined | Correlation (Fisher-z) || Hybrid cont-correlation: two-arm workflow (natural sampling):Autonomous arm: Fisher-z test of the AI-reference correlation (Lachin
+   hybrid     prognostic-time-to-event   fda            ok              146,486 | Total patients (Prognostic Hybrid) | all strata combined, post-inflation | Calibration slope at the horizon; O/E ratio; C-statistic precision; Paired tdAUC test; Uno C and risk-reclassification endpoints || Prognostic + Hybrid mode (enriched study sampling; natural workflow routing):Autonomous arm: the Autonomous design's per-stratum t
+   hybrid     prognostic-time-to-event   cap-imperfect  not offered
+   hybrid     prognostic-time-to-event   cap-gold       ok              114,370 | Total patients (Prognostic Hybrid) | all strata combined, post-inflation | Calibration slope at the horizon; O/E ratio; C-statistic precision; Uno C and risk-reclassification endpoints || Prognostic + Hybrid mode (enriched study sampling; natural workflow routing):Autonomous arm: the Autonomous design's per-stratum t
+
+=== F. Status other than ok
+
+=== G. Pathways per option
+    phase {'training-wsi': 13, 'training-cnn': 13, 'fine-tuning-imagenet': 13, 'fine-tuning-foundation': 13, 'validation': 3232, 'verification-samd': 3202, 'verification-ivd': 2502}
+    mode {'n/a': 52, 'autonomous': 5560, 'assistive': 1616, 'hybrid': 1760}
+    timing {'n/a': 52, 'initial': 1537, 'periodic': 1251, 'continuous': 6148}
+    continuousMethod {'n/a': 2840, 'cusum': 1537, 'sprt': 1537, 'ewma': 1537, 'eprocess': 1537}
+    style {'n/a': 52, 'fda': 3628, 'cap-imperfect': 1710, 'cap-gold': 3598}
+    outcome {'single': 3320, 'multi': 3248, 'ordinal': 260, 'cont-segmented': 584, 'cont-correlation': 130, 'prognostic-time-to-event': 1446}
+    sampling {'enriched': 4429, 'natural': 4429, 'n/a': 130}
+    perfMetric {'n/a': 2420, 'tdauc': 8, 'c-index': 8, 'sesp': 1224, 'ba': 1152, 'mcc': 1152, 'f1': 1152, 'auroc': 1152, 'auprc': 720}
+    prognosticEndpoint {'n/a': 7628, 'delta-c': 320, 'delta-idi': 320, 'delta-nri': 320, 'delta-tdauc': 320, 'mgmt-decision': 80}
+    multTest {'n/a': 2340, 'bonferroni': 1662, 'bh-fdr': 1662, 'holm': 1662, 'by-fdr': 1662}

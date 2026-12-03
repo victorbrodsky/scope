@@ -1,0 +1,55 @@
+Implementation checks, validation study (c). 2026-12-02 21:49:34 CST
+
+1. kappa_w and its Fleiss-Cohen-Everitt SE against DescTools::CohenKappa 0.99.60, 60 random tables (K 3 to 5, both weights): largest |kappa difference| = 6.66e-16; largest |SE difference| = 5e-16
+2. Delta-method (gradient) variance against the closed form, 40 random tables: largest |difference| = 9.44e-15
+3. Latent-normal cell probabilities, pbivnorm against mvtnorm::pmvnorm (TVPACK), 5 share vectors x 6 correlations: largest |difference| = 2.78e-16
+4. Planning variances and large-sample count against SCOPE (independent R value / SCOPE value):
+   F01: V0 0.470769 / 0.470769; V1 0.165400 / 0.165400; n_LS 71.155 / 71.155
+   F02: V0 0.572873 / 0.572874; V1 0.227441 / 0.227442; n_LS 109.689 / 109.689
+   F03: V0 0.459724 / 0.459724; V1 0.286568 / 0.286568; n_LS 101.501 / 101.501
+   F04: V0 0.641058 / 0.641058; V1 0.370050 / 0.370050; n_LS 108.289 / 108.289
+   F05: V0 0.843750 / 0.843750; V1 0.578250 / 0.578250; n_LS 148.881 / 148.881
+   F06: V0 0.601957 / 0.601957; V1 0.291431 / 0.291431; n_LS 97.516 / 97.515
+   F07: V0 0.476862 / 0.476862; V1 0.155180 / 0.155180; n_LS 86.332 / 86.332
+   F08: V0 0.474880 / 0.474880; V1 0.279360 / 0.279360; n_LS 102.820 / 102.820
+   F09: V0 0.394280 / 0.394280; V1 0.234996 / 0.234996; n_LS 67.132 / 67.132
+   F10: V0 0.975000 / 0.975000; V1 0.673800 / 0.673800; n_LS 223.095 / 223.095
+   F11: V0 0.442183 / 0.442182; V1 0.144215 / 0.144215; n_LS 80.102 / 80.102
+   F12: V0 0.639346 / 0.639346; V1 0.307022 / 0.307023; n_LS 103.379 / 103.379
+   F13: V0 0.252291 / 0.252291; V1 0.110437 / 0.110437; n_LS 39.952 / 39.952
+   F14: V0 0.560139 / 0.560139; V1 0.405503 / 0.405503; n_LS 130.298 / 130.298
+   F15: V0 0.757600 / 0.757600; V1 0.427200 / 0.427200; n_LS 127.243 / 127.243
+   F16: V0 0.216182 / 0.216182; V1 0.088130 / 0.088129; n_LS 166.860 / 166.860
+   C01: V0 0.390406 / 0.390406; V1 0.165400 / 0.165400; n_LS 109.121 / 109.121
+   C02: V0 0.476862 / 0.476862; V1 0.227679 / 0.227680; n_LS 136.897 / 136.897
+   C03: V0 0.492652 / 0.492652; V1 0.376387 / 0.376388; n_LS 207.729 / 207.729
+   C04: V0 0.583632 / 0.583632; V1 0.370050 / 0.370050; n_LS 179.436 / 179.436
+   E01: V0 0.532740 / 0.532740; V1 0.212911 / 0.212911; n_LS 82.710 / 82.710
+   E02: V0 1.017677 / 1.017677; V1 0.706834 / 0.706834; n_LS 233.273 / 233.273
+   largest |variance difference| = 7.34e-07; largest |n_LS difference| = 0.000517
+5. Reference tables of the critical value, the critical value and the methods paragraph:
+   F01: tables latent, mixture, distant (page: latent, mixture, distant); page critical values 2.0409 / 1.9277 / 1.6828, largest 2.0409 = c 2.0409; plain 97.5th percentile here 2.0399 / 1.9012 / 1.6566
+   F02: tables latent, mixture, distant (page: latent, mixture, distant); page critical values 1.9630 / 1.9333 / 1.6858, largest 1.9630 = c 1.9630; plain 97.5th percentile here 1.9507 / 1.9166 / 1.6432
+   F03: tables latent, mixture, distant (page: latent, mixture, distant); page critical values 1.8365 / 1.8388 / 1.7746, largest 1.8388 = c 1.8388; plain 97.5th percentile here 1.8295 / 1.8299 / 1.7589
+   F04: tables mixture, latent, distant (page: mixture, latent, distant); page critical values 1.8265 / 1.8217 / 1.7219, largest 1.8265 = c 1.8265; plain 97.5th percentile here 1.8176 / 1.8048 / 1.6998
+   F05: tables mixture, latent, distant (page: mixture, latent, distant); page critical values 1.9035 / 1.9475 / 1.8130, largest 1.9475 = c 1.9475; plain 97.5th percentile here 1.8500 / 1.9241 / 1.7930
+   F06: tables latent, mixture, distant (page: latent, mixture, distant); page critical values 1.9905 / 1.9007 / 1.8262, largest 1.9905 = c 1.9905; plain 97.5th percentile here 1.9455 / 1.8527 / 1.7996
+   F07: tables latent, mixture, distant (page: latent, mixture, distant); page critical values 1.9960 / 1.9769 / 1.8282, largest 1.9960 = c 1.9960; plain 97.5th percentile here 1.9722 / 1.9436 / 1.7856
+   F08: tables mixture, latent, distant (page: mixture, latent, distant); page critical values 1.8551 / 1.8607 / 1.7935, largest 1.8607 = c 1.8607; plain 97.5th percentile here 1.8321 / 1.8415 / 1.7973
+   F09: tables latent, mixture, distant (page: latent, mixture, distant); page critical values 1.8228 / 1.8095 / 1.7358, largest 1.8228 = c 1.8228; plain 97.5th percentile here 1.8245 / 1.7509 / 1.7258
+   F10: tables mixture, latent, distant (page: mixture, latent, distant); page critical values 1.9070 / 1.9519 / 1.8627, largest 1.9519 = c 1.9519; plain 97.5th percentile here 1.8910 / 1.9428 / 1.8199
+   F11: tables latent, mixture, distant (page: latent, mixture, distant); page critical values 2.0120 / 1.9559 / 1.8828, largest 2.0120 = c 2.0120; plain 97.5th percentile here 2.0113 / 1.9315 / 1.8750
+   F12: tables latent, mixture, distant (page: latent, mixture, distant); page critical values 1.9532 / 1.8898 / 1.8669, largest 1.9532 = c 1.9532; plain 97.5th percentile here 1.9203 / 1.9250 / 1.8519
+   F13: tables latent, mixture, distant (page: latent, mixture, distant); page critical values 1.8385 / 1.8259 / 1.7089, largest 1.8385 = c 1.8385; plain 97.5th percentile here 1.7952 / 1.7962 / 1.6876
+   F14: tables mixture, latent, distant (page: mixture, latent, distant); page critical values 1.8633 / 1.8761 / 1.8236, largest 1.8761 = c 1.8761; plain 97.5th percentile here 1.8224 / 1.8579 / 1.8114
+   F15: tables mixture, latent, distant (page: mixture, latent, distant); page critical values 1.9160 / 1.9773 / 1.8984, largest 1.9773 = c 1.9773; plain 97.5th percentile here 1.9002 / 1.9609 / 1.8742
+   F16: tables latent, mixture, distant (page: latent, mixture, distant); page critical values 2.0199 / 1.9590 / 1.8538, largest 2.0199 = c 2.0199; plain 97.5th percentile here 1.9986 / 1.9441 / 1.8671
+   C01: tables latent, mixture, distant (page: latent, mixture, distant); page critical values 2.0328 / 1.9183 / 1.7415, largest 2.0328 = c 2.0328; plain 97.5th percentile here 2.0248 / 1.9170 / 1.7349
+   C02: tables latent, mixture, distant (page: latent, mixture, distant); page critical values 1.9890 / 1.9257 / 1.8445, largest 1.9890 = c 1.9890; plain 97.5th percentile here 1.9567 / 1.9463 / 1.7966
+   C03: tables mixture, latent, distant (page: mixture, latent, distant); page critical values 1.8866 / 1.9130 / 1.8749, largest 1.9130 = c 1.9130; plain 97.5th percentile here 1.8796 / 1.9112 / 1.8425
+   C04: tables mixture, latent, distant (page: mixture, latent, distant); page critical values 1.8522 / 1.8499 / 1.7834, largest 1.8522 = c 1.8522; plain 97.5th percentile here 1.8117 / 1.7975 / 1.7577
+   E01: tables latent, mixture, distant (page: latent, mixture, distant); page critical values 1.9781 / 1.8565 / 1.6822, largest 1.9781 = c 1.9781; plain 97.5th percentile here 1.9435 / 1.8473 / 1.6743
+   E02: tables mixture, latent, distant (page: mixture, latent, distant); page critical values 1.8979 / 1.9351 / 1.8651, largest 1.9351 = c 1.9351; plain 97.5th percentile here 1.9049 / 1.9138 / 1.8300
+   designs whose tables or critical value differ from the rule: 0 of 22; percentiles simulated: 66
+   critical value printed in the methods paragraph (three decimals) against the full-precision value, all 22 designs: largest |difference| = 0.000472 (rounding allows 5e-04)
+6. Page reads: 22 designs; version 93.360; controls and specification equal to designs.json in 22; simulated plan status ok in 22; the Download record equal to the published result in 22; build SHA-256 af45e6a915097546f9d5e6563dee278c0a62e1528b221b284e992824460b7278

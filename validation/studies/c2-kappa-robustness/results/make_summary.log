@@ -1,0 +1,2 @@
+per-cell.csv 396 rows, per-departure.csv 10 rows, summary.csv 781 rows; validation/c2-kappa-robustness/summary.md
+type I error 0.0038 to 0.0261 (kept 167/167); power - target -62.8 to +20.0 pp (kept 114/175); misses 61

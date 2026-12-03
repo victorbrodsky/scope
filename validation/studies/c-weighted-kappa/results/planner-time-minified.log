@@ -1,0 +1,23 @@
+F01 minified n 67 looks 2 processor ms 1153 / 1238 elapsed ms 4321 / 4756 same count and critical value as published
+F02 minified n 111 looks 1 processor ms 1088 / 1114 elapsed ms 4321 / 4109 same count and critical value as published
+F03 minified n 103 looks 1 processor ms 899 / 974 elapsed ms 3201 / 2651 same count and critical value as published
+F04 minified n 116 looks 2 processor ms 1793 / 1819 elapsed ms 6040 / 5861 same count and critical value as published
+F05 minified n 171 looks 1 processor ms 1408 / 1373 elapsed ms 4403 / 5479 same count and critical value as published
+F06 minified n 95 looks 1 processor ms 1169 / 1241 elapsed ms 4705 / 4739 same count and critical value as published
+F07 minified n 82 looks 1 processor ms 957 / 983 elapsed ms 3794 / 3820 same count and critical value as published
+F08 minified n 115 looks 1 processor ms 1257 / 1177 elapsed ms 4963 / 4857 same count and critical value as published
+F09 minified n 66 looks 1 processor ms 876 / 875 elapsed ms 3711 / 3680 same count and critical value as published
+F10 minified n 258 looks 1 processor ms 2224 / 2149 elapsed ms 8850 / 8288 same count and critical value as published
+F11 minified n 78 looks 1 processor ms 1092 / 1085 elapsed ms 4368 / 4307 same count and critical value as published
+F12 minified n 99 looks 1 processor ms 1250 / 1231 elapsed ms 4776 / 4746 same count and critical value as published
+F13 minified n 37 looks 1 processor ms 778 / 775 elapsed ms 3030 / 3091 same count and critical value as published
+F14 minified n 149 looks 1 processor ms 1618 / 1525 elapsed ms 6010 / 5150 same count and critical value as published
+F15 minified n 155 looks 1 processor ms 1600 / 1555 elapsed ms 5613 / 5139 same count and critical value as published
+F16 minified n 162 looks 1 processor ms 1488 / 1422 elapsed ms 4345 / 4891 same count and critical value as published
+C01 minified n 102 looks 2 processor ms 1610 / 1712 elapsed ms 5771 / 6898 same count and critical value as published
+C02 minified n 130 looks 1 processor ms 1295 / 1313 elapsed ms 5308 / 5356 same count and critical value as published
+C03 minified n 233 looks 1 processor ms 2090 / 2125 elapsed ms 8436 / 7784 same count and critical value as published
+C04 minified n 191 looks 2 processor ms 2551 / 2599 elapsed ms 8503 / 8568 same count and critical value as published
+E01 minified n 79 looks 2 processor ms 1629 / 1655 elapsed ms 5666 / 6143 same count and critical value as published
+E02 minified n 274 looks 2 processor ms 3998 / 4037 elapsed ms 15658 / 15097 same count and critical value as published
+written validation/studies/c-weighted-kappa/results/planner-time.csv

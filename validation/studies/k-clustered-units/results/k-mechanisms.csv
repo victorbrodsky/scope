@@ -1,0 +1,7 @@
+"mechanism","description"
+"1","planning model: 25 eligible units of one class per part, beta-binomial correct calls"
+"2","variable yields: zero-truncated negative binomial, mean 25.004, CV 0.4998, independent of accuracy"
+"3a","informative yields: as 2, error odds x exp(0.5) = 1.65 per SD of part size (larger parts less accurate)"
+"3b","informative yields: as 2, error odds x exp(-0.5) = 0.61 per SD of part size (larger parts more accurate)"
+"4","mixed truth classes: 25 units per part, positive share Beta(2, 2) (class clustering 0.20), eligible units binomial"
+"5","logit-normal part accuracy with the same mean and intraclass correlation, 25 eligible units per part"

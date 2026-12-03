@@ -1,0 +1,235 @@
+table,mode,phase_group,timing,outcome,engine,pathways_primary_walked,pathways_full_product
+by design,assistive,validation,continuous,cont-correlation,,2,8
+by design,assistive,validation,continuous,cont-segmented,,4,16
+by design,assistive,validation,continuous,multi,,20,80
+by design,assistive,validation,continuous,ordinal,,4,16
+by design,assistive,validation,continuous,prognostic-time-to-event,,20,272
+by design,assistive,validation,continuous,single,,22,88
+by design,assistive,validation,initial,cont-correlation,,2,2
+by design,assistive,validation,initial,cont-segmented,,4,4
+by design,assistive,validation,initial,multi,,20,20
+by design,assistive,validation,initial,ordinal,,4,4
+by design,assistive,validation,initial,prognostic-time-to-event,,20,68
+by design,assistive,validation,initial,single,,22,22
+by design,assistive,validation,periodic,cont-correlation,,2,2
+by design,assistive,validation,periodic,cont-segmented,,4,4
+by design,assistive,validation,periodic,multi,,20,20
+by design,assistive,validation,periodic,ordinal,,4,4
+by design,assistive,validation,periodic,single,,22,22
+by design,assistive,verification IVD,continuous,cont-correlation,,2,8
+by design,assistive,verification IVD,continuous,cont-segmented,,4,16
+by design,assistive,verification IVD,continuous,multi,,20,80
+by design,assistive,verification IVD,continuous,ordinal,,4,16
+by design,assistive,verification IVD,continuous,single,,22,88
+by design,assistive,verification IVD,initial,cont-correlation,,2,2
+by design,assistive,verification IVD,initial,cont-segmented,,4,4
+by design,assistive,verification IVD,initial,multi,,20,20
+by design,assistive,verification IVD,initial,ordinal,,4,4
+by design,assistive,verification IVD,initial,single,,22,22
+by design,assistive,verification IVD,periodic,cont-correlation,,2,2
+by design,assistive,verification IVD,periodic,cont-segmented,,4,4
+by design,assistive,verification IVD,periodic,multi,,20,20
+by design,assistive,verification IVD,periodic,ordinal,,4,4
+by design,assistive,verification IVD,periodic,single,,22,22
+by design,assistive,verification SaMD,continuous,cont-correlation,,2,8
+by design,assistive,verification SaMD,continuous,cont-segmented,,4,16
+by design,assistive,verification SaMD,continuous,multi,,20,80
+by design,assistive,verification SaMD,continuous,ordinal,,4,16
+by design,assistive,verification SaMD,continuous,prognostic-time-to-event,,20,272
+by design,assistive,verification SaMD,continuous,single,,22,88
+by design,assistive,verification SaMD,initial,cont-correlation,,2,2
+by design,assistive,verification SaMD,initial,cont-segmented,,4,4
+by design,assistive,verification SaMD,initial,multi,,20,20
+by design,assistive,verification SaMD,initial,ordinal,,4,4
+by design,assistive,verification SaMD,initial,prognostic-time-to-event,,20,68
+by design,assistive,verification SaMD,initial,single,,22,22
+by design,assistive,verification SaMD,periodic,cont-correlation,,2,2
+by design,assistive,verification SaMD,periodic,cont-segmented,,4,4
+by design,assistive,verification SaMD,periodic,multi,,20,20
+by design,assistive,verification SaMD,periodic,ordinal,,4,4
+by design,assistive,verification SaMD,periodic,single,,22,22
+by design,autonomous,validation,continuous,cont-correlation,,3,12
+by design,autonomous,validation,continuous,cont-segmented,,6,96
+by design,autonomous,validation,continuous,multi,,34,544
+by design,autonomous,validation,continuous,ordinal,,6,24
+by design,autonomous,validation,continuous,prognostic-time-to-event,,4,40
+by design,autonomous,validation,continuous,single,,34,544
+by design,autonomous,validation,initial,cont-correlation,,3,3
+by design,autonomous,validation,initial,cont-segmented,,6,24
+by design,autonomous,validation,initial,multi,,34,136
+by design,autonomous,validation,initial,ordinal,,6,6
+by design,autonomous,validation,initial,prognostic-time-to-event,,4,10
+by design,autonomous,validation,initial,single,,34,136
+by design,autonomous,validation,periodic,cont-correlation,,3,3
+by design,autonomous,validation,periodic,cont-segmented,,6,24
+by design,autonomous,validation,periodic,multi,,34,136
+by design,autonomous,validation,periodic,ordinal,,6,6
+by design,autonomous,validation,periodic,single,,34,136
+by design,autonomous,verification IVD,continuous,cont-correlation,,3,12
+by design,autonomous,verification IVD,continuous,cont-segmented,,6,96
+by design,autonomous,verification IVD,continuous,multi,,34,544
+by design,autonomous,verification IVD,continuous,ordinal,,6,24
+by design,autonomous,verification IVD,continuous,single,,34,544
+by design,autonomous,verification IVD,initial,cont-correlation,,3,3
+by design,autonomous,verification IVD,initial,cont-segmented,,6,24
+by design,autonomous,verification IVD,initial,multi,,34,136
+by design,autonomous,verification IVD,initial,ordinal,,6,6
+by design,autonomous,verification IVD,initial,single,,34,136
+by design,autonomous,verification IVD,periodic,cont-correlation,,3,3
+by design,autonomous,verification IVD,periodic,cont-segmented,,6,24
+by design,autonomous,verification IVD,periodic,multi,,34,136
+by design,autonomous,verification IVD,periodic,ordinal,,6,6
+by design,autonomous,verification IVD,periodic,single,,34,136
+by design,autonomous,verification SaMD,continuous,cont-correlation,,3,12
+by design,autonomous,verification SaMD,continuous,cont-segmented,,6,96
+by design,autonomous,verification SaMD,continuous,multi,,34,544
+by design,autonomous,verification SaMD,continuous,ordinal,,6,24
+by design,autonomous,verification SaMD,continuous,prognostic-time-to-event,,4,16
+by design,autonomous,verification SaMD,continuous,single,,34,544
+by design,autonomous,verification SaMD,initial,cont-correlation,,3,3
+by design,autonomous,verification SaMD,initial,cont-segmented,,6,24
+by design,autonomous,verification SaMD,initial,multi,,34,136
+by design,autonomous,verification SaMD,initial,ordinal,,6,6
+by design,autonomous,verification SaMD,initial,prognostic-time-to-event,,4,4
+by design,autonomous,verification SaMD,initial,single,,34,136
+by design,autonomous,verification SaMD,periodic,cont-correlation,,3,3
+by design,autonomous,verification SaMD,periodic,cont-segmented,,6,24
+by design,autonomous,verification SaMD,periodic,multi,,34,136
+by design,autonomous,verification SaMD,periodic,ordinal,,6,6
+by design,autonomous,verification SaMD,periodic,single,,34,136
+by design,hybrid,validation,continuous,cont-correlation,,2,8
+by design,hybrid,validation,continuous,cont-segmented,,4,16
+by design,hybrid,validation,continuous,multi,,24,96
+by design,hybrid,validation,continuous,ordinal,,4,16
+by design,hybrid,validation,continuous,prognostic-time-to-event,,20,272
+by design,hybrid,validation,continuous,single,,26,104
+by design,hybrid,validation,initial,cont-correlation,,2,2
+by design,hybrid,validation,initial,cont-segmented,,4,4
+by design,hybrid,validation,initial,multi,,24,24
+by design,hybrid,validation,initial,ordinal,,4,4
+by design,hybrid,validation,initial,prognostic-time-to-event,,20,68
+by design,hybrid,validation,initial,single,,26,26
+by design,hybrid,validation,periodic,cont-correlation,,2,2
+by design,hybrid,validation,periodic,cont-segmented,,4,4
+by design,hybrid,validation,periodic,multi,,24,24
+by design,hybrid,validation,periodic,ordinal,,4,4
+by design,hybrid,validation,periodic,single,,26,26
+by design,hybrid,verification IVD,continuous,cont-correlation,,2,8
+by design,hybrid,verification IVD,continuous,cont-segmented,,4,16
+by design,hybrid,verification IVD,continuous,multi,,24,96
+by design,hybrid,verification IVD,continuous,ordinal,,4,16
+by design,hybrid,verification IVD,continuous,single,,26,104
+by design,hybrid,verification IVD,initial,cont-correlation,,2,2
+by design,hybrid,verification IVD,initial,cont-segmented,,4,4
+by design,hybrid,verification IVD,initial,multi,,24,24
+by design,hybrid,verification IVD,initial,ordinal,,4,4
+by design,hybrid,verification IVD,initial,single,,26,26
+by design,hybrid,verification IVD,periodic,cont-correlation,,2,2
+by design,hybrid,verification IVD,periodic,cont-segmented,,4,4
+by design,hybrid,verification IVD,periodic,multi,,24,24
+by design,hybrid,verification IVD,periodic,ordinal,,4,4
+by design,hybrid,verification IVD,periodic,single,,26,26
+by design,hybrid,verification SaMD,continuous,cont-correlation,,2,8
+by design,hybrid,verification SaMD,continuous,cont-segmented,,4,16
+by design,hybrid,verification SaMD,continuous,multi,,24,96
+by design,hybrid,verification SaMD,continuous,ordinal,,4,16
+by design,hybrid,verification SaMD,continuous,prognostic-time-to-event,,20,272
+by design,hybrid,verification SaMD,continuous,single,,26,104
+by design,hybrid,verification SaMD,initial,cont-correlation,,2,2
+by design,hybrid,verification SaMD,initial,cont-segmented,,4,4
+by design,hybrid,verification SaMD,initial,multi,,24,24
+by design,hybrid,verification SaMD,initial,ordinal,,4,4
+by design,hybrid,verification SaMD,initial,prognostic-time-to-event,,20,68
+by design,hybrid,verification SaMD,initial,single,,26,26
+by design,hybrid,verification SaMD,periodic,cont-correlation,,2,2
+by design,hybrid,verification SaMD,periodic,cont-segmented,,4,4
+by design,hybrid,verification SaMD,periodic,multi,,24,24
+by design,hybrid,verification SaMD,periodic,ordinal,,4,4
+by design,hybrid,verification SaMD,periodic,single,,26,26
+by design,n/a,fine-tuning,n/a,cont-correlation,,2,2
+by design,n/a,fine-tuning,n/a,cont-segmented,,4,4
+by design,n/a,fine-tuning,n/a,multi,,4,4
+by design,n/a,fine-tuning,n/a,ordinal,,4,4
+by design,n/a,fine-tuning,n/a,prognostic-time-to-event,,8,8
+by design,n/a,fine-tuning,n/a,single,,4,4
+by design,n/a,training (from scratch),n/a,cont-correlation,,2,2
+by design,n/a,training (from scratch),n/a,cont-segmented,,4,4
+by design,n/a,training (from scratch),n/a,multi,,4,4
+by design,n/a,training (from scratch),n/a,ordinal,,4,4
+by design,n/a,training (from scratch),n/a,prognostic-time-to-event,,8,8
+by design,n/a,training (from scratch),n/a,single,,4,4
+by primary engine,,,,,Balanced accuracy and metric intervals,432,2592
+by primary engine,,,,,"Reader study, exact power of the planned analysis",414,828
+by primary engine,,,,,"Balanced accuracy, AUROC, MCC, F1 tests",288,1440
+by primary engine,,,,,AUPRC test and interval,144,720
+by primary engine,,,,,Exact one-sided binomial design,114,474
+by primary engine,,,,,Ordinal weighted κ,90,180
+by primary engine,,,,,Wilson half-width,84,570
+by primary engine,,,,,Mean precision and drift (t),66,354
+by primary engine,,,,,Uno C and risk-reclassification endpoints,64,640
+by primary engine,,,,,Correlation (Fisher-z),63,126
+by primary engine,,,,,Learning curve,52,52
+by primary engine,,,,,Calibration slope at the horizon,48,390
+by primary engine,,,,,O/E ratio,48,360
+by primary engine,,,,,Binned reader study (mean absolute error),36,72
+by primary engine,,,,,"Binned agreement (limits of agreement, TOST)",24,150
+by primary engine,,,,,Management-decision reader study,16,40
+by engine (any role),,,,,"Reader study, exact power of the planned analysis",900,1800
+by engine (any role),,,,,Multiplicity (each claim's own power),798,6648
+by engine (any role),,,,,Monitoring charts,673,6148
+by engine (any role),,,,,Periodic check and cadence,585,1251
+by engine (any role),,,,,Balanced accuracy and metric intervals,432,2592
+by engine (any role),,,,,"Balanced accuracy, AUROC, MCC, F1 tests",288,1440
+by engine (any role),,,,,AUPRC test and interval,144,720
+by engine (any role),,,,,Uno C and risk-reclassification endpoints,128,1280
+by engine (any role),,,,,Exact one-sided binomial design,114,474
+by engine (any role),,,,,O/E ratio,96,750
+by engine (any role),,,,,Ordinal weighted κ,90,180
+by engine (any role),,,,,Wilson half-width,84,570
+by engine (any role),,,,,Binned reader study (mean absolute error),72,144
+by engine (any role),,,,,Imperfect-reference correction,66,492
+by engine (any role),,,,,Mean precision and drift (t),66,354
+by engine (any role),,,,,Correlation (Fisher-z),63,126
+by engine (any role),,,,,Learning curve,52,52
+by engine (any role),,,,,Calibration slope at the horizon,48,390
+by engine (any role),,,,,C-statistic precision,48,390
+by engine (any role),,,,,Verification minimum for a prognostic model,48,360
+by engine (any role),,,,,Management-decision reader study,32,80
+by engine (any role),,,,,"Binned agreement (limits of agreement, TOST)",24,150
+by engine (any role),,,,,Paired tdAUC test,24,210
+by engine (any role),,,,,Grade-error correction of a graded output,18,36
+by engine (any role),,,,,Events per parameter in prognostic training,16,16
+by mode,autonomous,,,,,763,5560
+by mode,hybrid,,,,,620,1760
+by mode,assistive,,,,,548,1616
+by mode,n/a,,,,,52,52
+by phase_group,,validation,,,,673,3232
+by phase_group,,verification SaMD,,,,673,3202
+by phase_group,,verification IVD,,,,585,2502
+by phase_group,,training (from scratch),,,,26,26
+by phase_group,,fine-tuning,,,,26,26
+by phase,,,,,validation,673,3232
+by phase,,,,,verification-samd,673,3202
+by phase,,,,,verification-ivd,585,2502
+by phase,,,,,training-wsi,13,13
+by phase,,,,,training-cnn,13,13
+by phase,,,,,fine-tuning-imagenet,13,13
+by phase,,,,,fine-tuning-foundation,13,13
+by timing,,,initial,,,673,1537
+by timing,,,continuous,,,673,6148
+by timing,,,periodic,,,585,1251
+by timing,,,n/a,,,52,52
+by outcome,,,,single,,746,3320
+by outcome,,,,multi,,710,3248
+by outcome,,,,prognostic-time-to-event,,192,1446
+by outcome,,,,ordinal,,134,260
+by outcome,,,,cont-segmented,,134,584
+by outcome,,,,cont-correlation,,67,130
+by style,,,,,fda,835,3628
+by style,,,,,cap-gold,835,3598
+by style,,,,,cap-imperfect,261,1710
+by style,,,,,n/a,52,52
+by sampling,,,,,enriched,958,4429
+by sampling,,,,,natural,958,4429
+by sampling,,,,,n/a,67,130
+by status,,,,,ok,1983,8988

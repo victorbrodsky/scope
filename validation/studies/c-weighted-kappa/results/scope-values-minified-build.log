@@ -1,0 +1,23 @@
+F01 ok wall 6991 ms planner 5212 ms n=67 power=0.81965 size=0.0236 crit=2.0409 k=97660 tables=latent/mixture/distant mode=search looks=2 accepted=2 n0=71.15 Total=69 controls ok download true load 252
+F02 ok wall 8534 ms planner 5954 ms n=111 power=0.9116 size=0.02315 crit=1.9630 k=97645 tables=latent/mixture/distant mode=search looks=1 accepted=1 n0=109.69 Total=113 controls ok download true load 291
+F03 ok wall 6904 ms planner 4676 ms n=103 power=0.91035 size=0.02255 crit=1.8388 k=97645 tables=latent/mixture/distant mode=search looks=1 accepted=1 n0=101.50 Total=105 controls ok download true load 236
+F04 ok wall 12172 ms planner 9674 ms n=116 power=0.8194 size=0.0239 crit=1.8265 k=97645 tables=mixture/latent/distant mode=search looks=2 accepted=1 n0=108.29 Total=117 controls ok download true load 187
+F05 ok wall 10021 ms planner 8228 ms n=171 power=0.8092 size=0.0197 crit=1.9475 k=97645 tables=mixture/latent/distant mode=search looks=1 accepted=1 n0=148.88 Total=171 controls ok download true load 189
+F06 ok wall 9492 ms planner 7310 ms n=95 power=0.8066 size=0.022725 crit=1.9905 k=97645 tables=latent/mixture/distant mode=search looks=1 accepted=1 n0=97.52 Total=96 controls ok download true load 213
+F07 ok wall 8173 ms planner 5635 ms n=82 power=0.90635 size=0.0238 crit=1.9960 k=97645 tables=latent/mixture/distant mode=search looks=1 accepted=1 n0=86.33 Total=84 controls ok download true load 205
+F08 ok wall 7810 ms planner 6041 ms n=115 power=0.90795 size=0.0246 crit=1.8607 k=97645 tables=mixture/latent/distant mode=search looks=1 accepted=1 n0=102.82 Total=116 controls ok download true load 185
+F09 ok wall 5880 ms planner 3893 ms n=66 power=0.81895 size=0.024425 crit=1.8228 k=97645 tables=latent/mixture/distant mode=search looks=1 accepted=1 n0=67.13 Total=68 controls ok download true load 162
+F10 ok wall 14420 ms planner 12489 ms n=258 power=0.9065 size=0.020575 crit=1.9519 k=97645 tables=mixture/latent/distant mode=search looks=1 accepted=1 n0=223.10 Total=260 controls ok download true load 125
+F11 ok wall 6525 ms planner 4890 ms n=78 power=0.90815 size=0.024025 crit=2.0120 k=97645 tables=latent/mixture/distant mode=search looks=1 accepted=1 n0=80.10 Total=80 controls ok download true load 125
+F12 ok wall 6048 ms planner 4267 ms n=99 power=0.8114 size=0.024725 crit=1.9532 k=97645 tables=latent/mixture/distant mode=search looks=1 accepted=1 n0=103.38 Total=100 controls ok download true load 175
+F13 ok wall 4623 ms planner 3058 ms n=37 power=0.8143 size=0.023525 crit=1.8385 k=97645 tables=latent/mixture/distant mode=search looks=1 accepted=1 n0=39.95 Total=40 controls ok download true load 191
+F14 ok wall 8876 ms planner 7059 ms n=149 power=0.91125 size=0.023 crit=1.8761 k=97645 tables=mixture/latent/distant mode=search looks=1 accepted=1 n0=130.30 Total=151 controls ok download true load 223
+F15 ok wall 9556 ms planner 7909 ms n=155 power=0.8185 size=0.0205 crit=1.9773 k=97645 tables=mixture/latent/distant mode=search looks=1 accepted=1 n0=127.24 Total=155 controls ok download true load 233
+F16 ok wall 7312 ms planner 6071 ms n=162 power=0.91365 size=0.0244 crit=2.0199 k=97645 tables=latent/mixture/distant mode=search looks=1 accepted=1 n0=166.86 Total=164 controls ok download true load 224
+C01 ok wall 8066 ms planner 6793 ms n=102 power=0.81055 size=0.02375 crit=2.0328 k=97660 tables=latent/mixture/distant mode=search looks=2 accepted=2 n0=109.12 Total=102 controls ok download true load 238
+C02 ok wall 6695 ms planner 5319 ms n=130 power=0.8136 size=0.023525 crit=1.9890 k=97645 tables=latent/mixture/distant mode=search looks=1 accepted=1 n0=136.90 Total=130 controls ok download true load 248
+C03 ok wall 13738 ms planner 11306 ms n=233 power=0.91265 size=0.022775 crit=1.9130 k=97645 tables=mixture/latent/distant mode=search looks=1 accepted=1 n0=207.73 Total=235 controls ok download true load 225
+C04 ok wall 14433 ms planner 12740 ms n=191 power=0.8147 size=0.024525 crit=1.8522 k=97660 tables=mixture/latent/distant mode=search looks=2 accepted=2 n0=179.44 Total=193 controls ok download true load 228
+E01 ok wall 9134 ms planner 7157 ms n=79 power=0.814 size=0.02275 crit=1.9781 k=97660 tables=latent/mixture/distant mode=search looks=2 accepted=2 n0=82.71 Total=81 controls ok download true load 227
+E02 ok wall 22231 ms planner 20676 ms n=274 power=0.915 size=0.022825 crit=1.9351 k=97645 tables=mixture/latent/distant mode=search looks=2 accepted=1 n0=233.27 Total=276 controls ok download true load 252
+errors 0 written validation/studies/c-weighted-kappa/results/scope-values-minified-build.json

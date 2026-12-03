@@ -1,0 +1,27 @@
+{
+ "study": "k",
+ "round": "r6",
+ "registration_tag": "prereg-93.36-r6",
+ "scope": "the whole study, under the dated deviation of its protocol (#566: the score plans with a varying number of units per part; node scripts/scope_values.js, then bash scripts/run_all.sh)",
+ "protocol": "validation/k-clustered-units/protocol.md",
+ "protocol_sha256_registered": "f6fa459369a4e1054a530efb13ac7c2245175d7c1e198877f433e84d8d73bc19",
+ "protocol_sha256_at_start": "f6fa459369a4e1054a530efb13ac7c2245175d7c1e198877f433e84d8d73bc19",
+ "deviation_sections": 1,
+ "first_registration": {
+  "round": "final",
+  "registration_tag": "prereg-93.36-final",
+  "protocol_sha256": "9be1d910da8d9f10da79cc8c2ac99571afdd7006d2d644a801bff825364b059f"
+ },
+ "build_sha256": {
+  "readable": "af45e6a915097546f9d5e6563dee278c0a62e1528b221b284e992824460b7278",
+  "minified": "21be6acb6befb14739bd5eabb42bf7043dfd3199db5275b3a8302b13e5f9dc74"
+ },
+ "started_utc": "2026-12-03T02:59:04Z",
+ "finished_utc": "2026-12-03T03:20:14Z",
+ "git_commit": "41da29dfa924cca0af86f52e3a2bf7976ee9a89e",
+ "software": {
+  "R": "Rscript (R) version 4.6.1 (2026-06-24)",
+  "node": "v24.20.0",
+  "python": "3.15.1"
+ }
+}

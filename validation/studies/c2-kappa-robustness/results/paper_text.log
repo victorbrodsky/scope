@@ -1,0 +1,8 @@
+Results sentence (31 words; the cuts have 28 + 12):
+  Under other grade shares or disagreement patterns, the type I error stayed at or below 0.026, but power fell to 0.172 where disagreements lay farther apart than planned (Supplementary Table {TS:kappa-robustness}).
+Discussion (net +0 words):
+  Finally, two plans hold only for the analysis that SCOPE names: the score form of the test for the AUROC and, for a graded output, the test with the critical value that SCOPE displays, whose power also requires the planned pattern of disagreement (Supplementary Table {TS:kappa-robustness}).
+Table 1 evidence cell:
+  simulation (Supplementary Tables {TS:kappa}, {TS:kappa-robustness}); under eight departures of grade shares or disagreement pattern, type I error at most 0.026 for a nominal 0.025; power lowest (0.172) where disagreements lay farther apart than planned
+E12 sentence:
+  With grade shares or a pattern of disagreement other than those of the planning table (one departure at a time: the rarest grade halved or doubled, the other share profile, disagreements one grade apart only or two or more grades apart only, the other planning table, and systematic over- or under-grading), the planned test had a type I error of 0.004 to 0.026 for a nominal 0.025 (0.004 to 0.025 under the tables of the reference set, 0.011 to 0.026 under the others), and its power differed from the target by −0.628 to +0.200: it fell where the true variance of the estimated weighted kappa exceeded the variance the count was planned with (0.11 to 4.21 times it) (Supplementary Table {TS:kappa-robustness}).

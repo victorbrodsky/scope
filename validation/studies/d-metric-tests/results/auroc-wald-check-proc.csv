@@ -1,0 +1,4 @@
+"analysis","rate","mcse","n_sim","nominal_alpha"
+"Wald test on the AUROC scale, DeLong SE (pROC::var)",0.0622,0.00241518446500469,10000,0.025
+"lower limit of pROC::ci.auc (95%, DeLong) above the floor",0.0622,0.00241518446500469,10000,0.025
+"Wald test on the logit scale, DeLong SE",0.021,0.00143384099536873,10000,0.025

@@ -1,0 +1,16 @@
+{
+ "mode": "final",
+ "simulated_studies_per_cell": 100000,
+ "cores": 2,
+ "seconds": {
+  "page_readings": 3088,
+  "checks": 27,
+  "simulation_and_exploratory": 81,
+  "total": 3196
+ },
+ "load_average_at_end_of_simulation": [
+  74.51,
+  166.92,
+  194.15
+ ]
+}

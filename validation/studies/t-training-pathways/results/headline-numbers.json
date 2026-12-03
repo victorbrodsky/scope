@@ -1,0 +1,1623 @@
+{
+ "pathways": {
+  "n": 24,
+  "status_ok": 24,
+  "set_by_curve": 11,
+  "set_by_minimum": 9,
+  "set_by_events_floor": 4,
+  "minified_read": 24,
+  "minified_identical": 24,
+  "timing_choice_shown": 0,
+  "timing_not_initial": 0,
+  "margin_unit_shown": 0,
+  "methods_say_projection": 24,
+  "continuous_pathways": 8,
+  "continuous_target_normalized_performance": 8,
+  "classification_target_accuracy": 8,
+  "build_sha256": [
+   "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+  ],
+  "minified_sha256": [
+   "5b412123f17272a36cfa3e01b18695a34c8bae7fcbee50b05f6a8ef4100f66e7"
+  ]
+ },
+ "default_totals": {
+  "training-wsi": {
+   "single-label": 1556,
+   "multi-label": 1297,
+   "ordinal": 360,
+   "continuous, binned": 778,
+   "continuous, whole range": 778,
+   "prognostic (time to event)": 2625
+  },
+  "training-cnn": {
+   "single-label": 410,
+   "multi-label": 342,
+   "ordinal": 303,
+   "continuous, binned": 206,
+   "continuous, whole range": 600,
+   "prognostic (time to event)": 2625
+  },
+  "fine-tuning-imagenet": {
+   "single-label": 1556,
+   "multi-label": 1297,
+   "ordinal": 180,
+   "continuous, binned": 778,
+   "continuous, whole range": 778,
+   "prognostic (time to event)": 2625
+  },
+  "fine-tuning-foundation": {
+   "single-label": 120,
+   "multi-label": 100,
+   "ordinal": 180,
+   "continuous, binned": 120,
+   "continuous, whole range": 120,
+   "prognostic (time to event)": 2625
+  }
+ },
+ "independent_check": {
+  "designs": 416,
+  "total_identical": 416,
+  "unrounded_within_1e-9": 416,
+  "within_tolerance": 416,
+  "largest_relative_difference": 0.0,
+  "statuses": {
+   "ok": 416
+  },
+  "by_block": {
+   "A single-label grid": [
+    160,
+    160
+   ],
+   "B multi-label, ordinal, binned": [
+    96,
+    96
+   ],
+   "C continuous": [
+    24,
+    24
+   ],
+   "C prognostic": [
+    24,
+    24
+   ],
+   "D non-evaluable examples": [
+    12,
+    12
+   ],
+   "E four bins or levels": [
+    16,
+    16
+   ],
+   "E prognostic, Riley criteria binding": [
+    12,
+    12
+   ],
+   "F prognostic, events per predictor 20 to 1,000": [
+    40,
+    40
+   ],
+   "G prognostic, censoring": [
+    32,
+    32
+   ]
+  },
+  "target_accuracy_range_block_A": [
+   0.55,
+   0.99
+  ],
+  "mismatches": []
+ },
+ "sensitivity": {
+  "training-wsi": {
+   "default": 1556,
+   "beta_minus_20pct": 10026,
+   "beta_plus_20pct": 450,
+   "alpha_minus_20pct": 1110,
+   "alpha_plus_20pct": 2050,
+   "target_0.90": 544,
+   "target_0.95": 1556,
+   "target_0.97": 3372,
+   "target_0.99": 17814,
+   "no_augmentation": 6220,
+   "labels_on_patches_rho_0.10": 170,
+   "one_label_per_part": 1556,
+   "planning_interval_direct": [
+    358,
+    11438
+   ],
+   "planning_interval_shown": [
+    358,
+    11438
+   ],
+   "planning_interval_shown_text": "358 – 11,438",
+   "planning_interval_draws": 500,
+   "shown_equals_direct": true,
+   "inputs_drawn": [
+    "DEFF",
+    "lc_alpha",
+    "lc_beta",
+    "augFactor"
+   ]
+  },
+  "training-cnn": {
+   "default": 410,
+   "beta_minus_20pct": 1968,
+   "beta_plus_20pct": 202,
+   "alpha_minus_20pct": 338,
+   "alpha_plus_20pct": 478,
+   "target_0.90": 226,
+   "target_0.95": 410,
+   "target_0.97": 632,
+   "target_0.99": 1616,
+   "no_augmentation": 1634,
+   "labels_on_patches_rho_0.10": 60,
+   "one_label_per_part": 486,
+   "planning_interval_direct": [
+    190,
+    1860
+   ],
+   "planning_interval_shown": [
+    190,
+    1860
+   ],
+   "planning_interval_shown_text": "190 – 1,860",
+   "planning_interval_draws": 500,
+   "shown_equals_direct": true,
+   "inputs_drawn": [
+    "DEFF",
+    "lc_alpha",
+    "lc_beta",
+    "rhoPatch",
+    "augFactor"
+   ]
+  },
+  "fine-tuning-imagenet": {
+   "default": 1556,
+   "beta_minus_20pct": 10026,
+   "beta_plus_20pct": 450,
+   "alpha_minus_20pct": 1110,
+   "alpha_plus_20pct": 2050,
+   "target_0.90": 544,
+   "target_0.95": 1556,
+   "target_0.97": 3372,
+   "target_0.99": 17814,
+   "no_augmentation": 6220,
+   "labels_on_patches_rho_0.10": 170,
+   "one_label_per_part": 1556,
+   "planning_interval_direct": [
+    358,
+    11438
+   ],
+   "planning_interval_shown": [
+    358,
+    11438
+   ],
+   "planning_interval_shown_text": "358 – 11,438",
+   "planning_interval_draws": 500,
+   "shown_equals_direct": true,
+   "inputs_drawn": [
+    "DEFF",
+    "lc_alpha",
+    "lc_beta",
+    "augFactor"
+   ]
+  },
+  "fine-tuning-foundation": {
+   "default": 120,
+   "beta_minus_20pct": 286,
+   "beta_plus_20pct": 120,
+   "alpha_minus_20pct": 120,
+   "alpha_plus_20pct": 130,
+   "target_0.90": 120,
+   "target_0.95": 120,
+   "target_0.97": 250,
+   "target_0.99": 2250,
+   "no_augmentation": 360,
+   "labels_on_patches_rho_0.10": 60,
+   "one_label_per_part": 120,
+   "planning_interval_direct": [
+    116,
+    406
+   ],
+   "planning_interval_shown": [
+    116,
+    406
+   ],
+   "planning_interval_shown_text": "116 – 406",
+   "planning_interval_draws": 500,
+   "shown_equals_direct": true,
+   "inputs_drawn": [
+    "DEFF",
+    "lc_alpha",
+    "lc_beta",
+    "augFactor"
+   ]
+  }
+ },
+ "foundation_minimum_binds_up_to_target": 0.95,
+ "phase_contrasts": {
+  "prognostic_criteria": {
+   "validation_estimation": {
+    "epv": 200,
+    "ni": 0,
+    "calib-slope": 713.1299999999999,
+    "oe-ratio": 300.5480755219054,
+    "cstat": 48.21666666666666,
+    "nb": 0
+   },
+   "validation_testing": {
+    "epv": 200,
+    "ni": 131.03374642746414,
+    "calib-slope": 713.1299999999999,
+    "oe-ratio": 300.5480755219054,
+    "cstat": 48.21666666666666,
+    "nb": 0
+   },
+   "verification": {
+    "epv": 200,
+    "oe-ratio": 34.26479254586089,
+    "verif-floor": 100
+   },
+   "binding_validation_estimation": "calib-slope",
+   "binding_validation_testing": "calib-slope",
+   "binding_verification": "epv"
+  },
+  "prognostic_fields_changed": {
+   "AUROC_1": [
+    "0.90",
+    null
+   ],
+   "LP_variance_target": [
+    "0.81",
+    null
+   ],
+   "OERatioPrecision": [
+    "0.10",
+    "0.30"
+   ],
+   "calibSlopePrecision": [
+    "0.10",
+    null
+   ],
+   "cstatPrecision": [
+    "0.05",
+    null
+   ],
+   "nPredictorsProg": [
+    "5",
+    null
+   ],
+   "n_verify_min": [
+    null,
+    "100"
+   ],
+   "pCalib": [
+    "0.10",
+    "0.00"
+   ]
+  },
+  "autonomous": {
+   "single-label Se/Sp | cap-imperfect": {
+    "validation": "350",
+    "verification of a SaMD": "176",
+    "verification of an IVD": "176",
+    "periodic check": "788",
+    "continuous monitoring": "350"
+   },
+   "single-label Se/Sp | fda": {
+    "validation": "674",
+    "verification of a SaMD": "268",
+    "verification of an IVD": "268",
+    "periodic check": "588",
+    "continuous monitoring": "674"
+   },
+   "continuous, binned | cap-imperfect": {
+    "validation": "114",
+    "verification of a SaMD": "104",
+    "verification of an IVD": "104",
+    "periodic check": "188",
+    "continuous monitoring": "114"
+   },
+   "continuous, binned | fda": {
+    "validation": "120",
+    "verification of a SaMD": "244",
+    "verification of an IVD": "244",
+    "periodic check": "244",
+    "continuous monitoring": "120"
+   },
+   "prognostic | cap-gold": {
+    "validation": "5,007",
+    "verification of a SaMD": "1,554",
+    "verification of an IVD": "not offered",
+    "periodic check": "not offered",
+    "continuous monitoring": "5,007"
+   },
+   "prognostic | fda": {
+    "validation": "7,688",
+    "verification of a SaMD": "1,554",
+    "verification of an IVD": "not offered",
+    "periodic check": "not offered",
+    "continuous monitoring": "7,688"
+   }
+  },
+  "scenarios": 50,
+  "page_errors": 0,
+  "landed_elsewhere": [],
+  "not_offered": [
+   [
+    "autonomous",
+    "prognostic",
+    "cap-imperfect",
+    "validation",
+    "style disabled"
+   ],
+   [
+    "autonomous",
+    "prognostic",
+    "cap-imperfect",
+    "verification of a SaMD",
+    "style disabled"
+   ],
+   [
+    "autonomous",
+    "prognostic",
+    "cap-imperfect",
+    "verification of an IVD",
+    "style disabled, phase disabled"
+   ],
+   [
+    "autonomous",
+    "prognostic",
+    "cap-imperfect",
+    "periodic check",
+    "style disabled, timing disabled"
+   ],
+   [
+    "autonomous",
+    "prognostic",
+    "cap-imperfect",
+    "continuous monitoring",
+    "style disabled"
+   ],
+   [
+    "autonomous",
+    "prognostic",
+    "fda",
+    "verification of an IVD",
+    "phase disabled"
+   ],
+   [
+    "autonomous",
+    "prognostic",
+    "fda",
+    "periodic check",
+    "timing disabled"
+   ]
+  ],
+  "status_not_ok": [],
+  "build_sha256": [
+   "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+  ],
+  "reader": {
+   "assistive | cap-imperfect": {
+    "validation": "550",
+    "verification of a SaMD": "446",
+    "verification of an IVD": "446",
+    "periodic check": "550",
+    "continuous monitoring": "550"
+   },
+   "assistive | fda": {
+    "validation": "704",
+    "verification of a SaMD": "446",
+    "verification of an IVD": "446",
+    "periodic check": "704",
+    "continuous monitoring": "704"
+   },
+   "hybrid | cap-imperfect": {
+    "validation": "1,674",
+    "verification of a SaMD": "1,264",
+    "verification of an IVD": "1,264",
+    "periodic check": "1,888",
+    "continuous monitoring": "1,674"
+   },
+   "hybrid | fda": {
+    "validation": "2,178",
+    "verification of a SaMD": "1,264",
+    "verification of an IVD": "1,264",
+    "periodic check": "2,178",
+    "continuous monitoring": "2,178"
+   }
+  },
+  "reader_what": {
+   "assistive | cap-imperfect": "Six readers, two-sided level 0.05, power 0.80. Verification: the reference-error rates start at 0 instead of 0.05; a reader study reserves no calibration set. Periodic check: the reader study is repeated, with the drift margin of the readers left at the planned advantage (0.05), so the count is that of the validation. Continuous: the validation size as the window, with a chart calibrated to an in-control run length of 730.",
+   "assistive | fda": "One-sided level 0.025 (the same reader test, at a two-sided level of 0.05), power 0.90. Verification: power 0.80 instead of 0.90, which gives the count of the estimation route (the same test, power and reference-error rates). Periodic check and continuous: as in the estimation route, at the testing-route validation size.",
+   "hybrid | cap-imperfect": "Half of the cases are routed to the readers. Verification: the reference-error rates start at 0 and no calibration set is reserved. Periodic check: the AI-only part detects a drop of 0.05 by an exact test and the reader part keeps the planned advantage as its drift margin; no calibration reservation. Continuous: the validation size and a chart.",
+   "hybrid | fda": "Verification: margin 0.07 instead of 0.05, power 0.80 instead of 0.90, no calibration reservation. Periodic check: a drop of 0.05 by the exact rule, no reservation; the count equals that of the validation. Continuous: the validation size and a chart."
+  }
+ },
+ "events_per_predictor": {
+  "20": {
+   "enriched": {
+    "scope": 2625,
+    "independent": 2625,
+    "phases": 4
+   },
+   "natural": {
+    "scope": 1455,
+    "independent": 1455,
+    "phases": 4
+   }
+  },
+  "100": {
+   "enriched": {
+    "scope": 13122,
+    "independent": 13122,
+    "phases": 4
+   },
+   "natural": {
+    "scope": 7275,
+    "independent": 7275,
+    "phases": 4
+   }
+  },
+  "200": {
+   "enriched": {
+    "scope": 26244,
+    "independent": 26244,
+    "phases": 4
+   },
+   "natural": {
+    "scope": 14547,
+    "independent": 14547,
+    "phases": 4
+   }
+  },
+  "400": {
+   "enriched": {
+    "scope": 52488,
+    "independent": 52488,
+    "phases": 4
+   },
+   "natural": {
+    "scope": 29091,
+    "independent": 29091,
+    "phases": 4
+   }
+  },
+  "1000": {
+   "enriched": {
+    "scope": 131218,
+    "independent": 131218,
+    "phases": 4
+   },
+   "natural": {
+    "scope": 72729,
+    "independent": 72729,
+    "phases": 4
+   }
+  }
+ },
+ "phase_contrasts_notes": "SaMD and IVD verification give the same Total wherever both are offered: they differ only in minimum counts that do not bind at these defaults. In the testing route a binned verification (244) is larger than its validation (120) because it is a different claim (two one-sided tests of the mean difference). A verification of a reader design needs the same count under both styles (446 cases with the AI assisting a reader, 1,264 in the Hybrid workflow), because both then use power 0.80 and reference-error rates of 0. A periodic check of the Assistive design repeats the reader study with the readers' drift margin left at the planned advantage, so it needs the validation count; a Hybrid check also re-tests the AI-only part for a drop of 0.05.",
+ "nonevents_sub": {
+  "designs": 16,
+  "texts_before": [
+   "the training patients less the events observed by T after censoring; interval: its percentiles over the planning draws (the quick estimate, ~, is the Total's limits less the events)"
+  ],
+  "texts_after": [
+   "the training patients less the events observed by T after censoring; interval: its percentiles over the planning draws (the quick estimate, ~, is the Total's limits less the events)"
+  ],
+  "after_names_percentiles": 16,
+  "before_names_percentiles": 16,
+  "after_names_total_less_events": 16,
+  "same_before_and_after": 16
+ },
+ "prognostic_training_cards": {
+  "designs": 16,
+  "failures": {
+   "min_events_card": [],
+   "events_plus_nonevents": [],
+   "per_stratum_table": [],
+   "own_draw_intervals": []
+  },
+  "bindings": {
+   "epv": 9,
+   "riley": 4,
+   "lc": 3
+  },
+  "rows": [
+   [
+    "Training, whole-slide",
+    "page defaults (enriched)",
+    "the events floor",
+    "2,625",
+    "240 + 2,385",
+    "200 ⇝ 240",
+    "1,876 to 4,131",
+    "226 to 255",
+    "1,645 to 3,835",
+    "20.0 to 20.0"
+   ],
+   [
+    "Training, whole-slide",
+    "natural, Riley 2019 criteria on, 1 event per parameter",
+    "the Riley 2019 development minimum",
+    "1,095",
+    "180 + 915",
+    "10 ⇝ 180",
+    "1,031 to 1,172",
+    "117 to 252",
+    "821 to 1,014",
+    "9.9 to 20.8"
+   ],
+   [
+    "Training, whole-slide",
+    "natural, 1 event per parameter, C target 0.90",
+    "the learning-curve requirement",
+    "843",
+    "140 + 703",
+    "10 ⇝ 140",
+    "193 to 5,752",
+    "29 to 953",
+    "163 to 4,687",
+    "2.4 to 78.5"
+   ],
+   [
+    "Training, whole-slide",
+    "page defaults, censoring per stratum 0.05 / 0.10 / 0.30 (enriched)",
+    "the events floor",
+    "2,605",
+    "240 + 2,365",
+    "200 ⇝ 240",
+    "1,863 to 4,111",
+    "225 to 255",
+    "1,631 to 3,814",
+    "20.0 to 20.0"
+   ],
+   [
+    "Training, CNN on patches",
+    "page defaults (enriched)",
+    "the events floor",
+    "2,625",
+    "240 + 2,385",
+    "200 ⇝ 240",
+    "1,876 to 4,131",
+    "226 to 255",
+    "1,645 to 3,835",
+    "20.0 to 20.0"
+   ],
+   [
+    "Training, CNN on patches",
+    "natural, Riley 2019 criteria on, 1 event per parameter",
+    "the Riley 2019 development minimum",
+    "1,095",
+    "180 + 915",
+    "10 ⇝ 180",
+    "1,031 to 1,168",
+    "117 to 252",
+    "821 to 1,009",
+    "9.9 to 20.8"
+   ],
+   [
+    "Training, CNN on patches",
+    "natural, 1 event per parameter, C target 0.90",
+    "the learning-curve requirement",
+    "369",
+    "62 + 307",
+    "10 ⇝ 62",
+    "97 to 2,115",
+    "15 to 341",
+    "84 to 1,709",
+    "1.2 to 29.0"
+   ],
+   [
+    "Training, CNN on patches",
+    "page defaults, censoring per stratum 0.05 / 0.10 / 0.30 (enriched)",
+    "the events floor",
+    "2,605",
+    "240 + 2,365",
+    "200 ⇝ 240",
+    "1,863 to 4,111",
+    "225 to 255",
+    "1,631 to 3,814",
+    "20.0 to 20.0"
+   ],
+   [
+    "Fine-tuning, ImageNet",
+    "page defaults (enriched)",
+    "the events floor",
+    "2,625",
+    "240 + 2,385",
+    "200 ⇝ 240",
+    "1,876 to 4,131",
+    "226 to 255",
+    "1,645 to 3,835",
+    "20.0 to 20.0"
+   ],
+   [
+    "Fine-tuning, ImageNet",
+    "natural, Riley 2019 criteria on, 1 event per parameter",
+    "the Riley 2019 development minimum",
+    "1,095",
+    "180 + 915",
+    "10 ⇝ 180",
+    "1,031 to 1,172",
+    "117 to 252",
+    "821 to 1,014",
+    "9.9 to 20.8"
+   ],
+   [
+    "Fine-tuning, ImageNet",
+    "natural, 1 event per parameter, C target 0.90",
+    "the learning-curve requirement",
+    "843",
+    "140 + 703",
+    "10 ⇝ 140",
+    "193 to 5,752",
+    "29 to 953",
+    "163 to 4,687",
+    "2.4 to 78.5"
+   ],
+   [
+    "Fine-tuning, ImageNet",
+    "page defaults, censoring per stratum 0.05 / 0.10 / 0.30 (enriched)",
+    "the events floor",
+    "2,605",
+    "240 + 2,365",
+    "200 ⇝ 240",
+    "1,863 to 4,111",
+    "225 to 255",
+    "1,631 to 3,814",
+    "20.0 to 20.0"
+   ],
+   [
+    "Fine-tuning, foundation model",
+    "page defaults (enriched)",
+    "the events floor",
+    "2,625",
+    "240 + 2,385",
+    "200 ⇝ 240",
+    "1,876 to 4,131",
+    "226 to 255",
+    "1,645 to 3,835",
+    "20.0 to 20.0"
+   ],
+   [
+    "Fine-tuning, foundation model",
+    "natural, Riley 2019 criteria on, 1 event per parameter",
+    "the Riley 2019 development minimum",
+    "1,095",
+    "180 + 915",
+    "10 ⇝ 180",
+    "1,031 to 1,167",
+    "117 to 252",
+    "821 to 1,007",
+    "9.9 to 20.8"
+   ],
+   [
+    "Fine-tuning, foundation model",
+    "natural, 1 event per parameter, C target 0.90",
+    "the events floor",
+    "75",
+    "12 + 63",
+    "10 ⇝ 12",
+    "54 to 117",
+    "11 to 13",
+    "42 to 102",
+    "1.0 to 1.0"
+   ],
+   [
+    "Fine-tuning, foundation model",
+    "page defaults, censoring per stratum 0.05 / 0.10 / 0.30 (enriched)",
+    "the events floor",
+    "2,605",
+    "240 + 2,365",
+    "200 ⇝ 240",
+    "1,863 to 4,111",
+    "225 to 255",
+    "1,631 to 3,814",
+    "20.0 to 20.0"
+   ]
+  ],
+  "censoring_per_stratum": {
+   "training-wsi": {
+    "patients": [
+     1685,
+     593,
+     327
+    ],
+    "observed": [
+     80,
+     80,
+     80
+    ],
+    "observed_unrounded": [
+     80.0375,
+     80.055,
+     80.11499999999998
+    ],
+    "censoring": [
+     0.05,
+     0.1,
+     0.3
+    ],
+    "total": 2605
+   },
+   "training-cnn": {
+    "patients": [
+     1685,
+     593,
+     327
+    ],
+    "observed": [
+     80,
+     80,
+     80
+    ],
+    "observed_unrounded": [
+     80.0375,
+     80.055,
+     80.11499999999998
+    ],
+    "censoring": [
+     0.05,
+     0.1,
+     0.3
+    ],
+    "total": 2605
+   },
+   "fine-tuning-imagenet": {
+    "patients": [
+     1685,
+     593,
+     327
+    ],
+    "observed": [
+     80,
+     80,
+     80
+    ],
+    "observed_unrounded": [
+     80.0375,
+     80.055,
+     80.11499999999998
+    ],
+    "censoring": [
+     0.05,
+     0.1,
+     0.3
+    ],
+    "total": 2605
+   },
+   "fine-tuning-foundation": {
+    "patients": [
+     1685,
+     593,
+     327
+    ],
+    "observed": [
+     80,
+     80,
+     80
+    ],
+    "observed_unrounded": [
+     80.0375,
+     80.055,
+     80.11499999999998
+    ],
+    "censoring": [
+     0.05,
+     0.1,
+     0.3
+    ],
+    "total": 2605
+   }
+  },
+  "draw_checks": [
+   {
+    "design": "Training, whole-slide, defaults",
+    "reproduction_equals_engine": true,
+    "events_plus_nonevents_every_draw": true,
+    "cards": {
+     "TRAINING EVENTS (POSITIVES)": {
+      "printed": [
+       "226",
+       "255"
+      ],
+      "own_quantiles": [
+       226,
+       255
+      ],
+      "equal": true,
+      "holds_value": true
+     },
+     "TRAINING NON-EVENTS": {
+      "printed": [
+       "1645",
+       "3835"
+      ],
+      "own_quantiles": [
+       1645,
+       3835
+      ],
+      "equal": true,
+      "holds_value": true
+     },
+     "EPV ACHIEVED": {
+      "printed": [
+       "20.0",
+       "20.0"
+      ],
+      "own_quantiles": [
+       20.003874965840833,
+       20.042769796582817
+      ],
+      "equal": true,
+      "holds_value": true
+     }
+    }
+   },
+   {
+    "design": "Training, whole-slide, riley",
+    "reproduction_equals_engine": true,
+    "events_plus_nonevents_every_draw": true,
+    "cards": {
+     "TRAINING EVENTS (POSITIVES)": {
+      "printed": [
+       "117",
+       "252"
+      ],
+      "own_quantiles": [
+       117,
+       252
+      ],
+      "equal": true,
+      "holds_value": true
+     },
+     "TRAINING NON-EVENTS": {
+      "printed": [
+       "821",
+       "1014"
+      ],
+      "own_quantiles": [
+       821,
+       1014
+      ],
+      "equal": true,
+      "holds_value": true
+     },
+     "EPV ACHIEVED": {
+      "printed": [
+       "9.9",
+       "20.8"
+      ],
+      "own_quantiles": [
+       9.91170766702625,
+       20.83837468425518
+      ],
+      "equal": true,
+      "holds_value": true
+     }
+    }
+   },
+   {
+    "design": "Training, whole-slide, curve",
+    "reproduction_equals_engine": true,
+    "events_plus_nonevents_every_draw": true,
+    "cards": {
+     "TRAINING EVENTS (POSITIVES)": {
+      "printed": [
+       "29",
+       "953"
+      ],
+      "own_quantiles": [
+       29,
+       953
+      ],
+      "equal": true,
+      "holds_value": true
+     },
+     "TRAINING NON-EVENTS": {
+      "printed": [
+       "163",
+       "4687"
+      ],
+      "own_quantiles": [
+       163,
+       4687
+      ],
+      "equal": true,
+      "holds_value": true
+     },
+     "EPV ACHIEVED": {
+      "printed": [
+       "2.4",
+       "78.5"
+      ],
+      "own_quantiles": [
+       2.397396752087132,
+       78.5176993666412
+      ],
+      "equal": true,
+      "holds_value": true
+     }
+    }
+   },
+   {
+    "design": "Training, whole-slide, cper",
+    "reproduction_equals_engine": true,
+    "events_plus_nonevents_every_draw": true,
+    "cards": {
+     "TRAINING EVENTS (POSITIVES)": {
+      "printed": [
+       "225",
+       "255"
+      ],
+      "own_quantiles": [
+       225,
+       255
+      ],
+      "equal": true,
+      "holds_value": true
+     },
+     "TRAINING NON-EVENTS": {
+      "printed": [
+       "1631",
+       "3814"
+      ],
+      "own_quantiles": [
+       1631,
+       3814
+      ],
+      "equal": true,
+      "holds_value": true
+     },
+     "EPV ACHIEVED": {
+      "printed": [
+       "20.0",
+       "20.0"
+      ],
+      "own_quantiles": [
+       20.003933739749336,
+       20.034008480439663
+      ],
+      "equal": true,
+      "holds_value": true
+     }
+    }
+   },
+   {
+    "design": "Training, CNN on patches, defaults",
+    "reproduction_equals_engine": true,
+    "events_plus_nonevents_every_draw": true,
+    "cards": {
+     "TRAINING EVENTS (POSITIVES)": {
+      "printed": [
+       "226",
+       "255"
+      ],
+      "own_quantiles": [
+       226,
+       255
+      ],
+      "equal": true,
+      "holds_value": true
+     },
+     "TRAINING NON-EVENTS": {
+      "printed": [
+       "1645",
+       "3835"
+      ],
+      "own_quantiles": [
+       1645,
+       3835
+      ],
+      "equal": true,
+      "holds_value": true
+     },
+     "EPV ACHIEVED": {
+      "printed": [
+       "20.0",
+       "20.0"
+      ],
+      "own_quantiles": [
+       20.003874965840833,
+       20.042769796582817
+      ],
+      "equal": true,
+      "holds_value": true
+     }
+    }
+   },
+   {
+    "design": "Training, CNN on patches, riley",
+    "reproduction_equals_engine": true,
+    "events_plus_nonevents_every_draw": true,
+    "cards": {
+     "TRAINING EVENTS (POSITIVES)": {
+      "printed": [
+       "117",
+       "252"
+      ],
+      "own_quantiles": [
+       117,
+       252
+      ],
+      "equal": true,
+      "holds_value": true
+     },
+     "TRAINING NON-EVENTS": {
+      "printed": [
+       "821",
+       "1009"
+      ],
+      "own_quantiles": [
+       821,
+       1009
+      ],
+      "equal": true,
+      "holds_value": true
+     },
+     "EPV ACHIEVED": {
+      "printed": [
+       "9.9",
+       "20.8"
+      ],
+      "own_quantiles": [
+       9.91170766702625,
+       20.83837468425518
+      ],
+      "equal": true,
+      "holds_value": true
+     }
+    }
+   },
+   {
+    "design": "Training, CNN on patches, curve",
+    "reproduction_equals_engine": true,
+    "events_plus_nonevents_every_draw": true,
+    "cards": {
+     "TRAINING EVENTS (POSITIVES)": {
+      "printed": [
+       "15",
+       "341"
+      ],
+      "own_quantiles": [
+       15,
+       341
+      ],
+      "equal": true,
+      "holds_value": true
+     },
+     "TRAINING NON-EVENTS": {
+      "printed": [
+       "84",
+       "1709"
+      ],
+      "own_quantiles": [
+       84,
+       1709
+      ],
+      "equal": true,
+      "holds_value": true
+     },
+     "EPV ACHIEVED": {
+      "printed": [
+       "1.2",
+       "29.0"
+      ],
+      "own_quantiles": [
+       1.2293081709054068,
+       29.043965551610466
+      ],
+      "equal": true,
+      "holds_value": true
+     }
+    }
+   },
+   {
+    "design": "Training, CNN on patches, cper",
+    "reproduction_equals_engine": true,
+    "events_plus_nonevents_every_draw": true,
+    "cards": {
+     "TRAINING EVENTS (POSITIVES)": {
+      "printed": [
+       "225",
+       "255"
+      ],
+      "own_quantiles": [
+       225,
+       255
+      ],
+      "equal": true,
+      "holds_value": true
+     },
+     "TRAINING NON-EVENTS": {
+      "printed": [
+       "1631",
+       "3814"
+      ],
+      "own_quantiles": [
+       1631,
+       3814
+      ],
+      "equal": true,
+      "holds_value": true
+     },
+     "EPV ACHIEVED": {
+      "printed": [
+       "20.0",
+       "20.0"
+      ],
+      "own_quantiles": [
+       20.003933739749336,
+       20.034008480439663
+      ],
+      "equal": true,
+      "holds_value": true
+     }
+    }
+   },
+   {
+    "design": "Fine-tuning, ImageNet, defaults",
+    "reproduction_equals_engine": true,
+    "events_plus_nonevents_every_draw": true,
+    "cards": {
+     "TRAINING EVENTS (POSITIVES)": {
+      "printed": [
+       "226",
+       "255"
+      ],
+      "own_quantiles": [
+       226,
+       255
+      ],
+      "equal": true,
+      "holds_value": true
+     },
+     "TRAINING NON-EVENTS": {
+      "printed": [
+       "1645",
+       "3835"
+      ],
+      "own_quantiles": [
+       1645,
+       3835
+      ],
+      "equal": true,
+      "holds_value": true
+     },
+     "EPV ACHIEVED": {
+      "printed": [
+       "20.0",
+       "20.0"
+      ],
+      "own_quantiles": [
+       20.003874965840833,
+       20.042769796582817
+      ],
+      "equal": true,
+      "holds_value": true
+     }
+    }
+   },
+   {
+    "design": "Fine-tuning, ImageNet, riley",
+    "reproduction_equals_engine": true,
+    "events_plus_nonevents_every_draw": true,
+    "cards": {
+     "TRAINING EVENTS (POSITIVES)": {
+      "printed": [
+       "117",
+       "252"
+      ],
+      "own_quantiles": [
+       117,
+       252
+      ],
+      "equal": true,
+      "holds_value": true
+     },
+     "TRAINING NON-EVENTS": {
+      "printed": [
+       "821",
+       "1014"
+      ],
+      "own_quantiles": [
+       821,
+       1014
+      ],
+      "equal": true,
+      "holds_value": true
+     },
+     "EPV ACHIEVED": {
+      "printed": [
+       "9.9",
+       "20.8"
+      ],
+      "own_quantiles": [
+       9.91170766702625,
+       20.83837468425518
+      ],
+      "equal": true,
+      "holds_value": true
+     }
+    }
+   },
+   {
+    "design": "Fine-tuning, ImageNet, curve",
+    "reproduction_equals_engine": true,
+    "events_plus_nonevents_every_draw": true,
+    "cards": {
+     "TRAINING EVENTS (POSITIVES)": {
+      "printed": [
+       "29",
+       "953"
+      ],
+      "own_quantiles": [
+       29,
+       953
+      ],
+      "equal": true,
+      "holds_value": true
+     },
+     "TRAINING NON-EVENTS": {
+      "printed": [
+       "163",
+       "4687"
+      ],
+      "own_quantiles": [
+       163,
+       4687
+      ],
+      "equal": true,
+      "holds_value": true
+     },
+     "EPV ACHIEVED": {
+      "printed": [
+       "2.4",
+       "78.5"
+      ],
+      "own_quantiles": [
+       2.397396752087132,
+       78.5176993666412
+      ],
+      "equal": true,
+      "holds_value": true
+     }
+    }
+   },
+   {
+    "design": "Fine-tuning, ImageNet, cper",
+    "reproduction_equals_engine": true,
+    "events_plus_nonevents_every_draw": true,
+    "cards": {
+     "TRAINING EVENTS (POSITIVES)": {
+      "printed": [
+       "225",
+       "255"
+      ],
+      "own_quantiles": [
+       225,
+       255
+      ],
+      "equal": true,
+      "holds_value": true
+     },
+     "TRAINING NON-EVENTS": {
+      "printed": [
+       "1631",
+       "3814"
+      ],
+      "own_quantiles": [
+       1631,
+       3814
+      ],
+      "equal": true,
+      "holds_value": true
+     },
+     "EPV ACHIEVED": {
+      "printed": [
+       "20.0",
+       "20.0"
+      ],
+      "own_quantiles": [
+       20.003933739749336,
+       20.034008480439663
+      ],
+      "equal": true,
+      "holds_value": true
+     }
+    }
+   },
+   {
+    "design": "Fine-tuning, foundation model, defaults",
+    "reproduction_equals_engine": true,
+    "events_plus_nonevents_every_draw": true,
+    "cards": {
+     "TRAINING EVENTS (POSITIVES)": {
+      "printed": [
+       "226",
+       "255"
+      ],
+      "own_quantiles": [
+       226,
+       255
+      ],
+      "equal": true,
+      "holds_value": true
+     },
+     "TRAINING NON-EVENTS": {
+      "printed": [
+       "1645",
+       "3835"
+      ],
+      "own_quantiles": [
+       1645,
+       3835
+      ],
+      "equal": true,
+      "holds_value": true
+     },
+     "EPV ACHIEVED": {
+      "printed": [
+       "20.0",
+       "20.0"
+      ],
+      "own_quantiles": [
+       20.003874965840833,
+       20.042769796582817
+      ],
+      "equal": true,
+      "holds_value": true
+     }
+    }
+   },
+   {
+    "design": "Fine-tuning, foundation model, riley",
+    "reproduction_equals_engine": true,
+    "events_plus_nonevents_every_draw": true,
+    "cards": {
+     "TRAINING EVENTS (POSITIVES)": {
+      "printed": [
+       "117",
+       "252"
+      ],
+      "own_quantiles": [
+       117,
+       252
+      ],
+      "equal": true,
+      "holds_value": true
+     },
+     "TRAINING NON-EVENTS": {
+      "printed": [
+       "821",
+       "1007"
+      ],
+      "own_quantiles": [
+       821,
+       1007
+      ],
+      "equal": true,
+      "holds_value": true
+     },
+     "EPV ACHIEVED": {
+      "printed": [
+       "9.9",
+       "20.8"
+      ],
+      "own_quantiles": [
+       9.91170766702625,
+       20.83837468425518
+      ],
+      "equal": true,
+      "holds_value": true
+     }
+    }
+   },
+   {
+    "design": "Fine-tuning, foundation model, curve",
+    "reproduction_equals_engine": true,
+    "events_plus_nonevents_every_draw": true,
+    "cards": {
+     "TRAINING EVENTS (POSITIVES)": {
+      "printed": [
+       "11",
+       "13"
+      ],
+      "own_quantiles": [
+       11,
+       13
+      ],
+      "equal": true,
+      "holds_value": true
+     },
+     "TRAINING NON-EVENTS": {
+      "printed": [
+       "42",
+       "102"
+      ],
+      "own_quantiles": [
+       42,
+       102
+      ],
+      "equal": true,
+      "holds_value": true
+     },
+     "EPV ACHIEVED": {
+      "printed": [
+       "1.0",
+       "1.0"
+      ],
+      "own_quantiles": [
+       1.0017398379619569,
+       1.0465709266655292
+      ],
+      "equal": true,
+      "holds_value": true
+     }
+    }
+   },
+   {
+    "design": "Fine-tuning, foundation model, cper",
+    "reproduction_equals_engine": true,
+    "events_plus_nonevents_every_draw": true,
+    "cards": {
+     "TRAINING EVENTS (POSITIVES)": {
+      "printed": [
+       "225",
+       "255"
+      ],
+      "own_quantiles": [
+       225,
+       255
+      ],
+      "equal": true,
+      "holds_value": true
+     },
+     "TRAINING NON-EVENTS": {
+      "printed": [
+       "1631",
+       "3814"
+      ],
+      "own_quantiles": [
+       1631,
+       3814
+      ],
+      "equal": true,
+      "holds_value": true
+     },
+     "EPV ACHIEVED": {
+      "printed": [
+       "20.0",
+       "20.0"
+      ],
+      "own_quantiles": [
+       20.003933739749336,
+       20.034008480439663
+      ],
+      "equal": true,
+      "holds_value": true
+     }
+    }
+   }
+  ],
+  "build_sha256": [
+   "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+  ]
+ },
+ "observed_events_sim": {
+  "designs": 124,
+  "B": 20000,
+  "expected_below_floor": [],
+  "sim_mean_outside_3mcse": [],
+  "sim_mean_outside_3mcse_mechanism2": [],
+  "floor_sets_size_designs": 97,
+  "P_range_floor_sets_size_m1": [
+   0.502484119003504,
+   0.59446788002171
+  ],
+  "P_range_floor_sets_size_m2": [
+   0.51817526235023,
+   0.999999998899236
+  ],
+  "P_range_floor_sets_size_m2_censored": [
+   0.663714470753401,
+   0.999999998899236
+  ],
+  "floor_sets_size_uncensored_designs": 8,
+  "P_range_floor_not_binding_m1": [
+   0.999999999999883,
+   1.0
+  ],
+  "defaults": {
+   "total": "2625",
+   "floor_effective_events": "200",
+   "threshold_observed_events": "240",
+   "exact_expected_observed": "240.075",
+   "exact_expected_effective": "200.0625",
+   "sim_mean_effective": "200.190541666667",
+   "mcse_mean_effective": "0.0832204531535161",
+   "exact_P_reach_floor": "0.512913778416649",
+   "sim_P_reach_floor": "0.51855",
+   "mcse_P": "0.0035330998959837",
+   "exact_p025_epv": "17.75",
+   "sim_p025_epv": "17.75"
+  },
+  "defaults_m2": {
+   "exact_expected_observed": "252.202171809125",
+   "exact_expected_effective": "210.168476507604",
+   "exact_P_reach_floor": "0.809924254368213",
+   "sim_P_reach_floor": "0.8171",
+   "mcse_P": "0.00273356534584414",
+   "exact_p025_epv": "18.6666666666667"
+  },
+  "size_0.90": {
+   "enriched_defaults": {
+    "id": "cards-training-wsi-defaults",
+    "planned_total": 2625,
+    "total": 2824,
+    "patients": [
+     1912,
+     638,
+     274
+    ],
+    "P": 0.902803797644647,
+    "ratio": 1.07580952380952
+   },
+   "natural_20_events_per_parameter": {
+    "id": "grid-350",
+    "planned_total": 1455,
+    "total": 1566,
+    "P": 0.901697888340033,
+    "ratio": 1.07628865979381,
+    "P_planned": 0.513054415519025
+   }
+  },
+  "mechanism2_check": {
+   "design": "cards-training-wsi-defaults",
+   "training_sets": 2000,
+   "seed": 20261126,
+   "patients": [
+    1778,
+    593,
+    254
+   ],
+   "pi": [
+    0.05,
+    0.15,
+    0.35
+   ],
+   "c": [
+    0.1,
+    0.1,
+    0.1
+   ],
+   "lambda": [
+    0.0512932943875506,
+    0.162518929497775,
+    0.430782916092454
+   ],
+   "mu": [
+    0.108185812080074,
+    0.114489026579513,
+    0.130686857723542
+   ],
+   "closed_form_expected_observed": 252.202171809125,
+   "simulated_mean_observed": 252.6185,
+   "mcse": 0.326372851956542,
+   "within_3mcse": true,
+   "simulated_fraction_censored_before_T_without_event": [
+    0.100032339707537,
+    0.100102023608769,
+    0.100647637795276
+   ],
+   "mcse_fraction": [
+    0.0001601632932737,
+    0.000272790573603741,
+    0.000411033234605386
+   ]
+  }
+ }
+}

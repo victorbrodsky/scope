@@ -1,0 +1,18 @@
+{
+ "study": "c",
+ "protocol": "validation/c-weighted-kappa/protocol.md",
+ "protocol_sha256_registered": "e86b216329624ca321d5bbcbaedfad2d543bc74061056a8874bfb03713fb76df",
+ "registration_tag": "prereg-93.36-final",
+ "build_sha256": {
+  "readable": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341",
+  "minified": "5b412123f17272a36cfa3e01b18695a34c8bae7fcbee50b05f6a8ef4100f66e7"
+ },
+ "started_utc": "2026-12-01T05:59:22Z",
+ "finished_utc": "2026-12-01T06:42:02Z",
+ "git_commit": "473bc152d5dd0a28c9d9bcd50910bababf48e812",
+ "software": {
+  "R": "Rscript (R) version 4.6.1 (2026-06-24)",
+  "node": "v24.20.0",
+  "python": "3.15.1"
+ }
+}

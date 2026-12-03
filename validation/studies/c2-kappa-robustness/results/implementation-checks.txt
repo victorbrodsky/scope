@@ -1,0 +1,14 @@
+Implementation checks, validation study (c2). 2026-12-02 21:46:49 CST; outputs in validation/studies/c2-kappa-robustness/results
+
+1. Page reading: 22 designs, version 93.360, controls and specification equal to designs.json and simulated plan status ok in all; build SHA-256 af45e6a915097546f9d5e6563dee278c0a62e1528b221b284e992824460b7278 = the readable build of freeze/manifest-v93.360.tsv
+2. Study c's reading of the same build (af45e6a915097546f9d5e6563dee278c0a62e1528b221b284e992824460b7278): n, critical value (full precision), its order-statistic index, the reference tables and their critical values, and the planning specification identical in 22 of 22 designs
+3. Reference tables of the critical value (44 plans: validation and drift check): the page's tables follow the rule and its critical value is their largest in all but 0
+   drift checks read: 22 designs, Detect objective, controls equal to designs.json, simulated plan status ok in all; counts 426 to 3363; modes large: 12, search: 10
+4. Tables: 792 (781 constructible, 11 not constructible: F06 primary D1 null, F07 primary D1 null, F10 primary D1 null, F11 primary D1 null, F12 primary D1 alternative, F12 primary D1 null, F12 drift D1 null, F14 primary D1 null, F15 primary D1 null, C02 primary D1 null, E02 primary D1 null)
+   largest |sum - 1| 2.22e-16; smallest cell 0; largest |kappa_w - target| 3.8e-14; largest |reference shares - stated shares| 3.33e-11
+   symmetric patterns: largest |P - t(P)| 0; adjacent only: largest mass two or more grades apart 0; two or more apart: largest mass one grade apart 0
+   directional patterns: largest |share of disagreements in the stated direction - 0.8| 5.16e-13
+5. Control tables: latent correlation against study c's data-generating tables (results/cells.csv, dgm_rho): largest |difference| 4.44e-16 over 26 latent-normal cells
+6. Shifted threshold table at shift 0 against study c's latent_table_mvt, 4 share vectors x 3 correlations: largest |difference| 5.55e-17
+7. Mirror identity (equal shares): under-grading table against the over-grading table with the grade order reversed, 24 pairs: largest |difference| 9.78e-11
+8. kappa_w and its Fleiss-Cohen-Everitt SE against DescTools::CohenKappa 0.99.60, 60 random tables: largest |kappa difference| 6.66e-16; largest |SE difference| 5e-16

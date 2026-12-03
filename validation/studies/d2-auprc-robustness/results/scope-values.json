@@ -1,0 +1,1130 @@
+{
+ "generated": "2026-12-03T04:14:54.409Z",
+ "builds": {
+  "index.html": {
+   "sha256": "21be6acb6befb14739bd5eabb42bf7043dfd3199db5275b3a8302b13e5f9dc74"
+  },
+  "pathology-ai-sample-size-calculator.html": {
+   "sha256": "af45e6a915097546f9d5e6563dee278c0a62e1528b221b284e992824460b7278"
+  }
+ },
+ "designs": [
+  {
+   "id": "E1",
+   "style": "fda",
+   "sampling": "enriched",
+   "a1": 0.97,
+   "a0": 0.87,
+   "vm": "binormal",
+   "note": "the default",
+   "parity": true,
+   "parityDifferences": [],
+   "scope": {
+    "version": "93.360",
+    "status": "ok",
+    "nTotal": 213.0526315789474,
+    "perRowEval": [
+     91.99999999999999,
+     91.99999999999999
+    ],
+    "alpha": 0.025,
+    "power": 0.9,
+    "W": 0.05,
+    "style": "fda",
+    "sampling": "enriched",
+    "AUPRC_1": 0.97,
+    "AUPRC_0": 0.87,
+    "varianceModel": "binormal",
+    "boydN": null,
+    "simStatus": "ok",
+    "key": "ap#ap|fda3|0.97000000|0.87000000|0.50000000|1.00000000|1.95996399|0.900000",
+    "rec": {
+     "key": "ap|fda3|0.97000000|0.87000000|0.50000000|1.00000000|1.95996399|0.900000",
+     "slot": 0,
+     "cap": false,
+     "alg": "ap-sim-3",
+     "status": "ok",
+     "mode": "search",
+     "n": 92,
+     "n0": 36.53783300747989,
+     "nFloor": 0,
+     "floorSet": false,
+     "ratio": 2.5179380501620363,
+     "bumps": 2,
+     "binds": "simulation",
+     "power": 0.9142,
+     "powerLo": 0.9085504560920603,
+     "powerHi": 0.9195314396576713,
+     "size": 0.021275,
+     "sizeMcse": 0.0007214979967920908,
+     "sizeLo": 0.01990618139639432,
+     "sizeHi": 0.022735759892585628,
+     "sizeSd": 0.5,
+     "sizePlan": 0.00145,
+     "sizePlanMcse": 0.00019025624168473424,
+     "alpha1": 0.02499993086840613,
+     "crit": 3.1103740112971554,
+     "critEach": [
+      3.1103740112971554,
+      3.005882374666395,
+      2.915595601087908,
+      2.695335112149265,
+      2.5043181965459573
+     ],
+     "critSd": 0.5,
+     "refSd": [
+      0.5,
+      0.59,
+      0.71,
+      0.84,
+      1
+     ],
+     "refFamily": "bilogistic",
+     "critRule": "simulated-null-order-statistic",
+     "critIndex": 24463,
+     "nullReps": 25000,
+     "statistic": "studentized-logit-jackknife",
+     "powerLooks": 3,
+     "acceptedLook": 3,
+     "assurance": {
+      "nullQuantile": 0.99,
+      "power": 0.975
+     },
+     "minimumProven": false,
+     "reps": {
+      "sel": 4000,
+      "selNul": 4000,
+      "fin": 10000,
+      "nul": 25000,
+      "size": 40000
+     },
+     "seed": 20261109,
+     "shapeCheck": {
+      "count": 92,
+      "cases": 184,
+      "studies": 5000,
+      "crit": 3.1103740112971554,
+      "rule": "plain (1 - alpha) quantile of T and its upper Monte-Carlo bound (the order statistic 2.576 binomial SDs above it); a shape whose bound reaches the critical value enters the maximum",
+      "shapes": [
+       {
+        "sd": 1.41,
+        "quantile": 2.1225164363761206,
+        "upper": 2.2697720627120335,
+        "binds": false
+       },
+       {
+        "sd": 2,
+        "quantile": 1.9336869841601605,
+        "upper": 2.057042878321156,
+        "binds": false
+       }
+      ],
+      "binds": []
+     },
+     "shapeAdded": [],
+     "shapeRounds": [
+      {
+       "shapes": [
+        0.5,
+        0.59,
+        0.71,
+        0.84,
+        1
+       ],
+       "crit": 3.1103740112971554,
+       "n": 92,
+       "binds": []
+      }
+     ],
+     "shapeRange": [
+      0.5,
+      2
+     ],
+     "shapeGrid": [
+      0.5,
+      0.59,
+      0.71,
+      0.84,
+      1,
+      1.41,
+      2
+     ]
+    },
+    "methods": "To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the reference standard, we sized the study as follows. The minimum sample size was determined for a non-inferiority test of the area under the precision-recall curve (AUPRC), anticipated 0.97 against the floor 0.87, one-sided α = 0.025, and 90% power (1 − β). The estimate is the area under the interpolated precision-recall curve (Davis & Goadrich 2006; Keilwagen, Grosse & Grau 2014), and its variance is planned under the binormal score model (positive and negative scores normal with equal variances, the equal-variance case of the conventional binormal ROC model; Dorfman & Alf 1969), the separation chosen so that the AUPRC at the prevalence 0.5 equals each planned value, from the large-sample (influence-function) variance of the logit-transformed estimate at 1 negative case per positive case. The large-sample count of positive cases is n = (z_α√V₀ + z_β√V₁)²/(logit AUPRC₁ − logit AUPRC₀)², V₀ and V₁ the variances at the floor and at the anticipated AUPRC (the two-variance form of Obuchowski 1998); the planned test is studentized: a study passes when the statistic T = [logit Â − logit AUPRC₀]·Â(1 − Â)/√V̂ exceeds a critical value c, with Â the estimate and V̂ its jackknife variance (each case left out in turn; with the class counts fixed by the design the positive and the negative cases each on their own, Arvesen 1969; the jackknife errs toward overstating a variance, Efron & Stein 1981), so that the standard error comes from the study's own scores and not from the planning model; c is the largest of the (1 − α) points of T simulated under the floor at the planned counts for the bilogistic score shapes of the score-shape range 0.5 to 2 (an input of the plan) from its lowest ratio up to equal spreads (logistic scores within each class, the positive scores 0.5, 0.59, 0.71, 0.84 and 1 times as spread as the negative scores), each placed above its point by an allowance for the Monte-Carlo error of the simulation, so that the type I error does not rest on the planning model (such shapes bounded the null distribution of T in simulations of binormal and bilogistic scores whose spreads differ by up to a factor of 2, bi-exponential scores, mixtures and rounded scores; the shapes of the range with the positive scores more spread make the test conservative, are checked at the planned count and enter the maximum only when one comes within its Monte-Carlo error of c: these are the shapes of the score-shape range 0.5 to 2 from its lowest ratio up to equal spreads (ratio 1); the shapes with the positive scores more spread (ratios 1.41 and 2) make the test conservative and were checked at the planned count with 5,000 null studies each, none coming within its Monte-Carlo error of c (upper bounds of their (1 − α) points 2.270 and 2.057)); and the count is one at which a seeded simulation of that test under the binormal planning model is shown to reach the target power (a search, then a check on simulated studies that the search had not used; Burton et al. 2006; Morris et al. 2019) (92 positive cases: c = 3.110, each value order statistic 24,463 of 25,000 statistics simulated at the floor, set by the spread ratio 0.5 (99% assurance that the type I error under none of these shapes exceeds the one-sided test level α_test = 0.025); simulated power 0.914 under the planning model on 10,000 further studies, above the target by an exact binomial test (97.5% assurance over the 3 counts tried); type I error 0.021 under the shape that sets c and 0.001 under the planning model (Monte-Carlo error 0.001) on further null studies; not proven to be the smallest such count). A study with every positive case scored above every negative case (Â = 1, V̂ = 0) passes; the glossary entry on the AUPRC variance model gives an R script that computes Â, V̂ and T. The type I error is held under every score shape of the reference family and was checked by simulation for others; the power is stated under the binormal planning model, and with other score shapes the power differs (it is lower when the positive scores are less spread than the negative scores), so the protocol should say how the planning values were chosen. The AUPRC endpoint was sized as a single claim, tested at the full one-sided α; no multiplicity adjustment was applied. Sample sizes count independent specimens; the entered within-part image-patch correlation (ρ_patch = 0.84) was not applied to the validation or verification requirement. Expected performance is agreement against the specified reference standard. If that standard is not the best available method for establishing the target condition (a non-reference standard in the terms of the US FDA 2007 statistical guidance on diagnostic tests), the estimates are reported as positive and negative percent agreement with it rather than as sensitivity and specificity. Under enriched sampling each claim is measured on a balanced case mix (a positive fraction of 0.5 per claim), which gives each class enough positives to be measured precisely. Because the area under the precision-recall curve depends on prevalence, the anticipated value and the estimate describe that study case mix rather than the intended-use population; a value for the intended-use population is obtained by recomputing the metric at its prevalence from the estimated ROC curve (Davis & Goadrich 2006; Saito & Rehmsmeier 2015). A held-out calibration set of p_calib = 0.10 times the evaluation cohort was added for post-hoc calibration of the deployed model (Platt, isotonic or conformal calibration), not reused for the primary accuracy inference (the cohort multiplied by 1 + p_calib = 1.10; Vovk 2005; Angelopoulos & Bates 2023); a locked model without post-hoc calibration needs no such reservation (p_calib = 0). To accommodate a pre-specified dropout rate d = 0.05, the required enrollment was inflated as n_enrolled = n_required/(1 − d), each class's count rounded up to a whole case. Operational minimums of evaluable cases were applied before the design effect, dropout and calibration reservation: 30 cases per class, 30 positive and 30 negative cases per class and 60 cases in total. These minimums are calculator conventions, not regulatory requirements. Under enriched sampling, this yields a total minimum cohort of 214 cases (per-class minimum (AUPRC): 92); a first-order (delta-method) approximation to the 95% uncertainty interval is 147 – 371 (Oehlert 1992); it moves one input at a time, so it can understate the spread where two inputs bind together, and the simulation that replaces it draws them jointly. Enriched recruitment fixes the per-class analyzed quotas; the number of cases screened to fill them may be larger. Predictive values are descriptive at the prevalence 0.500 (the entered class prevalence), reported only if sensitivity and specificity transport to that population; no interval is planned for them, because enriched sampling does not reproduce the target prevalence in the sample. These values did not determine the sample size. Calculations were performed in S.C.O.P.E. version 93.360.\n",
+    "pageErrors": []
+   }
+  },
+  {
+   "id": "E1B",
+   "style": "fda",
+   "sampling": "enriched",
+   "a1": 0.97,
+   "a0": 0.87,
+   "vm": "boyd",
+   "note": "Boyd-Eng-Page variance model",
+   "parity": true,
+   "parityDifferences": [],
+   "scope": {
+    "version": "93.360",
+    "status": "ok",
+    "nTotal": 338.1052631578948,
+    "perRowEval": [
+     146,
+     146
+    ],
+    "alpha": 0.025,
+    "power": 0.9,
+    "W": 0.05,
+    "style": "fda",
+    "sampling": "enriched",
+    "AUPRC_1": 0.97,
+    "AUPRC_0": 0.87,
+    "varianceModel": "boyd",
+    "boydN": 145.53416160326495,
+    "simStatus": "ok",
+    "key": "ap#ap|fda3|0.97000000|0.87000000|0.50000000|1.00000000|1.95996399|0.900000|f146",
+    "rec": {
+     "key": "ap|fda3|0.97000000|0.87000000|0.50000000|1.00000000|1.95996399|0.900000|f146",
+     "slot": 0,
+     "cap": false,
+     "alg": "ap-sim-3",
+     "status": "ok",
+     "mode": "search",
+     "n": 146,
+     "n0": 36.53783300747989,
+     "nFloor": 146,
+     "floorSet": true,
+     "ratio": 3.9958582100397533,
+     "bumps": 0,
+     "binds": "simulation",
+     "power": 0.994,
+     "powerLo": 0.9922851325032213,
+     "powerHi": 0.9953354771065502,
+     "size": 0.0214,
+     "sizeMcse": 0.001023280020326792,
+     "sizeLo": 0.019484404052283986,
+     "sizeHi": 0.02349941286061935,
+     "sizeSd": 0.5,
+     "sizePlan": 0.00555,
+     "sizePlanMcse": 0.0005253188317583903,
+     "alpha1": 0.02499993086840613,
+     "crit": 2.7066596601835333,
+     "critEach": [
+      2.7066596601835333,
+      2.663206325235599,
+      2.6534195305208526,
+      2.530156488023674,
+      2.435616204553537
+     ],
+     "critSd": 0.5,
+     "refSd": [
+      0.5,
+      0.59,
+      0.71,
+      0.84,
+      1
+     ],
+     "refFamily": "bilogistic",
+     "critRule": "simulated-null-order-statistic",
+     "critIndex": 19568,
+     "nullReps": 20000,
+     "statistic": "studentized-logit-jackknife",
+     "powerLooks": 1,
+     "acceptedLook": 1,
+     "assurance": {
+      "nullQuantile": 0.99,
+      "power": 0.975
+     },
+     "minimumProven": false,
+     "reps": {
+      "sel": 4000,
+      "selNul": 4000,
+      "fin": 10000,
+      "nul": 20000,
+      "size": 20000
+     },
+     "seed": 20261109,
+     "shapeCheck": {
+      "count": 146,
+      "cases": 292,
+      "studies": 4000,
+      "crit": 2.7066596601835333,
+      "rule": "plain (1 - alpha) quantile of T and its upper Monte-Carlo bound (the order statistic 2.576 binomial SDs above it); a shape whose bound reaches the critical value enters the maximum",
+      "shapes": [
+       {
+        "sd": 1.41,
+        "quantile": 2.1401484015283496,
+        "upper": 2.281684676322411,
+        "binds": false
+       },
+       {
+        "sd": 2,
+        "quantile": 2.0189868199137346,
+        "upper": 2.1270855657194367,
+        "binds": false
+       }
+      ],
+      "binds": []
+     },
+     "shapeAdded": [],
+     "shapeRounds": [
+      {
+       "shapes": [
+        0.5,
+        0.59,
+        0.71,
+        0.84,
+        1
+       ],
+       "crit": 2.7066596601835333,
+       "n": 146,
+       "binds": []
+      }
+     ],
+     "shapeRange": [
+      0.5,
+      2
+     ],
+     "shapeGrid": [
+      0.5,
+      0.59,
+      0.71,
+      0.84,
+      1,
+      1.41,
+      2
+     ]
+    },
+    "methods": "To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the reference standard, we sized the study as follows. The minimum sample size was determined for a non-inferiority test of the area under the precision-recall curve (AUPRC), anticipated 0.97 against the floor 0.87, one-sided α = 0.025, and 90% power (1 − β). The estimate is the area under the interpolated precision-recall curve (Davis & Goadrich 2006; Keilwagen, Grosse & Grau 2014), and its variance is planned under the binormal score model (positive and negative scores normal with equal variances, the equal-variance case of the conventional binormal ROC model; Dorfman & Alf 1969), the separation chosen so that the AUPRC at the prevalence 0.5 equals each planned value, from the large-sample (influence-function) variance of the logit-transformed estimate at 1 negative case per positive case. With the Boyd-Eng-Page variance model selected, the count is at least the count of that bound, (z_α + z_β)²/[AUPRC₁(1 − AUPRC₁)(logit AUPRC₁ − logit AUPRC₀)²] = 145.5 positive cases (Boyd, Eng & Page 2013), a conservative count because that variance counts only the positive cases, and here it sets the count; the study is analyzed with the test below, whose critical value and power are simulated at the count the plan takes. The large-sample count of positive cases is n = (z_α√V₀ + z_β√V₁)²/(logit AUPRC₁ − logit AUPRC₀)², V₀ and V₁ the variances at the floor and at the anticipated AUPRC (the two-variance form of Obuchowski 1998); the planned test is studentized: a study passes when the statistic T = [logit Â − logit AUPRC₀]·Â(1 − Â)/√V̂ exceeds a critical value c, with Â the estimate and V̂ its jackknife variance (each case left out in turn; with the class counts fixed by the design the positive and the negative cases each on their own, Arvesen 1969; the jackknife errs toward overstating a variance, Efron & Stein 1981), so that the standard error comes from the study's own scores and not from the planning model; c is the largest of the (1 − α) points of T simulated under the floor at the planned counts for the bilogistic score shapes of the score-shape range 0.5 to 2 (an input of the plan) from its lowest ratio up to equal spreads (logistic scores within each class, the positive scores 0.5, 0.59, 0.71, 0.84 and 1 times as spread as the negative scores), each placed above its point by an allowance for the Monte-Carlo error of the simulation, so that the type I error does not rest on the planning model (such shapes bounded the null distribution of T in simulations of binormal and bilogistic scores whose spreads differ by up to a factor of 2, bi-exponential scores, mixtures and rounded scores; the shapes of the range with the positive scores more spread make the test conservative, are checked at the planned count and enter the maximum only when one comes within its Monte-Carlo error of c: these are the shapes of the score-shape range 0.5 to 2 from its lowest ratio up to equal spreads (ratio 1); the shapes with the positive scores more spread (ratios 1.41 and 2) make the test conservative and were checked at the planned count with 4,000 null studies each, none coming within its Monte-Carlo error of c (upper bounds of their (1 − α) points 2.282 and 2.127)); and the count is one at which a seeded simulation of that test under the binormal planning model is shown to reach the target power (a search, then a check on simulated studies that the search had not used; Burton et al. 2006; Morris et al. 2019) (146 positive cases: c = 2.707, each value order statistic 19,568 of 20,000 statistics simulated at the floor, set by the spread ratio 0.5 (99% assurance that the type I error under none of these shapes exceeds the one-sided test level α_test = 0.025); a minimum count sets the cohort, so c and the power are simulated at that count; simulated power 0.994 under the planning model on 10,000 further studies, above the target by an exact binomial test (97.5% assurance over the one count tried); type I error 0.021 under the shape that sets c and 0.006 under the planning model (Monte-Carlo error 0.001) on further null studies; not proven to be the smallest such count). A study with every positive case scored above every negative case (Â = 1, V̂ = 0) passes; the glossary entry on the AUPRC variance model gives an R script that computes Â, V̂ and T. The type I error is held under every score shape of the reference family and was checked by simulation for others; the power is stated under the binormal planning model, and with other score shapes the power differs (it is lower when the positive scores are less spread than the negative scores), so the protocol should say how the planning values were chosen. The AUPRC endpoint was sized as a single claim, tested at the full one-sided α; no multiplicity adjustment was applied. Sample sizes count independent specimens; the entered within-part image-patch correlation (ρ_patch = 0.84) was not applied to the validation or verification requirement. Expected performance is agreement against the specified reference standard. If that standard is not the best available method for establishing the target condition (a non-reference standard in the terms of the US FDA 2007 statistical guidance on diagnostic tests), the estimates are reported as positive and negative percent agreement with it rather than as sensitivity and specificity. Under enriched sampling each claim is measured on a balanced case mix (a positive fraction of 0.5 per claim), which gives each class enough positives to be measured precisely. Because the area under the precision-recall curve depends on prevalence, the anticipated value and the estimate describe that study case mix rather than the intended-use population; a value for the intended-use population is obtained by recomputing the metric at its prevalence from the estimated ROC curve (Davis & Goadrich 2006; Saito & Rehmsmeier 2015). A held-out calibration set of p_calib = 0.10 times the evaluation cohort was added for post-hoc calibration of the deployed model (Platt, isotonic or conformal calibration), not reused for the primary accuracy inference (the cohort multiplied by 1 + p_calib = 1.10; Vovk 2005; Angelopoulos & Bates 2023); a locked model without post-hoc calibration needs no such reservation (p_calib = 0). To accommodate a pre-specified dropout rate d = 0.05, the required enrollment was inflated as n_enrolled = n_required/(1 − d), each class's count rounded up to a whole case. Operational minimums of evaluable cases were applied before the design effect, dropout and calibration reservation: 30 cases per class, 30 positive and 30 negative cases per class and 60 cases in total. These minimums are calculator conventions, not regulatory requirements. Under enriched sampling, this yields a total minimum cohort of 340 cases (per-class minimum (AUPRC): 146); a first-order (delta-method) approximation to the 95% uncertainty interval is 315 – 590 (Oehlert 1992); it moves one input at a time, so it can understate the spread where two inputs bind together, and the simulation that replaces it draws them jointly. Enriched recruitment fixes the per-class analyzed quotas; the number of cases screened to fill them may be larger. Predictive values are descriptive at the prevalence 0.500 (the entered class prevalence), reported only if sensitivity and specificity transport to that population; no interval is planned for them, because enriched sampling does not reproduce the target prevalence in the sample. These values did not determine the sample size. Calculations were performed in S.C.O.P.E. version 93.360.\n",
+    "pageErrors": []
+   }
+  },
+  {
+   "id": "E3",
+   "style": "fda",
+   "sampling": "enriched",
+   "a1": 0.88,
+   "a0": 0.8,
+   "vm": "binormal",
+   "note": "",
+   "parity": true,
+   "parityDifferences": [],
+   "scope": {
+    "version": "93.360",
+    "status": "ok",
+    "nTotal": 514.1052631578948,
+    "perRowEval": [
+     221.99999999999997,
+     221.99999999999997
+    ],
+    "alpha": 0.025,
+    "power": 0.9,
+    "W": 0.05,
+    "style": "fda",
+    "sampling": "enriched",
+    "AUPRC_1": 0.88,
+    "AUPRC_0": 0.8,
+    "varianceModel": "binormal",
+    "boydN": null,
+    "simStatus": "ok",
+    "key": "ap#ap|fda3|0.88000000|0.80000000|0.50000000|1.00000000|1.95996399|0.900000",
+    "rec": {
+     "key": "ap|fda3|0.88000000|0.80000000|0.50000000|1.00000000|1.95996399|0.900000",
+     "slot": 0,
+     "cap": false,
+     "alg": "ap-sim-3",
+     "status": "ok",
+     "mode": "search",
+     "n": 222,
+     "n0": 155.16273267894448,
+     "nFloor": 0,
+     "floorSet": false,
+     "ratio": 1.4307559306741013,
+     "bumps": 3,
+     "binds": "simulation",
+     "power": 0.9108,
+     "powerLo": 0.9050545704221022,
+     "powerHi": 0.9162299365165498,
+     "size": 0.02005,
+     "sizeMcse": 0.000991160872411739,
+     "sizeLo": 0.018197529220441377,
+     "sizeHi": 0.022086806189813443,
+     "sizeSd": 0.84,
+     "sizePlan": 0.0157,
+     "sizePlanMcse": 0.0008790196243543143,
+     "alpha1": 0.02499993086840613,
+     "crit": 2.3241518817710416,
+     "critEach": [
+      2.062794220273325,
+      2.1780926686411703,
+      2.315743386493424,
+      2.3241518817710416,
+      2.297219474810254
+     ],
+     "critSd": 0.84,
+     "refSd": [
+      0.5,
+      0.59,
+      0.71,
+      0.84,
+      1
+     ],
+     "refFamily": "bilogistic",
+     "critRule": "simulated-null-order-statistic",
+     "critIndex": 19581,
+     "nullReps": 20000,
+     "statistic": "studentized-logit-jackknife",
+     "powerLooks": 4,
+     "acceptedLook": 4,
+     "assurance": {
+      "nullQuantile": 0.99,
+      "power": 0.975
+     },
+     "minimumProven": false,
+     "reps": {
+      "sel": 4000,
+      "selNul": 4000,
+      "fin": 10000,
+      "nul": 20000,
+      "size": 20000
+     },
+     "seed": 20261109,
+     "shapeCheck": {
+      "count": 222,
+      "cases": 444,
+      "studies": 4000,
+      "crit": 2.3241518817710416,
+      "rule": "plain (1 - alpha) quantile of T and its upper Monte-Carlo bound (the order statistic 2.576 binomial SDs above it); a shape whose bound reaches the critical value enters the maximum",
+      "shapes": [
+       {
+        "sd": 1.41,
+        "quantile": 2.100874110347561,
+        "upper": 2.1723971268432174,
+        "binds": false
+       },
+       {
+        "sd": 2,
+        "quantile": 1.9568617039225338,
+        "upper": 2.078924057942595,
+        "binds": false
+       }
+      ],
+      "binds": []
+     },
+     "shapeAdded": [],
+     "shapeRounds": [
+      {
+       "shapes": [
+        0.5,
+        0.59,
+        0.71,
+        0.84,
+        1
+       ],
+       "crit": 2.3241518817710416,
+       "n": 222,
+       "binds": []
+      }
+     ],
+     "shapeRange": [
+      0.5,
+      2
+     ],
+     "shapeGrid": [
+      0.5,
+      0.59,
+      0.71,
+      0.84,
+      1,
+      1.41,
+      2
+     ]
+    },
+    "methods": "To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the reference standard, we sized the study as follows. The minimum sample size was determined for a non-inferiority test of the area under the precision-recall curve (AUPRC), anticipated 0.88 against the floor 0.8, one-sided α = 0.025, and 90% power (1 − β). The estimate is the area under the interpolated precision-recall curve (Davis & Goadrich 2006; Keilwagen, Grosse & Grau 2014), and its variance is planned under the binormal score model (positive and negative scores normal with equal variances, the equal-variance case of the conventional binormal ROC model; Dorfman & Alf 1969), the separation chosen so that the AUPRC at the prevalence 0.5 equals each planned value, from the large-sample (influence-function) variance of the logit-transformed estimate at 1 negative case per positive case. The large-sample count of positive cases is n = (z_α√V₀ + z_β√V₁)²/(logit AUPRC₁ − logit AUPRC₀)², V₀ and V₁ the variances at the floor and at the anticipated AUPRC (the two-variance form of Obuchowski 1998); the planned test is studentized: a study passes when the statistic T = [logit Â − logit AUPRC₀]·Â(1 − Â)/√V̂ exceeds a critical value c, with Â the estimate and V̂ its jackknife variance (each case left out in turn; with the class counts fixed by the design the positive and the negative cases each on their own, Arvesen 1969; the jackknife errs toward overstating a variance, Efron & Stein 1981), so that the standard error comes from the study's own scores and not from the planning model; c is the largest of the (1 − α) points of T simulated under the floor at the planned counts for the bilogistic score shapes of the score-shape range 0.5 to 2 (an input of the plan) from its lowest ratio up to equal spreads (logistic scores within each class, the positive scores 0.5, 0.59, 0.71, 0.84 and 1 times as spread as the negative scores), each placed above its point by an allowance for the Monte-Carlo error of the simulation, so that the type I error does not rest on the planning model (such shapes bounded the null distribution of T in simulations of binormal and bilogistic scores whose spreads differ by up to a factor of 2, bi-exponential scores, mixtures and rounded scores; the shapes of the range with the positive scores more spread make the test conservative, are checked at the planned count and enter the maximum only when one comes within its Monte-Carlo error of c: these are the shapes of the score-shape range 0.5 to 2 from its lowest ratio up to equal spreads (ratio 1); the shapes with the positive scores more spread (ratios 1.41 and 2) make the test conservative and were checked at the planned count with 4,000 null studies each, none coming within its Monte-Carlo error of c (upper bounds of their (1 − α) points 2.172 and 2.079)); and the count is one at which a seeded simulation of that test under the binormal planning model is shown to reach the target power (a search, then a check on simulated studies that the search had not used; Burton et al. 2006; Morris et al. 2019) (222 positive cases: c = 2.324, each value order statistic 19,581 of 20,000 statistics simulated at the floor, set by the spread ratio 0.84 (99% assurance that the type I error under none of these shapes exceeds the one-sided test level α_test = 0.025); simulated power 0.911 under the planning model on 10,000 further studies, above the target by an exact binomial test (97.5% assurance over the 4 counts tried); type I error 0.020 under the shape that sets c and 0.016 under the planning model (Monte-Carlo error 0.001) on further null studies; not proven to be the smallest such count). A study with every positive case scored above every negative case (Â = 1, V̂ = 0) passes; the glossary entry on the AUPRC variance model gives an R script that computes Â, V̂ and T. The type I error is held under every score shape of the reference family and was checked by simulation for others; the power is stated under the binormal planning model, and with other score shapes the power differs (it is lower when the positive scores are less spread than the negative scores), so the protocol should say how the planning values were chosen. The AUPRC endpoint was sized as a single claim, tested at the full one-sided α; no multiplicity adjustment was applied. Sample sizes count independent specimens; the entered within-part image-patch correlation (ρ_patch = 0.84) was not applied to the validation or verification requirement. Expected performance is agreement against the specified reference standard. If that standard is not the best available method for establishing the target condition (a non-reference standard in the terms of the US FDA 2007 statistical guidance on diagnostic tests), the estimates are reported as positive and negative percent agreement with it rather than as sensitivity and specificity. Under enriched sampling each claim is measured on a balanced case mix (a positive fraction of 0.5 per claim), which gives each class enough positives to be measured precisely. Because the area under the precision-recall curve depends on prevalence, the anticipated value and the estimate describe that study case mix rather than the intended-use population; a value for the intended-use population is obtained by recomputing the metric at its prevalence from the estimated ROC curve (Davis & Goadrich 2006; Saito & Rehmsmeier 2015). A held-out calibration set of p_calib = 0.10 times the evaluation cohort was added for post-hoc calibration of the deployed model (Platt, isotonic or conformal calibration), not reused for the primary accuracy inference (the cohort multiplied by 1 + p_calib = 1.10; Vovk 2005; Angelopoulos & Bates 2023); a locked model without post-hoc calibration needs no such reservation (p_calib = 0). To accommodate a pre-specified dropout rate d = 0.05, the required enrollment was inflated as n_enrolled = n_required/(1 − d), each class's count rounded up to a whole case. Operational minimums of evaluable cases were applied before the design effect, dropout and calibration reservation: 30 cases per class, 30 positive and 30 negative cases per class and 60 cases in total. These minimums are calculator conventions, not regulatory requirements. Under enriched sampling, this yields a total minimum cohort of 516 cases (per-class minimum (AUPRC): 222); a first-order (delta-method) approximation to the 95% uncertainty interval is 186 – 7,248 (Oehlert 1992); it moves one input at a time, so it can understate the spread where two inputs bind together, and the simulation that replaces it draws them jointly. Enriched recruitment fixes the per-class analyzed quotas; the number of cases screened to fill them may be larger. Predictive values are descriptive at the prevalence 0.500 (the entered class prevalence), reported only if sensitivity and specificity transport to that population; no interval is planned for them, because enriched sampling does not reproduce the target prevalence in the sample. These values did not determine the sample size. Calculations were performed in S.C.O.P.E. version 93.360.\n",
+    "pageErrors": []
+   }
+  },
+  {
+   "id": "N1",
+   "style": "fda",
+   "sampling": "natural",
+   "a1": 0.97,
+   "a0": 0.87,
+   "vm": "binormal",
+   "note": "natural sampling, positive share 0.2",
+   "parity": true,
+   "parityDifferences": [],
+   "scope": {
+    "version": "93.360",
+    "status": "ok",
+    "nTotal": 538.4210526315791,
+    "perRowEval": [
+     93.00000000000001,
+     372.00000000000006
+    ],
+    "alpha": 0.025,
+    "power": 0.9,
+    "W": 0.05,
+    "style": "fda",
+    "sampling": "natural",
+    "AUPRC_1": 0.97,
+    "AUPRC_0": 0.87,
+    "varianceModel": "binormal",
+    "boydN": null,
+    "simStatus": "ok",
+    "key": "ap#ap|fda3|0.97000000|0.87000000|0.20000000|4.00000000|1.95996399|0.900000|nat",
+    "rec": {
+     "key": "ap|fda3|0.97000000|0.87000000|0.20000000|4.00000000|1.95996399|0.900000|nat",
+     "slot": 0,
+     "cap": false,
+     "alg": "ap-sim-3",
+     "status": "ok",
+     "mode": "search",
+     "n": 93,
+     "n0": 33.6270892722697,
+     "nFloor": 0,
+     "floorSet": false,
+     "ratio": 2.7656274156530007,
+     "bumps": 2,
+     "binds": "simulation",
+     "power": 0.9302,
+     "powerLo": 0.9250388534805943,
+     "powerHi": 0.9350307543212756,
+     "size": 0.0205,
+     "sizeMcse": 0.0010019917664332377,
+     "sizeLo": 0.018626244326859602,
+     "sizeHi": 0.022557918250944733,
+     "sizeSd": 0.5,
+     "sizePlan": 0.0012,
+     "sizePlanMcse": 0.0002448019607764611,
+     "alpha1": 0.02499993086840613,
+     "crit": 3.013311614099995,
+     "critEach": [
+      3.013311614099995,
+      2.9787736416427473,
+      2.7211512483200364,
+      2.5476644066677947,
+      2.3688311387759513
+     ],
+     "critSd": 0.5,
+     "refSd": [
+      0.5,
+      0.59,
+      0.71,
+      0.84,
+      1
+     ],
+     "refFamily": "bilogistic",
+     "critRule": "simulated-null-order-statistic",
+     "critIndex": 19578,
+     "nullReps": 20000,
+     "statistic": "studentized-logit-jackknife",
+     "powerLooks": 4,
+     "acceptedLook": 3,
+     "assurance": {
+      "nullQuantile": 0.99,
+      "power": 0.975
+     },
+     "minimumProven": false,
+     "reps": {
+      "sel": 4000,
+      "selNul": 4000,
+      "fin": 10000,
+      "nul": 20000,
+      "size": 20000
+     },
+     "seed": 20261109,
+     "natural": true,
+     "classCounts": "binomial",
+     "cases": 465,
+     "positiveShare": 0.2,
+     "estimate": "sample",
+     "noTest": {
+      "rule": "a study with fewer than two positive cases or no negative case has no test and does not pass",
+      "alternative": 0,
+      "null": 0
+     },
+     "shapeCheck": {
+      "count": 93,
+      "cases": 465,
+      "studies": 4000,
+      "crit": 3.013311614099995,
+      "rule": "plain (1 - alpha) quantile of T and its upper Monte-Carlo bound (the order statistic 2.576 binomial SDs above it); a shape whose bound reaches the critical value enters the maximum",
+      "shapes": [
+       {
+        "sd": 1.41,
+        "quantile": 2.0250665279091704,
+        "upper": 2.1254945795986373,
+        "binds": false
+       },
+       {
+        "sd": 2,
+        "quantile": 1.9174232759741774,
+        "upper": 2.030059408980371,
+        "binds": false
+       }
+      ],
+      "binds": []
+     },
+     "shapeAdded": [],
+     "shapeRounds": [
+      {
+       "shapes": [
+        0.5,
+        0.59,
+        0.71,
+        0.84,
+        1
+       ],
+       "crit": 3.013311614099995,
+       "n": 93,
+       "binds": []
+      }
+     ],
+     "shapeRange": [
+      0.5,
+      2
+     ],
+     "shapeGrid": [
+      0.5,
+      0.59,
+      0.71,
+      0.84,
+      1,
+      1.41,
+      2
+     ]
+    },
+    "methods": "To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the reference standard, we sized the study as follows. The minimum sample size was determined for a non-inferiority test of the area under the precision-recall curve (AUPRC), anticipated 0.97 against the floor 0.87, one-sided α = 0.025, and 90% power (1 − β). The estimate is the area under the interpolated precision-recall curve (Davis & Goadrich 2006; Keilwagen, Grosse & Grau 2014), and its variance is planned under the binormal score model (positive and negative scores normal with equal variances, the equal-variance case of the conventional binormal ROC model; Dorfman & Alf 1969), the separation chosen so that the AUPRC at the prevalence 0.2 equals each planned value, from the large-sample (influence-function) variance of the logit-transformed estimate at 4 negative cases per positive case. The large-sample count of positive cases is n = (z_α√V₀ + z_β√V₁)²/(logit AUPRC₁ − logit AUPRC₀)², V₀ and V₁ the variances at the floor and at the anticipated AUPRC (the two-variance form of Obuchowski 1998); the planned test is studentized: a study passes when the statistic T = [logit Â − logit AUPRC₀]·Â(1 − Â)/√V̂ exceeds a critical value c, with Â the estimate and V̂ its jackknife variance (each case left out in turn; under natural sampling all cases together; the jackknife errs toward overstating a variance, Efron & Stein 1981), so that the standard error comes from the study's own scores and not from the planning model; c is the largest of the (1 − α) points of T simulated under the floor at the planned number of cases for the bilogistic score shapes of the score-shape range 0.5 to 2 (an input of the plan) from its lowest ratio up to equal spreads (logistic scores within each class, the positive scores 0.5, 0.59, 0.71, 0.84 and 1 times as spread as the negative scores), each placed above its point by an allowance for the Monte-Carlo error of the simulation, so that the type I error does not rest on the planning model (such shapes bounded the null distribution of T in simulations of binormal and bilogistic scores whose spreads differ by up to a factor of 2, bi-exponential scores, mixtures and rounded scores; the shapes of the range with the positive scores more spread make the test conservative, are checked at the planned count and enter the maximum only when one comes within its Monte-Carlo error of c: these are the shapes of the score-shape range 0.5 to 2 from its lowest ratio up to equal spreads (ratio 1); the shapes with the positive scores more spread (ratios 1.41 and 2) make the test conservative and were checked at the planned count with 4,000 null studies each, none coming within its Monte-Carlo error of c (upper bounds of their (1 − α) points 2.125 and 2.030)); and the count is one at which a seeded simulation of that test under the binormal planning model is shown to reach the target power (a search, then a check on simulated studies that the search had not used; Burton et al. 2006; Morris et al. 2019). Under natural sampling the number of positive cases of the study is random, so every simulated study, under the floor and under the anticipated AUPRC, draws its own from the binomial distribution of the planned number of cases and the positive share; a study with fewer than two positive cases or no negative case has no test and counts as not passing. The estimate of each simulated study is computed on its cases as recruited, without reweighting to the planning prevalence, so the stated power and type I error include the variation of the observed prevalence from study to study (465 cases at a positive share of 0.2, about 93 positive cases expected: c = 3.013, each value order statistic 19,578 of 20,000 statistics simulated at the floor, set by the spread ratio 0.5 (99% assurance that the type I error under none of these shapes exceeds the one-sided test level α_test = 0.025); simulated power 0.930 under the planning model on 10,000 further studies, above the target by an exact binomial test (97.5% assurance over the 4 counts tried); type I error 0.021 under the shape that sets c and 0.001 under the planning model (Monte-Carlo error 0.001) on further null studies; not proven to be the smallest such count). A study with every positive case scored above every negative case (Â = 1, V̂ = 0) passes; the glossary entry on the AUPRC variance model gives an R script that computes Â, V̂ and T. The type I error is held under every score shape of the reference family and was checked by simulation for others; the power is stated under the binormal planning model, and with other score shapes the power differs (it is lower when the positive scores are less spread than the negative scores), so the protocol should say how the planning values were chosen. The AUPRC endpoint was sized as a single claim, tested at the full one-sided α; no multiplicity adjustment was applied. Sample sizes count independent specimens; the entered within-part image-patch correlation (ρ_patch = 0.84) was not applied to the validation or verification requirement. Expected performance is agreement against the specified reference standard. If that standard is not the best available method for establishing the target condition (a non-reference standard in the terms of the US FDA 2007 statistical guidance on diagnostic tests), the estimates are reported as positive and negative percent agreement with it rather than as sensitivity and specificity. A held-out calibration set of p_calib = 0.10 times the evaluation cohort was added for post-hoc calibration of the deployed model (Platt, isotonic or conformal calibration), not reused for the primary accuracy inference (the cohort multiplied by 1 + p_calib = 1.10; Vovk 2005; Angelopoulos & Bates 2023); a locked model without post-hoc calibration needs no such reservation (p_calib = 0). To accommodate a pre-specified dropout rate d = 0.05, the required enrollment was inflated as n_enrolled = n_required/(1 − d), each class's count rounded up to a whole case. Operational minimums of evaluable cases were applied before the design effect, dropout and calibration reservation: 30 cases per class, 30 positive and 30 negative cases per class and 60 cases in total; under natural sampling each class's positives and negatives are its share of the cohort, so the per-class minimum applies to the rarest class or side. These minimums are calculator conventions, not regulatory requirements. Under natural sampling, this yields a total minimum cohort of 539 cases (per-class minimum (AUPRC): 93); a first-order (delta-method) approximation to the 95% uncertainty interval is 345 – 997 (Oehlert 1992); it moves one input at a time, so it can understate the spread where two inputs bind together, and the simulation that replaces it draws them jointly. Class counts are planned expected counts at the anticipated prevalences; no accrual probability has been calculated. Predictive values are descriptive at the prevalence 0.200 (the entered class prevalence), reported only if sensitivity and specificity transport to that population; anticipated Wilson score intervals at the expected test-positive and test-negative counts of the analysis cohort are reported (Wilson 1927; precision of predictive values at expected counts as in Whittle et al. 2025). These values did not determine the sample size. Calculations were performed in S.C.O.P.E. version 93.360.\n",
+    "pageErrors": []
+   }
+  },
+  {
+   "id": "C1",
+   "style": "cap-gold",
+   "sampling": "enriched",
+   "a1": 0.97,
+   "a0": null,
+   "vm": "binormal",
+   "note": "the default",
+   "parity": true,
+   "parityDifferences": [],
+   "scope": {
+    "version": "93.360",
+    "status": "ok",
+    "nTotal": 326.52631578947376,
+    "perRowEval": [
+     141,
+     141
+    ],
+    "alpha": 0.05,
+    "power": 0.8,
+    "W": 0.05,
+    "style": "cap-gold",
+    "sampling": "enriched",
+    "AUPRC_1": 0.97,
+    "AUPRC_0": 0.87,
+    "varianceModel": "binormal",
+    "boydN": null,
+    "simStatus": "ok",
+    "key": "ap#ap|cap3|0.97000000|0.05000000|0.50000000|1.00000000|1.95996399||f30",
+    "rec": {
+     "key": "ap|cap3|0.97000000|0.05000000|0.50000000|1.00000000|1.95996399||f30",
+     "slot": 0,
+     "cap": true,
+     "alg": "ap-cap-3",
+     "metric": "auprc",
+     "status": "ok",
+     "n": 141,
+     "n0": 27.91748341174817,
+     "nFloor": 30,
+     "floorSet": false,
+     "ratio": 5.0505985056183365,
+     "bumps": 2,
+     "binds": "simulation",
+     "W": 0.05,
+     "level": 0.9500001382631877,
+     "qHi": 4.341397631941117,
+     "qLo": 2.0865108837650315,
+     "qHiEach": [
+      4.341397631941117,
+      3.9888952672770497,
+      3.4373408007260844,
+      3.0101356495794214,
+      2.733516301063111,
+      2.20169922202133,
+      2.0766703121232384
+     ],
+     "qLoEach": [
+      1.993423144547299,
+      1.9650919531655193,
+      1.9368203986779586,
+      1.9548509325804797,
+      1.9015060837422484,
+      2.0116073038173963,
+      2.0865108837650315
+     ],
+     "qTable": [
+      {
+       "tail": 0.001,
+       "qU": 5.363152067706219,
+       "qL": 4.95096304770907
+      },
+      {
+       "tail": 0.0025,
+       "qU": 5.185121922467721,
+       "qL": 3.4731092628330504
+      },
+      {
+       "tail": 0.005,
+       "qU": 4.990612807549701,
+       "qL": 3.05094829001391
+      },
+      {
+       "tail": 0.01,
+       "qU": 4.737228475625898,
+       "qL": 2.5568080745944677
+      },
+      {
+       "tail": 0.02499993086840613,
+       "qU": 4.341397631941117,
+       "qL": 2.0865108837650315
+      },
+      {
+       "tail": 0.025,
+       "qU": 4.341397631941117,
+       "qL": 2.0865108837650315
+      },
+      {
+       "tail": 0.05,
+       "qU": 3.867179770371,
+       "qL": 1.68975272537492
+      },
+      {
+       "tail": 0.1,
+       "qU": 3.2349852775126724,
+       "qL": 1.3147113470371756
+      },
+      {
+       "tail": 0.15,
+       "qU": 2.6618849668866336,
+       "qL": 1.05831532921111
+      },
+      {
+       "tail": 0.2,
+       "qU": 2.2026464176206617,
+       "qL": 0.862572897981558
+      },
+      {
+       "tail": 0.25,
+       "qU": 1.8213803706960738,
+       "qL": 0.6657918113816019
+      }
+     ],
+     "qHiSd": 0.5,
+     "qLoSd": 2,
+     "refSd": [
+      0.5,
+      0.59,
+      0.71,
+      0.84,
+      1,
+      1.41,
+      2
+     ],
+     "refFamily": "bilogistic",
+     "shapeRange": [
+      0.5,
+      2
+     ],
+     "multiplierRule": "simulated-pivot-order-statistics",
+     "multiplierIndex": [
+      192,
+      9809
+     ],
+     "studies": 10000,
+     "statistic": "logit-jackknife-pivot",
+     "sigma": 0.3208876329610556,
+     "sigmaUp": 0.3298729971562524,
+     "halfWidth": 0.04967982529638193,
+     "lo": 0.8853388139766587,
+     "hi": 0.9846984645694226,
+     "coverPlan": 0.9811,
+     "halfWidthAtMostW": 0.7808,
+     "noInterval": 0,
+     "checkStudies": 10000,
+     "noEstimate": null,
+     "rangeLooks": 3,
+     "acceptedLook": 3,
+     "assurance": {
+      "multipliers": 0.99
+     },
+     "minimumProven": false,
+     "natural": false,
+     "classCounts": "fixed",
+     "cases": 282,
+     "positiveShare": 0.5,
+     "estimate": "sample",
+     "negatives": 141,
+     "reps": {
+      "sel": 2000,
+      "multipliers": 10000,
+      "check": 10000
+     },
+     "seed": 20261109
+    },
+    "methods": "To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the reference standard, we sized the study as follows. The minimum sample size was determined for estimation of the area under the precision-recall curve (AUPRC) centered at 0.97 to a two-sided 95% confidence-interval half-width of W = 0.05, the half-width (half the width) its interval has at the anticipated AUPRC (the planning rule of every CAP metric), rather than a non-inferiority power calculation. The estimate is the area under the interpolated precision-recall curve (Davis & Goadrich 2006; Keilwagen, Grosse & Grau 2014), and its variance is planned under the binormal score model (positive and negative scores normal with equal variances, the equal-variance case of the conventional binormal ROC model; Dorfman & Alf 1969), the separation chosen so that the AUPRC at the prevalence 0.5 equals each planned value, from the large-sample (influence-function) variance of the logit-transformed estimate at 1 negative case per positive case. The interval the study reports is studentized: [expit(logit Â − q_U·S), expit(logit Â + q_L·S)], with Â the estimate, S = √V̂/(Â(1 − Â)) its standard error on the logit scale and V̂ its jackknife variance (each case left out in turn; the positive and the negative cases each on their own, Arvesen 1969; the jackknife errs toward overstating a variance, Efron & Stein 1981), so that the standard error comes from the study's own scores and not from the planning model; q_U and q_L are the largest upper and lower 2.5% points of the pivot T = (logit Â − logit AUPRC)/S simulated at the anticipated AUPRC for the seven bilogistic score shapes of the score-shape range (logistic scores within each class, the positive scores 0.5, 0.59, 0.71, 0.84, 1, 1.41 and 2 times as spread as the negative scores; the range 0.5 to 2 is an input of the plan), each placed beyond its point by an allowance for the Monte-Carlo error of the simulation, so that the coverage does not rest on the planning model. The count of positive cases is one at which the half-width at the anticipated AUPRC, [expit(logit AUPRC₁ + q_L·σ) − expit(logit AUPRC₁ − q_U·σ)]/2, with σ an upper confidence bound for the standard deviation of logit Â in seeded simulated studies under the binormal planning model, every simulated study having the class counts the plan recruits, is at most W (Burton et al. 2006; Morris et al. 2019) (141 positive cases and 141 negative cases: q_U = 4.341, q_L = 2.087, σ ≤ 0.3299, half-width at the anticipated AUPRC 0.0497; in 10,000 further studies under the planning model the interval covered the true AUPRC in 0.981 of them and a study's own half-width was at most W in 78%; not proven to be the smallest such count). A study's own half-width is random (above W when its standard error comes out larger than planned), so W is the half-width at the anticipated value, not a bound on every study. A study whose positive cases all score above its negative cases (Â = 1, V̂ = 0) has no interval, so the protocol should say what is reported then; the glossary entry on the AUPRC variance model gives an R script that computes Â, V̂ and the interval. The coverage is held under every score shape of the reference family and was checked by simulation for others; the half-width is planned under the binormal model, and with other score shapes a study's half-width differs (it is larger when the positive scores are less spread than the negative scores). The AUPRC endpoint was sized as a single claim, estimated at the full confidence level; no multiplicity adjustment was applied. Sample sizes count independent specimens; the entered within-part image-patch correlation (ρ_patch = 0.84) was not applied to the validation or verification requirement. Expected performance is agreement against the specified reference standard. If that standard is not the best available method for establishing the target condition (a non-reference standard in the terms of the US FDA 2007 statistical guidance on diagnostic tests), the estimates are reported as positive and negative percent agreement with it rather than as sensitivity and specificity. Under enriched sampling each claim is measured on a balanced case mix (a positive fraction of 0.5 per claim), which gives each class enough positives to be measured precisely. Because the area under the precision-recall curve depends on prevalence, the anticipated value and the estimate describe that study case mix rather than the intended-use population; a value for the intended-use population is obtained by recomputing the metric at its prevalence from the estimated ROC curve (Davis & Goadrich 2006; Saito & Rehmsmeier 2015). A held-out calibration set of p_calib = 0.10 times the evaluation cohort was added for post-hoc calibration of the deployed model (Platt, isotonic or conformal calibration), not reused for the primary accuracy inference (the cohort multiplied by 1 + p_calib = 1.10; Vovk 2005; Angelopoulos & Bates 2023); a locked model without post-hoc calibration needs no such reservation (p_calib = 0). To accommodate a pre-specified dropout rate d = 0.05, the required enrollment was inflated as n_enrolled = n_required/(1 − d), each class's count rounded up to a whole case. Operational minimums of evaluable cases were applied before the design effect, dropout and calibration reservation: 30 cases per class, 30 positive and 30 negative cases per class and 60 cases in total. The 60-case total is borrowed by analogy from Evans et al. 2022, who recommend at least 60 cases in total for whole-slide-imaging validation and do not prescribe a per-class count; the per-class minimums are calculator conventions. Under enriched sampling, this yields a total minimum cohort of 328 cases (per-class minimum (AUPRC): 141); a first-order (delta-method) approximation to the 95% uncertainty interval is 255 – 467 (Oehlert 1992); it moves one input at a time, so it can understate the spread where two inputs bind together, and the simulation that replaces it draws them jointly. Enriched recruitment fixes the per-class analyzed quotas; the number of cases screened to fill them may be larger. Predictive values are descriptive at the prevalence 0.500 (the entered class prevalence), reported only if sensitivity and specificity transport to that population; no interval is planned for them, because enriched sampling does not reproduce the target prevalence in the sample. These values did not determine the sample size. Calculations were performed in S.C.O.P.E. version 93.360.\n",
+    "pageErrors": []
+   }
+  },
+  {
+   "id": "C2",
+   "style": "cap-gold",
+   "sampling": "natural",
+   "a1": 0.97,
+   "a0": null,
+   "vm": "binormal",
+   "note": "natural sampling, positive share 0.2",
+   "parity": true,
+   "parityDifferences": [],
+   "scope": {
+    "version": "93.360",
+    "status": "ok",
+    "nTotal": 874.2105263157896,
+    "perRowEval": [
+     150.99999999999997,
+     603.9999999999999
+    ],
+    "alpha": 0.05,
+    "power": 0.8,
+    "W": 0.05,
+    "style": "cap-gold",
+    "sampling": "natural",
+    "AUPRC_1": 0.97,
+    "AUPRC_0": 0.87,
+    "varianceModel": "binormal",
+    "boydN": null,
+    "simStatus": "ok",
+    "key": "ap#ap|cap3|0.97000000|0.05000000|0.20000000|4.00000000|1.95996399||nat|f30",
+    "rec": {
+     "key": "ap|cap3|0.97000000|0.05000000|0.20000000|4.00000000|1.95996399||nat|f30",
+     "slot": 0,
+     "cap": true,
+     "alg": "ap-cap-3",
+     "metric": "auprc",
+     "status": "ok",
+     "n": 151,
+     "n0": 26.191766008632566,
+     "nFloor": 30,
+     "floorSet": false,
+     "ratio": 5.7651706246242345,
+     "bumps": 3,
+     "binds": "simulation",
+     "W": 0.05,
+     "level": 0.9500001382631877,
+     "qHi": 4.4380462688849995,
+     "qLo": 2.201366380404569,
+     "qHiEach": [
+      4.4380462688849995,
+      3.8488148273930105,
+      3.4251920625544305,
+      3.0942124208037485,
+      2.642444854260685,
+      2.2781357765998624,
+      2.275281522087501
+     ],
+     "qLoEach": [
+      2.0695674775647577,
+      1.9782248638421618,
+      1.9436355717396843,
+      1.9661303594295738,
+      2.008583019272887,
+      2.149290825668265,
+      2.201366380404569
+     ],
+     "qTable": [
+      {
+       "tail": 0.0025,
+       "qU": 5.3080323500715405,
+       "qL": 4.166288811357396
+      },
+      {
+       "tail": 0.005,
+       "qU": 5.068738949133558,
+       "qL": 3.256814377953561
+      },
+      {
+       "tail": 0.01,
+       "qU": 4.878725768410447,
+       "qL": 2.6942688829434713
+      },
+      {
+       "tail": 0.02499993086840613,
+       "qU": 4.4380462688849995,
+       "qL": 2.201366380404569
+      },
+      {
+       "tail": 0.025,
+       "qU": 4.4380462688849995,
+       "qL": 2.201366380404569
+      },
+      {
+       "tail": 0.05,
+       "qU": 3.899313409577028,
+       "qL": 1.7861354045917133
+      },
+      {
+       "tail": 0.1,
+       "qU": 3.1716817973241453,
+       "qL": 1.3878346108723427
+      },
+      {
+       "tail": 0.15,
+       "qU": 2.6520798698610673,
+       "qL": 1.1376360946190596
+      },
+      {
+       "tail": 0.2,
+       "qU": 2.2104106303504834,
+       "qL": 0.8924390159660581
+      },
+      {
+       "tail": 0.25,
+       "qU": 1.8238509197755703,
+       "qL": 0.693681849705683
+      }
+     ],
+     "qHiSd": 0.5,
+     "qLoSd": 2,
+     "refSd": [
+      0.5,
+      0.59,
+      0.71,
+      0.84,
+      1,
+      1.41,
+      2
+     ],
+     "refFamily": "bilogistic",
+     "shapeRange": [
+      0.5,
+      2
+     ],
+     "multiplierRule": "simulated-pivot-order-statistics",
+     "multiplierIndex": [
+      83,
+      4918
+     ],
+     "studies": 5000,
+     "statistic": "logit-jackknife-pivot",
+     "sigma": 0.31048056675956137,
+     "sigmaUp": 0.3233102521201778,
+     "halfWidth": 0.04999446424689907,
+     "lo": 0.8850587431836355,
+     "hi": 0.9850476716774337,
+     "coverPlan": 0.9886,
+     "halfWidthAtMostW": 0.7754,
+     "noInterval": 0,
+     "checkStudies": 10000,
+     "noEstimate": {
+      "rule": "a study with fewer than two positive cases or no negative case has no estimate and counts as not covering",
+      "share": 0
+     },
+     "rangeLooks": 6,
+     "acceptedLook": 4,
+     "assurance": {
+      "multipliers": 0.99
+     },
+     "minimumProven": false,
+     "natural": true,
+     "classCounts": "binomial",
+     "cases": 755,
+     "positiveShare": 0.2,
+     "estimate": "sample",
+     "negatives": null,
+     "reps": {
+      "sel": 2000,
+      "multipliers": 5000,
+      "check": 10000
+     },
+     "seed": 20261109
+    },
+    "methods": "To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the reference standard, we sized the study as follows. The minimum sample size was determined for estimation of the area under the precision-recall curve (AUPRC) centered at 0.97 to a two-sided 95% confidence-interval half-width of W = 0.05, the half-width (half the width) its interval has at the anticipated AUPRC (the planning rule of every CAP metric), rather than a non-inferiority power calculation. The estimate is the area under the interpolated precision-recall curve (Davis & Goadrich 2006; Keilwagen, Grosse & Grau 2014), and its variance is planned under the binormal score model (positive and negative scores normal with equal variances, the equal-variance case of the conventional binormal ROC model; Dorfman & Alf 1969), the separation chosen so that the AUPRC at the prevalence 0.2 equals each planned value, from the large-sample (influence-function) variance of the logit-transformed estimate at 4 negative cases per positive case. The interval the study reports is studentized: [expit(logit Â − q_U·S), expit(logit Â + q_L·S)], with Â the estimate, S = √V̂/(Â(1 − Â)) its standard error on the logit scale and V̂ its jackknife variance (each case left out in turn; under natural sampling all cases together; the jackknife errs toward overstating a variance, Efron & Stein 1981), so that the standard error comes from the study's own scores and not from the planning model; q_U and q_L are the largest upper and lower 2.5% points of the pivot T = (logit Â − logit AUPRC)/S simulated at the anticipated AUPRC for the seven bilogistic score shapes of the score-shape range (logistic scores within each class, the positive scores 0.5, 0.59, 0.71, 0.84, 1, 1.41 and 2 times as spread as the negative scores; the range 0.5 to 2 is an input of the plan), each placed beyond its point by an allowance for the Monte-Carlo error of the simulation, so that the coverage does not rest on the planning model. The count of positive cases is one at which the half-width at the anticipated AUPRC, [expit(logit AUPRC₁ + q_L·σ) − expit(logit AUPRC₁ − q_U·σ)]/2, with σ an upper confidence bound for the standard deviation of logit Â in seeded simulated studies under the binormal planning model (under natural sampling every simulated study draws its number of positive cases from the binomial distribution of the planned number of cases and the positive share), is at most W (Burton et al. 2006; Morris et al. 2019) (755 cases at a positive share of 0.2, about 151 positive cases expected: q_U = 4.438, q_L = 2.201, σ ≤ 0.3233, half-width at the anticipated AUPRC 0.0500; in 10,000 further studies under the planning model the interval covered the true AUPRC in 0.989 of them and a study's own half-width was at most W in 78%; not proven to be the smallest such count). Under natural sampling the number of positive cases of the study is random; a study with fewer than two positive cases or no negative case has no estimate and counts as not covering in the simulation. The estimate of each simulated study is computed on its cases as recruited, without reweighting to the planning prevalence, so the pivot includes the variation of the observed prevalence from study to study. A study's own half-width is random (above W when its standard error comes out larger than planned), so W is the half-width at the anticipated value, not a bound on every study. A study whose positive cases all score above its negative cases (Â = 1, V̂ = 0) has no interval, so the protocol should say what is reported then; the glossary entry on the AUPRC variance model gives an R script that computes Â, V̂ and the interval. The coverage is held under every score shape of the reference family and was checked by simulation for others; the half-width is planned under the binormal model, and with other score shapes a study's half-width differs (it is larger when the positive scores are less spread than the negative scores). The AUPRC endpoint was sized as a single claim, estimated at the full confidence level; no multiplicity adjustment was applied. Sample sizes count independent specimens; the entered within-part image-patch correlation (ρ_patch = 0.84) was not applied to the validation or verification requirement. Expected performance is agreement against the specified reference standard. If that standard is not the best available method for establishing the target condition (a non-reference standard in the terms of the US FDA 2007 statistical guidance on diagnostic tests), the estimates are reported as positive and negative percent agreement with it rather than as sensitivity and specificity. A held-out calibration set of p_calib = 0.10 times the evaluation cohort was added for post-hoc calibration of the deployed model (Platt, isotonic or conformal calibration), not reused for the primary accuracy inference (the cohort multiplied by 1 + p_calib = 1.10; Vovk 2005; Angelopoulos & Bates 2023); a locked model without post-hoc calibration needs no such reservation (p_calib = 0). To accommodate a pre-specified dropout rate d = 0.05, the required enrollment was inflated as n_enrolled = n_required/(1 − d), each class's count rounded up to a whole case. Operational minimums of evaluable cases were applied before the design effect, dropout and calibration reservation: 30 cases per class, 30 positive and 30 negative cases per class and 60 cases in total; under natural sampling each class's positives and negatives are its share of the cohort, so the per-class minimum applies to the rarest class or side. The 60-case total is borrowed by analogy from Evans et al. 2022, who recommend at least 60 cases in total for whole-slide-imaging validation and do not prescribe a per-class count; the per-class minimums are calculator conventions. Under natural sampling, this yields a total minimum cohort of 875 cases (per-class minimum (AUPRC): 151); a first-order (delta-method) approximation to the 95% uncertainty interval is 611 – 1,376 (Oehlert 1992); it moves one input at a time, so it can understate the spread where two inputs bind together, and the simulation that replaces it draws them jointly. Class counts are planned expected counts at the anticipated prevalences; no accrual probability has been calculated. Predictive values are descriptive at the prevalence 0.200 (the entered class prevalence), reported only if sensitivity and specificity transport to that population; anticipated Wilson score intervals at the expected test-positive and test-negative counts of the analysis cohort are reported (Wilson 1927; precision of predictive values at expected counts as in Whittle et al. 2025). These values did not determine the sample size. Calculations were performed in S.C.O.P.E. version 93.360.\n",
+    "pageErrors": []
+   }
+  },
+  {
+   "id": "C3",
+   "style": "cap-gold",
+   "sampling": "enriched",
+   "a1": 0.9,
+   "a0": null,
+   "vm": "binormal",
+   "note": "",
+   "parity": true,
+   "parityDifferences": [],
+   "scope": {
+    "version": "93.360",
+    "status": "ok",
+    "nTotal": 430.73684210526324,
+    "perRowEval": [
+     186,
+     186
+    ],
+    "alpha": 0.05,
+    "power": 0.8,
+    "W": 0.05,
+    "style": "cap-gold",
+    "sampling": "enriched",
+    "AUPRC_1": 0.9,
+    "AUPRC_0": 0.87,
+    "varianceModel": "binormal",
+    "boydN": null,
+    "simStatus": "ok",
+    "key": "ap#ap|cap3|0.90000000|0.05000000|0.50000000|1.00000000|1.95996399|",
+    "rec": {
+     "key": "ap|cap3|0.90000000|0.05000000|0.50000000|1.00000000|1.95996399|",
+     "slot": 0,
+     "cap": true,
+     "alg": "ap-cap-3",
+     "metric": "auprc",
+     "status": "ok",
+     "n": 186,
+     "n0": 89.51532041701054,
+     "nFloor": 0,
+     "floorSet": false,
+     "ratio": 2.0778566074892195,
+     "bumps": 5,
+     "binds": "simulation",
+     "W": 0.05,
+     "level": 0.9500001382631877,
+     "qHi": 2.9210328432021595,
+     "qLo": 2.071810906826985,
+     "qHiEach": [
+      2.911901589495786,
+      2.9210328432021595,
+      2.780421969349289,
+      2.7786778196779425,
+      2.5393112809488563,
+      2.2369004654350264,
+      2.0703213501009006
+     ],
+     "qLoEach": [
+      2.0269931879140577,
+      2.0219338736723174,
+      1.918123166135812,
+      1.9494671989520855,
+      1.878642970093285,
+      2.0307694512719414,
+      2.071810906826985
+     ],
+     "qTable": [
+      {
+       "tail": 0.0025,
+       "qU": 5.074763995436402,
+       "qL": 3.5039587335793643
+      },
+      {
+       "tail": 0.005,
+       "qU": 4.425838626165453,
+       "qL": 2.9467589045709075
+      },
+      {
+       "tail": 0.01,
+       "qU": 3.7694139326157408,
+       "qL": 2.570506378591006
+      },
+      {
+       "tail": 0.02499993086840613,
+       "qU": 2.9210328432021595,
+       "qL": 2.071810906826985
+      },
+      {
+       "tail": 0.025,
+       "qU": 2.9210328432021595,
+       "qL": 2.071810906826985
+      },
+      {
+       "tail": 0.05,
+       "qU": 2.355476574672439,
+       "qL": 1.7137769695701746
+      },
+      {
+       "tail": 0.1,
+       "qU": 1.777195515590091,
+       "qL": 1.3343908145418835
+      },
+      {
+       "tail": 0.15,
+       "qU": 1.4251282075469067,
+       "qL": 1.069688245701681
+      },
+      {
+       "tail": 0.2,
+       "qU": 1.1710653989614819,
+       "qL": 0.8756043827776702
+      },
+      {
+       "tail": 0.25,
+       "qU": 0.9575325932986826,
+       "qL": 0.7026168721498425
+      }
+     ],
+     "qHiSd": 0.59,
+     "qLoSd": 2,
+     "refSd": [
+      0.5,
+      0.59,
+      0.71,
+      0.84,
+      1,
+      1.41,
+      2
+     ],
+     "refFamily": "bilogistic",
+     "shapeRange": [
+      0.5,
+      2
+     ],
+     "multiplierRule": "simulated-pivot-order-statistics",
+     "multiplierIndex": [
+      188,
+      9813
+     ],
+     "studies": 10000,
+     "statistic": "logit-jackknife-pivot",
+     "sigma": 0.19518234923652897,
+     "sigmaUp": 0.20107575471929076,
+     "halfWidth": 0.04917566009162616,
+     "lo": 0.8333941274324385,
+     "hi": 0.9317454476156908,
+     "coverPlan": 0.9797,
+     "halfWidthAtMostW": 0.7144,
+     "noInterval": 0,
+     "checkStudies": 10000,
+     "noEstimate": null,
+     "rangeLooks": 6,
+     "acceptedLook": 6,
+     "assurance": {
+      "multipliers": 0.99
+     },
+     "minimumProven": false,
+     "natural": false,
+     "classCounts": "fixed",
+     "cases": 372,
+     "positiveShare": 0.5,
+     "estimate": "sample",
+     "negatives": 186,
+     "reps": {
+      "sel": 2000,
+      "multipliers": 10000,
+      "check": 10000
+     },
+     "seed": 20261109
+    },
+    "methods": "To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the reference standard, we sized the study as follows. The minimum sample size was determined for estimation of the area under the precision-recall curve (AUPRC) centered at 0.9 to a two-sided 95% confidence-interval half-width of W = 0.05, the half-width (half the width) its interval has at the anticipated AUPRC (the planning rule of every CAP metric), rather than a non-inferiority power calculation. The estimate is the area under the interpolated precision-recall curve (Davis & Goadrich 2006; Keilwagen, Grosse & Grau 2014), and its variance is planned under the binormal score model (positive and negative scores normal with equal variances, the equal-variance case of the conventional binormal ROC model; Dorfman & Alf 1969), the separation chosen so that the AUPRC at the prevalence 0.5 equals each planned value, from the large-sample (influence-function) variance of the logit-transformed estimate at 1 negative case per positive case. The interval the study reports is studentized: [expit(logit Â − q_U·S), expit(logit Â + q_L·S)], with Â the estimate, S = √V̂/(Â(1 − Â)) its standard error on the logit scale and V̂ its jackknife variance (each case left out in turn; the positive and the negative cases each on their own, Arvesen 1969; the jackknife errs toward overstating a variance, Efron & Stein 1981), so that the standard error comes from the study's own scores and not from the planning model; q_U and q_L are the largest upper and lower 2.5% points of the pivot T = (logit Â − logit AUPRC)/S simulated at the anticipated AUPRC for the seven bilogistic score shapes of the score-shape range (logistic scores within each class, the positive scores 0.5, 0.59, 0.71, 0.84, 1, 1.41 and 2 times as spread as the negative scores; the range 0.5 to 2 is an input of the plan), each placed beyond its point by an allowance for the Monte-Carlo error of the simulation, so that the coverage does not rest on the planning model. The count of positive cases is one at which the half-width at the anticipated AUPRC, [expit(logit AUPRC₁ + q_L·σ) − expit(logit AUPRC₁ − q_U·σ)]/2, with σ an upper confidence bound for the standard deviation of logit Â in seeded simulated studies under the binormal planning model, every simulated study having the class counts the plan recruits, is at most W (Burton et al. 2006; Morris et al. 2019) (186 positive cases and 186 negative cases: q_U = 2.921, q_L = 2.072, σ ≤ 0.2011, half-width at the anticipated AUPRC 0.0492; in 10,000 further studies under the planning model the interval covered the true AUPRC in 0.980 of them and a study's own half-width was at most W in 71%; not proven to be the smallest such count). A study's own half-width is random (above W when its standard error comes out larger than planned), so W is the half-width at the anticipated value, not a bound on every study. A study whose positive cases all score above its negative cases (Â = 1, V̂ = 0) has no interval, so the protocol should say what is reported then; the glossary entry on the AUPRC variance model gives an R script that computes Â, V̂ and the interval. The coverage is held under every score shape of the reference family and was checked by simulation for others; the half-width is planned under the binormal model, and with other score shapes a study's half-width differs (it is larger when the positive scores are less spread than the negative scores). The AUPRC endpoint was sized as a single claim, estimated at the full confidence level; no multiplicity adjustment was applied. Sample sizes count independent specimens; the entered within-part image-patch correlation (ρ_patch = 0.84) was not applied to the validation or verification requirement. Expected performance is agreement against the specified reference standard. If that standard is not the best available method for establishing the target condition (a non-reference standard in the terms of the US FDA 2007 statistical guidance on diagnostic tests), the estimates are reported as positive and negative percent agreement with it rather than as sensitivity and specificity. Under enriched sampling each claim is measured on a balanced case mix (a positive fraction of 0.5 per claim), which gives each class enough positives to be measured precisely. Because the area under the precision-recall curve depends on prevalence, the anticipated value and the estimate describe that study case mix rather than the intended-use population; a value for the intended-use population is obtained by recomputing the metric at its prevalence from the estimated ROC curve (Davis & Goadrich 2006; Saito & Rehmsmeier 2015). A held-out calibration set of p_calib = 0.10 times the evaluation cohort was added for post-hoc calibration of the deployed model (Platt, isotonic or conformal calibration), not reused for the primary accuracy inference (the cohort multiplied by 1 + p_calib = 1.10; Vovk 2005; Angelopoulos & Bates 2023); a locked model without post-hoc calibration needs no such reservation (p_calib = 0). To accommodate a pre-specified dropout rate d = 0.05, the required enrollment was inflated as n_enrolled = n_required/(1 − d), each class's count rounded up to a whole case. Operational minimums of evaluable cases were applied before the design effect, dropout and calibration reservation: 30 cases per class, 30 positive and 30 negative cases per class and 60 cases in total. The 60-case total is borrowed by analogy from Evans et al. 2022, who recommend at least 60 cases in total for whole-slide-imaging validation and do not prescribe a per-class count; the per-class minimums are calculator conventions. Under enriched sampling, this yields a total minimum cohort of 432 cases (per-class minimum (AUPRC): 186); a first-order (delta-method) approximation to the 95% uncertainty interval is 274 – 678 (Oehlert 1992); it moves one input at a time, so it can understate the spread where two inputs bind together, and the simulation that replaces it draws them jointly. Enriched recruitment fixes the per-class analyzed quotas; the number of cases screened to fill them may be larger. Predictive values are descriptive at the prevalence 0.500 (the entered class prevalence), reported only if sensitivity and specificity transport to that population; no interval is planned for them, because enriched sampling does not reproduce the target prevalence in the sample. These values did not determine the sample size. Calculations were performed in S.C.O.P.E. version 93.360.\n",
+    "pageErrors": []
+   }
+  }
+ ]
+}

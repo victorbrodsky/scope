@@ -1,0 +1,3399 @@
+{
+ "scopeVersion": "93.360",
+ "read": "2026-12-03",
+ "builds": [
+  {
+   "file": "pathology-ai-sample-size-calculator.html",
+   "kind": "readable",
+   "sha256": "af45e6a915097546f9d5e6563dee278c0a62e1528b221b284e992824460b7278"
+  },
+  {
+   "file": "index.html",
+   "kind": "minified",
+   "sha256": "21be6acb6befb14739bd5eabb42bf7043dfd3199db5275b3a8302b13e5f9dc74"
+  }
+ ],
+ "parity": "identical",
+ "classClusteringDefault": 0.25,
+ "rows": [
+  {
+   "claim": "primary",
+   "p0": 0.9,
+   "p1": 0.95,
+   "rule": "score",
+   "test": "score",
+   "m_u": 25,
+   "cv_u": 0,
+   "rho_u": 0.02,
+   "rho_mix": 1,
+   "n0": 217,
+   "crit0": 204,
+   "size0": 0.02572460438958448,
+   "power0": 0.8000134902701919,
+   "n0Sp": 217,
+   "Du": 1.48,
+   "D": 1.728110599078341,
+   "Dmodel": 1.48,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    1.48,
+    1.48
+   ],
+   "dSp": [
+    1.48,
+    1.48
+   ],
+   "Dk": [
+    1.728110599078341,
+    1.728110599078341
+   ],
+   "bind": 0,
+   "exactCheck": "raised",
+   "nLargeSample": null,
+   "unitsPerClassModel": 375,
+   "partsOneClass": 15,
+   "nPerClass": 217,
+   "nTotalUnits": 750,
+   "totalCard": 750,
+   "partsTotalPage": 30,
+   "final": {
+    "nPos": 217,
+    "cPos": 204,
+    "sizePos": 0.02572460438958448,
+    "powerPos": 0.8000134902701919,
+    "nNeg": 217,
+    "cNeg": 204,
+    "sizeNeg": 0.02572460438958448,
+    "powerNeg": 0.8000134902701919,
+    "unit": "per-class",
+    "allocation": 217
+   },
+   "card": {
+    "total": "750",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "30",
+    "partsUnit": "750 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 1.73 (raised by the clustered check) of the class that sets the plan (class-specific; all units of a part: D_u = 1.48), ρ_mix = 1.00, ρ_u = 0.02 taken as known"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "primary",
+   "p0": 0.9,
+   "p1": 0.95,
+   "rule": "score",
+   "test": "score",
+   "m_u": 25,
+   "cv_u": 0,
+   "rho_u": 0.1,
+   "rho_mix": 1,
+   "n0": 217,
+   "crit0": 204,
+   "size0": 0.02572460438958448,
+   "power0": 0.8000134902701919,
+   "n0Sp": 217,
+   "Du": 3.4000000000000004,
+   "D": 3.686635944700461,
+   "Dmodel": 3.4000000000000004,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    3.4000000000000004,
+    3.4000000000000004
+   ],
+   "dSp": [
+    3.4000000000000004,
+    3.4000000000000004
+   ],
+   "Dk": [
+    3.686635944700461,
+    3.686635944700461
+   ],
+   "bind": 0,
+   "exactCheck": "raised",
+   "nLargeSample": null,
+   "unitsPerClassModel": 800,
+   "partsOneClass": 32,
+   "nPerClass": 217,
+   "nTotalUnits": 1600,
+   "totalCard": 1600,
+   "partsTotalPage": 64,
+   "final": {
+    "nPos": 217,
+    "cPos": 204,
+    "sizePos": 0.02572460438958448,
+    "powerPos": 0.8000134902701919,
+    "nNeg": 217,
+    "cNeg": 204,
+    "sizeNeg": 0.02572460438958448,
+    "powerNeg": 0.8000134902701919,
+    "unit": "per-class",
+    "allocation": 217
+   },
+   "card": {
+    "total": "1,600",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "64",
+    "partsUnit": "1,600 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 3.69 (raised by the clustered check) of the class that sets the plan (class-specific; all units of a part: D_u = 3.40), ρ_mix = 1.00, ρ_u = 0.10 taken as known"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "primary",
+   "p0": 0.9,
+   "p1": 0.95,
+   "rule": "score",
+   "test": "score",
+   "m_u": 25,
+   "cv_u": 0,
+   "rho_u": 0.4,
+   "rho_mix": 1,
+   "n0": 217,
+   "crit0": 204,
+   "size0": 0.02572460438958448,
+   "power0": 0.8000134902701919,
+   "n0Sp": 217,
+   "Du": 10.600000000000001,
+   "D": 11.52073732718894,
+   "Dmodel": 10.600000000000001,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    10.600000000000001,
+    10.600000000000001
+   ],
+   "dSp": [
+    10.600000000000001,
+    10.600000000000001
+   ],
+   "Dk": [
+    11.52073732718894,
+    11.52073732718894
+   ],
+   "bind": 0,
+   "exactCheck": "raised",
+   "nLargeSample": null,
+   "unitsPerClassModel": 2500,
+   "partsOneClass": 100,
+   "nPerClass": 217,
+   "nTotalUnits": 5000,
+   "totalCard": 5000,
+   "partsTotalPage": 200,
+   "final": {
+    "nPos": 217,
+    "cPos": 204,
+    "sizePos": 0.02572460438958448,
+    "powerPos": 0.8000134902701919,
+    "nNeg": 217,
+    "cNeg": 204,
+    "sizeNeg": 0.02572460438958448,
+    "powerNeg": 0.8000134902701919,
+    "unit": "per-class",
+    "allocation": 217
+   },
+   "card": {
+    "total": "5,000",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "200",
+    "partsUnit": "5,000 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 11.52 (raised by the clustered check) of the class that sets the plan (class-specific; all units of a part: D_u = 10.60), ρ_mix = 1.00, ρ_u = 0.40 taken as known"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "primary",
+   "p0": 0.9,
+   "p1": 0.95,
+   "rule": "score",
+   "test": "score",
+   "m_u": 25,
+   "cv_u": 0.5,
+   "rho_u": 0.02,
+   "rho_mix": 1,
+   "n0": 217,
+   "crit0": 204,
+   "size0": 0.02572460438958448,
+   "power0": 0.8000134902701919,
+   "n0Sp": 217,
+   "Du": 1.605,
+   "D": 1.767718894009,
+   "Dmodel": 1.605,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    1.605,
+    1.605
+   ],
+   "dSp": [
+    1.605,
+    1.605
+   ],
+   "Dk": [
+    1.767718894009,
+    1.767718894009
+   ],
+   "bind": 0,
+   "exactCheck": "variable-yield",
+   "nLargeSample": 239,
+   "unitsPerClassModel": 383.594999999953,
+   "partsOneClass": 16,
+   "nPerClass": 217,
+   "nTotalUnits": 767.189999999906,
+   "totalCard": 768,
+   "partsTotalPage": 31,
+   "final": {
+    "nPos": 217,
+    "cPos": 204,
+    "sizePos": 0.02572460438958448,
+    "powerPos": 0.8000134902701919,
+    "nNeg": 217,
+    "cNeg": 204,
+    "sizeNeg": 0.02572460438958448,
+    "powerNeg": 0.8000134902701919,
+    "unit": "per-class",
+    "allocation": 217
+   },
+   "card": {
+    "total": "768",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "31",
+    "partsUnit": "768 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 1.77 (× 239/217, the large-sample count of the score rule) of the class that sets the plan (class-specific; all units of a part: D_u = 1.60), ρ_mix = 1.00, ρ_u = 0.02 taken as known, CV_u = 0.50"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "primary",
+   "p0": 0.9,
+   "p1": 0.95,
+   "rule": "score",
+   "test": "score",
+   "m_u": 25,
+   "cv_u": 0.5,
+   "rho_u": 0.1,
+   "rho_mix": 1,
+   "n0": 217,
+   "crit0": 204,
+   "size0": 0.02572460438958448,
+   "power0": 0.8000134902701919,
+   "n0Sp": 217,
+   "Du": 4.025,
+   "D": 4.433064516129,
+   "Dmodel": 4.025,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    4.025,
+    4.025
+   ],
+   "dSp": [
+    4.025,
+    4.025
+   ],
+   "Dk": [
+    4.433064516129,
+    4.433064516129
+   ],
+   "bind": 0,
+   "exactCheck": "variable-yield",
+   "nLargeSample": 239,
+   "unitsPerClassModel": 961.974999999993,
+   "partsOneClass": 39,
+   "nPerClass": 217,
+   "nTotalUnits": 1923.949999999986,
+   "totalCard": 1924,
+   "partsTotalPage": 77,
+   "final": {
+    "nPos": 217,
+    "cPos": 204,
+    "sizePos": 0.02572460438958448,
+    "powerPos": 0.8000134902701919,
+    "nNeg": 217,
+    "cNeg": 204,
+    "sizeNeg": 0.02572460438958448,
+    "powerNeg": 0.8000134902701919,
+    "unit": "per-class",
+    "allocation": 217
+   },
+   "card": {
+    "total": "1,924",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "77",
+    "partsUnit": "1,924 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 4.43 (× 239/217, the large-sample count of the score rule) of the class that sets the plan (class-specific; all units of a part: D_u = 4.03), ρ_mix = 1.00, ρ_u = 0.10 taken as known, CV_u = 0.50"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "primary",
+   "p0": 0.9,
+   "p1": 0.95,
+   "rule": "score",
+   "test": "score",
+   "m_u": 25,
+   "cv_u": 0.5,
+   "rho_u": 0.4,
+   "rho_mix": 1,
+   "n0": 217,
+   "crit0": 204,
+   "size0": 0.02572460438958448,
+   "power0": 0.8000134902701919,
+   "n0Sp": 217,
+   "Du": 13.100000000000001,
+   "D": 14.428110599078,
+   "Dmodel": 13.100000000000001,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    13.100000000000001,
+    13.100000000000001
+   ],
+   "dSp": [
+    13.100000000000001,
+    13.100000000000001
+   ],
+   "Dk": [
+    14.428110599078,
+    14.428110599078
+   ],
+   "bind": 0,
+   "exactCheck": "variable-yield",
+   "nLargeSample": 239,
+   "unitsPerClassModel": 3130.899999999926,
+   "partsOneClass": 126,
+   "nPerClass": 217,
+   "nTotalUnits": 6261.799999999852,
+   "totalCard": 6262,
+   "partsTotalPage": 251,
+   "final": {
+    "nPos": 217,
+    "cPos": 204,
+    "sizePos": 0.02572460438958448,
+    "powerPos": 0.8000134902701919,
+    "nNeg": 217,
+    "cNeg": 204,
+    "sizeNeg": 0.02572460438958448,
+    "powerNeg": 0.8000134902701919,
+    "unit": "per-class",
+    "allocation": 217
+   },
+   "card": {
+    "total": "6,262",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "251",
+    "partsUnit": "6,262 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 14.43 (× 239/217, the large-sample count of the score rule) of the class that sets the plan (class-specific; all units of a part: D_u = 13.10), ρ_mix = 1.00, ρ_u = 0.40 taken as known, CV_u = 0.50"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "primary",
+   "p0": 0.9,
+   "p1": 0.95,
+   "rule": "exact",
+   "test": "exact",
+   "m_u": 25,
+   "cv_u": 0,
+   "rho_u": 0.02,
+   "rho_mix": 1,
+   "n0": 231,
+   "crit0": 217,
+   "size0": 0.023896371412145154,
+   "power0": 0.8164071098427725,
+   "n0Sp": 231,
+   "Du": 1.48,
+   "D": 1.6233766233766234,
+   "Dmodel": 1.48,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    1.48,
+    1.48
+   ],
+   "dSp": [
+    1.48,
+    1.48
+   ],
+   "Dk": [
+    1.6233766233766234,
+    1.6233766233766234
+   ],
+   "bind": 0,
+   "exactCheck": "raised",
+   "nLargeSample": null,
+   "unitsPerClassModel": 375,
+   "partsOneClass": 15,
+   "nPerClass": 231,
+   "nTotalUnits": 750,
+   "totalCard": 750,
+   "partsTotalPage": 30,
+   "final": {
+    "nPos": 231,
+    "cPos": 217,
+    "sizePos": 0.023896371412145154,
+    "powerPos": 0.8164071098427725,
+    "nNeg": 231,
+    "cNeg": 217,
+    "sizeNeg": 0.023896371412145154,
+    "powerNeg": 0.8164071098427725,
+    "unit": "per-class",
+    "allocation": 231
+   },
+   "card": {
+    "total": "750",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "30",
+    "partsUnit": "750 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 1.62 (raised by the clustered check) of the class that sets the plan (class-specific; all units of a part: D_u = 1.48), ρ_mix = 1.00, ρ_u = 0.02 taken as known"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "primary",
+   "p0": 0.9,
+   "p1": 0.95,
+   "rule": "exact",
+   "test": "exact",
+   "m_u": 25,
+   "cv_u": 0,
+   "rho_u": 0.1,
+   "rho_mix": 1,
+   "n0": 231,
+   "crit0": 217,
+   "size0": 0.023896371412145154,
+   "power0": 0.8164071098427725,
+   "n0Sp": 231,
+   "Du": 3.4000000000000004,
+   "D": 3.463203463203463,
+   "Dmodel": 3.4000000000000004,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    3.4000000000000004,
+    3.4000000000000004
+   ],
+   "dSp": [
+    3.4000000000000004,
+    3.4000000000000004
+   ],
+   "Dk": [
+    3.463203463203463,
+    3.463203463203463
+   ],
+   "bind": 0,
+   "exactCheck": "not-raised",
+   "nLargeSample": null,
+   "unitsPerClassModel": 800,
+   "partsOneClass": 32,
+   "nPerClass": 231,
+   "nTotalUnits": 1600,
+   "totalCard": 1600,
+   "partsTotalPage": 64,
+   "final": {
+    "nPos": 231,
+    "cPos": 217,
+    "sizePos": 0.023896371412145154,
+    "powerPos": 0.8164071098427725,
+    "nNeg": 231,
+    "cNeg": 217,
+    "sizeNeg": 0.023896371412145154,
+    "powerNeg": 0.8164071098427725,
+    "unit": "per-class",
+    "allocation": 231
+   },
+   "card": {
+    "total": "1,600",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "64",
+    "partsUnit": "1,600 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 3.46 (whole parts) of the class that sets the plan (class-specific; all units of a part: D_u = 3.40), ρ_mix = 1.00, ρ_u = 0.10 taken as known"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "primary",
+   "p0": 0.9,
+   "p1": 0.95,
+   "rule": "exact",
+   "test": "exact",
+   "m_u": 25,
+   "cv_u": 0,
+   "rho_u": 0.4,
+   "rho_mix": 1,
+   "n0": 231,
+   "crit0": 217,
+   "size0": 0.023896371412145154,
+   "power0": 0.8164071098427725,
+   "n0Sp": 231,
+   "Du": 10.600000000000001,
+   "D": 10.606060606060606,
+   "Dmodel": 10.600000000000001,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    10.600000000000001,
+    10.600000000000001
+   ],
+   "dSp": [
+    10.600000000000001,
+    10.600000000000001
+   ],
+   "Dk": [
+    10.606060606060606,
+    10.606060606060606
+   ],
+   "bind": 0,
+   "exactCheck": "not-raised",
+   "nLargeSample": null,
+   "unitsPerClassModel": 2450,
+   "partsOneClass": 98,
+   "nPerClass": 231,
+   "nTotalUnits": 4900,
+   "totalCard": 4900,
+   "partsTotalPage": 196,
+   "final": {
+    "nPos": 231,
+    "cPos": 217,
+    "sizePos": 0.023896371412145154,
+    "powerPos": 0.8164071098427725,
+    "nNeg": 231,
+    "cNeg": 217,
+    "sizeNeg": 0.023896371412145154,
+    "powerNeg": 0.8164071098427725,
+    "unit": "per-class",
+    "allocation": 231
+   },
+   "card": {
+    "total": "4,900",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "196",
+    "partsUnit": "4,900 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 10.61 (whole parts) of the class that sets the plan (class-specific; all units of a part: D_u = 10.60), ρ_mix = 1.00, ρ_u = 0.40 taken as known"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "primary",
+   "p0": 0.9,
+   "p1": 0.95,
+   "rule": "exact",
+   "test": "exact",
+   "m_u": 25,
+   "cv_u": 0.5,
+   "rho_u": 0.02,
+   "rho_mix": 1,
+   "n0": 231,
+   "crit0": 217,
+   "size0": 0.023896371412145154,
+   "power0": 0.8164071098427725,
+   "n0Sp": 231,
+   "Du": 1.605,
+   "D": 1.605,
+   "Dmodel": 1.605,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    1.605,
+    1.605
+   ],
+   "dSp": [
+    1.605,
+    1.605
+   ],
+   "Dk": [
+    1.605,
+    1.605
+   ],
+   "bind": 0,
+   "exactCheck": "variable-yield",
+   "nLargeSample": null,
+   "unitsPerClassModel": 370.755,
+   "partsOneClass": 15,
+   "nPerClass": 231,
+   "nTotalUnits": 741.51,
+   "totalCard": 742,
+   "partsTotalPage": 30,
+   "final": {
+    "nPos": 231,
+    "cPos": 217,
+    "sizePos": 0.023896371412145154,
+    "powerPos": 0.8164071098427725,
+    "nNeg": 231,
+    "cNeg": 217,
+    "sizeNeg": 0.023896371412145154,
+    "powerNeg": 0.8164071098427725,
+    "unit": "per-class",
+    "allocation": 231
+   },
+   "card": {
+    "total": "742",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "30",
+    "partsUnit": "742 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 1.60 of the class that sets the plan (class-specific; all units of a part: D_u = 1.60), ρ_mix = 1.00, ρ_u = 0.02 taken as known, CV_u = 0.50"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "primary",
+   "p0": 0.9,
+   "p1": 0.95,
+   "rule": "exact",
+   "test": "exact",
+   "m_u": 25,
+   "cv_u": 0.5,
+   "rho_u": 0.1,
+   "rho_mix": 1,
+   "n0": 231,
+   "crit0": 217,
+   "size0": 0.023896371412145154,
+   "power0": 0.8164071098427725,
+   "n0Sp": 231,
+   "Du": 4.025,
+   "D": 4.025,
+   "Dmodel": 4.025,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    4.025,
+    4.025
+   ],
+   "dSp": [
+    4.025,
+    4.025
+   ],
+   "Dk": [
+    4.025,
+    4.025
+   ],
+   "bind": 0,
+   "exactCheck": "variable-yield",
+   "nLargeSample": null,
+   "unitsPerClassModel": 929.7750000000001,
+   "partsOneClass": 38,
+   "nPerClass": 231,
+   "nTotalUnits": 1859.5500000000002,
+   "totalCard": 1860,
+   "partsTotalPage": 75,
+   "final": {
+    "nPos": 231,
+    "cPos": 217,
+    "sizePos": 0.023896371412145154,
+    "powerPos": 0.8164071098427725,
+    "nNeg": 231,
+    "cNeg": 217,
+    "sizeNeg": 0.023896371412145154,
+    "powerNeg": 0.8164071098427725,
+    "unit": "per-class",
+    "allocation": 231
+   },
+   "card": {
+    "total": "1,860",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "75",
+    "partsUnit": "1,860 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 4.03 of the class that sets the plan (class-specific; all units of a part: D_u = 4.03), ρ_mix = 1.00, ρ_u = 0.10 taken as known, CV_u = 0.50"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "primary",
+   "p0": 0.9,
+   "p1": 0.95,
+   "rule": "exact",
+   "test": "exact",
+   "m_u": 25,
+   "cv_u": 0.5,
+   "rho_u": 0.4,
+   "rho_mix": 1,
+   "n0": 231,
+   "crit0": 217,
+   "size0": 0.023896371412145154,
+   "power0": 0.8164071098427725,
+   "n0Sp": 231,
+   "Du": 13.100000000000001,
+   "D": 13.100000000000001,
+   "Dmodel": 13.100000000000001,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    13.100000000000001,
+    13.100000000000001
+   ],
+   "dSp": [
+    13.100000000000001,
+    13.100000000000001
+   ],
+   "Dk": [
+    13.100000000000001,
+    13.100000000000001
+   ],
+   "bind": 0,
+   "exactCheck": "variable-yield",
+   "nLargeSample": null,
+   "unitsPerClassModel": 3026.1000000000004,
+   "partsOneClass": 122,
+   "nPerClass": 231,
+   "nTotalUnits": 6052.200000000001,
+   "totalCard": 6054,
+   "partsTotalPage": 243,
+   "final": {
+    "nPos": 231,
+    "cPos": 217,
+    "sizePos": 0.023896371412145154,
+    "powerPos": 0.8164071098427725,
+    "nNeg": 231,
+    "cNeg": 217,
+    "sizeNeg": 0.023896371412145154,
+    "powerNeg": 0.8164071098427725,
+    "unit": "per-class",
+    "allocation": 231
+   },
+   "card": {
+    "total": "6,054",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "243",
+    "partsUnit": "6,054 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 13.10 of the class that sets the plan (class-specific; all units of a part: D_u = 13.10), ρ_mix = 1.00, ρ_u = 0.40 taken as known, CV_u = 0.50"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "secondary",
+   "p0": 0.75,
+   "p1": 0.85,
+   "rule": "score",
+   "test": "score",
+   "m_u": 25,
+   "cv_u": 0,
+   "rho_u": 0.02,
+   "rho_mix": 1,
+   "n0": 127,
+   "crit0": 105,
+   "size0": 0.025652979940964465,
+   "power0": 0.8066406532900161,
+   "n0Sp": 127,
+   "Du": 1.48,
+   "D": 1.5748031496062993,
+   "Dmodel": 1.48,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    1.48,
+    1.48
+   ],
+   "dSp": [
+    1.48,
+    1.48
+   ],
+   "Dk": [
+    1.5748031496062993,
+    1.5748031496062993
+   ],
+   "bind": 0,
+   "exactCheck": "not-raised",
+   "nLargeSample": null,
+   "unitsPerClassModel": 200,
+   "partsOneClass": 8,
+   "nPerClass": 127,
+   "nTotalUnits": 400,
+   "totalCard": 400,
+   "partsTotalPage": 16,
+   "final": {
+    "nPos": 127,
+    "cPos": 105,
+    "sizePos": 0.025652979940964465,
+    "powerPos": 0.8066406532900161,
+    "nNeg": 127,
+    "cNeg": 105,
+    "sizeNeg": 0.025652979940964465,
+    "powerNeg": 0.8066406532900161,
+    "unit": "per-class",
+    "allocation": 127
+   },
+   "card": {
+    "total": "400",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "16",
+    "partsUnit": "400 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 1.57 (whole parts) of the class that sets the plan (class-specific; all units of a part: D_u = 1.48), ρ_mix = 1.00, ρ_u = 0.02 taken as known"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "secondary",
+   "p0": 0.75,
+   "p1": 0.85,
+   "rule": "score",
+   "test": "score",
+   "m_u": 25,
+   "cv_u": 0,
+   "rho_u": 0.1,
+   "rho_mix": 1,
+   "n0": 127,
+   "crit0": 105,
+   "size0": 0.025652979940964465,
+   "power0": 0.8066406532900161,
+   "n0Sp": 127,
+   "Du": 3.4000000000000004,
+   "D": 3.543307086614173,
+   "Dmodel": 3.4000000000000004,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    3.4000000000000004,
+    3.4000000000000004
+   ],
+   "dSp": [
+    3.4000000000000004,
+    3.4000000000000004
+   ],
+   "Dk": [
+    3.543307086614173,
+    3.543307086614173
+   ],
+   "bind": 0,
+   "exactCheck": "not-raised",
+   "nLargeSample": null,
+   "unitsPerClassModel": 450,
+   "partsOneClass": 18,
+   "nPerClass": 127,
+   "nTotalUnits": 900,
+   "totalCard": 900,
+   "partsTotalPage": 36,
+   "final": {
+    "nPos": 127,
+    "cPos": 105,
+    "sizePos": 0.025652979940964465,
+    "powerPos": 0.8066406532900161,
+    "nNeg": 127,
+    "cNeg": 105,
+    "sizeNeg": 0.025652979940964465,
+    "powerNeg": 0.8066406532900161,
+    "unit": "per-class",
+    "allocation": 127
+   },
+   "card": {
+    "total": "900",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "36",
+    "partsUnit": "900 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 3.54 (whole parts) of the class that sets the plan (class-specific; all units of a part: D_u = 3.40), ρ_mix = 1.00, ρ_u = 0.10 taken as known"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "secondary",
+   "p0": 0.75,
+   "p1": 0.85,
+   "rule": "score",
+   "test": "score",
+   "m_u": 25,
+   "cv_u": 0,
+   "rho_u": 0.4,
+   "rho_mix": 1,
+   "n0": 127,
+   "crit0": 105,
+   "size0": 0.025652979940964465,
+   "power0": 0.8066406532900161,
+   "n0Sp": 127,
+   "Du": 10.600000000000001,
+   "D": 11.023622047244094,
+   "Dmodel": 10.600000000000001,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    10.600000000000001,
+    10.600000000000001
+   ],
+   "dSp": [
+    10.600000000000001,
+    10.600000000000001
+   ],
+   "Dk": [
+    11.023622047244094,
+    11.023622047244094
+   ],
+   "bind": 0,
+   "exactCheck": "raised",
+   "nLargeSample": null,
+   "unitsPerClassModel": 1400,
+   "partsOneClass": 56,
+   "nPerClass": 127,
+   "nTotalUnits": 2800,
+   "totalCard": 2800,
+   "partsTotalPage": 112,
+   "final": {
+    "nPos": 127,
+    "cPos": 105,
+    "sizePos": 0.025652979940964465,
+    "powerPos": 0.8066406532900161,
+    "nNeg": 127,
+    "cNeg": 105,
+    "sizeNeg": 0.025652979940964465,
+    "powerNeg": 0.8066406532900161,
+    "unit": "per-class",
+    "allocation": 127
+   },
+   "card": {
+    "total": "2,800",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "112",
+    "partsUnit": "2,800 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 11.02 (raised by the clustered check) of the class that sets the plan (class-specific; all units of a part: D_u = 10.60), ρ_mix = 1.00, ρ_u = 0.40 taken as known"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "secondary",
+   "p0": 0.75,
+   "p1": 0.85,
+   "rule": "score",
+   "test": "score",
+   "m_u": 25,
+   "cv_u": 0.5,
+   "rho_u": 0.02,
+   "rho_mix": 1,
+   "n0": 127,
+   "crit0": 105,
+   "size0": 0.025652979940964465,
+   "power0": 0.8066406532900161,
+   "n0Sp": 127,
+   "Du": 1.605,
+   "D": 1.680826771654,
+   "Dmodel": 1.605,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    1.605,
+    1.605
+   ],
+   "dSp": [
+    1.605,
+    1.605
+   ],
+   "Dk": [
+    1.680826771654,
+    1.680826771654
+   ],
+   "bind": 0,
+   "exactCheck": "variable-yield",
+   "nLargeSample": 133,
+   "unitsPerClassModel": 213.46500000005798,
+   "partsOneClass": 9,
+   "nPerClass": 127,
+   "nTotalUnits": 426.93000000011597,
+   "totalCard": 428,
+   "partsTotalPage": 18,
+   "final": {
+    "nPos": 127,
+    "cPos": 105,
+    "sizePos": 0.025652979940964465,
+    "powerPos": 0.8066406532900161,
+    "nNeg": 127,
+    "cNeg": 105,
+    "sizeNeg": 0.025652979940964465,
+    "powerNeg": 0.8066406532900161,
+    "unit": "per-class",
+    "allocation": 127
+   },
+   "card": {
+    "total": "428",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "18",
+    "partsUnit": "428 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 1.68 (× 133/127, the large-sample count of the score rule) of the class that sets the plan (class-specific; all units of a part: D_u = 1.60), ρ_mix = 1.00, ρ_u = 0.02 taken as known, CV_u = 0.50"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "secondary",
+   "p0": 0.75,
+   "p1": 0.85,
+   "rule": "score",
+   "test": "score",
+   "m_u": 25,
+   "cv_u": 0.5,
+   "rho_u": 0.1,
+   "rho_mix": 1,
+   "n0": 127,
+   "crit0": 105,
+   "size0": 0.025652979940964465,
+   "power0": 0.8066406532900161,
+   "n0Sp": 127,
+   "Du": 4.025,
+   "D": 4.215157480315,
+   "Dmodel": 4.025,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    4.025,
+    4.025
+   ],
+   "dSp": [
+    4.025,
+    4.025
+   ],
+   "Dk": [
+    4.215157480315,
+    4.215157480315
+   ],
+   "bind": 0,
+   "exactCheck": "variable-yield",
+   "nLargeSample": 133,
+   "unitsPerClassModel": 535.3250000000049,
+   "partsOneClass": 22,
+   "nPerClass": 127,
+   "nTotalUnits": 1070.6500000000099,
+   "totalCard": 1072,
+   "partsTotalPage": 43,
+   "final": {
+    "nPos": 127,
+    "cPos": 105,
+    "sizePos": 0.025652979940964465,
+    "powerPos": 0.8066406532900161,
+    "nNeg": 127,
+    "cNeg": 105,
+    "sizeNeg": 0.025652979940964465,
+    "powerNeg": 0.8066406532900161,
+    "unit": "per-class",
+    "allocation": 127
+   },
+   "card": {
+    "total": "1,072",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "43",
+    "partsUnit": "1,072 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 4.22 (× 133/127, the large-sample count of the score rule) of the class that sets the plan (class-specific; all units of a part: D_u = 4.03), ρ_mix = 1.00, ρ_u = 0.10 taken as known, CV_u = 0.50"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "secondary",
+   "p0": 0.75,
+   "p1": 0.85,
+   "rule": "score",
+   "test": "score",
+   "m_u": 25,
+   "cv_u": 0.5,
+   "rho_u": 0.4,
+   "rho_mix": 1,
+   "n0": 127,
+   "crit0": 105,
+   "size0": 0.025652979940964465,
+   "power0": 0.8066406532900161,
+   "n0Sp": 127,
+   "Du": 13.100000000000001,
+   "D": 13.718897637795,
+   "Dmodel": 13.100000000000001,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    13.100000000000001,
+    13.100000000000001
+   ],
+   "dSp": [
+    13.100000000000001,
+    13.100000000000001
+   ],
+   "Dk": [
+    13.718897637795,
+    13.718897637795
+   ],
+   "bind": 0,
+   "exactCheck": "variable-yield",
+   "nLargeSample": 133,
+   "unitsPerClassModel": 1742.299999999965,
+   "partsOneClass": 70,
+   "nPerClass": 127,
+   "nTotalUnits": 3484.59999999993,
+   "totalCard": 3486,
+   "partsTotalPage": 140,
+   "final": {
+    "nPos": 127,
+    "cPos": 105,
+    "sizePos": 0.025652979940964465,
+    "powerPos": 0.8066406532900161,
+    "nNeg": 127,
+    "cNeg": 105,
+    "sizeNeg": 0.025652979940964465,
+    "powerNeg": 0.8066406532900161,
+    "unit": "per-class",
+    "allocation": 127
+   },
+   "card": {
+    "total": "3,486",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "140",
+    "partsUnit": "3,486 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 13.72 (× 133/127, the large-sample count of the score rule) of the class that sets the plan (class-specific; all units of a part: D_u = 13.10), ρ_mix = 1.00, ρ_u = 0.40 taken as known, CV_u = 0.50"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "secondary",
+   "p0": 0.75,
+   "p1": 0.85,
+   "rule": "exact",
+   "test": "exact",
+   "m_u": 25,
+   "cv_u": 0,
+   "rho_u": 0.02,
+   "rho_mix": 1,
+   "n0": 132,
+   "crit0": 109,
+   "size0": 0.02483319620746306,
+   "power0": 0.8180385438921197,
+   "n0Sp": 132,
+   "Du": 1.48,
+   "D": 1.5151515151515151,
+   "Dmodel": 1.48,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    1.48,
+    1.48
+   ],
+   "dSp": [
+    1.48,
+    1.48
+   ],
+   "Dk": [
+    1.5151515151515151,
+    1.5151515151515151
+   ],
+   "bind": 0,
+   "exactCheck": "not-raised",
+   "nLargeSample": null,
+   "unitsPerClassModel": 200,
+   "partsOneClass": 8,
+   "nPerClass": 132,
+   "nTotalUnits": 400,
+   "totalCard": 400,
+   "partsTotalPage": 16,
+   "final": {
+    "nPos": 132,
+    "cPos": 109,
+    "sizePos": 0.02483319620746306,
+    "powerPos": 0.8180385438921197,
+    "nNeg": 132,
+    "cNeg": 109,
+    "sizeNeg": 0.02483319620746306,
+    "powerNeg": 0.8180385438921197,
+    "unit": "per-class",
+    "allocation": 132
+   },
+   "card": {
+    "total": "400",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "16",
+    "partsUnit": "400 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 1.52 (whole parts) of the class that sets the plan (class-specific; all units of a part: D_u = 1.48), ρ_mix = 1.00, ρ_u = 0.02 taken as known"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "secondary",
+   "p0": 0.75,
+   "p1": 0.85,
+   "rule": "exact",
+   "test": "exact",
+   "m_u": 25,
+   "cv_u": 0,
+   "rho_u": 0.1,
+   "rho_mix": 1,
+   "n0": 132,
+   "crit0": 109,
+   "size0": 0.02483319620746306,
+   "power0": 0.8180385438921197,
+   "n0Sp": 132,
+   "Du": 3.4000000000000004,
+   "D": 3.409090909090909,
+   "Dmodel": 3.4000000000000004,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    3.4000000000000004,
+    3.4000000000000004
+   ],
+   "dSp": [
+    3.4000000000000004,
+    3.4000000000000004
+   ],
+   "Dk": [
+    3.409090909090909,
+    3.409090909090909
+   ],
+   "bind": 0,
+   "exactCheck": "not-raised",
+   "nLargeSample": null,
+   "unitsPerClassModel": 450,
+   "partsOneClass": 18,
+   "nPerClass": 132,
+   "nTotalUnits": 900,
+   "totalCard": 900,
+   "partsTotalPage": 36,
+   "final": {
+    "nPos": 132,
+    "cPos": 109,
+    "sizePos": 0.02483319620746306,
+    "powerPos": 0.8180385438921197,
+    "nNeg": 132,
+    "cNeg": 109,
+    "sizeNeg": 0.02483319620746306,
+    "powerNeg": 0.8180385438921197,
+    "unit": "per-class",
+    "allocation": 132
+   },
+   "card": {
+    "total": "900",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "36",
+    "partsUnit": "900 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 3.41 (whole parts) of the class that sets the plan (class-specific; all units of a part: D_u = 3.40), ρ_mix = 1.00, ρ_u = 0.10 taken as known"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "secondary",
+   "p0": 0.75,
+   "p1": 0.85,
+   "rule": "exact",
+   "test": "exact",
+   "m_u": 25,
+   "cv_u": 0,
+   "rho_u": 0.4,
+   "rho_mix": 1,
+   "n0": 132,
+   "crit0": 109,
+   "size0": 0.02483319620746306,
+   "power0": 0.8180385438921197,
+   "n0Sp": 132,
+   "Du": 10.600000000000001,
+   "D": 10.606060606060606,
+   "Dmodel": 10.600000000000001,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    10.600000000000001,
+    10.600000000000001
+   ],
+   "dSp": [
+    10.600000000000001,
+    10.600000000000001
+   ],
+   "Dk": [
+    10.606060606060606,
+    10.606060606060606
+   ],
+   "bind": 0,
+   "exactCheck": "not-raised",
+   "nLargeSample": null,
+   "unitsPerClassModel": 1400,
+   "partsOneClass": 56,
+   "nPerClass": 132,
+   "nTotalUnits": 2800,
+   "totalCard": 2800,
+   "partsTotalPage": 112,
+   "final": {
+    "nPos": 132,
+    "cPos": 109,
+    "sizePos": 0.02483319620746306,
+    "powerPos": 0.8180385438921197,
+    "nNeg": 132,
+    "cNeg": 109,
+    "sizeNeg": 0.02483319620746306,
+    "powerNeg": 0.8180385438921197,
+    "unit": "per-class",
+    "allocation": 132
+   },
+   "card": {
+    "total": "2,800",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "112",
+    "partsUnit": "2,800 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 10.61 (whole parts) of the class that sets the plan (class-specific; all units of a part: D_u = 10.60), ρ_mix = 1.00, ρ_u = 0.40 taken as known"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "secondary",
+   "p0": 0.75,
+   "p1": 0.85,
+   "rule": "exact",
+   "test": "exact",
+   "m_u": 25,
+   "cv_u": 0.5,
+   "rho_u": 0.02,
+   "rho_mix": 1,
+   "n0": 132,
+   "crit0": 109,
+   "size0": 0.02483319620746306,
+   "power0": 0.8180385438921197,
+   "n0Sp": 132,
+   "Du": 1.605,
+   "D": 1.605,
+   "Dmodel": 1.605,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    1.605,
+    1.605
+   ],
+   "dSp": [
+    1.605,
+    1.605
+   ],
+   "Dk": [
+    1.605,
+    1.605
+   ],
+   "bind": 0,
+   "exactCheck": "variable-yield",
+   "nLargeSample": null,
+   "unitsPerClassModel": 211.85999999999999,
+   "partsOneClass": 9,
+   "nPerClass": 132,
+   "nTotalUnits": 423.71999999999997,
+   "totalCard": 424,
+   "partsTotalPage": 17,
+   "final": {
+    "nPos": 132,
+    "cPos": 109,
+    "sizePos": 0.02483319620746306,
+    "powerPos": 0.8180385438921197,
+    "nNeg": 132,
+    "cNeg": 109,
+    "sizeNeg": 0.02483319620746306,
+    "powerNeg": 0.8180385438921197,
+    "unit": "per-class",
+    "allocation": 132
+   },
+   "card": {
+    "total": "424",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "17",
+    "partsUnit": "424 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 1.60 of the class that sets the plan (class-specific; all units of a part: D_u = 1.60), ρ_mix = 1.00, ρ_u = 0.02 taken as known, CV_u = 0.50"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "secondary",
+   "p0": 0.75,
+   "p1": 0.85,
+   "rule": "exact",
+   "test": "exact",
+   "m_u": 25,
+   "cv_u": 0.5,
+   "rho_u": 0.1,
+   "rho_mix": 1,
+   "n0": 132,
+   "crit0": 109,
+   "size0": 0.02483319620746306,
+   "power0": 0.8180385438921197,
+   "n0Sp": 132,
+   "Du": 4.025,
+   "D": 4.025,
+   "Dmodel": 4.025,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    4.025,
+    4.025
+   ],
+   "dSp": [
+    4.025,
+    4.025
+   ],
+   "Dk": [
+    4.025,
+    4.025
+   ],
+   "bind": 0,
+   "exactCheck": "variable-yield",
+   "nLargeSample": null,
+   "unitsPerClassModel": 531.3000000000001,
+   "partsOneClass": 22,
+   "nPerClass": 132,
+   "nTotalUnits": 1062.6000000000001,
+   "totalCard": 1064,
+   "partsTotalPage": 43,
+   "final": {
+    "nPos": 132,
+    "cPos": 109,
+    "sizePos": 0.02483319620746306,
+    "powerPos": 0.8180385438921197,
+    "nNeg": 132,
+    "cNeg": 109,
+    "sizeNeg": 0.02483319620746306,
+    "powerNeg": 0.8180385438921197,
+    "unit": "per-class",
+    "allocation": 132
+   },
+   "card": {
+    "total": "1,064",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "43",
+    "partsUnit": "1,064 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 4.03 of the class that sets the plan (class-specific; all units of a part: D_u = 4.03), ρ_mix = 1.00, ρ_u = 0.10 taken as known, CV_u = 0.50"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "secondary",
+   "p0": 0.75,
+   "p1": 0.85,
+   "rule": "exact",
+   "test": "exact",
+   "m_u": 25,
+   "cv_u": 0.5,
+   "rho_u": 0.4,
+   "rho_mix": 1,
+   "n0": 132,
+   "crit0": 109,
+   "size0": 0.02483319620746306,
+   "power0": 0.8180385438921197,
+   "n0Sp": 132,
+   "Du": 13.100000000000001,
+   "D": 13.100000000000001,
+   "Dmodel": 13.100000000000001,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    13.100000000000001,
+    13.100000000000001
+   ],
+   "dSp": [
+    13.100000000000001,
+    13.100000000000001
+   ],
+   "Dk": [
+    13.100000000000001,
+    13.100000000000001
+   ],
+   "bind": 0,
+   "exactCheck": "variable-yield",
+   "nLargeSample": null,
+   "unitsPerClassModel": 1729.2000000000003,
+   "partsOneClass": 70,
+   "nPerClass": 132,
+   "nTotalUnits": 3458.4000000000005,
+   "totalCard": 3460,
+   "partsTotalPage": 139,
+   "final": {
+    "nPos": 132,
+    "cPos": 109,
+    "sizePos": 0.02483319620746306,
+    "powerPos": 0.8180385438921197,
+    "nNeg": 132,
+    "cNeg": 109,
+    "sizeNeg": 0.02483319620746306,
+    "powerNeg": 0.8180385438921197,
+    "unit": "per-class",
+    "allocation": 132
+   },
+   "card": {
+    "total": "3,460",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "139",
+    "partsUnit": "3,460 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 13.10 of the class that sets the plan (class-specific; all units of a part: D_u = 13.10), ρ_mix = 1.00, ρ_u = 0.40 taken as known, CV_u = 0.50"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "primary",
+   "p0": 0.9,
+   "p1": 0.95,
+   "rule": "exact",
+   "test": "exact",
+   "m_u": 25,
+   "cv_u": 0,
+   "rho_u": 0,
+   "rho_mix": 1,
+   "n0": 231,
+   "crit0": 217,
+   "size0": 0.023896371412145154,
+   "power0": 0.8164071098427725,
+   "n0Sp": 231,
+   "Du": 1,
+   "D": 1.0822510822510822,
+   "Dmodel": 1,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    1,
+    1
+   ],
+   "dSp": [
+    1,
+    1
+   ],
+   "Dk": [
+    1.0822510822510822,
+    1.0822510822510822
+   ],
+   "bind": 0,
+   "exactCheck": "not-raised",
+   "nLargeSample": null,
+   "unitsPerClassModel": 250,
+   "partsOneClass": 10,
+   "nPerClass": 231,
+   "nTotalUnits": 500,
+   "totalCard": 500,
+   "partsTotalPage": 20,
+   "final": {
+    "nPos": 231,
+    "cPos": 217,
+    "sizePos": 0.023896371412145154,
+    "powerPos": 0.8164071098427725,
+    "nNeg": 231,
+    "cNeg": 217,
+    "sizeNeg": 0.023896371412145154,
+    "powerNeg": 0.8164071098427725,
+    "unit": "per-class",
+    "allocation": 231
+   },
+   "card": {
+    "total": "500",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "20",
+    "partsUnit": "500 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 1.08 (whole parts) of the class that sets the plan (class-specific; all units of a part: D_u = 1.00), ρ_mix = 1.00, ρ_u = 0.00 taken as known"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "primary",
+   "p0": 0.9,
+   "p1": 0.95,
+   "rule": "exact",
+   "test": "exact",
+   "m_u": 25,
+   "cv_u": 0,
+   "rho_u": 1,
+   "rho_mix": 1,
+   "n0": 231,
+   "crit0": 217,
+   "size0": 0.023896371412145154,
+   "power0": 0.8164071098427725,
+   "n0Sp": 231,
+   "Du": 25,
+   "D": 25,
+   "Dmodel": 25,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    25,
+    25
+   ],
+   "dSp": [
+    25,
+    25
+   ],
+   "Dk": [
+    25,
+    25
+   ],
+   "bind": 0,
+   "exactCheck": "trivial",
+   "nLargeSample": null,
+   "unitsPerClassModel": 5775,
+   "partsOneClass": 231,
+   "nPerClass": 231,
+   "nTotalUnits": 11550,
+   "totalCard": 11550,
+   "partsTotalPage": 462,
+   "final": {
+    "nPos": 231,
+    "cPos": 217,
+    "sizePos": 0.023896371412145154,
+    "powerPos": 0.8164071098427725,
+    "nNeg": 231,
+    "cNeg": 217,
+    "sizeNeg": 0.023896371412145154,
+    "powerNeg": 0.8164071098427725,
+    "unit": "per-class",
+    "allocation": 231
+   },
+   "card": {
+    "total": "11,550",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "462",
+    "partsUnit": "11,550 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 25.00 of the class that sets the plan (class-specific; all units of a part: D_u = 25.00), ρ_mix = 1.00, ρ_u = 1.00 taken as known"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  }
+ ],
+ "mixed": [
+  {
+   "claim": "primary",
+   "p0": 0.9,
+   "p1": 0.95,
+   "rule": "score",
+   "test": "score",
+   "m_u": 25,
+   "cv_u": 0,
+   "rho_u": 0,
+   "rho_mix": 0.25,
+   "n0": 217,
+   "crit0": 204,
+   "size0": 0.02572460438958448,
+   "power0": 0.8000134902701919,
+   "n0Sp": 217,
+   "Du": 1,
+   "D": 1.152073732718894,
+   "Dmodel": 1,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    1,
+    1
+   ],
+   "dSp": [
+    1,
+    1
+   ],
+   "Dk": [
+    1.152073732718894,
+    1.152073732718894
+   ],
+   "bind": 0,
+   "exactCheck": "raised",
+   "nLargeSample": null,
+   "unitsPerClassModel": 249.99999999999997,
+   "partsOneClass": 10,
+   "nPerClass": 217,
+   "nTotalUnits": 500,
+   "totalCard": 500,
+   "partsTotalPage": 20,
+   "final": {
+    "nPos": 217,
+    "cPos": 204,
+    "sizePos": 0.02572460438958448,
+    "powerPos": 0.8000134902701919,
+    "nNeg": 217,
+    "cNeg": 204,
+    "sizeNeg": 0.02572460438958448,
+    "powerNeg": 0.8000134902701919,
+    "unit": "per-class",
+    "allocation": 217
+   },
+   "card": {
+    "total": "500",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "20",
+    "partsUnit": "500 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 1.15 (raised by the clustered check) of the class that sets the plan (class-specific; all units of a part: D_u = 1.00), ρ_mix = 0.25, ρ_u = 0.00 taken as known"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "primary",
+   "p0": 0.9,
+   "p1": 0.95,
+   "rule": "score",
+   "test": "score",
+   "m_u": 25,
+   "cv_u": 0,
+   "rho_u": 0.02,
+   "rho_mix": 0.25,
+   "n0": 217,
+   "crit0": 204,
+   "size0": 0.02572460438958448,
+   "power0": 0.8000134902701919,
+   "n0Sp": 217,
+   "Du": 1.48,
+   "D": 1.4976958525345623,
+   "Dmodel": 1.3,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    1.3,
+    1.3
+   ],
+   "dSp": [
+    1.3,
+    1.3
+   ],
+   "Dk": [
+    1.4976958525345623,
+    1.4976958525345623
+   ],
+   "bind": 0,
+   "exactCheck": "raised",
+   "nLargeSample": null,
+   "unitsPerClassModel": 325,
+   "partsOneClass": 13,
+   "nPerClass": 217,
+   "nTotalUnits": 650,
+   "totalCard": 650,
+   "partsTotalPage": 26,
+   "final": {
+    "nPos": 217,
+    "cPos": 204,
+    "sizePos": 0.02572460438958448,
+    "powerPos": 0.8000134902701919,
+    "nNeg": 217,
+    "cNeg": 204,
+    "sizeNeg": 0.02572460438958448,
+    "powerNeg": 0.8000134902701919,
+    "unit": "per-class",
+    "allocation": 217
+   },
+   "card": {
+    "total": "650",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "26",
+    "partsUnit": "650 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 1.50 (raised by the clustered check) of the class that sets the plan (class-specific; all units of a part: D_u = 1.48), ρ_mix = 0.25, ρ_u = 0.02 taken as known"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "primary",
+   "p0": 0.9,
+   "p1": 0.95,
+   "rule": "score",
+   "test": "score",
+   "m_u": 25,
+   "cv_u": 0,
+   "rho_u": 0.1,
+   "rho_mix": 0.25,
+   "n0": 217,
+   "crit0": 204,
+   "size0": 0.02572460438958448,
+   "power0": 0.8000134902701919,
+   "n0Sp": 217,
+   "Du": 3.4000000000000004,
+   "D": 2.6497695852534564,
+   "Dmodel": 2.5,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    2.5,
+    2.5
+   ],
+   "dSp": [
+    2.5,
+    2.5
+   ],
+   "Dk": [
+    2.6497695852534564,
+    2.6497695852534564
+   ],
+   "bind": 0,
+   "exactCheck": "raised",
+   "nLargeSample": null,
+   "unitsPerClassModel": 575,
+   "partsOneClass": 23,
+   "nPerClass": 217,
+   "nTotalUnits": 1150,
+   "totalCard": 1150,
+   "partsTotalPage": 46,
+   "final": {
+    "nPos": 217,
+    "cPos": 204,
+    "sizePos": 0.02572460438958448,
+    "powerPos": 0.8000134902701919,
+    "nNeg": 217,
+    "cNeg": 204,
+    "sizeNeg": 0.02572460438958448,
+    "powerNeg": 0.8000134902701919,
+    "unit": "per-class",
+    "allocation": 217
+   },
+   "card": {
+    "total": "1,150",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "46",
+    "partsUnit": "1,150 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 2.65 (raised by the clustered check) of the class that sets the plan (class-specific; all units of a part: D_u = 3.40), ρ_mix = 0.25, ρ_u = 0.10 taken as known"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "primary",
+   "p0": 0.9,
+   "p1": 0.95,
+   "rule": "score",
+   "test": "score",
+   "m_u": 25,
+   "cv_u": 0,
+   "rho_u": 0.4,
+   "rho_mix": 0.25,
+   "n0": 217,
+   "crit0": 204,
+   "size0": 0.02572460438958448,
+   "power0": 0.8000134902701919,
+   "n0Sp": 217,
+   "Du": 10.600000000000001,
+   "D": 7.71889400921659,
+   "Dmodel": 7,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    7,
+    7
+   ],
+   "dSp": [
+    7,
+    7
+   ],
+   "Dk": [
+    7.71889400921659,
+    7.71889400921659
+   ],
+   "bind": 0,
+   "exactCheck": "raised",
+   "nLargeSample": null,
+   "unitsPerClassModel": 1675,
+   "partsOneClass": 67,
+   "nPerClass": 217,
+   "nTotalUnits": 3350,
+   "totalCard": 3350,
+   "partsTotalPage": 134,
+   "final": {
+    "nPos": 217,
+    "cPos": 204,
+    "sizePos": 0.02572460438958448,
+    "powerPos": 0.8000134902701919,
+    "nNeg": 217,
+    "cNeg": 204,
+    "sizeNeg": 0.02572460438958448,
+    "powerNeg": 0.8000134902701919,
+    "unit": "per-class",
+    "allocation": 217
+   },
+   "card": {
+    "total": "3,350",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "134",
+    "partsUnit": "3,350 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 7.72 (raised by the clustered check) of the class that sets the plan (class-specific; all units of a part: D_u = 10.60), ρ_mix = 0.25, ρ_u = 0.40 taken as known"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "primary",
+   "p0": 0.9,
+   "p1": 0.95,
+   "rule": "score",
+   "test": "score",
+   "m_u": 25,
+   "cv_u": 0,
+   "rho_u": 0,
+   "rho_mix": 0.2,
+   "n0": 217,
+   "crit0": 204,
+   "size0": 0.02572460438958448,
+   "power0": 0.8000134902701919,
+   "n0Sp": 217,
+   "Du": 1,
+   "D": 1.152073732718894,
+   "Dmodel": 1,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    1,
+    1
+   ],
+   "dSp": [
+    1,
+    1
+   ],
+   "Dk": [
+    1.152073732718894,
+    1.152073732718894
+   ],
+   "bind": 0,
+   "exactCheck": "raised",
+   "nLargeSample": null,
+   "unitsPerClassModel": 249.99999999999997,
+   "partsOneClass": 10,
+   "nPerClass": 217,
+   "nTotalUnits": 500,
+   "totalCard": 500,
+   "partsTotalPage": 20,
+   "final": {
+    "nPos": 217,
+    "cPos": 204,
+    "sizePos": 0.02572460438958448,
+    "powerPos": 0.8000134902701919,
+    "nNeg": 217,
+    "cNeg": 204,
+    "sizeNeg": 0.02572460438958448,
+    "powerNeg": 0.8000134902701919,
+    "unit": "per-class",
+    "allocation": 217
+   },
+   "card": {
+    "total": "500",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "20",
+    "partsUnit": "500 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 1.15 (raised by the clustered check) of the class that sets the plan (class-specific; all units of a part: D_u = 1.00), ρ_mix = 0.20, ρ_u = 0.00 taken as known"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "primary",
+   "p0": 0.9,
+   "p1": 0.95,
+   "rule": "score",
+   "test": "score",
+   "m_u": 25,
+   "cv_u": 0,
+   "rho_u": 0.02,
+   "rho_mix": 0.2,
+   "n0": 217,
+   "crit0": 204,
+   "size0": 0.02572460438958448,
+   "power0": 0.8000134902701919,
+   "n0Sp": 217,
+   "Du": 1.48,
+   "D": 1.4976958525345623,
+   "Dmodel": 1.288,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    1.288,
+    1.288
+   ],
+   "dSp": [
+    1.288,
+    1.288
+   ],
+   "Dk": [
+    1.4976958525345623,
+    1.4976958525345623
+   ],
+   "bind": 0,
+   "exactCheck": "raised",
+   "nLargeSample": null,
+   "unitsPerClassModel": 325,
+   "partsOneClass": 13,
+   "nPerClass": 217,
+   "nTotalUnits": 650,
+   "totalCard": 650,
+   "partsTotalPage": 26,
+   "final": {
+    "nPos": 217,
+    "cPos": 204,
+    "sizePos": 0.02572460438958448,
+    "powerPos": 0.8000134902701919,
+    "nNeg": 217,
+    "cNeg": 204,
+    "sizeNeg": 0.02572460438958448,
+    "powerNeg": 0.8000134902701919,
+    "unit": "per-class",
+    "allocation": 217
+   },
+   "card": {
+    "total": "650",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "26",
+    "partsUnit": "650 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 1.50 (raised by the clustered check) of the class that sets the plan (class-specific; all units of a part: D_u = 1.48), ρ_mix = 0.20, ρ_u = 0.02 taken as known"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "primary",
+   "p0": 0.9,
+   "p1": 0.95,
+   "rule": "score",
+   "test": "score",
+   "m_u": 25,
+   "cv_u": 0,
+   "rho_u": 0.1,
+   "rho_mix": 0.2,
+   "n0": 217,
+   "crit0": 204,
+   "size0": 0.02572460438958448,
+   "power0": 0.8000134902701919,
+   "n0Sp": 217,
+   "Du": 3.4000000000000004,
+   "D": 2.6497695852534564,
+   "Dmodel": 2.44,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    2.44,
+    2.44
+   ],
+   "dSp": [
+    2.44,
+    2.44
+   ],
+   "Dk": [
+    2.6497695852534564,
+    2.6497695852534564
+   ],
+   "bind": 0,
+   "exactCheck": "raised",
+   "nLargeSample": null,
+   "unitsPerClassModel": 575,
+   "partsOneClass": 23,
+   "nPerClass": 217,
+   "nTotalUnits": 1150,
+   "totalCard": 1150,
+   "partsTotalPage": 46,
+   "final": {
+    "nPos": 217,
+    "cPos": 204,
+    "sizePos": 0.02572460438958448,
+    "powerPos": 0.8000134902701919,
+    "nNeg": 217,
+    "cNeg": 204,
+    "sizeNeg": 0.02572460438958448,
+    "powerNeg": 0.8000134902701919,
+    "unit": "per-class",
+    "allocation": 217
+   },
+   "card": {
+    "total": "1,150",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "46",
+    "partsUnit": "1,150 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 2.65 (raised by the clustered check) of the class that sets the plan (class-specific; all units of a part: D_u = 3.40), ρ_mix = 0.20, ρ_u = 0.10 taken as known"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "primary",
+   "p0": 0.9,
+   "p1": 0.95,
+   "rule": "score",
+   "test": "score",
+   "m_u": 25,
+   "cv_u": 0,
+   "rho_u": 0.4,
+   "rho_mix": 0.2,
+   "n0": 217,
+   "crit0": 204,
+   "size0": 0.02572460438958448,
+   "power0": 0.8000134902701919,
+   "n0Sp": 217,
+   "Du": 10.600000000000001,
+   "D": 7.488479262672811,
+   "Dmodel": 6.76,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    6.76,
+    6.76
+   ],
+   "dSp": [
+    6.76,
+    6.76
+   ],
+   "Dk": [
+    7.488479262672811,
+    7.488479262672811
+   ],
+   "bind": 0,
+   "exactCheck": "raised",
+   "nLargeSample": null,
+   "unitsPerClassModel": 1625,
+   "partsOneClass": 65,
+   "nPerClass": 217,
+   "nTotalUnits": 3250,
+   "totalCard": 3250,
+   "partsTotalPage": 130,
+   "final": {
+    "nPos": 217,
+    "cPos": 204,
+    "sizePos": 0.02572460438958448,
+    "powerPos": 0.8000134902701919,
+    "nNeg": 217,
+    "cNeg": 204,
+    "sizeNeg": 0.02572460438958448,
+    "powerNeg": 0.8000134902701919,
+    "unit": "per-class",
+    "allocation": 217
+   },
+   "card": {
+    "total": "3,250",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "130",
+    "partsUnit": "3,250 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 7.49 (raised by the clustered check) of the class that sets the plan (class-specific; all units of a part: D_u = 10.60), ρ_mix = 0.20, ρ_u = 0.40 taken as known"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "primary",
+   "p0": 0.9,
+   "p1": 0.95,
+   "rule": "score",
+   "test": "score",
+   "m_u": 25,
+   "cv_u": 0,
+   "rho_u": 0,
+   "rho_mix": 0,
+   "n0": 217,
+   "crit0": 204,
+   "size0": 0.02572460438958448,
+   "power0": 0.8000134902701919,
+   "n0Sp": 217,
+   "Du": 1,
+   "D": 1.152073732718894,
+   "Dmodel": 1,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    1,
+    1
+   ],
+   "dSp": [
+    1,
+    1
+   ],
+   "Dk": [
+    1.152073732718894,
+    1.152073732718894
+   ],
+   "bind": 0,
+   "exactCheck": "raised",
+   "nLargeSample": null,
+   "unitsPerClassModel": 249.99999999999997,
+   "partsOneClass": 10,
+   "nPerClass": 217,
+   "nTotalUnits": 500,
+   "totalCard": 500,
+   "partsTotalPage": 20,
+   "final": {
+    "nPos": 217,
+    "cPos": 204,
+    "sizePos": 0.02572460438958448,
+    "powerPos": 0.8000134902701919,
+    "nNeg": 217,
+    "cNeg": 204,
+    "sizeNeg": 0.02572460438958448,
+    "powerNeg": 0.8000134902701919,
+    "unit": "per-class",
+    "allocation": 217
+   },
+   "card": {
+    "total": "500",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "20",
+    "partsUnit": "500 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 1.15 (raised by the clustered check) of the class that sets the plan (class-specific; all units of a part: D_u = 1.00), ρ_mix = 0.00, ρ_u = 0.00 taken as known"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "primary",
+   "p0": 0.9,
+   "p1": 0.95,
+   "rule": "score",
+   "test": "score",
+   "m_u": 25,
+   "cv_u": 0,
+   "rho_u": 0.02,
+   "rho_mix": 0,
+   "n0": 217,
+   "crit0": 204,
+   "size0": 0.02572460438958448,
+   "power0": 0.8000134902701919,
+   "n0Sp": 217,
+   "Du": 1.48,
+   "D": 1.3824884792626728,
+   "Dmodel": 1.24,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    1.24,
+    1.24
+   ],
+   "dSp": [
+    1.24,
+    1.24
+   ],
+   "Dk": [
+    1.3824884792626728,
+    1.3824884792626728
+   ],
+   "bind": 0,
+   "exactCheck": "raised",
+   "nLargeSample": null,
+   "unitsPerClassModel": 300,
+   "partsOneClass": 12,
+   "nPerClass": 217,
+   "nTotalUnits": 600,
+   "totalCard": 600,
+   "partsTotalPage": 24,
+   "final": {
+    "nPos": 217,
+    "cPos": 204,
+    "sizePos": 0.02572460438958448,
+    "powerPos": 0.8000134902701919,
+    "nNeg": 217,
+    "cNeg": 204,
+    "sizeNeg": 0.02572460438958448,
+    "powerNeg": 0.8000134902701919,
+    "unit": "per-class",
+    "allocation": 217
+   },
+   "card": {
+    "total": "600",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "24",
+    "partsUnit": "600 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 1.38 (raised by the clustered check) of the class that sets the plan (class-specific; all units of a part: D_u = 1.48), ρ_mix = 0.00, ρ_u = 0.02 taken as known"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "primary",
+   "p0": 0.9,
+   "p1": 0.95,
+   "rule": "score",
+   "test": "score",
+   "m_u": 25,
+   "cv_u": 0,
+   "rho_u": 0.1,
+   "rho_mix": 0,
+   "n0": 217,
+   "crit0": 204,
+   "size0": 0.02572460438958448,
+   "power0": 0.8000134902701919,
+   "n0Sp": 217,
+   "Du": 3.4000000000000004,
+   "D": 2.4193548387096775,
+   "Dmodel": 2.2,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    2.2,
+    2.2
+   ],
+   "dSp": [
+    2.2,
+    2.2
+   ],
+   "Dk": [
+    2.4193548387096775,
+    2.4193548387096775
+   ],
+   "bind": 0,
+   "exactCheck": "raised",
+   "nLargeSample": null,
+   "unitsPerClassModel": 525,
+   "partsOneClass": 21,
+   "nPerClass": 217,
+   "nTotalUnits": 1050,
+   "totalCard": 1050,
+   "partsTotalPage": 42,
+   "final": {
+    "nPos": 217,
+    "cPos": 204,
+    "sizePos": 0.02572460438958448,
+    "powerPos": 0.8000134902701919,
+    "nNeg": 217,
+    "cNeg": 204,
+    "sizeNeg": 0.02572460438958448,
+    "powerNeg": 0.8000134902701919,
+    "unit": "per-class",
+    "allocation": 217
+   },
+   "card": {
+    "total": "1,050",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "42",
+    "partsUnit": "1,050 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 2.42 (raised by the clustered check) of the class that sets the plan (class-specific; all units of a part: D_u = 3.40), ρ_mix = 0.00, ρ_u = 0.10 taken as known"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "primary",
+   "p0": 0.9,
+   "p1": 0.95,
+   "rule": "score",
+   "test": "score",
+   "m_u": 25,
+   "cv_u": 0,
+   "rho_u": 0.4,
+   "rho_mix": 0,
+   "n0": 217,
+   "crit0": 204,
+   "size0": 0.02572460438958448,
+   "power0": 0.8000134902701919,
+   "n0Sp": 217,
+   "Du": 10.600000000000001,
+   "D": 6.336405529953917,
+   "Dmodel": 5.8,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    5.8,
+    5.8
+   ],
+   "dSp": [
+    5.8,
+    5.8
+   ],
+   "Dk": [
+    6.336405529953917,
+    6.336405529953917
+   ],
+   "bind": 0,
+   "exactCheck": "raised",
+   "nLargeSample": null,
+   "unitsPerClassModel": 1375,
+   "partsOneClass": 55,
+   "nPerClass": 217,
+   "nTotalUnits": 2750,
+   "totalCard": 2750,
+   "partsTotalPage": 110,
+   "final": {
+    "nPos": 217,
+    "cPos": 204,
+    "sizePos": 0.02572460438958448,
+    "powerPos": 0.8000134902701919,
+    "nNeg": 217,
+    "cNeg": 204,
+    "sizeNeg": 0.02572460438958448,
+    "powerNeg": 0.8000134902701919,
+    "unit": "per-class",
+    "allocation": 217
+   },
+   "card": {
+    "total": "2,750",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "110",
+    "partsUnit": "2,750 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 6.34 (raised by the clustered check) of the class that sets the plan (class-specific; all units of a part: D_u = 10.60), ρ_mix = 0.00, ρ_u = 0.40 taken as known"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "primary",
+   "p0": 0.9,
+   "p1": 0.95,
+   "rule": "exact",
+   "test": "exact",
+   "m_u": 25,
+   "cv_u": 0,
+   "rho_u": 0,
+   "rho_mix": 0.25,
+   "n0": 231,
+   "crit0": 217,
+   "size0": 0.023896371412145154,
+   "power0": 0.8164071098427725,
+   "n0Sp": 231,
+   "Du": 1,
+   "D": 1.0822510822510822,
+   "Dmodel": 1,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    1,
+    1
+   ],
+   "dSp": [
+    1,
+    1
+   ],
+   "Dk": [
+    1.0822510822510822,
+    1.0822510822510822
+   ],
+   "bind": 0,
+   "exactCheck": "not-raised",
+   "nLargeSample": null,
+   "unitsPerClassModel": 250,
+   "partsOneClass": 10,
+   "nPerClass": 231,
+   "nTotalUnits": 500,
+   "totalCard": 500,
+   "partsTotalPage": 20,
+   "final": {
+    "nPos": 231,
+    "cPos": 217,
+    "sizePos": 0.023896371412145154,
+    "powerPos": 0.8164071098427725,
+    "nNeg": 231,
+    "cNeg": 217,
+    "sizeNeg": 0.023896371412145154,
+    "powerNeg": 0.8164071098427725,
+    "unit": "per-class",
+    "allocation": 231
+   },
+   "card": {
+    "total": "500",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "20",
+    "partsUnit": "500 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 1.08 (whole parts) of the class that sets the plan (class-specific; all units of a part: D_u = 1.00), ρ_mix = 0.25, ρ_u = 0.00 taken as known"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "primary",
+   "p0": 0.9,
+   "p1": 0.95,
+   "rule": "exact",
+   "test": "exact",
+   "m_u": 25,
+   "cv_u": 0,
+   "rho_u": 0.02,
+   "rho_mix": 0.25,
+   "n0": 231,
+   "crit0": 217,
+   "size0": 0.023896371412145154,
+   "power0": 0.8164071098427725,
+   "n0Sp": 231,
+   "Du": 1.48,
+   "D": 1.406926406926407,
+   "Dmodel": 1.3,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    1.3,
+    1.3
+   ],
+   "dSp": [
+    1.3,
+    1.3
+   ],
+   "Dk": [
+    1.406926406926407,
+    1.406926406926407
+   ],
+   "bind": 0,
+   "exactCheck": "not-raised",
+   "nLargeSample": null,
+   "unitsPerClassModel": 325,
+   "partsOneClass": 13,
+   "nPerClass": 231,
+   "nTotalUnits": 650,
+   "totalCard": 650,
+   "partsTotalPage": 26,
+   "final": {
+    "nPos": 231,
+    "cPos": 217,
+    "sizePos": 0.023896371412145154,
+    "powerPos": 0.8164071098427725,
+    "nNeg": 231,
+    "cNeg": 217,
+    "sizeNeg": 0.023896371412145154,
+    "powerNeg": 0.8164071098427725,
+    "unit": "per-class",
+    "allocation": 231
+   },
+   "card": {
+    "total": "650",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "26",
+    "partsUnit": "650 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 1.41 (whole parts) of the class that sets the plan (class-specific; all units of a part: D_u = 1.48), ρ_mix = 0.25, ρ_u = 0.02 taken as known"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "primary",
+   "p0": 0.9,
+   "p1": 0.95,
+   "rule": "exact",
+   "test": "exact",
+   "m_u": 25,
+   "cv_u": 0,
+   "rho_u": 0.1,
+   "rho_mix": 0.25,
+   "n0": 231,
+   "crit0": 217,
+   "size0": 0.023896371412145154,
+   "power0": 0.8164071098427725,
+   "n0Sp": 231,
+   "Du": 3.4000000000000004,
+   "D": 2.5974025974025974,
+   "Dmodel": 2.5,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    2.5,
+    2.5
+   ],
+   "dSp": [
+    2.5,
+    2.5
+   ],
+   "Dk": [
+    2.5974025974025974,
+    2.5974025974025974
+   ],
+   "bind": 0,
+   "exactCheck": "not-raised",
+   "nLargeSample": null,
+   "unitsPerClassModel": 600,
+   "partsOneClass": 24,
+   "nPerClass": 231,
+   "nTotalUnits": 1200,
+   "totalCard": 1200,
+   "partsTotalPage": 48,
+   "final": {
+    "nPos": 231,
+    "cPos": 217,
+    "sizePos": 0.023896371412145154,
+    "powerPos": 0.8164071098427725,
+    "nNeg": 231,
+    "cNeg": 217,
+    "sizeNeg": 0.023896371412145154,
+    "powerNeg": 0.8164071098427725,
+    "unit": "per-class",
+    "allocation": 231
+   },
+   "card": {
+    "total": "1,200",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "48",
+    "partsUnit": "1,200 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 2.60 (whole parts) of the class that sets the plan (class-specific; all units of a part: D_u = 3.40), ρ_mix = 0.25, ρ_u = 0.10 taken as known"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "primary",
+   "p0": 0.9,
+   "p1": 0.95,
+   "rule": "exact",
+   "test": "exact",
+   "m_u": 25,
+   "cv_u": 0,
+   "rho_u": 0.4,
+   "rho_mix": 0.25,
+   "n0": 231,
+   "crit0": 217,
+   "size0": 0.023896371412145154,
+   "power0": 0.8164071098427725,
+   "n0Sp": 231,
+   "Du": 10.600000000000001,
+   "D": 7.034632034632034,
+   "Dmodel": 7,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    7,
+    7
+   ],
+   "dSp": [
+    7,
+    7
+   ],
+   "Dk": [
+    7.034632034632034,
+    7.034632034632034
+   ],
+   "bind": 0,
+   "exactCheck": "not-raised",
+   "nLargeSample": null,
+   "unitsPerClassModel": 1625,
+   "partsOneClass": 65,
+   "nPerClass": 231,
+   "nTotalUnits": 3250,
+   "totalCard": 3250,
+   "partsTotalPage": 130,
+   "final": {
+    "nPos": 231,
+    "cPos": 217,
+    "sizePos": 0.023896371412145154,
+    "powerPos": 0.8164071098427725,
+    "nNeg": 231,
+    "cNeg": 217,
+    "sizeNeg": 0.023896371412145154,
+    "powerNeg": 0.8164071098427725,
+    "unit": "per-class",
+    "allocation": 231
+   },
+   "card": {
+    "total": "3,250",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "130",
+    "partsUnit": "3,250 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 7.03 (whole parts) of the class that sets the plan (class-specific; all units of a part: D_u = 10.60), ρ_mix = 0.25, ρ_u = 0.40 taken as known"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "primary",
+   "p0": 0.9,
+   "p1": 0.95,
+   "rule": "exact",
+   "test": "exact",
+   "m_u": 25,
+   "cv_u": 0,
+   "rho_u": 0,
+   "rho_mix": 0.2,
+   "n0": 231,
+   "crit0": 217,
+   "size0": 0.023896371412145154,
+   "power0": 0.8164071098427725,
+   "n0Sp": 231,
+   "Du": 1,
+   "D": 1.0822510822510822,
+   "Dmodel": 1,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    1,
+    1
+   ],
+   "dSp": [
+    1,
+    1
+   ],
+   "Dk": [
+    1.0822510822510822,
+    1.0822510822510822
+   ],
+   "bind": 0,
+   "exactCheck": "not-raised",
+   "nLargeSample": null,
+   "unitsPerClassModel": 250,
+   "partsOneClass": 10,
+   "nPerClass": 231,
+   "nTotalUnits": 500,
+   "totalCard": 500,
+   "partsTotalPage": 20,
+   "final": {
+    "nPos": 231,
+    "cPos": 217,
+    "sizePos": 0.023896371412145154,
+    "powerPos": 0.8164071098427725,
+    "nNeg": 231,
+    "cNeg": 217,
+    "sizeNeg": 0.023896371412145154,
+    "powerNeg": 0.8164071098427725,
+    "unit": "per-class",
+    "allocation": 231
+   },
+   "card": {
+    "total": "500",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "20",
+    "partsUnit": "500 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 1.08 (whole parts) of the class that sets the plan (class-specific; all units of a part: D_u = 1.00), ρ_mix = 0.20, ρ_u = 0.00 taken as known"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "primary",
+   "p0": 0.9,
+   "p1": 0.95,
+   "rule": "exact",
+   "test": "exact",
+   "m_u": 25,
+   "cv_u": 0,
+   "rho_u": 0.02,
+   "rho_mix": 0.2,
+   "n0": 231,
+   "crit0": 217,
+   "size0": 0.023896371412145154,
+   "power0": 0.8164071098427725,
+   "n0Sp": 231,
+   "Du": 1.48,
+   "D": 1.406926406926407,
+   "Dmodel": 1.288,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    1.288,
+    1.288
+   ],
+   "dSp": [
+    1.288,
+    1.288
+   ],
+   "Dk": [
+    1.406926406926407,
+    1.406926406926407
+   ],
+   "bind": 0,
+   "exactCheck": "raised",
+   "nLargeSample": null,
+   "unitsPerClassModel": 325,
+   "partsOneClass": 13,
+   "nPerClass": 231,
+   "nTotalUnits": 650,
+   "totalCard": 650,
+   "partsTotalPage": 26,
+   "final": {
+    "nPos": 231,
+    "cPos": 217,
+    "sizePos": 0.023896371412145154,
+    "powerPos": 0.8164071098427725,
+    "nNeg": 231,
+    "cNeg": 217,
+    "sizeNeg": 0.023896371412145154,
+    "powerNeg": 0.8164071098427725,
+    "unit": "per-class",
+    "allocation": 231
+   },
+   "card": {
+    "total": "650",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "26",
+    "partsUnit": "650 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 1.41 (raised by the clustered check) of the class that sets the plan (class-specific; all units of a part: D_u = 1.48), ρ_mix = 0.20, ρ_u = 0.02 taken as known"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "primary",
+   "p0": 0.9,
+   "p1": 0.95,
+   "rule": "exact",
+   "test": "exact",
+   "m_u": 25,
+   "cv_u": 0,
+   "rho_u": 0.1,
+   "rho_mix": 0.2,
+   "n0": 231,
+   "crit0": 217,
+   "size0": 0.023896371412145154,
+   "power0": 0.8164071098427725,
+   "n0Sp": 231,
+   "Du": 3.4000000000000004,
+   "D": 2.4891774891774894,
+   "Dmodel": 2.44,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    2.44,
+    2.44
+   ],
+   "dSp": [
+    2.44,
+    2.44
+   ],
+   "Dk": [
+    2.4891774891774894,
+    2.4891774891774894
+   ],
+   "bind": 0,
+   "exactCheck": "not-raised",
+   "nLargeSample": null,
+   "unitsPerClassModel": 575,
+   "partsOneClass": 23,
+   "nPerClass": 231,
+   "nTotalUnits": 1150,
+   "totalCard": 1150,
+   "partsTotalPage": 46,
+   "final": {
+    "nPos": 231,
+    "cPos": 217,
+    "sizePos": 0.023896371412145154,
+    "powerPos": 0.8164071098427725,
+    "nNeg": 231,
+    "cNeg": 217,
+    "sizeNeg": 0.023896371412145154,
+    "powerNeg": 0.8164071098427725,
+    "unit": "per-class",
+    "allocation": 231
+   },
+   "card": {
+    "total": "1,150",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "46",
+    "partsUnit": "1,150 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 2.49 (whole parts) of the class that sets the plan (class-specific; all units of a part: D_u = 3.40), ρ_mix = 0.20, ρ_u = 0.10 taken as known"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "primary",
+   "p0": 0.9,
+   "p1": 0.95,
+   "rule": "exact",
+   "test": "exact",
+   "m_u": 25,
+   "cv_u": 0,
+   "rho_u": 0.4,
+   "rho_mix": 0.2,
+   "n0": 231,
+   "crit0": 217,
+   "size0": 0.023896371412145154,
+   "power0": 0.8164071098427725,
+   "n0Sp": 231,
+   "Du": 10.600000000000001,
+   "D": 6.818181818181818,
+   "Dmodel": 6.76,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    6.76,
+    6.76
+   ],
+   "dSp": [
+    6.76,
+    6.76
+   ],
+   "Dk": [
+    6.818181818181818,
+    6.818181818181818
+   ],
+   "bind": 0,
+   "exactCheck": "not-raised",
+   "nLargeSample": null,
+   "unitsPerClassModel": 1575,
+   "partsOneClass": 63,
+   "nPerClass": 231,
+   "nTotalUnits": 3150,
+   "totalCard": 3150,
+   "partsTotalPage": 126,
+   "final": {
+    "nPos": 231,
+    "cPos": 217,
+    "sizePos": 0.023896371412145154,
+    "powerPos": 0.8164071098427725,
+    "nNeg": 231,
+    "cNeg": 217,
+    "sizeNeg": 0.023896371412145154,
+    "powerNeg": 0.8164071098427725,
+    "unit": "per-class",
+    "allocation": 231
+   },
+   "card": {
+    "total": "3,150",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "126",
+    "partsUnit": "3,150 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 6.82 (whole parts) of the class that sets the plan (class-specific; all units of a part: D_u = 10.60), ρ_mix = 0.20, ρ_u = 0.40 taken as known"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "primary",
+   "p0": 0.9,
+   "p1": 0.95,
+   "rule": "exact",
+   "test": "exact",
+   "m_u": 25,
+   "cv_u": 0,
+   "rho_u": 0,
+   "rho_mix": 0,
+   "n0": 231,
+   "crit0": 217,
+   "size0": 0.023896371412145154,
+   "power0": 0.8164071098427725,
+   "n0Sp": 231,
+   "Du": 1,
+   "D": 1.0822510822510822,
+   "Dmodel": 1,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    1,
+    1
+   ],
+   "dSp": [
+    1,
+    1
+   ],
+   "Dk": [
+    1.0822510822510822,
+    1.0822510822510822
+   ],
+   "bind": 0,
+   "exactCheck": "not-raised",
+   "nLargeSample": null,
+   "unitsPerClassModel": 250,
+   "partsOneClass": 10,
+   "nPerClass": 231,
+   "nTotalUnits": 500,
+   "totalCard": 500,
+   "partsTotalPage": 20,
+   "final": {
+    "nPos": 231,
+    "cPos": 217,
+    "sizePos": 0.023896371412145154,
+    "powerPos": 0.8164071098427725,
+    "nNeg": 231,
+    "cNeg": 217,
+    "sizeNeg": 0.023896371412145154,
+    "powerNeg": 0.8164071098427725,
+    "unit": "per-class",
+    "allocation": 231
+   },
+   "card": {
+    "total": "500",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "20",
+    "partsUnit": "500 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 1.08 (whole parts) of the class that sets the plan (class-specific; all units of a part: D_u = 1.00), ρ_mix = 0.00, ρ_u = 0.00 taken as known"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "primary",
+   "p0": 0.9,
+   "p1": 0.95,
+   "rule": "exact",
+   "test": "exact",
+   "m_u": 25,
+   "cv_u": 0,
+   "rho_u": 0.02,
+   "rho_mix": 0,
+   "n0": 231,
+   "crit0": 217,
+   "size0": 0.023896371412145154,
+   "power0": 0.8164071098427725,
+   "n0Sp": 231,
+   "Du": 1.48,
+   "D": 1.2987012987012987,
+   "Dmodel": 1.24,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    1.24,
+    1.24
+   ],
+   "dSp": [
+    1.24,
+    1.24
+   ],
+   "Dk": [
+    1.2987012987012987,
+    1.2987012987012987
+   ],
+   "bind": 0,
+   "exactCheck": "not-raised",
+   "nLargeSample": null,
+   "unitsPerClassModel": 300,
+   "partsOneClass": 12,
+   "nPerClass": 231,
+   "nTotalUnits": 600,
+   "totalCard": 600,
+   "partsTotalPage": 24,
+   "final": {
+    "nPos": 231,
+    "cPos": 217,
+    "sizePos": 0.023896371412145154,
+    "powerPos": 0.8164071098427725,
+    "nNeg": 231,
+    "cNeg": 217,
+    "sizeNeg": 0.023896371412145154,
+    "powerNeg": 0.8164071098427725,
+    "unit": "per-class",
+    "allocation": 231
+   },
+   "card": {
+    "total": "600",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "24",
+    "partsUnit": "600 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 1.30 (whole parts) of the class that sets the plan (class-specific; all units of a part: D_u = 1.48), ρ_mix = 0.00, ρ_u = 0.02 taken as known"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "primary",
+   "p0": 0.9,
+   "p1": 0.95,
+   "rule": "exact",
+   "test": "exact",
+   "m_u": 25,
+   "cv_u": 0,
+   "rho_u": 0.1,
+   "rho_mix": 0,
+   "n0": 231,
+   "crit0": 217,
+   "size0": 0.023896371412145154,
+   "power0": 0.8164071098427725,
+   "n0Sp": 231,
+   "Du": 3.4000000000000004,
+   "D": 2.272727272727273,
+   "Dmodel": 2.2,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    2.2,
+    2.2
+   ],
+   "dSp": [
+    2.2,
+    2.2
+   ],
+   "Dk": [
+    2.272727272727273,
+    2.272727272727273
+   ],
+   "bind": 0,
+   "exactCheck": "not-raised",
+   "nLargeSample": null,
+   "unitsPerClassModel": 525,
+   "partsOneClass": 21,
+   "nPerClass": 231,
+   "nTotalUnits": 1050,
+   "totalCard": 1050,
+   "partsTotalPage": 42,
+   "final": {
+    "nPos": 231,
+    "cPos": 217,
+    "sizePos": 0.023896371412145154,
+    "powerPos": 0.8164071098427725,
+    "nNeg": 231,
+    "cNeg": 217,
+    "sizeNeg": 0.023896371412145154,
+    "powerNeg": 0.8164071098427725,
+    "unit": "per-class",
+    "allocation": 231
+   },
+   "card": {
+    "total": "1,050",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "42",
+    "partsUnit": "1,050 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 2.27 (whole parts) of the class that sets the plan (class-specific; all units of a part: D_u = 3.40), ρ_mix = 0.00, ρ_u = 0.10 taken as known"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  },
+  {
+   "claim": "primary",
+   "p0": 0.9,
+   "p1": 0.95,
+   "rule": "exact",
+   "test": "exact",
+   "m_u": 25,
+   "cv_u": 0,
+   "rho_u": 0.4,
+   "rho_mix": 0,
+   "n0": 231,
+   "crit0": 217,
+   "size0": 0.023896371412145154,
+   "power0": 0.8164071098427725,
+   "n0Sp": 231,
+   "Du": 10.600000000000001,
+   "D": 5.8441558441558445,
+   "Dmodel": 5.8,
+   "shares": [
+    0.5,
+    0.5
+   ],
+   "dSe": [
+    5.8,
+    5.8
+   ],
+   "dSp": [
+    5.8,
+    5.8
+   ],
+   "Dk": [
+    5.8441558441558445,
+    5.8441558441558445
+   ],
+   "bind": 0,
+   "exactCheck": "not-raised",
+   "nLargeSample": null,
+   "unitsPerClassModel": 1350,
+   "partsOneClass": 54,
+   "nPerClass": 231,
+   "nTotalUnits": 2700,
+   "totalCard": 2700,
+   "partsTotalPage": 108,
+   "final": {
+    "nPos": 231,
+    "cPos": 217,
+    "sizePos": 0.023896371412145154,
+    "powerPos": 0.8164071098427725,
+    "nNeg": 231,
+    "cNeg": 217,
+    "sizeNeg": 0.023896371412145154,
+    "powerNeg": 0.8164071098427725,
+    "unit": "per-class",
+    "allocation": 231
+   },
+   "card": {
+    "total": "2,700",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "108",
+    "partsUnit": "2,700 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 5.84 (whole parts) of the class that sets the plan (class-specific; all units of a part: D_u = 10.60), ρ_mix = 0.00, ρ_u = 0.40 taken as known"
+   },
+   "alpha": 0.025,
+   "power": 0.8
+  }
+ ],
+ "singleClaim": {
+  "n0": [
+   {
+    "test": "exact",
+    "n": 231,
+    "c": 217,
+    "size": 0.023896371412145154,
+    "power": 0.8164071098427725
+   },
+   {
+    "test": "score",
+    "n": 217,
+    "c": 204,
+    "size": 0.02572460438958448,
+    "power": 0.8000134902701919
+   }
+  ],
+  "exact": [
+   {
+    "rho": 0,
+    "parts": 10,
+    "units": 250,
+    "critical": 235,
+    "size": 0.01750754851331127,
+    "power": 0.8112808401802404,
+    "status": "ok"
+   },
+   {
+    "rho": 0.02,
+    "parts": 15,
+    "units": 375,
+    "critical": 352,
+    "size": 0.017227441236032683,
+    "power": 0.8253455790663504,
+    "status": "ok"
+   },
+   {
+    "rho": 0.1,
+    "parts": 30,
+    "units": 750,
+    "critical": 704,
+    "size": 0.020800280207512848,
+    "power": 0.8003716178519124,
+    "status": "ok"
+   },
+   {
+    "rho": 0.4,
+    "parts": 92,
+    "units": 2300,
+    "critical": 2157,
+    "size": 0.024178552334595836,
+    "power": 0.8038631244479444,
+    "status": "ok"
+   },
+   {
+    "rho": 1,
+    "parts": 231,
+    "units": 5775,
+    "critical": 5401,
+    "size": 0.023896371412147684,
+    "power": 0.8164071098427558,
+    "status": "ok"
+   }
+  ]
+ },
+ "methods": [
+  {
+   "rule": "exact",
+   "rho_u": 0.4,
+   "rho_mix": 1,
+   "total": 4900,
+   "parts": 196,
+   "card": {
+    "total": "4,900",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "196",
+    "partsUnit": "4,900 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 10.61 (whole parts) of the class that sets the plan (class-specific; all units of a part: D_u = 10.60), ρ_mix = 1.00, ρ_u = 0.40 taken as known"
+   },
+   "text": "To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the reference standard, we sized the study as follows. The minimum sample size was determined for a non-inferiority test of per-class sensitivity (0.95) and specificity (0.95) at a non-inferiority margin of δ = 0.05, one-sided α = 0.025, and 80% power (1 − β). The independent-specimen sample size per class was selected by enumerating the exact one-sided binomial decision rule at the null performance p0 = Se − δ = 0.9 (specificity: 0.9) with target per-endpoint power 80%; for independent objects (before the within-part correlation; the test on the clustered objects of the plan is described below) the selected integer designs have rejection thresholds c = 217 (sensitivity, n = 231) and 217 (specificity, n = 231), attained null rejection probabilities 0.0239 and 0.0239, and achieved powers 0.816 and 0.816 (Wilson 1927; Newcombe 1998; Clopper and Pearson 1934; Chernick and Liu 2002). Power is per endpoint: 80% for sensitivity and 80% for specificity does not imply an 80% probability that both co-primary claims succeed. With two classes the per-class claims are one pair of endpoints (sensitivity and specificity of one classifier), tested as co-primary endpoints, each at the entered level (intersection-union test; Berger 1982), so no multiplicity adjustment was applied. The claim is assessed per object, and each part contributes on average m_u = 25 objects. Results of objects from the same part were treated as correlated, with an intraclass correlation of ρ_u = 0.40 between them, taken as known (as entered). Each endpoint is measured on the objects of its own class (sensitivity) or of the other classes (specificity), so its design effect is D = 1 + [s + (1 − s)·ρ_mix]·(D_u − 1), where D_u = 1 + [m_u(1 + CV_u²) − 1]·ρ_u = 10.60 is the design effect of all objects of a part (Donner and Klar 2000; Hu, Schucany and Ahn 2010), s is the expected share of a part's objects on which the endpoint is measured, and ρ_mix = 1.00 is the correlation between the class membership of two objects of one part (1: every part holds one class, so D = D_u for every endpoint). The required number of independent objects was multiplied by D = 10.60, the design effect of the class that sets the plan (s = 0.50). The planned test of each endpoint was then evaluated exactly at whole parts, with the within-part correlation taken as known and the correct calls of a part following a beta-binomial distribution with intraclass correlation ρ_u. The parts of this check follow the entered class clustering: every part holds objects of one class, 25 in every part. Each endpoint is tested by the exact beta-binomial test (the exact one-sided test of the selected rule for clustered counts). At 98 parts of each class (2,450 objects of each class), the whole parts that hold the objects given by the design effect, the test rejects at 2,295 or more correct calls among 2,450 objects, with a one-sided size of 0.0241 and a power of 0.828, so the plan of the design effect was kept and rounded up to whole parts (D = 10.61). These operating characteristics are those of the planned test under the stated model; they are not those of a GEE or cluster-robust analysis that estimates the correlation from the study. A study that estimates the within-part correlation from its own data, or analyzes the objects with a GEE or cluster-robust method, needs its own sample-size validation, for example by simulating that analysis. The plan needs 4,900 objects from 196 parts and about 196 patients at 1 part per patient. These operating characteristics concern the object-level claim; accuracy for individual objects does not by itself establish the accuracy of a part's or a patient's diagnosis (Genders et al. 2012). The training image-patch correlation (ρ_patch = 0.84) was not applied to this requirement; the within-part correlation of the unit results (ρ_u) is the one that applies. Expected performance is agreement against the specified reference standard. If that standard is not the best available method for establishing the target condition (a non-reference standard in the terms of the US FDA 2007 statistical guidance on diagnostic tests), the estimates are reported as positive and negative percent agreement with it rather than as sensitivity and specificity. Operational minimums of evaluable objects were applied before the design effect, dropout and calibration reservation: 30 objects per class, 30 positive and 30 negative objects per class and 60 objects in total. These minimums are calculator conventions, not regulatory requirements. Under enriched sampling, this yields a total minimum cohort of 4,900 objects (per-class minimum: 231 independent objects before the design effect; 2,450 objects of each class in the plan); a first-order (delta-method) approximation to the 95% uncertainty interval is 4,900 – 6,958 (Oehlert 1992); it moves one input at a time, so it can understate the spread where two inputs bind together, and the simulation that replaces it draws them jointly. Enriched recruitment fixes the number of parts of each class; the number of parts screened to fill them may be larger. Predictive values are descriptive at the prevalence 0.500 (the entered class prevalence), reported only if sensitivity and specificity transport to that population; no interval is planned for them, because enriched sampling does not reproduce the target prevalence in the sample. These values did not determine the sample size. Calculations were performed in S.C.O.P.E. version 93.360. References for the calculations above: Berger RL. Multiparameter hypothesis testing and acceptance sampling. Technometrics. 1982;24(4):295-300. doi:10.2307/1267823. Chernick MR, Liu CY. The saw-toothed behavior of power versus sample size and software solutions: single binomial proportion using exact methods. Am Stat. 2002;56(2):149–155. doi:10.1198/000313002317572835. Clopper CJ, Pearson ES. The use of confidence or fiducial limits illustrated in the case of the binomial. Biometrika. 1934;26(4):404–413. doi:10.1093/biomet/26.4.404. Donner A, Klar N. Design and Analysis of Cluster Randomization Trials in Health Research. London: Arnold; 2000. Genders TSS, Spronk S, Stijnen T, Steyerberg EW, Lesaffre E, Hunink MGM. Methods for calculating sensitivity and specificity of clustered data: a tutorial. Radiology. 2012;265(3):910-916. doi:10.1148/radiol.12120509. Hu F, Schucany WR, Ahn C. Nonparametric sample size estimation for sensitivity and specificity with multiple observations per subject. Drug Inf J. 2010;44(5):609-616. doi:10.1177/009286151004400508. Newcombe RG. Two-sided confidence intervals for the single proportion: comparison of seven methods. Stat Med. 1998;17(8):857–872. Oehlert GW. A note on the delta method. Am Stat. 1992;46(1):27-29. doi:10.1080/00031305.1992.10475842. US Food and Drug Administration. Statistical Guidance on Reporting Results from Studies Evaluating Diagnostic Tests: Guidance for Industry and FDA Staff. March 13, 2007. Wilson EB. Probable inference, the law of succession, and statistical inference. J Am Stat Assoc. 1927;22(158):209–212. doi:10.1080/01621459.1927.10502953."
+  },
+  {
+   "rule": "exact",
+   "rho_u": 0.4,
+   "rho_mix": 0.25,
+   "total": 3250,
+   "parts": 130,
+   "card": {
+    "total": "3,250",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "130",
+    "partsUnit": "3,250 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 7.03 (whole parts) of the class that sets the plan (class-specific; all units of a part: D_u = 10.60), ρ_mix = 0.25, ρ_u = 0.40 taken as known"
+   },
+   "text": "To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the reference standard, we sized the study as follows. The minimum sample size was determined for a non-inferiority test of per-class sensitivity (0.95) and specificity (0.95) at a non-inferiority margin of δ = 0.05, one-sided α = 0.025, and 80% power (1 − β). The independent-specimen sample size per class was selected by enumerating the exact one-sided binomial decision rule at the null performance p0 = Se − δ = 0.9 (specificity: 0.9) with target per-endpoint power 80%; for independent objects (before the within-part correlation; the test on the clustered objects of the plan is described below) the selected integer designs have rejection thresholds c = 217 (sensitivity, n = 231) and 217 (specificity, n = 231), attained null rejection probabilities 0.0239 and 0.0239, and achieved powers 0.816 and 0.816 (Wilson 1927; Newcombe 1998; Clopper and Pearson 1934; Chernick and Liu 2002). Power is per endpoint: 80% for sensitivity and 80% for specificity does not imply an 80% probability that both co-primary claims succeed. With two classes the per-class claims are one pair of endpoints (sensitivity and specificity of one classifier), tested as co-primary endpoints, each at the entered level (intersection-union test; Berger 1982), so no multiplicity adjustment was applied. The claim is assessed per object, and each part contributes on average m_u = 25 objects. Results of objects from the same part were treated as correlated, with an intraclass correlation of ρ_u = 0.40 between them, taken as known (as entered). Each endpoint is measured on the objects of its own class (sensitivity) or of the other classes (specificity), so its design effect is D = 1 + [s + (1 − s)·ρ_mix]·(D_u − 1), where D_u = 1 + [m_u(1 + CV_u²) − 1]·ρ_u = 10.60 is the design effect of all objects of a part (Donner and Klar 2000; Hu, Schucany and Ahn 2010), s is the expected share of a part's objects on which the endpoint is measured, and ρ_mix = 0.25 is the correlation between the class membership of two objects of one part (between 0, classes mixed at random within a part, and 1, one class per part). The required number of independent objects was multiplied by D = 7.00, the design effect of the class that sets the plan (s = 0.50). With classes mixed within parts, the number of objects of each class in the study is an expected count, not a fixed one. The planned test of each endpoint was then evaluated exactly at whole parts, with the within-part correlation taken as known and the correct calls of a part following a beta-binomial distribution with intraclass correlation ρ_u. The parts of this check follow the entered class clustering: every part holds objects of both classes, and the objects of a class in the parts were given the yields expected under the class-count model of the design effect (a beta-binomial count with the class share as its mean and ρ_mix = 0.25: its quantiles, between 0 and 25 objects of a class per part). Each endpoint is tested by the exact beta-binomial test (the exact one-sided test of the selected rule for clustered counts). At 130 parts (1,625 objects of each class), the whole parts that hold the objects given by the design effect, the test rejects at 1,522 or more correct calls among 1,625 objects, with a one-sided size of 0.0238 and a power of 0.833, so the plan of the design effect was kept and rounded up to whole parts (D = 7.03). Because the classes are mixed within parts, the number of objects of a class in the study is random: its expected value is 1,625 with a standard deviation of 75 between studies under the class-count model. The size and power above are those at the expected class yields. Averaged over that number (its exact distribution; at each value the test at the expected yields given that value), the planned test has a size of about 0.024 and a power of about 0.83. These operating characteristics are those of the planned test under the stated model; they are not those of a GEE or cluster-robust analysis that estimates the correlation from the study. A study that estimates the within-part correlation from its own data, or analyzes the objects with a GEE or cluster-robust method, needs its own sample-size validation, for example by simulating that analysis. The plan needs 3,250 objects from 130 parts and about 130 patients at 1 part per patient. These operating characteristics concern the object-level claim; accuracy for individual objects does not by itself establish the accuracy of a part's or a patient's diagnosis (Genders et al. 2012). The training image-patch correlation (ρ_patch = 0.84) was not applied to this requirement; the within-part correlation of the unit results (ρ_u) is the one that applies. Expected performance is agreement against the specified reference standard. If that standard is not the best available method for establishing the target condition (a non-reference standard in the terms of the US FDA 2007 statistical guidance on diagnostic tests), the estimates are reported as positive and negative percent agreement with it rather than as sensitivity and specificity. Operational minimums of evaluable objects were applied before the design effect, dropout and calibration reservation: 30 objects per class, 30 positive and 30 negative objects per class and 60 objects in total. These minimums are calculator conventions, not regulatory requirements. Under enriched sampling, this yields a total minimum cohort of 3,250 objects (per-class minimum: 231 independent objects before the design effect; 1,625 objects of each class in the plan); a first-order (delta-method) approximation to the 95% uncertainty interval is 3,250 – 4,615 (Oehlert 1992); it moves one input at a time, so it can understate the spread where two inputs bind together, and the simulation that replaces it draws them jointly. Enriched recruitment selects the parts; with classes mixed within parts it fixes the number of parts, not the number of objects of each class, which is an expected count (see above), and the number of parts screened may be larger. Predictive values are descriptive at the prevalence 0.500 (the entered class prevalence), reported only if sensitivity and specificity transport to that population; no interval is planned for them, because enriched sampling does not reproduce the target prevalence in the sample. These values did not determine the sample size. Calculations were performed in S.C.O.P.E. version 93.360. References for the calculations above: Berger RL. Multiparameter hypothesis testing and acceptance sampling. Technometrics. 1982;24(4):295-300. doi:10.2307/1267823. Chernick MR, Liu CY. The saw-toothed behavior of power versus sample size and software solutions: single binomial proportion using exact methods. Am Stat. 2002;56(2):149–155. doi:10.1198/000313002317572835. Clopper CJ, Pearson ES. The use of confidence or fiducial limits illustrated in the case of the binomial. Biometrika. 1934;26(4):404–413. doi:10.1093/biomet/26.4.404. Donner A, Klar N. Design and Analysis of Cluster Randomization Trials in Health Research. London: Arnold; 2000. Genders TSS, Spronk S, Stijnen T, Steyerberg EW, Lesaffre E, Hunink MGM. Methods for calculating sensitivity and specificity of clustered data: a tutorial. Radiology. 2012;265(3):910-916. doi:10.1148/radiol.12120509. Hu F, Schucany WR, Ahn C. Nonparametric sample size estimation for sensitivity and specificity with multiple observations per subject. Drug Inf J. 2010;44(5):609-616. doi:10.1177/009286151004400508. Newcombe RG. Two-sided confidence intervals for the single proportion: comparison of seven methods. Stat Med. 1998;17(8):857–872. Oehlert GW. A note on the delta method. Am Stat. 1992;46(1):27-29. doi:10.1080/00031305.1992.10475842. US Food and Drug Administration. Statistical Guidance on Reporting Results from Studies Evaluating Diagnostic Tests: Guidance for Industry and FDA Staff. March 13, 2007. Wilson EB. Probable inference, the law of succession, and statistical inference. J Am Stat Assoc. 1927;22(158):209–212. doi:10.1080/01621459.1927.10502953."
+  },
+  {
+   "rule": "exact",
+   "rho_u": 0.4,
+   "rho_mix": 0,
+   "total": 2700,
+   "parts": 108,
+   "card": {
+    "total": "2,700",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "108",
+    "partsUnit": "2,700 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 5.84 (whole parts) of the class that sets the plan (class-specific; all units of a part: D_u = 10.60), ρ_mix = 0.00, ρ_u = 0.40 taken as known"
+   },
+   "text": "To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the reference standard, we sized the study as follows. The minimum sample size was determined for a non-inferiority test of per-class sensitivity (0.95) and specificity (0.95) at a non-inferiority margin of δ = 0.05, one-sided α = 0.025, and 80% power (1 − β). The independent-specimen sample size per class was selected by enumerating the exact one-sided binomial decision rule at the null performance p0 = Se − δ = 0.9 (specificity: 0.9) with target per-endpoint power 80%; for independent objects (before the within-part correlation; the test on the clustered objects of the plan is described below) the selected integer designs have rejection thresholds c = 217 (sensitivity, n = 231) and 217 (specificity, n = 231), attained null rejection probabilities 0.0239 and 0.0239, and achieved powers 0.816 and 0.816 (Wilson 1927; Newcombe 1998; Clopper and Pearson 1934; Chernick and Liu 2002). Power is per endpoint: 80% for sensitivity and 80% for specificity does not imply an 80% probability that both co-primary claims succeed. With two classes the per-class claims are one pair of endpoints (sensitivity and specificity of one classifier), tested as co-primary endpoints, each at the entered level (intersection-union test; Berger 1982), so no multiplicity adjustment was applied. The claim is assessed per object, and each part contributes on average m_u = 25 objects. Results of objects from the same part were treated as correlated, with an intraclass correlation of ρ_u = 0.40 between them, taken as known (as entered). Each endpoint is measured on the objects of its own class (sensitivity) or of the other classes (specificity), so its design effect is D = 1 + [s + (1 − s)·ρ_mix]·(D_u − 1), where D_u = 1 + [m_u(1 + CV_u²) − 1]·ρ_u = 10.60 is the design effect of all objects of a part (Donner and Klar 2000; Hu, Schucany and Ahn 2010), s is the expected share of a part's objects on which the endpoint is measured, and ρ_mix = 0.00 is the correlation between the class membership of two objects of one part (0: the classes are mixed at random within a part). The required number of independent objects was multiplied by D = 5.80, the design effect of the class that sets the plan (s = 0.50). With classes mixed within parts, the number of objects of each class in the study is an expected count, not a fixed one. The planned test of each endpoint was then evaluated exactly at whole parts, with the within-part correlation taken as known and the correct calls of a part following a beta-binomial distribution with intraclass correlation ρ_u. The parts of this check follow the entered class clustering: every part holds objects of both classes, and the objects of a class in the parts were given the yields expected under the class-count model of the design effect (a beta-binomial count with the class share as its mean and ρ_mix = 0.00: its quantiles, between 6 and 19 objects of a class per part). Each endpoint is tested by the exact beta-binomial test (the exact one-sided test of the selected rule for clustered counts). At 108 parts (1,350 objects of each class), the whole parts that hold the objects given by the design effect, the test rejects at 1,265 or more correct calls among 1,350 objects, with a one-sided size of 0.0232 and a power of 0.827, so the plan of the design effect was kept and rounded up to whole parts (D = 5.84). Because the classes are mixed within parts, the number of objects of a class in the study is random: its expected value is 1,350 with a standard deviation of 26 between studies under the class-count model. The size and power above are those at the expected class yields. Averaged over that number (its exact distribution; at each value the test at the expected yields given that value), the planned test has a size of about 0.024 and a power of about 0.83. These operating characteristics are those of the planned test under the stated model; they are not those of a GEE or cluster-robust analysis that estimates the correlation from the study. A study that estimates the within-part correlation from its own data, or analyzes the objects with a GEE or cluster-robust method, needs its own sample-size validation, for example by simulating that analysis. The plan needs 2,700 objects from 108 parts and about 108 patients at 1 part per patient. These operating characteristics concern the object-level claim; accuracy for individual objects does not by itself establish the accuracy of a part's or a patient's diagnosis (Genders et al. 2012). The training image-patch correlation (ρ_patch = 0.84) was not applied to this requirement; the within-part correlation of the unit results (ρ_u) is the one that applies. Expected performance is agreement against the specified reference standard. If that standard is not the best available method for establishing the target condition (a non-reference standard in the terms of the US FDA 2007 statistical guidance on diagnostic tests), the estimates are reported as positive and negative percent agreement with it rather than as sensitivity and specificity. Operational minimums of evaluable objects were applied before the design effect, dropout and calibration reservation: 30 objects per class, 30 positive and 30 negative objects per class and 60 objects in total. These minimums are calculator conventions, not regulatory requirements. Under enriched sampling, this yields a total minimum cohort of 2,700 objects (per-class minimum: 231 independent objects before the design effect; 1,350 objects of each class in the plan); a first-order (delta-method) approximation to the 95% uncertainty interval is 2,700 – 3,834 (Oehlert 1992); it moves one input at a time, so it can understate the spread where two inputs bind together, and the simulation that replaces it draws them jointly. Enriched recruitment selects the parts; with classes mixed within parts it fixes the number of parts, not the number of objects of each class, which is an expected count (see above), and the number of parts screened may be larger. Predictive values are descriptive at the prevalence 0.500 (the entered class prevalence), reported only if sensitivity and specificity transport to that population; no interval is planned for them, because enriched sampling does not reproduce the target prevalence in the sample. These values did not determine the sample size. Calculations were performed in S.C.O.P.E. version 93.360. References for the calculations above: Berger RL. Multiparameter hypothesis testing and acceptance sampling. Technometrics. 1982;24(4):295-300. doi:10.2307/1267823. Chernick MR, Liu CY. The saw-toothed behavior of power versus sample size and software solutions: single binomial proportion using exact methods. Am Stat. 2002;56(2):149–155. doi:10.1198/000313002317572835. Clopper CJ, Pearson ES. The use of confidence or fiducial limits illustrated in the case of the binomial. Biometrika. 1934;26(4):404–413. doi:10.1093/biomet/26.4.404. Donner A, Klar N. Design and Analysis of Cluster Randomization Trials in Health Research. London: Arnold; 2000. Genders TSS, Spronk S, Stijnen T, Steyerberg EW, Lesaffre E, Hunink MGM. Methods for calculating sensitivity and specificity of clustered data: a tutorial. Radiology. 2012;265(3):910-916. doi:10.1148/radiol.12120509. Hu F, Schucany WR, Ahn C. Nonparametric sample size estimation for sensitivity and specificity with multiple observations per subject. Drug Inf J. 2010;44(5):609-616. doi:10.1177/009286151004400508. Newcombe RG. Two-sided confidence intervals for the single proportion: comparison of seven methods. Stat Med. 1998;17(8):857–872. Oehlert GW. A note on the delta method. Am Stat. 1992;46(1):27-29. doi:10.1080/00031305.1992.10475842. US Food and Drug Administration. Statistical Guidance on Reporting Results from Studies Evaluating Diagnostic Tests: Guidance for Industry and FDA Staff. March 13, 2007. Wilson EB. Probable inference, the law of succession, and statistical inference. J Am Stat Assoc. 1927;22(158):209–212. doi:10.1080/01621459.1927.10502953."
+  },
+  {
+   "rule": "score",
+   "rho_u": 0.4,
+   "rho_mix": 0.25,
+   "total": 3350,
+   "parts": 134,
+   "card": {
+    "total": "3,350",
+    "totalLabel": "Total cohort (objects)",
+    "parts": "134",
+    "partsUnit": "3,350 objects / 25 per part (m_u)",
+    "partsSub": "design effect D = 7.72 (raised by the clustered check) of the class that sets the plan (class-specific; all units of a part: D_u = 10.60), ρ_mix = 0.25, ρ_u = 0.40 taken as known"
+   },
+   "text": "To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the reference standard, we sized the study as follows. The minimum sample size was determined for a non-inferiority test of per-class sensitivity (0.95) and specificity (0.95) at a non-inferiority margin of δ = 0.05, one-sided α = 0.025, and 80% power (1 − β). The independent-specimen sample size per class was selected by enumerating the one-sided score (Wilson) decision rule at the null performance p0 = Se − δ = 0.9 (specificity: 0.9) with target per-endpoint power 80%; for independent objects (before the within-part correlation; the test on the clustered objects of the plan is described below) the selected integer designs have rejection thresholds c = 204 (sensitivity, n = 217) and 204 (specificity, n = 217), attained null rejection probabilities 0.0257 and 0.0257, and achieved powers 0.800 and 0.800 (Wilson 1927; Newcombe 1998; Clopper and Pearson 1934; Chernick and Liu 2002). For independent objects the score rule is approximate in size: its attained null rejection probability exceeds the nominal per-endpoint level α = 0.025; the exact (Clopper-Pearson) rule controls size. Power is per endpoint: 80% for sensitivity and 80% for specificity does not imply an 80% probability that both co-primary claims succeed. With two classes the per-class claims are one pair of endpoints (sensitivity and specificity of one classifier), tested as co-primary endpoints, each at the entered level (intersection-union test; Berger 1982), so no multiplicity adjustment was applied. The claim is assessed per object, and each part contributes on average m_u = 25 objects. Results of objects from the same part were treated as correlated, with an intraclass correlation of ρ_u = 0.40 between them, taken as known (as entered). Each endpoint is measured on the objects of its own class (sensitivity) or of the other classes (specificity), so its design effect is D = 1 + [s + (1 − s)·ρ_mix]·(D_u − 1), where D_u = 1 + [m_u(1 + CV_u²) − 1]·ρ_u = 10.60 is the design effect of all objects of a part (Donner and Klar 2000; Hu, Schucany and Ahn 2010), s is the expected share of a part's objects on which the endpoint is measured, and ρ_mix = 0.25 is the correlation between the class membership of two objects of one part (between 0, classes mixed at random within a part, and 1, one class per part). The required number of independent objects was multiplied by D = 7.00, the design effect of the class that sets the plan (s = 0.50). With classes mixed within parts, the number of objects of each class in the study is an expected count, not a fixed one. The planned test of each endpoint was then evaluated exactly at whole parts, with the within-part correlation taken as known and the correct calls of a part following a beta-binomial distribution with intraclass correlation ρ_u. The parts of this check follow the entered class clustering: every part holds objects of both classes, and the objects of a class in the parts were given the yields expected under the class-count model of the design effect (a beta-binomial count with the class share as its mean and ρ_mix = 0.25: its quantiles, between 0 and 25 objects of a class per part). Each endpoint is tested by the clustered score test (the score statistic of the selected Wilson rule with its variance multiplied by the design effect of the part sizes; Hu, Schucany and Ahn 2010). At the 122 parts given by the design effect this test has a one-sided size of 0.0162 and a power of 0.762, below the 80% target, so the plan was raised to 134 parts (1,675 objects of each class): the test rejects at 1,572 or more correct calls among 1,675 objects, with a one-sided size of 0.0164 and a power of 0.804. The design effect of the plan is therefore D = 7.72. Because the classes are mixed within parts, the number of objects of a class in the study is random: its expected value is 1,675 with a standard deviation of 77 between studies under the class-count model. The size and power above are those at the expected class yields. Averaged over that number (its exact distribution; at each value the test at the expected yields given that value), the planned test has a size of about 0.017 and a power of about 0.81. These operating characteristics are those of the planned test under the stated model; they are not those of a GEE or cluster-robust analysis that estimates the correlation from the study. A study that estimates the within-part correlation from its own data, or analyzes the objects with a GEE or cluster-robust method, needs its own sample-size validation, for example by simulating that analysis. The plan needs 3,350 objects from 134 parts and about 134 patients at 1 part per patient. These operating characteristics concern the object-level claim; accuracy for individual objects does not by itself establish the accuracy of a part's or a patient's diagnosis (Genders et al. 2012). The training image-patch correlation (ρ_patch = 0.84) was not applied to this requirement; the within-part correlation of the unit results (ρ_u) is the one that applies. Expected performance is agreement against the specified reference standard. If that standard is not the best available method for establishing the target condition (a non-reference standard in the terms of the US FDA 2007 statistical guidance on diagnostic tests), the estimates are reported as positive and negative percent agreement with it rather than as sensitivity and specificity. Operational minimums of evaluable objects were applied before the design effect, dropout and calibration reservation: 30 objects per class, 30 positive and 30 negative objects per class and 60 objects in total. These minimums are calculator conventions, not regulatory requirements. Under enriched sampling, this yields a total minimum cohort of 3,350 objects (per-class minimum: 217 independent objects before the design effect; 1,675 objects of each class in the plan); a first-order (delta-method) approximation to the 95% uncertainty interval is 3,350 – 4,926 (Oehlert 1992); it moves one input at a time, so it can understate the spread where two inputs bind together, and the simulation that replaces it draws them jointly. Enriched recruitment selects the parts; with classes mixed within parts it fixes the number of parts, not the number of objects of each class, which is an expected count (see above), and the number of parts screened may be larger. Predictive values are descriptive at the prevalence 0.500 (the entered class prevalence), reported only if sensitivity and specificity transport to that population; no interval is planned for them, because enriched sampling does not reproduce the target prevalence in the sample. These values did not determine the sample size. Calculations were performed in S.C.O.P.E. version 93.360. References for the calculations above: Berger RL. Multiparameter hypothesis testing and acceptance sampling. Technometrics. 1982;24(4):295-300. doi:10.2307/1267823. Chernick MR, Liu CY. The saw-toothed behavior of power versus sample size and software solutions: single binomial proportion using exact methods. Am Stat. 2002;56(2):149–155. doi:10.1198/000313002317572835. Clopper CJ, Pearson ES. The use of confidence or fiducial limits illustrated in the case of the binomial. Biometrika. 1934;26(4):404–413. doi:10.1093/biomet/26.4.404. Donner A, Klar N. Design and Analysis of Cluster Randomization Trials in Health Research. London: Arnold; 2000. Genders TSS, Spronk S, Stijnen T, Steyerberg EW, Lesaffre E, Hunink MGM. Methods for calculating sensitivity and specificity of clustered data: a tutorial. Radiology. 2012;265(3):910-916. doi:10.1148/radiol.12120509. Hu F, Schucany WR, Ahn C. Nonparametric sample size estimation for sensitivity and specificity with multiple observations per subject. Drug Inf J. 2010;44(5):609-616. doi:10.1177/009286151004400508. Newcombe RG. Two-sided confidence intervals for the single proportion: comparison of seven methods. Stat Med. 1998;17(8):857–872. Oehlert GW. A note on the delta method. Am Stat. 1992;46(1):27-29. doi:10.1080/00031305.1992.10475842. US Food and Drug Administration. Statistical Guidance on Reporting Results from Studies Evaluating Diagnostic Tests: Guidance for Industry and FDA Staff. March 13, 2007. Wilson EB. Probable inference, the law of succession, and statistical inference. J Am Stat Assoc. 1927;22(158):209–212. doi:10.1080/01621459.1927.10502953."
+  }
+ ]
+}

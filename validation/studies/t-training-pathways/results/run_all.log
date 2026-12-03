@@ -1,0 +1,21 @@
+== defaults-readable: 00:45:11
+   exit 0 00:47:43
+== defaults-minified: 00:47:43
+   exit 0 00:50:04
+== inputs: 00:50:04
+   exit 0 00:50:53
+== prog-cards: 00:50:53
+   exit 0 00:55:48
+== grid: 00:55:48
+   exit 0 01:13:05
+== independent: 01:13:05
+   exit 0 01:13:06
+== simulate: 01:13:06
+   exit 0 01:13:13
+== sensitivity: 01:13:13
+   exit 0 01:18:13
+== contrasts: 01:18:13
+   exit 0 01:24:30
+== tables: 01:24:30
+   exit 0 01:24:30
+== done 01:24:30

@@ -1,0 +1,27 @@
+{
+ "study": "g",
+ "round": "r6",
+ "registration_tag": "prereg-93.36-r6",
+ "scope": "the whole study, under the dated deviations of its protocol (#654: the ordinal designs move; #682: the CAP-style AUROC design moves; bash scripts/run_all.sh with results/draws/ moved aside)",
+ "protocol": "validation/g-interval-stability/protocol.md",
+ "protocol_sha256_registered": "0611f0dad8c43610d0b374c77d54a9c7f31d3f22f74d66a6c177f10d26d8244a",
+ "protocol_sha256_at_start": "0611f0dad8c43610d0b374c77d54a9c7f31d3f22f74d66a6c177f10d26d8244a",
+ "deviation_sections": 2,
+ "first_registration": {
+  "round": "final",
+  "registration_tag": "prereg-93.36-final",
+  "protocol_sha256": "0f677c418aed48f699ccc5bb20851e33c03841d52b43155e692eaf2db0808186"
+ },
+ "build_sha256": {
+  "readable": "af45e6a915097546f9d5e6563dee278c0a62e1528b221b284e992824460b7278",
+  "minified": "21be6acb6befb14739bd5eabb42bf7043dfd3199db5275b3a8302b13e5f9dc74"
+ },
+ "started_utc": "2026-12-03T03:20:15Z",
+ "finished_utc": "2026-12-03T04:35:11Z",
+ "git_commit": "41da29dfa924cca0af86f52e3a2bf7976ee9a89e",
+ "software": {
+  "R": "Rscript (R) version 4.6.1 (2026-06-24)",
+  "node": "v24.20.0",
+  "python": "3.15.1"
+ }
+}

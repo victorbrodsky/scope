@@ -1,0 +1,12 @@
+{
+ "minified": {
+  "file": "index.html",
+  "sha256": "5b412123f17272a36cfa3e01b18695a34c8bae7fcbee50b05f6a8ef4100f66e7",
+  "bytes": 5253019
+ },
+ "readable": {
+  "file": "pathology-ai-sample-size-calculator.html",
+  "sha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341",
+  "bytes": 9354931
+ }
+}

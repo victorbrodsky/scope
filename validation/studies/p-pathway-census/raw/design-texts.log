@@ -1,0 +1,172 @@
+training-wsi|n/a|n/a|n/a|n/a|single|enriched|n/a|n/a|n/a | 1,556 | Total cohort (parts)
+validation|assistive|initial|n/a|fda|single|enriched|sesp|n/a|n/a | 704 | Total cases (MRMC)
+training-cnn|n/a|n/a|n/a|n/a|single|enriched|n/a|n/a|n/a | 410 | Total cohort (parts)
+validation|assistive|initial|n/a|cap-imperfect|single|enriched|sesp|n/a|n/a | 550 | Total cases (MRMC)
+fine-tuning-imagenet|n/a|n/a|n/a|n/a|single|enriched|n/a|n/a|n/a | 1,556 | Total cohort (parts)
+validation|assistive|initial|n/a|cap-gold|single|enriched|sesp|n/a|n/a | 446 | Total cases (MRMC)
+fine-tuning-foundation|n/a|n/a|n/a|n/a|single|enriched|n/a|n/a|n/a | 120 | Total cohort (parts)
+verification-samd|assistive|initial|n/a|fda|single|enriched|sesp|n/a|n/a | 446 | Total cases (MRMC)
+validation|autonomous|initial|n/a|fda|single|enriched|sesp|n/a|bonferroni | 674 | Total cohort (parts)
+validation|autonomous|initial|n/a|cap-imperfect|single|enriched|sesp|n/a|bonferroni | 350 | Total cohort (parts)
+validation|assistive|periodic|n/a|fda|single|enriched|sesp|n/a|n/a | 704 | Total cases per re-validation (MRMC)
+validation|autonomous|initial|n/a|cap-gold|single|enriched|sesp|n/a|bonferroni | 194 | Total cohort (parts)
+validation|assistive|continuous|cusum|fda|single|enriched|sesp|n/a|n/a | 704 | Window W (all cases)
+verification-samd|autonomous|initial|n/a|fda|single|enriched|sesp|n/a|bonferroni | 268 | Total cohort (parts)
+validation|hybrid|initial|n/a|fda|single|enriched|sesp|n/a|n/a | 2,178 | Total cohort (cases)
+verification-samd|autonomous|initial|n/a|cap-imperfect|single|enriched|sesp|n/a|bonferroni | 176 | Total cohort (parts)
+verification-samd|autonomous|initial|n/a|cap-gold|single|enriched|sesp|n/a|bonferroni | 176 | Total cohort (parts)
+validation|hybrid|initial|n/a|cap-imperfect|single|enriched|sesp|n/a|n/a | 1,674 | Total cohort (cases)
+verification-ivd|autonomous|initial|n/a|fda|single|enriched|sesp|n/a|bonferroni | 268 | Total cohort (parts)
+validation|hybrid|initial|n/a|cap-gold|single|enriched|sesp|n/a|n/a | 1,264 | Total cohort (cases)
+verification-ivd|autonomous|initial|n/a|cap-imperfect|single|enriched|sesp|n/a|bonferroni | 176 | Total cohort (parts)
+verification-samd|hybrid|initial|n/a|fda|single|enriched|sesp|n/a|n/a | 1,264 | Total cohort (cases)
+verification-ivd|autonomous|initial|n/a|cap-gold|single|enriched|sesp|n/a|bonferroni | 176 | Total cohort (parts)
+validation|hybrid|periodic|n/a|fda|single|enriched|sesp|n/a|n/a | 2,178 | Total cohort per re-validation (cases)
+validation|autonomous|periodic|n/a|fda|single|enriched|sesp|n/a|bonferroni | 588 | Total cohort per re-validation
+validation|hybrid|continuous|cusum|fda|single|enriched|sesp|n/a|n/a | 2,178 | Window W (all cases)
+validation|autonomous|periodic|n/a|cap-imperfect|single|enriched|sesp|n/a|bonferroni | 788 | Total cohort per re-validation
+validation|autonomous|periodic|n/a|cap-gold|single|enriched|sesp|n/a|bonferroni | 450 | Total cohort per re-validation
+training-wsi|n/a|n/a|n/a|n/a|multi|enriched|n/a|n/a|n/a | 1,297 | Total cohort (parts)
+verification-samd|autonomous|periodic|n/a|fda|single|enriched|sesp|n/a|bonferroni | 450 | Total cohort per re-verification
+training-cnn|n/a|n/a|n/a|n/a|multi|enriched|n/a|n/a|n/a | 342 | Total cohort (parts)
+verification-samd|autonomous|periodic|n/a|cap-imperfect|single|enriched|sesp|n/a|bonferroni | 450 | Total cohort per re-verification
+fine-tuning-imagenet|n/a|n/a|n/a|n/a|multi|enriched|n/a|n/a|n/a | 1,297 | Total cohort (parts)
+fine-tuning-foundation|n/a|n/a|n/a|n/a|multi|enriched|n/a|n/a|n/a | 100 | Total cohort (parts)
+verification-samd|autonomous|periodic|n/a|cap-gold|single|enriched|sesp|n/a|bonferroni | 450 | Total cohort per re-verification
+validation|autonomous|initial|n/a|fda|multi|enriched|sesp|n/a|bonferroni | 1,038 | Total cohort (parts)
+validation|autonomous|continuous|cusum|fda|single|enriched|sesp|n/a|bonferroni | 674 | Window W (all classes)
+validation|autonomous|initial|n/a|cap-imperfect|multi|enriched|sesp|n/a|bonferroni | 572 | Total cohort (parts)
+validation|autonomous|continuous|cusum|cap-imperfect|single|enriched|sesp|n/a|bonferroni | 350 | Window W (all classes)
+validation|autonomous|initial|n/a|cap-gold|multi|enriched|sesp|n/a|bonferroni | 314 | Total cohort (parts)
+validation|autonomous|continuous|cusum|cap-gold|single|enriched|sesp|n/a|bonferroni | 194 | Window W (all classes)
+verification-samd|autonomous|initial|n/a|fda|multi|enriched|sesp|n/a|bonferroni | 426 | Total cohort (parts)
+verification-samd|autonomous|continuous|cusum|fda|single|enriched|sesp|n/a|bonferroni | 268 | Window W (all classes)
+verification-samd|autonomous|initial|n/a|cap-imperfect|multi|enriched|sesp|n/a|bonferroni | 286 | Total cohort (parts)
+verification-samd|autonomous|continuous|cusum|cap-imperfect|single|enriched|sesp|n/a|bonferroni | 176 | Window W (all classes)
+verification-samd|autonomous|initial|n/a|cap-gold|multi|enriched|sesp|n/a|bonferroni | 286 | Total cohort (parts)
+verification-samd|autonomous|continuous|cusum|cap-gold|single|enriched|sesp|n/a|bonferroni | 176 | Window W (all classes)
+verification-ivd|autonomous|initial|n/a|fda|multi|enriched|sesp|n/a|bonferroni | 426 | Total cohort (parts)
+verification-ivd|autonomous|initial|n/a|cap-imperfect|multi|enriched|sesp|n/a|bonferroni | 286 | Total cohort (parts)
+validation|assistive|initial|n/a|fda|multi|enriched|sesp|n/a|n/a | 1,090 | Total cases (multi-label MRMC)
+verification-ivd|autonomous|initial|n/a|cap-gold|multi|enriched|sesp|n/a|bonferroni | 286 | Total cohort (parts)
+validation|assistive|initial|n/a|cap-gold|multi|enriched|sesp|n/a|n/a | 632 | Total cases (multi-label MRMC)
+validation|autonomous|periodic|n/a|fda|multi|enriched|sesp|n/a|bonferroni | 884 | Total cohort per re-validation
+verification-samd|assistive|initial|n/a|fda|multi|enriched|sesp|n/a|n/a | 632 | Total cases (multi-label MRMC)
+validation|autonomous|periodic|n/a|cap-imperfect|multi|enriched|sesp|n/a|bonferroni | 1,178 | Total cohort per re-validation
+validation|autonomous|periodic|n/a|cap-gold|multi|enriched|sesp|n/a|bonferroni | 672 | Total cohort per re-validation
+validation|hybrid|initial|n/a|fda|multi|enriched|sesp|n/a|n/a | 4,466 | Total cohort (cases)
+verification-samd|autonomous|periodic|n/a|fda|multi|enriched|sesp|n/a|bonferroni | 672 | Total cohort per re-verification
+validation|hybrid|initial|n/a|cap-gold|multi|enriched|sesp|n/a|n/a | 1,888 | Total cohort (cases)
+verification-samd|autonomous|periodic|n/a|cap-imperfect|multi|enriched|sesp|n/a|bonferroni | 672 | Total cohort per re-verification
+verification-samd|hybrid|initial|n/a|fda|multi|enriched|sesp|n/a|n/a | 1,888 | Total cohort (cases)
+verification-samd|autonomous|periodic|n/a|cap-gold|multi|enriched|sesp|n/a|bonferroni | 672 | Total cohort per re-verification
+training-wsi|n/a|n/a|n/a|n/a|ordinal|enriched|n/a|n/a|n/a | 360 | Total cohort (parts)
+validation|autonomous|continuous|cusum|fda|multi|enriched|sesp|n/a|bonferroni | 1,038 | Window W (all labels)
+training-cnn|n/a|n/a|n/a|n/a|ordinal|enriched|n/a|n/a|n/a | 303 | Total cohort (parts)
+validation|autonomous|continuous|cusum|cap-imperfect|multi|enriched|sesp|n/a|bonferroni | 572 | Window W (all labels)
+fine-tuning-imagenet|n/a|n/a|n/a|n/a|ordinal|enriched|n/a|n/a|n/a | 180 | Total cohort (parts)
+validation|autonomous|continuous|cusum|cap-gold|multi|enriched|sesp|n/a|bonferroni | 314 | Window W (all labels)
+fine-tuning-foundation|n/a|n/a|n/a|n/a|ordinal|enriched|n/a|n/a|n/a | 180 | Total cohort (parts)
+verification-samd|autonomous|continuous|cusum|fda|multi|enriched|sesp|n/a|bonferroni | 426 | Window W (all labels)
+validation|autonomous|initial|n/a|fda|ordinal|enriched|n/a|n/a|n/a | 105 | Total cohort (parts)
+verification-samd|autonomous|continuous|cusum|cap-imperfect|multi|enriched|sesp|n/a|bonferroni | 286 | Window W (all labels)
+validation|autonomous|initial|n/a|cap-imperfect|ordinal|enriched|n/a|n/a|n/a | 105 | Total cohort (parts)
+verification-samd|autonomous|continuous|cusum|cap-gold|multi|enriched|sesp|n/a|bonferroni | 286 | Window W (all labels)
+validation|autonomous|initial|n/a|cap-gold|ordinal|enriched|n/a|n/a|n/a | 105 | Total cohort (parts)
+verification-samd|autonomous|initial|n/a|fda|ordinal|enriched|n/a|n/a|n/a | 96 | Total cohort (parts)
+validation|assistive|initial|n/a|fda|ordinal|enriched|n/a|n/a|n/a | 705 | Total cohort (cases)
+verification-samd|autonomous|initial|n/a|cap-imperfect|ordinal|enriched|n/a|n/a|n/a | 96 | Total cohort (parts)
+validation|assistive|initial|n/a|cap-gold|ordinal|enriched|n/a|n/a|n/a | 447 | Total cohort (cases)
+verification-samd|autonomous|initial|n/a|cap-gold|ordinal|enriched|n/a|n/a|n/a | 96 | Total cohort (parts)
+verification-ivd|autonomous|initial|n/a|fda|ordinal|enriched|n/a|n/a|n/a | 96 | Total cohort (parts)
+validation|hybrid|initial|n/a|fda|ordinal|enriched|n/a|n/a|n/a | 2,178 | Total cohort (cases)
+verification-ivd|autonomous|initial|n/a|cap-imperfect|ordinal|enriched|n/a|n/a|n/a | 96 | Total cohort (parts)
+validation|hybrid|initial|n/a|cap-gold|ordinal|enriched|n/a|n/a|n/a | 1,266 | Total cohort (cases)
+verification-ivd|autonomous|initial|n/a|cap-gold|ordinal|enriched|n/a|n/a|n/a | 96 | Total cohort (parts)
+training-wsi|n/a|n/a|n/a|n/a|cont-segmented|enriched|n/a|n/a|n/a | 778 | Total cohort (parts)
+training-cnn|n/a|n/a|n/a|n/a|cont-segmented|enriched|n/a|n/a|n/a | 206 | Total cohort (parts)
+validation|autonomous|periodic|n/a|fda|ordinal|enriched|n/a|n/a|n/a | 903 | Total cohort per re-validation
+fine-tuning-imagenet|n/a|n/a|n/a|n/a|cont-segmented|enriched|n/a|n/a|n/a | 778 | Total cohort (parts)
+validation|autonomous|periodic|n/a|cap-imperfect|ordinal|enriched|n/a|n/a|n/a | 858 | Total cohort per re-validation
+fine-tuning-foundation|n/a|n/a|n/a|n/a|cont-segmented|enriched|n/a|n/a|n/a | 120 | Total cohort (parts)
+validation|autonomous|initial|n/a|fda|cont-segmented|enriched|n/a|n/a|bonferroni | 120 | Total cohort (parts)
+validation|autonomous|periodic|n/a|cap-gold|ordinal|enriched|n/a|n/a|n/a | 669 | Total cohort per re-validation
+validation|autonomous|initial|n/a|cap-imperfect|cont-segmented|enriched|n/a|n/a|bonferroni | 114 | Total cohort (parts)
+verification-samd|autonomous|periodic|n/a|fda|ordinal|enriched|n/a|n/a|n/a | 669 | Total cohort per re-verification
+validation|autonomous|initial|n/a|cap-gold|cont-segmented|enriched|n/a|n/a|bonferroni | 114 | Total cohort (parts)
+verification-samd|autonomous|periodic|n/a|cap-imperfect|ordinal|enriched|n/a|n/a|n/a | 669 | Total cohort per re-verification
+verification-samd|autonomous|initial|n/a|fda|cont-segmented|enriched|n/a|n/a|bonferroni | 244 | Total cohort (parts)
+verification-samd|autonomous|periodic|n/a|cap-gold|ordinal|enriched|n/a|n/a|n/a | 669 | Total cohort per re-verification
+verification-samd|autonomous|initial|n/a|cap-imperfect|cont-segmented|enriched|n/a|n/a|bonferroni | 104 | Total cohort (parts)
+validation|autonomous|continuous|cusum|fda|ordinal|enriched|n/a|n/a|n/a | 105 | Window W (all levels)
+verification-samd|autonomous|initial|n/a|cap-gold|cont-segmented|enriched|n/a|n/a|bonferroni | 104 | Total cohort (parts)
+validation|autonomous|continuous|cusum|cap-imperfect|ordinal|enriched|n/a|n/a|n/a | 105 | Window W (all levels)
+verification-ivd|autonomous|initial|n/a|fda|cont-segmented|enriched|n/a|n/a|bonferroni | 244 | Total cohort (parts)
+validation|autonomous|continuous|cusum|cap-gold|ordinal|enriched|n/a|n/a|n/a | 105 | Window W (all levels)
+verification-ivd|autonomous|initial|n/a|cap-imperfect|cont-segmented|enriched|n/a|n/a|bonferroni | 104 | Total cohort (parts)
+verification-samd|autonomous|continuous|cusum|fda|ordinal|enriched|n/a|n/a|n/a | 96 | Window W (all levels)
+verification-ivd|autonomous|initial|n/a|cap-gold|cont-segmented|enriched|n/a|n/a|bonferroni | 104 | Total cohort (parts)
+verification-samd|autonomous|continuous|cusum|cap-imperfect|ordinal|enriched|n/a|n/a|n/a | 96 | Window W (all levels)
+validation|autonomous|periodic|n/a|fda|cont-segmented|enriched|n/a|n/a|bonferroni | 244 | Total cohort per re-validation
+verification-samd|autonomous|continuous|cusum|cap-gold|ordinal|enriched|n/a|n/a|n/a | 96 | Window W (all levels)
+validation|autonomous|periodic|n/a|cap-imperfect|cont-segmented|enriched|n/a|n/a|bonferroni | 188 | Total cohort per re-validation
+validation|autonomous|periodic|n/a|cap-gold|cont-segmented|enriched|n/a|n/a|bonferroni | 188 | Total cohort per re-validation
+validation|assistive|initial|n/a|fda|cont-segmented|enriched|n/a|n/a|n/a | 1,246 | Total cohort (cases)
+verification-samd|autonomous|periodic|n/a|fda|cont-segmented|enriched|n/a|n/a|bonferroni | 188 | Total cohort per re-verification
+validation|assistive|initial|n/a|cap-gold|cont-segmented|enriched|n/a|n/a|n/a | 724 | Total cohort (cases)
+verification-samd|autonomous|periodic|n/a|cap-imperfect|cont-segmented|enriched|n/a|n/a|bonferroni | 188 | Total cohort per re-verification
+verification-samd|autonomous|periodic|n/a|cap-gold|cont-segmented|enriched|n/a|n/a|bonferroni | 188 | Total cohort per re-verification
+validation|hybrid|initial|n/a|fda|cont-segmented|enriched|n/a|n/a|n/a | 5,100 | Total cohort (cases)
+validation|autonomous|continuous|cusum|fda|cont-segmented|enriched|n/a|n/a|bonferroni | 120 | Window W (all bins)
+validation|hybrid|initial|n/a|cap-gold|cont-segmented|enriched|n/a|n/a|n/a | 2,156 | Total cohort (cases)
+validation|autonomous|continuous|cusum|cap-imperfect|cont-segmented|enriched|n/a|n/a|bonferroni | 114 | Window W (all bins)
+training-wsi|n/a|n/a|n/a|n/a|cont-correlation|n/a|n/a|n/a|n/a | 778 | Total cohort (parts)
+validation|autonomous|continuous|cusum|cap-gold|cont-segmented|enriched|n/a|n/a|bonferroni | 114 | Window W (all bins)
+training-cnn|n/a|n/a|n/a|n/a|cont-correlation|n/a|n/a|n/a|n/a | 600 | Total cohort (parts)
+verification-samd|autonomous|continuous|cusum|fda|cont-segmented|enriched|n/a|n/a|bonferroni | 244 | Window W (all bins)
+fine-tuning-imagenet|n/a|n/a|n/a|n/a|cont-correlation|n/a|n/a|n/a|n/a | 778 | Total cohort (parts)
+verification-samd|autonomous|continuous|cusum|cap-imperfect|cont-segmented|enriched|n/a|n/a|bonferroni | 104 | Window W (all bins)
+fine-tuning-foundation|n/a|n/a|n/a|n/a|cont-correlation|n/a|n/a|n/a|n/a | 120 | Total cohort (parts)
+verification-samd|autonomous|continuous|cusum|cap-gold|cont-segmented|enriched|n/a|n/a|bonferroni | 104 | Window W (all bins)
+validation|autonomous|initial|n/a|fda|cont-correlation|n/a|n/a|n/a|n/a | 64 | Total cohort (parts)
+validation|autonomous|initial|n/a|cap-imperfect|cont-correlation|n/a|n/a|n/a|n/a | 64 | Total cohort (parts)
+validation|assistive|initial|n/a|fda|cont-correlation|n/a|n/a|n/a|n/a | 256 | Total cases (paired-r)
+validation|autonomous|initial|n/a|cap-gold|cont-correlation|n/a|n/a|n/a|n/a | 64 | Total cohort (parts)
+validation|assistive|initial|n/a|cap-gold|cont-correlation|n/a|n/a|n/a|n/a | 167 | Total cases (paired-r)
+verification-samd|autonomous|initial|n/a|fda|cont-correlation|n/a|n/a|n/a|n/a | 43 | Total cohort (parts)
+verification-samd|autonomous|initial|n/a|cap-imperfect|cont-correlation|n/a|n/a|n/a|n/a | 43 | Total cohort (parts)
+validation|hybrid|initial|n/a|fda|cont-correlation|n/a|n/a|n/a|n/a | 732 | Total cohort (cases)
+verification-samd|autonomous|initial|n/a|cap-gold|cont-correlation|n/a|n/a|n/a|n/a | 43 | Total cohort (parts)
+validation|hybrid|initial|n/a|cap-gold|cont-correlation|n/a|n/a|n/a|n/a | 452 | Total cohort (cases)
+verification-ivd|autonomous|initial|n/a|fda|cont-correlation|n/a|n/a|n/a|n/a | 43 | Total cohort (parts)
+verification-ivd|autonomous|initial|n/a|cap-imperfect|cont-correlation|n/a|n/a|n/a|n/a | 43 | Total cohort (parts)
+training-wsi|n/a|n/a|n/a|n/a|prognostic-time-to-event|enriched|c-index|n/a|n/a | 2,625 | Training patients (total)
+verification-ivd|autonomous|initial|n/a|cap-gold|cont-correlation|n/a|n/a|n/a|n/a | 43 | Total cohort (parts)
+training-cnn|n/a|n/a|n/a|n/a|prognostic-time-to-event|enriched|c-index|n/a|n/a | 2,625 | Training patients (total)
+validation|autonomous|periodic|n/a|fda|cont-correlation|n/a|n/a|n/a|n/a | 89 | Total cohort per re-validation
+fine-tuning-imagenet|n/a|n/a|n/a|n/a|prognostic-time-to-event|enriched|c-index|n/a|n/a | 2,625 | Training patients (total)
+validation|autonomous|periodic|n/a|cap-imperfect|cont-correlation|n/a|n/a|n/a|n/a | 68 | Total cohort per re-validation
+fine-tuning-foundation|n/a|n/a|n/a|n/a|prognostic-time-to-event|enriched|c-index|n/a|n/a | 2,625 | Training patients (total)
+validation|autonomous|periodic|n/a|cap-gold|cont-correlation|n/a|n/a|n/a|n/a | 68 | Total cohort per re-validation
+verification-samd|autonomous|periodic|n/a|fda|cont-correlation|n/a|n/a|n/a|n/a | 68 | Total cohort per re-verification
+validation|autonomous|initial|n/a|fda|prognostic-time-to-event|enriched|n/a|n/a|bonferroni | 7,688 | Patients
+verification-samd|autonomous|periodic|n/a|cap-imperfect|cont-correlation|n/a|n/a|n/a|n/a | 68 | Total cohort per re-verification
+validation|autonomous|initial|n/a|cap-gold|prognostic-time-to-event|enriched|n/a|n/a|n/a | 5,007 | Patients
+verification-samd|autonomous|periodic|n/a|cap-gold|cont-correlation|n/a|n/a|n/a|n/a | 68 | Total cohort per re-verification
+verification-samd|autonomous|initial|n/a|fda|prognostic-time-to-event|enriched|n/a|n/a|n/a | 1,554 | Patients
+validation|autonomous|continuous|cusum|fda|cont-correlation|n/a|n/a|n/a|n/a | 64 | Window W (all cases)
+verification-samd|autonomous|initial|n/a|cap-gold|prognostic-time-to-event|enriched|n/a|n/a|n/a | 1,554 | Patients
+validation|autonomous|continuous|cusum|cap-imperfect|cont-correlation|n/a|n/a|n/a|n/a | 64 | Window W (all cases)
+validation|autonomous|continuous|cusum|fda|prognostic-time-to-event|enriched|n/a|n/a|bonferroni | 7,688 | Patients
+validation|autonomous|continuous|cusum|cap-gold|cont-correlation|n/a|n/a|n/a|n/a | 64 | Window W (all cases)
+validation|autonomous|continuous|cusum|cap-gold|prognostic-time-to-event|enriched|n/a|n/a|n/a | 5,007 | Patients
+verification-samd|autonomous|continuous|cusum|fda|cont-correlation|n/a|n/a|n/a|n/a | 43 | Window W (all cases)
+verification-samd|autonomous|continuous|cusum|fda|prognostic-time-to-event|enriched|n/a|n/a|n/a | 1,554 | Patients
+verification-samd|autonomous|continuous|cusum|cap-imperfect|cont-correlation|n/a|n/a|n/a|n/a | 43 | Window W (all cases)
+verification-samd|autonomous|continuous|cusum|cap-gold|prognostic-time-to-event|enriched|n/a|n/a|n/a | 1,554 | Patients
+verification-samd|autonomous|continuous|cusum|cap-gold|cont-correlation|n/a|n/a|n/a|n/a | 43 | Window W (all cases)
+validation|assistive|initial|n/a|fda|prognostic-time-to-event|enriched|n/a|delta-c|bonferroni | 69,273 | Patients required
+validation|hybrid|initial|n/a|fda|prognostic-time-to-event|enriched|n/a|delta-c|bonferroni | 146,486 | Total patients (Prognostic Hybrid)
+validation|assistive|initial|n/a|cap-gold|prognostic-time-to-event|enriched|n/a|delta-c|bonferroni | 53,698 | Patients required
+validation|hybrid|initial|n/a|cap-gold|prognostic-time-to-event|enriched|n/a|delta-c|bonferroni | 114,370 | Total patients (Prognostic Hybrid)
+design texts: 171 designs read, 23 targets not offered, 0 errors

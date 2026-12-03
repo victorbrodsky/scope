@@ -1,0 +1,1 @@
+6f108a2bcc7cf19437b1fee79f9e5fc75b174ac56e9d70d52c668443cca4e205  protocol.md  (as it stood at 2026-11-30 23:58:06 CST, before the main simulation; registered, not edited; section 7 equals results/design-table.md in every line but its date)

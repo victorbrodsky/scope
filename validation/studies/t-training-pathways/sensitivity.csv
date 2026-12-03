@@ -1,0 +1,133 @@
+phase,group,varied,value,total,per_class_unrounded,base_total,change_pct,status,Atarget,lc_alpha,lc_beta,tau,f_aug,M_cap,labels,rho_patch,patches_per_part,f_patch,lc_min,DEFF
+training-wsi,defaults,none,,1556,777.4418560699906,1556,0,ok,0.95,6.85,0.66,1,4,1.5,part,0.84,100,1,100,1.2
+training-wsi,a: learning-curve constants,alpha_LC x 0.8,5.48,1110,554.4144812953981,1556,-28.66,ok,0.95,5.48,0.66,1,4,1.5,part,0.84,100,1,100,1.2
+training-wsi,a: learning-curve constants,alpha_LC x 1.2,8.22,2050,1024.8009125908359,1556,31.75,ok,0.95,8.22,0.66,1,4,1.5,part,0.84,100,1,100,1.2
+training-wsi,a: learning-curve constants,beta_LC x 0.8,0.528,10026,5012.238980977626,1556,544.34,ok,0.95,6.85,0.528,1,4,1.5,part,0.84,100,1,100,1.2
+training-wsi,a: learning-curve constants,beta_LC x 1.2,0.792,450,224.43574049921833,1556,-71.08,ok,0.95,6.85,0.792,1,4,1.5,part,0.84,100,1,100,1.2
+training-wsi,b: target accuracy,A_target,0.9,544,271.99559116675147,1556,-65.04,ok,0.9,6.85,0.66,1,4,1.5,part,0.84,100,1,100,1.2
+training-wsi,b: target accuracy,A_target,0.92,764,381.41275953949184,1556,-50.9,ok,0.92,6.85,0.66,1,4,1.5,part,0.84,100,1,100,1.2
+training-wsi,b: target accuracy,A_target,0.94,1180,589.7885454078169,1556,-24.16,ok,0.94,6.85,0.66,1,4,1.5,part,0.84,100,1,100,1.2
+training-wsi,b: target accuracy,A_target,0.95,1556,777.4418560699906,1556,0,ok,0.95,6.85,0.66,1,4,1.5,part,0.84,100,1,100,1.2
+training-wsi,b: target accuracy,A_target,0.96,2182,1090.187684414962,1556,40.23,ok,0.96,6.85,0.66,1,4,1.5,part,0.84,100,1,100,1.2
+training-wsi,b: target accuracy,A_target,0.97,3372,1685.7857859525625,1556,116.71,ok,0.97,6.85,0.66,1,4,1.5,part,0.84,100,1,100,1.2
+training-wsi,b: target accuracy,A_target,0.98,6234,3116.0708642391387,1556,300.64,ok,0.98,6.85,0.66,1,4,1.5,part,0.84,100,1,100,1.2
+training-wsi,b: target accuracy,A_target,0.99,17814,8906.629353615173,1556,1044.86,ok,0.99,6.85,0.66,1,4,1.5,part,0.84,100,1,100,1.2
+training-wsi,c: training labels,one label per part,,1556,777.4418560699906,1556,0,ok,0.95,6.85,0.66,1,4,1.5,part,0.84,100,1,100,1.2
+training-wsi,c: training labels,"labels on patches, rho_patch",0.1,170,84.74116231162898,1556,-89.07,ok,0.95,6.85,0.66,1,4,1.5,tile,0.1,100,0.109,100,1.2
+training-wsi,c: training labels,"labels on patches, rho_patch",0.5,786,392.6081373153453,1556,-49.49,ok,0.95,6.85,0.66,1,4,1.5,tile,0.5,100,0.505,100,1.2
+training-wsi,c: training labels,"labels on patches, rho_patch",0.84,1310,654.2950660685042,1556,-15.81,ok,0.95,6.85,0.66,1,4,1.5,tile,0.84,100,0.8416,100,1.2
+training-wsi,c: training labels,"labels on patches, rho_patch",0.9,1402,700.4751123190616,1556,-9.9,ok,0.95,6.85,0.66,1,4,1.5,tile,0.9,100,0.9010000000000001,100,1.2
+training-wsi,c: training labels,"labels on patches, rho_patch 0.5, patches per part",10,856,427.5930208384949,1556,-44.99,ok,0.95,6.85,0.66,1,4,1.5,tile,0.5,10,0.55,100,1.2
+training-wsi,c: training labels,"labels on patches, rho_patch 0.5, patches per part",1000,780,389.1096489630303,1556,-49.87,ok,0.95,6.85,0.66,1,4,1.5,tile,0.5,1000,0.5005,100,1.2
+training-wsi,d: augmentation factor,f_aug,1,6220,3109.7674242799626,1556,299.74,ok,0.95,6.85,0.66,1,1,1.5,part,0.84,100,1,100,1.2
+training-wsi,d: augmentation factor,f_aug,2,3110,1554.8837121399813,1556,99.87,ok,0.95,6.85,0.66,1,2,1.5,part,0.84,100,1,100,1.2
+training-wsi,d: augmentation factor,f_aug,4,1556,777.4418560699906,1556,0,ok,0.95,6.85,0.66,1,4,1.5,part,0.84,100,1,100,1.2
+training-wsi,d: augmentation factor,f_aug,8,778,388.7209280349953,1556,-50,ok,0.95,6.85,0.66,1,8,1.5,part,0.84,100,1,100,1.2
+training-wsi,d: augmentation factor,f_aug,20,312,155.4883712139981,1556,-79.95,ok,0.95,6.85,0.66,1,20,1.5,part,0.84,100,1,100,1.2
+training-wsi,d: pretraining multiplier,tau,0.01,1556,777.4418560699906,1556,0,ok,0.95,6.85,0.66,0.01,4,1.5,part,0.84,100,1,100,1.2
+training-wsi,d: pretraining multiplier,tau,0.25,1556,777.4418560699906,1556,0,ok,0.95,6.85,0.66,0.25,4,1.5,part,0.84,100,1,100,1.2
+training-wsi,d: pretraining multiplier,tau,0.5,1556,777.4418560699906,1556,0,ok,0.95,6.85,0.66,0.5,4,1.5,part,0.84,100,1,100,1.2
+training-wsi,d: pretraining multiplier,tau,0.75,1556,777.4418560699906,1556,0,ok,0.95,6.85,0.66,0.75,4,1.5,part,0.84,100,1,100,1.2
+training-wsi,d: pretraining multiplier,tau,1,1556,777.4418560699906,1556,0,ok,0.95,6.85,0.66,1,4,1.5,part,0.84,100,1,100,1.2
+training-wsi,e: model capacity (a design choice),M_cap,1,1038,518.2945707133271,1556,-33.29,ok,0.95,6.85,0.66,1,4,1,part,0.84,100,1,100,1.2
+training-wsi,e: model capacity (a design choice),M_cap,1.5,1556,777.4418560699906,1556,0,ok,0.95,6.85,0.66,1,4,1.5,part,0.84,100,1,100,1.2
+training-wsi,e: model capacity (a design choice),M_cap,3,3110,1554.8837121399813,1556,99.87,ok,0.95,6.85,0.66,1,4,3,part,0.84,100,1,100,1.2
+training-cnn,defaults,none,,410,204.10629768021727,410,0,ok,0.95,78.5,1.17,1,4,1.5,tile,0.84,100,0.8416,100,1.2
+training-cnn,a: learning-curve constants,alpha_LC x 0.8,62.8,338,168.6659178806248,410,-17.56,ok,0.95,62.8,1.17,1,4,1.5,tile,0.84,100,0.8416,100,1.2
+training-cnn,a: learning-curve constants,alpha_LC x 1.2,94.2,478,238.5243295024156,410,16.59,ok,0.95,94.2,1.17,1,4,1.5,tile,0.84,100,0.8416,100,1.2
+training-cnn,a: learning-curve constants,beta_LC x 0.8,0.936,1968,983.4243245238328,410,380,ok,0.95,78.5,0.936,1,4,1.5,tile,0.84,100,0.8416,100,1.2
+training-cnn,a: learning-curve constants,beta_LC x 1.2,1.404,202,100.992,410,-50.73,ok,0.95,78.5,1.404,1,4,1.5,tile,0.84,100,0.8416,100,1.2
+training-cnn,b: target accuracy,A_target,0.9,226,112.86669561773873,410,-44.88,ok,0.9,78.5,1.17,1,4,1.5,tile,0.84,100,0.8416,100,1.2
+training-cnn,b: target accuracy,A_target,0.92,274,136.58244453536378,410,-33.17,ok,0.92,78.5,1.17,1,4,1.5,tile,0.84,100,0.8416,100,1.2
+training-cnn,b: target accuracy,A_target,0.94,350,174.65463938052312,410,-14.63,ok,0.94,78.5,1.17,1,4,1.5,tile,0.84,100,0.8416,100,1.2
+training-cnn,b: target accuracy,A_target,0.95,410,204.10629768021727,410,0,ok,0.95,78.5,1.17,1,4,1.5,tile,0.84,100,0.8416,100,1.2
+training-cnn,b: target accuracy,A_target,0.96,494,246.99347251772804,410,20.49,ok,0.96,78.5,1.17,1,4,1.5,tile,0.84,100,0.8416,100,1.2
+training-cnn,b: target accuracy,A_target,0.97,632,315.84261080315923,410,54.15,ok,0.97,78.5,1.17,1,4,1.5,tile,0.84,100,0.8416,100,1.2
+training-cnn,b: target accuracy,A_target,0.98,894,446.6589807635944,410,118.05,ok,0.98,78.5,1.17,1,4,1.5,tile,0.84,100,0.8416,100,1.2
+training-cnn,b: target accuracy,A_target,0.99,1616,807.730840265236,410,294.15,ok,0.99,78.5,1.17,1,4,1.5,tile,0.84,100,0.8416,100,1.2
+training-cnn,c: training labels,one label per part,,486,242.52174154018212,410,18.54,ok,0.95,78.5,1.17,1,4,1.5,part,0.84,100,1,100,1.2
+training-cnn,c: training labels,"labels on patches, rho_patch",0.1,60,30,410,-85.37,ok,0.95,78.5,1.17,1,4,1.5,tile,0.1,100,0.109,100,1.2
+training-cnn,c: training labels,"labels on patches, rho_patch",0.5,246,122.47347947779197,410,-40,ok,0.95,78.5,1.17,1,4,1.5,tile,0.5,100,0.505,100,1.2
+training-cnn,c: training labels,"labels on patches, rho_patch",0.84,410,204.10629768021727,410,0,ok,0.95,78.5,1.17,1,4,1.5,tile,0.84,100,0.8416,100,1.2
+training-cnn,c: training labels,"labels on patches, rho_patch",0.9,438,218.51208912770412,410,6.83,ok,0.95,78.5,1.17,1,4,1.5,tile,0.9,100,0.9010000000000001,100,1.2
+training-cnn,c: training labels,"labels on patches, rho_patch 0.5, patches per part",10,268,133.38695784710018,410,-34.63,ok,0.95,78.5,1.17,1,4,1.5,tile,0.5,10,0.55,100,1.2
+training-cnn,c: training labels,"labels on patches, rho_patch 0.5, patches per part",1000,244,121.38213164086113,410,-40.49,ok,0.95,78.5,1.17,1,4,1.5,tile,0.5,1000,0.5005,100,1.2
+training-cnn,d: augmentation factor,f_aug,1,1634,816.4251907208691,410,298.54,ok,0.95,78.5,1.17,1,1,1.5,tile,0.84,100,0.8416,100,1.2
+training-cnn,d: augmentation factor,f_aug,2,818,408.21259536043453,410,99.51,ok,0.95,78.5,1.17,1,2,1.5,tile,0.84,100,0.8416,100,1.2
+training-cnn,d: augmentation factor,f_aug,4,410,204.10629768021727,410,0,ok,0.95,78.5,1.17,1,4,1.5,tile,0.84,100,0.8416,100,1.2
+training-cnn,d: augmentation factor,f_aug,8,206,102.05314884010863,410,-49.76,ok,0.95,78.5,1.17,1,8,1.5,tile,0.84,100,0.8416,100,1.2
+training-cnn,d: augmentation factor,f_aug,20,202,100.992,410,-50.73,ok,0.95,78.5,1.17,1,20,1.5,tile,0.84,100,0.8416,100,1.2
+training-cnn,d: pretraining multiplier,tau,0.01,410,204.10629768021727,410,0,ok,0.95,78.5,1.17,0.01,4,1.5,tile,0.84,100,0.8416,100,1.2
+training-cnn,d: pretraining multiplier,tau,0.25,410,204.10629768021727,410,0,ok,0.95,78.5,1.17,0.25,4,1.5,tile,0.84,100,0.8416,100,1.2
+training-cnn,d: pretraining multiplier,tau,0.5,410,204.10629768021727,410,0,ok,0.95,78.5,1.17,0.5,4,1.5,tile,0.84,100,0.8416,100,1.2
+training-cnn,d: pretraining multiplier,tau,0.75,410,204.10629768021727,410,0,ok,0.95,78.5,1.17,0.75,4,1.5,tile,0.84,100,0.8416,100,1.2
+training-cnn,d: pretraining multiplier,tau,1,410,204.10629768021727,410,0,ok,0.95,78.5,1.17,1,4,1.5,tile,0.84,100,0.8416,100,1.2
+training-cnn,e: model capacity (a design choice),M_cap,1,274,136.07086512014484,410,-33.17,ok,0.95,78.5,1.17,1,4,1,tile,0.84,100,0.8416,100,1.2
+training-cnn,e: model capacity (a design choice),M_cap,1.5,410,204.10629768021727,410,0,ok,0.95,78.5,1.17,1,4,1.5,tile,0.84,100,0.8416,100,1.2
+training-cnn,e: model capacity (a design choice),M_cap,3,818,408.21259536043453,410,99.51,ok,0.95,78.5,1.17,1,4,3,tile,0.84,100,0.8416,100,1.2
+fine-tuning-imagenet,defaults,none,,1556,777.4418560699906,1556,0,ok,0.95,6.85,0.66,1,4,1.5,part,0.84,100,1,50,1.2
+fine-tuning-imagenet,a: learning-curve constants,alpha_LC x 0.8,5.48,1110,554.4144812953981,1556,-28.66,ok,0.95,5.48,0.66,1,4,1.5,part,0.84,100,1,50,1.2
+fine-tuning-imagenet,a: learning-curve constants,alpha_LC x 1.2,8.22,2050,1024.8009125908359,1556,31.75,ok,0.95,8.22,0.66,1,4,1.5,part,0.84,100,1,50,1.2
+fine-tuning-imagenet,a: learning-curve constants,beta_LC x 0.8,0.528,10026,5012.238980977626,1556,544.34,ok,0.95,6.85,0.528,1,4,1.5,part,0.84,100,1,50,1.2
+fine-tuning-imagenet,a: learning-curve constants,beta_LC x 1.2,0.792,450,224.43574049921833,1556,-71.08,ok,0.95,6.85,0.792,1,4,1.5,part,0.84,100,1,50,1.2
+fine-tuning-imagenet,b: target accuracy,A_target,0.9,544,271.99559116675147,1556,-65.04,ok,0.9,6.85,0.66,1,4,1.5,part,0.84,100,1,50,1.2
+fine-tuning-imagenet,b: target accuracy,A_target,0.92,764,381.41275953949184,1556,-50.9,ok,0.92,6.85,0.66,1,4,1.5,part,0.84,100,1,50,1.2
+fine-tuning-imagenet,b: target accuracy,A_target,0.94,1180,589.7885454078169,1556,-24.16,ok,0.94,6.85,0.66,1,4,1.5,part,0.84,100,1,50,1.2
+fine-tuning-imagenet,b: target accuracy,A_target,0.95,1556,777.4418560699906,1556,0,ok,0.95,6.85,0.66,1,4,1.5,part,0.84,100,1,50,1.2
+fine-tuning-imagenet,b: target accuracy,A_target,0.96,2182,1090.187684414962,1556,40.23,ok,0.96,6.85,0.66,1,4,1.5,part,0.84,100,1,50,1.2
+fine-tuning-imagenet,b: target accuracy,A_target,0.97,3372,1685.7857859525625,1556,116.71,ok,0.97,6.85,0.66,1,4,1.5,part,0.84,100,1,50,1.2
+fine-tuning-imagenet,b: target accuracy,A_target,0.98,6234,3116.0708642391387,1556,300.64,ok,0.98,6.85,0.66,1,4,1.5,part,0.84,100,1,50,1.2
+fine-tuning-imagenet,b: target accuracy,A_target,0.99,17814,8906.629353615173,1556,1044.86,ok,0.99,6.85,0.66,1,4,1.5,part,0.84,100,1,50,1.2
+fine-tuning-imagenet,c: training labels,one label per part,,1556,777.4418560699906,1556,0,ok,0.95,6.85,0.66,1,4,1.5,part,0.84,100,1,50,1.2
+fine-tuning-imagenet,c: training labels,"labels on patches, rho_patch",0.1,170,84.74116231162898,1556,-89.07,ok,0.95,6.85,0.66,1,4,1.5,tile,0.1,100,0.109,50,1.2
+fine-tuning-imagenet,c: training labels,"labels on patches, rho_patch",0.5,786,392.6081373153453,1556,-49.49,ok,0.95,6.85,0.66,1,4,1.5,tile,0.5,100,0.505,50,1.2
+fine-tuning-imagenet,c: training labels,"labels on patches, rho_patch",0.84,1310,654.2950660685042,1556,-15.81,ok,0.95,6.85,0.66,1,4,1.5,tile,0.84,100,0.8416,50,1.2
+fine-tuning-imagenet,c: training labels,"labels on patches, rho_patch",0.9,1402,700.4751123190616,1556,-9.9,ok,0.95,6.85,0.66,1,4,1.5,tile,0.9,100,0.9010000000000001,50,1.2
+fine-tuning-imagenet,c: training labels,"labels on patches, rho_patch 0.5, patches per part",10,856,427.5930208384949,1556,-44.99,ok,0.95,6.85,0.66,1,4,1.5,tile,0.5,10,0.55,50,1.2
+fine-tuning-imagenet,c: training labels,"labels on patches, rho_patch 0.5, patches per part",1000,780,389.1096489630303,1556,-49.87,ok,0.95,6.85,0.66,1,4,1.5,tile,0.5,1000,0.5005,50,1.2
+fine-tuning-imagenet,d: augmentation factor,f_aug,1,6220,3109.7674242799626,1556,299.74,ok,0.95,6.85,0.66,1,1,1.5,part,0.84,100,1,50,1.2
+fine-tuning-imagenet,d: augmentation factor,f_aug,2,3110,1554.8837121399813,1556,99.87,ok,0.95,6.85,0.66,1,2,1.5,part,0.84,100,1,50,1.2
+fine-tuning-imagenet,d: augmentation factor,f_aug,4,1556,777.4418560699906,1556,0,ok,0.95,6.85,0.66,1,4,1.5,part,0.84,100,1,50,1.2
+fine-tuning-imagenet,d: augmentation factor,f_aug,8,778,388.7209280349953,1556,-50,ok,0.95,6.85,0.66,1,8,1.5,part,0.84,100,1,50,1.2
+fine-tuning-imagenet,d: augmentation factor,f_aug,20,312,155.4883712139981,1556,-79.95,ok,0.95,6.85,0.66,1,20,1.5,part,0.84,100,1,50,1.2
+fine-tuning-imagenet,d: pretraining multiplier,tau,0.01,120,60,1556,-92.29,ok,0.95,6.85,0.66,0.01,4,1.5,part,0.84,100,1,50,1.2
+fine-tuning-imagenet,d: pretraining multiplier,tau,0.25,390,194.36046401749766,1556,-74.94,ok,0.95,6.85,0.66,0.25,4,1.5,part,0.84,100,1,50,1.2
+fine-tuning-imagenet,d: pretraining multiplier,tau,0.5,778,388.7209280349953,1556,-50,ok,0.95,6.85,0.66,0.5,4,1.5,part,0.84,100,1,50,1.2
+fine-tuning-imagenet,d: pretraining multiplier,tau,0.75,1168,583.0813920524929,1556,-24.94,ok,0.95,6.85,0.66,0.75,4,1.5,part,0.84,100,1,50,1.2
+fine-tuning-imagenet,d: pretraining multiplier,tau,1,1556,777.4418560699906,1556,0,ok,0.95,6.85,0.66,1,4,1.5,part,0.84,100,1,50,1.2
+fine-tuning-imagenet,e: model capacity (a design choice),M_cap,1,1038,518.2945707133271,1556,-33.29,ok,0.95,6.85,0.66,1,4,1,part,0.84,100,1,50,1.2
+fine-tuning-imagenet,e: model capacity (a design choice),M_cap,1.5,1556,777.4418560699906,1556,0,ok,0.95,6.85,0.66,1,4,1.5,part,0.84,100,1,50,1.2
+fine-tuning-imagenet,e: model capacity (a design choice),M_cap,3,3110,1554.8837121399813,1556,99.87,ok,0.95,6.85,0.66,1,4,3,part,0.84,100,1,50,1.2
+fine-tuning-foundation,defaults,none,,120,60,120,0,ok,0.95,0.5,0.5,1,4,1.5,part,0.84,100,1,50,1.2
+fine-tuning-foundation,a: learning-curve constants,alpha_LC x 0.8,0.4,120,60,120,0,ok,0.95,0.4,0.5,1,4,1.5,part,0.84,100,1,50,1.2
+fine-tuning-foundation,a: learning-curve constants,alpha_LC x 1.2,0.6,130,64.79999999999988,120,8.33,ok,0.95,0.6,0.5,1,4,1.5,part,0.84,100,1,50,1.2
+fine-tuning-foundation,a: learning-curve constants,beta_LC x 0.8,0.4,286,142.30249470757676,120,138.33,ok,0.95,0.5,0.4,1,4,1.5,part,0.84,100,1,50,1.2
+fine-tuning-foundation,a: learning-curve constants,beta_LC x 1.2,0.6,120,60,120,0,ok,0.95,0.5,0.6,1,4,1.5,part,0.84,100,1,50,1.2
+fine-tuning-foundation,b: target accuracy,A_target,0.9,120,60,120,0,ok,0.9,0.5,0.5,1,4,1.5,part,0.84,100,1,50,1.2
+fine-tuning-foundation,b: target accuracy,A_target,0.92,120,60,120,0,ok,0.92,0.5,0.5,1,4,1.5,part,0.84,100,1,50,1.2
+fine-tuning-foundation,b: target accuracy,A_target,0.94,120,60,120,0,ok,0.94,0.5,0.5,1,4,1.5,part,0.84,100,1,50,1.2
+fine-tuning-foundation,b: target accuracy,A_target,0.95,120,60,120,0,ok,0.95,0.5,0.5,1,4,1.5,part,0.84,100,1,50,1.2
+fine-tuning-foundation,b: target accuracy,A_target,0.96,142,70.31249999999987,120,18.33,ok,0.96,0.5,0.5,1,4,1.5,part,0.84,100,1,50,1.2
+fine-tuning-foundation,b: target accuracy,A_target,0.97,250,124.99999999999977,120,108.33,ok,0.97,0.5,0.5,1,4,1.5,part,0.84,100,1,50,1.2
+fine-tuning-foundation,b: target accuracy,A_target,0.98,564,281.2499999999995,120,370,ok,0.98,0.5,0.5,1,4,1.5,part,0.84,100,1,50,1.2
+fine-tuning-foundation,b: target accuracy,A_target,0.99,2250,1124.999999999998,120,1775,ok,0.99,0.5,0.5,1,4,1.5,part,0.84,100,1,50,1.2
+fine-tuning-foundation,c: training labels,one label per part,,120,60,120,0,ok,0.95,0.5,0.5,1,4,1.5,part,0.84,100,1,50,1.2
+fine-tuning-foundation,c: training labels,"labels on patches, rho_patch",0.1,60,30,120,-50,ok,0.95,0.5,0.5,1,4,1.5,tile,0.1,100,0.109,50,1.2
+fine-tuning-foundation,c: training labels,"labels on patches, rho_patch",0.5,62,30.3,120,-48.33,ok,0.95,0.5,0.5,1,4,1.5,tile,0.5,100,0.505,50,1.2
+fine-tuning-foundation,c: training labels,"labels on patches, rho_patch",0.84,102,50.496,120,-15,ok,0.95,0.5,0.5,1,4,1.5,tile,0.84,100,0.8416,50,1.2
+fine-tuning-foundation,c: training labels,"labels on patches, rho_patch",0.9,110,54.06000000000001,120,-8.33,ok,0.95,0.5,0.5,1,4,1.5,tile,0.9,100,0.9010000000000001,50,1.2
+fine-tuning-foundation,c: training labels,"labels on patches, rho_patch 0.5, patches per part",10,66,33,120,-45,ok,0.95,0.5,0.5,1,4,1.5,tile,0.5,10,0.55,50,1.2
+fine-tuning-foundation,c: training labels,"labels on patches, rho_patch 0.5, patches per part",1000,62,30.029999999999998,120,-48.33,ok,0.95,0.5,0.5,1,4,1.5,tile,0.5,1000,0.5005,50,1.2
+fine-tuning-foundation,d: augmentation factor,f_aug,1,360,179.9999999999997,120,200,ok,0.95,0.5,0.5,1,1,1.5,part,0.84,100,1,50,1.2
+fine-tuning-foundation,d: augmentation factor,f_aug,2,180,89.99999999999984,120,50,ok,0.95,0.5,0.5,1,2,1.5,part,0.84,100,1,50,1.2
+fine-tuning-foundation,d: augmentation factor,f_aug,4,120,60,120,0,ok,0.95,0.5,0.5,1,4,1.5,part,0.84,100,1,50,1.2
+fine-tuning-foundation,d: augmentation factor,f_aug,8,120,60,120,0,ok,0.95,0.5,0.5,1,8,1.5,part,0.84,100,1,50,1.2
+fine-tuning-foundation,d: augmentation factor,f_aug,20,120,60,120,0,ok,0.95,0.5,0.5,1,20,1.5,part,0.84,100,1,50,1.2
+fine-tuning-foundation,d: pretraining multiplier,tau,0.01,120,60,120,0,ok,0.95,0.5,0.5,0.01,4,1.5,part,0.84,100,1,50,1.2
+fine-tuning-foundation,d: pretraining multiplier,tau,0.25,120,60,120,0,ok,0.95,0.5,0.5,0.25,4,1.5,part,0.84,100,1,50,1.2
+fine-tuning-foundation,d: pretraining multiplier,tau,0.5,120,60,120,0,ok,0.95,0.5,0.5,0.5,4,1.5,part,0.84,100,1,50,1.2
+fine-tuning-foundation,d: pretraining multiplier,tau,0.75,120,60,120,0,ok,0.95,0.5,0.5,0.75,4,1.5,part,0.84,100,1,50,1.2
+fine-tuning-foundation,d: pretraining multiplier,tau,1,120,60,120,0,ok,0.95,0.5,0.5,1,4,1.5,part,0.84,100,1,50,1.2
+fine-tuning-foundation,e: model capacity (a design choice),M_cap,1,120,60,120,0,ok,0.95,0.5,0.5,1,4,1,part,0.84,100,1,50,1.2
+fine-tuning-foundation,e: model capacity (a design choice),M_cap,1.5,120,60,120,0,ok,0.95,0.5,0.5,1,4,1.5,part,0.84,100,1,50,1.2
+fine-tuning-foundation,e: model capacity (a design choice),M_cap,3,180,89.99999999999984,120,50,ok,0.95,0.5,0.5,1,4,3,part,0.84,100,1,50,1.2

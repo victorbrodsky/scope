@@ -1,0 +1,854 @@
+{
+ "generated": "2026-12-03T04:42:07.634Z",
+ "builds": {
+  "index.html": {
+   "sha256": "21be6acb6befb14739bd5eabb42bf7043dfd3199db5275b3a8302b13e5f9dc74"
+  },
+  "pathology-ai-sample-size-calculator.html": {
+   "sha256": "af45e6a915097546f9d5e6563dee278c0a62e1528b221b284e992824460b7278"
+  }
+ },
+ "designs": [
+  {
+   "id": "K1",
+   "style": "cap-gold",
+   "sampling": "enriched",
+   "a1": 0.97,
+   "W": 0.05,
+   "note": "the default",
+   "parity": true,
+   "parityDifferences": [],
+   "scope": {
+    "version": "93.360",
+    "status": "ok",
+    "nTotal": 148.21052631578948,
+    "perRowEval": [
+     64,
+     64
+    ],
+    "alpha": 0.05,
+    "power": 0.8,
+    "W": 0.05,
+    "style": "cap-gold",
+    "sampling": "enriched",
+    "AUROC_1": 0.97,
+    "AUROC_0": 0.87,
+    "simStatus": "ok",
+    "key": "ap#auc|cap3|0.97000000|0.05000000|0.50000000|1.00000000|1.95996399|",
+    "rec": {
+     "key": "auc|cap3|0.97000000|0.05000000|0.50000000|1.00000000|1.95996399|",
+     "slot": 0,
+     "cap": true,
+     "alg": "ap-cap-3",
+     "metric": "auroc",
+     "status": "ok",
+     "n": 64,
+     "n0": 37.04605560628982,
+     "nFloor": 0,
+     "floorSet": false,
+     "ratio": 1.7275793320661603,
+     "bumps": 1,
+     "binds": "simulation",
+     "W": 0.05,
+     "level": 0.9500001382631877,
+     "qHi": 2.78047562269107,
+     "qLo": 2.115273483644533,
+     "qHiEach": [
+      2.78047562269107,
+      2.51468366606256,
+      2.4415157808947656,
+      2.3551358141874976,
+      2.3509625791243804,
+      2.5020007646035056,
+      2.742486778260334
+     ],
+     "qLoEach": [
+      2.0895136729732804,
+      2.1040117498755206,
+      2.0768122709241688,
+      2.115273483644533,
+      2.0936601317829626,
+      2.0816578288238534,
+      2.08618482933687
+     ],
+     "qHiSd": 0.5,
+     "qLoSd": 0.84,
+     "refSd": [
+      0.5,
+      0.59,
+      0.71,
+      0.84,
+      1,
+      1.41,
+      2
+     ],
+     "refFamily": "bilogistic",
+     "shapeRange": [
+      0.5,
+      2
+     ],
+     "multiplierRule": "simulated-pivot-order-statistics",
+     "multiplierIndex": [
+      421,
+      19580
+     ],
+     "studies": 20000,
+     "statistic": "logit-delong-pivot",
+     "sigma": 0.4891650308587519,
+     "sigmaUp": 0.498345387561258,
+     "halfWidth": 0.049682084209822897,
+     "lo": 0.8899726233041836,
+     "hi": 0.9893367917238294,
+     "coverPlan": 0.9802,
+     "halfWidthAtMostW": 0.8213,
+     "noInterval": 0,
+     "checkStudies": 10000,
+     "noEstimate": null,
+     "rangeLooks": 2,
+     "acceptedLook": 2,
+     "assurance": {
+      "multipliers": 0.99
+     },
+     "minimumProven": false,
+     "natural": false,
+     "classCounts": "fixed",
+     "cases": 128,
+     "positiveShare": 0.5,
+     "estimate": "sample",
+     "negatives": 64,
+     "reps": {
+      "sel": 2000,
+      "multipliers": 20000,
+      "check": 10000
+     },
+     "seed": 20261109
+    },
+    "methods": "To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the reference standard, we sized the study as follows. The minimum sample size was determined for estimation of the area under the receiver operating characteristic curve (AUROC) centered at 0.97 to a two-sided 95% confidence-interval half-width of W = 0.05, the half-width (half the width) its interval has at the anticipated AUROC (the planning rule of every CAP metric). The estimate is the empirical AUROC (the Mann-Whitney statistic of the positive and negative scores). The interval the study reports is studentized: [expit(logit Â − q_U·S), expit(logit Â + q_L·S)], with Â the estimate, S = √V̂/(Â(1 − Â)) its standard error on the logit scale and V̂ its DeLong variance, the variances of the placement values of the positive and of the negative cases over their counts (DeLong, DeLong & Clarke-Pearson 1988), so that the standard error comes from the study's own scores and not from a score model; q_U and q_L are the largest upper and lower 2.5% points of the pivot T = (logit Â − logit AUROC)/S simulated at the anticipated AUROC for seven bilogistic score shapes (logistic scores within each class, the positive scores 0.5, 0.59, 0.71, 0.84, 1, 1.41 and 2 times as spread as the negative scores), each placed beyond its point by an allowance for the Monte-Carlo error of the simulation, so that the coverage does not rest on a score model. The count of positive cases is one at which the half-width at the anticipated AUROC, [expit(logit AUROC₁ + q_L·σ) − expit(logit AUROC₁ − q_U·σ)]/2, with σ an upper confidence bound for the standard deviation of logit Â in seeded simulated studies under the equal-variance binormal model with that AUROC, every simulated study having the class counts the plan recruits, is at most W (Burton et al. 2006; Morris et al. 2019) (64 positive cases and 64 negative cases: q_U = 2.780, q_L = 2.115, σ ≤ 0.4983, half-width at the anticipated AUROC 0.0497; in 10,000 further studies under the planning model the interval covered the true AUROC in 0.980 of them and a study's own half-width was at most W in 82%; not proven to be the smallest such count); the search for the count starts at the large-sample count with the Hanley–McNeil standard error, SE² = Q₁*(A)/n₋ + Q₂*(A)/n₊ with Q₁* = A/(2 − A) − A² and Q₂* = 2A²/(1 + A) − A² at the anticipated AUROC (Hanley & McNeil 1982), 37.0 positive cases. A study's own half-width is random (above W when its standard error comes out larger than planned), so W is the half-width at the anticipated value, not a bound on every study. A study whose positive cases all score above its negative cases (Â = 1, V̂ = 0) has no interval, so the protocol should say what is reported then. The coverage is held under every score shape of the reference family; the half-width is planned under the binormal model, and with other score shapes a study's half-width differs. The AUROC endpoint was sized as a single claim, estimated at the full confidence level; no multiplicity adjustment was applied. Sample sizes count independent specimens; the entered within-part image-patch correlation (ρ_patch = 0.84) was not applied to the validation or verification requirement. Expected performance is agreement against the specified reference standard. If that standard is not the best available method for establishing the target condition (a non-reference standard in the terms of the US FDA 2007 statistical guidance on diagnostic tests), the estimates are reported as positive and negative percent agreement with it rather than as sensitivity and specificity. A held-out calibration set of p_calib = 0.10 times the evaluation cohort was added for post-hoc calibration of the deployed model (Platt, isotonic or conformal calibration), not reused for the primary accuracy inference (the cohort multiplied by 1 + p_calib = 1.10; Vovk 2005; Angelopoulos & Bates 2023); a locked model without post-hoc calibration needs no such reservation (p_calib = 0). To accommodate a pre-specified dropout rate d = 0.05, the required enrollment was inflated as n_enrolled = n_required/(1 − d), each class's count rounded up to a whole case. Operational minimums of evaluable cases were applied before the design effect, dropout and calibration reservation: 30 cases per class, 30 positive and 30 negative cases per class and 60 cases in total. The 60-case total is borrowed by analogy from Evans et al. 2022, who recommend at least 60 cases in total for whole-slide-imaging validation and do not prescribe a per-class count; the per-class minimums are calculator conventions. Under enriched sampling, this yields a total minimum cohort of 150 cases (per-class minimum (AUROC): 64); a first-order (delta-method) approximation to the 95% uncertainty interval is 134 – 184 (Oehlert 1992); it moves one input at a time, so it can understate the spread where two inputs bind together, and the simulation that replaces it draws them jointly. Enriched recruitment fixes the per-class analyzed quotas; the number of cases screened to fill them may be larger. The operating-point summary also reports PPV times sensitivity as a one-point summary; it is not the area under the precision-recall curve and did not determine the sample size. Predictive values are descriptive at the prevalence 0.500 (the entered class prevalence), reported only if sensitivity and specificity transport to that population; no interval is planned for them, because enriched sampling does not reproduce the target prevalence in the sample. These values did not determine the sample size. Calculations were performed in S.C.O.P.E. version 93.360.\n",
+    "pageErrors": []
+   }
+  },
+  {
+   "id": "K2",
+   "style": "cap-gold",
+   "sampling": "natural",
+   "share": 0.2,
+   "a1": 0.97,
+   "W": 0.05,
+   "note": "natural sampling, positive share 0.2",
+   "parity": true,
+   "parityDifferences": [],
+   "scope": {
+    "version": "93.360",
+    "status": "ok",
+    "nTotal": 312.63157894736844,
+    "perRowEval": [
+     54.00000000000001,
+     216.00000000000003
+    ],
+    "alpha": 0.05,
+    "power": 0.8,
+    "W": 0.05,
+    "style": "cap-gold",
+    "sampling": "natural",
+    "AUROC_1": 0.97,
+    "AUROC_0": 0.87,
+    "simStatus": "ok",
+    "key": "ap#auc|cap3|0.97000000|0.05000000|0.20000000|4.00000000|1.95996399||nat",
+    "rec": {
+     "key": "auc|cap3|0.97000000|0.05000000|0.20000000|4.00000000|1.95996399||nat",
+     "slot": 0,
+     "cap": true,
+     "alg": "ap-cap-3",
+     "metric": "auroc",
+     "status": "ok",
+     "n": 54,
+     "n0": 35.49430129259797,
+     "nFloor": 0,
+     "floorSet": false,
+     "ratio": 1.5213709816358953,
+     "bumps": 0,
+     "binds": "simulation",
+     "W": 0.05,
+     "level": 0.9500001382631877,
+     "qHi": 3.4800454133213012,
+     "qLo": 2.115105974848524,
+     "qHiEach": [
+      2.0187141944419715,
+      2.097850161078239,
+      2.1942662202511976,
+      2.220133949640953,
+      2.4984547631951433,
+      2.893151469456012,
+      3.4800454133213012
+     ],
+     "qLoEach": [
+      2.079247377502962,
+      2.0691296468045564,
+      2.0277684376498213,
+      2.0406328318077427,
+      2.0134000515399157,
+      2.060222152267445,
+      2.115105974848524
+     ],
+     "qHiSd": 2,
+     "qLoSd": 2,
+     "refSd": [
+      0.5,
+      0.59,
+      0.71,
+      0.84,
+      1,
+      1.41,
+      2
+     ],
+     "refFamily": "bilogistic",
+     "shapeRange": [
+      0.5,
+      2
+     ],
+     "multiplierRule": "simulated-pivot-order-statistics",
+     "multiplierIndex": [
+      199,
+      9802
+     ],
+     "studies": 10000,
+     "statistic": "logit-delong-pivot",
+     "sigma": 0.39406417344211564,
+     "sigmaUp": 0.40375422277108935,
+     "halfWidth": 0.049475329408013025,
+     "lo": 0.8880539720633711,
+     "hi": 0.9870046308793972,
+     "coverPlan": 0.9838,
+     "halfWidthAtMostW": 0.7516,
+     "noInterval": 0,
+     "checkStudies": 10000,
+     "noEstimate": {
+      "rule": "a study with fewer than two positive cases or no negative case has no estimate and counts as not covering",
+      "share": 0
+     },
+     "rangeLooks": 1,
+     "acceptedLook": 1,
+     "assurance": {
+      "multipliers": 0.99
+     },
+     "minimumProven": false,
+     "natural": true,
+     "classCounts": "binomial",
+     "cases": 270,
+     "positiveShare": 0.2,
+     "estimate": "sample",
+     "negatives": null,
+     "reps": {
+      "sel": 2000,
+      "multipliers": 10000,
+      "check": 10000
+     },
+     "seed": 20261109
+    },
+    "methods": "To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the reference standard, we sized the study as follows. The minimum sample size was determined for estimation of the area under the receiver operating characteristic curve (AUROC) centered at 0.97 to a two-sided 95% confidence-interval half-width of W = 0.05, the half-width (half the width) its interval has at the anticipated AUROC (the planning rule of every CAP metric). The estimate is the empirical AUROC (the Mann-Whitney statistic of the positive and negative scores). The interval the study reports is studentized: [expit(logit Â − q_U·S), expit(logit Â + q_L·S)], with Â the estimate, S = √V̂/(Â(1 − Â)) its standard error on the logit scale and V̂ its DeLong variance, the variances of the placement values of the positive and of the negative cases over their counts (DeLong, DeLong & Clarke-Pearson 1988), so that the standard error comes from the study's own scores and not from a score model; q_U and q_L are the largest upper and lower 2.5% points of the pivot T = (logit Â − logit AUROC)/S simulated at the anticipated AUROC for seven bilogistic score shapes (logistic scores within each class, the positive scores 0.5, 0.59, 0.71, 0.84, 1, 1.41 and 2 times as spread as the negative scores), each placed beyond its point by an allowance for the Monte-Carlo error of the simulation, so that the coverage does not rest on a score model. The count of positive cases is one at which the half-width at the anticipated AUROC, [expit(logit AUROC₁ + q_L·σ) − expit(logit AUROC₁ − q_U·σ)]/2, with σ an upper confidence bound for the standard deviation of logit Â in seeded simulated studies under the equal-variance binormal model with that AUROC (under natural sampling every simulated study draws its number of positive cases from the binomial distribution of the planned number of cases and the positive share), is at most W (Burton et al. 2006; Morris et al. 2019) (270 cases at a positive share of 0.2, about 54 positive cases expected: q_U = 3.480, q_L = 2.115, σ ≤ 0.4038, half-width at the anticipated AUROC 0.0495; in 10,000 further studies under the planning model the interval covered the true AUROC in 0.984 of them and a study's own half-width was at most W in 75%; not proven to be the smallest such count); the search for the count starts at the large-sample count with the Hanley–McNeil standard error, SE² = Q₁*(A)/n₋ + Q₂*(A)/n₊ with Q₁* = A/(2 − A) − A² and Q₂* = 2A²/(1 + A) − A² at the anticipated AUROC (Hanley & McNeil 1982), 35.5 positive cases. Under natural sampling the number of positive cases of the study is random; a study with fewer than two positive cases or no negative case has no estimate and counts as not covering in the simulation. A study's own half-width is random (above W when its standard error comes out larger than planned), so W is the half-width at the anticipated value, not a bound on every study. A study whose positive cases all score above its negative cases (Â = 1, V̂ = 0) has no interval, so the protocol should say what is reported then. The coverage is held under every score shape of the reference family; the half-width is planned under the binormal model, and with other score shapes a study's half-width differs. The AUROC endpoint was sized as a single claim, estimated at the full confidence level; no multiplicity adjustment was applied. Sample sizes count independent specimens; the entered within-part image-patch correlation (ρ_patch = 0.84) was not applied to the validation or verification requirement. Expected performance is agreement against the specified reference standard. If that standard is not the best available method for establishing the target condition (a non-reference standard in the terms of the US FDA 2007 statistical guidance on diagnostic tests), the estimates are reported as positive and negative percent agreement with it rather than as sensitivity and specificity. A held-out calibration set of p_calib = 0.10 times the evaluation cohort was added for post-hoc calibration of the deployed model (Platt, isotonic or conformal calibration), not reused for the primary accuracy inference (the cohort multiplied by 1 + p_calib = 1.10; Vovk 2005; Angelopoulos & Bates 2023); a locked model without post-hoc calibration needs no such reservation (p_calib = 0). To accommodate a pre-specified dropout rate d = 0.05, the required enrollment was inflated as n_enrolled = n_required/(1 − d), each class's count rounded up to a whole case. Operational minimums of evaluable cases were applied before the design effect, dropout and calibration reservation: 30 cases per class, 30 positive and 30 negative cases per class and 60 cases in total; under natural sampling each class's positives and negatives are its share of the cohort, so the per-class minimum applies to the rarest class or side. The 60-case total is borrowed by analogy from Evans et al. 2022, who recommend at least 60 cases in total for whole-slide-imaging validation and do not prescribe a per-class count; the per-class minimums are calculator conventions. Under natural sampling, this yields a total minimum cohort of 314 cases (per-class minimum (AUROC): 54); a first-order (delta-method) approximation to the 95% uncertainty interval is 238 – 440 (Oehlert 1992); it moves one input at a time, so it can understate the spread where two inputs bind together, and the simulation that replaces it draws them jointly. Class counts are planned expected counts at the anticipated prevalences; no accrual probability has been calculated. The operating-point summary also reports PPV times sensitivity as a one-point summary; it is not the area under the precision-recall curve and did not determine the sample size. Predictive values are descriptive at the prevalence 0.200 (the entered class prevalence), reported only if sensitivity and specificity transport to that population; anticipated Wilson score intervals at the expected test-positive and test-negative counts of the analysis cohort are reported (Wilson 1927; precision of predictive values at expected counts as in Whittle et al. 2025). These values did not determine the sample size. Calculations were performed in S.C.O.P.E. version 93.360.\n",
+    "pageErrors": []
+   }
+  },
+  {
+   "id": "K3",
+   "style": "cap-gold",
+   "sampling": "enriched",
+   "a1": 0.9,
+   "W": 0.05,
+   "note": "",
+   "parity": true,
+   "parityDifferences": [],
+   "scope": {
+    "version": "93.360",
+    "status": "ok",
+    "nTotal": 208.421052631579,
+    "perRowEval": [
+     90,
+     90
+    ],
+    "alpha": 0.05,
+    "power": 0.8,
+    "W": 0.05,
+    "style": "cap-gold",
+    "sampling": "enriched",
+    "AUROC_1": 0.9,
+    "AUROC_0": 0.87,
+    "simStatus": "ok",
+    "key": "ap#auc|cap3|0.90000000|0.05000000|0.50000000|1.00000000|1.95996399|",
+    "rec": {
+     "key": "auc|cap3|0.90000000|0.05000000|0.50000000|1.00000000|1.95996399|",
+     "slot": 0,
+     "cap": true,
+     "alg": "ap-cap-3",
+     "metric": "auroc",
+     "status": "ok",
+     "n": 90,
+     "n0": 81.57116357846797,
+     "nFloor": 0,
+     "floorSet": false,
+     "ratio": 1.1033310799033025,
+     "bumps": 1,
+     "binds": "simulation",
+     "W": 0.05,
+     "level": 0.9500001382631877,
+     "qHi": 2.0368860172883405,
+     "qLo": 2.089205905148309,
+     "qHiEach": [
+      2.034027327889115,
+      2.005382654904381,
+      1.993894424399738,
+      2.021944693574939,
+      2.0368860172883405,
+      1.9936486391534736,
+      1.9788823955782164
+     ],
+     "qLoEach": [
+      2.089205905148309,
+      2.0449030005896733,
+      2.085717568919593,
+      2.036727682946925,
+      2.0552575777895665,
+      2.0249839601053883,
+      2.0467442593646026
+     ],
+     "qHiSd": 1,
+     "qLoSd": 0.5,
+     "refSd": [
+      0.5,
+      0.59,
+      0.71,
+      0.84,
+      1,
+      1.41,
+      2
+     ],
+     "refFamily": "bilogistic",
+     "shapeRange": [
+      0.5,
+      2
+     ],
+     "multiplierRule": "simulated-pivot-order-statistics",
+     "multiplierIndex": [
+      421,
+      19580
+     ],
+     "studies": 20000,
+     "statistic": "logit-delong-pivot",
+     "sigma": 0.25807438959679463,
+     "sigmaUp": 0.2629177753721859,
+     "halfWidth": 0.04962564717222695,
+     "lo": 0.8404648740648156,
+     "hi": 0.9397161684092695,
+     "coverPlan": 0.9654,
+     "halfWidthAtMostW": 0.7,
+     "noInterval": 0,
+     "checkStudies": 10000,
+     "noEstimate": null,
+     "rangeLooks": 2,
+     "acceptedLook": 2,
+     "assurance": {
+      "multipliers": 0.99
+     },
+     "minimumProven": false,
+     "natural": false,
+     "classCounts": "fixed",
+     "cases": 180,
+     "positiveShare": 0.5,
+     "estimate": "sample",
+     "negatives": 90,
+     "reps": {
+      "sel": 2000,
+      "multipliers": 20000,
+      "check": 10000
+     },
+     "seed": 20261109
+    },
+    "methods": "To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the reference standard, we sized the study as follows. The minimum sample size was determined for estimation of the area under the receiver operating characteristic curve (AUROC) centered at 0.9 to a two-sided 95% confidence-interval half-width of W = 0.05, the half-width (half the width) its interval has at the anticipated AUROC (the planning rule of every CAP metric). The estimate is the empirical AUROC (the Mann-Whitney statistic of the positive and negative scores). The interval the study reports is studentized: [expit(logit Â − q_U·S), expit(logit Â + q_L·S)], with Â the estimate, S = √V̂/(Â(1 − Â)) its standard error on the logit scale and V̂ its DeLong variance, the variances of the placement values of the positive and of the negative cases over their counts (DeLong, DeLong & Clarke-Pearson 1988), so that the standard error comes from the study's own scores and not from a score model; q_U and q_L are the largest upper and lower 2.5% points of the pivot T = (logit Â − logit AUROC)/S simulated at the anticipated AUROC for seven bilogistic score shapes (logistic scores within each class, the positive scores 0.5, 0.59, 0.71, 0.84, 1, 1.41 and 2 times as spread as the negative scores), each placed beyond its point by an allowance for the Monte-Carlo error of the simulation, so that the coverage does not rest on a score model. The count of positive cases is one at which the half-width at the anticipated AUROC, [expit(logit AUROC₁ + q_L·σ) − expit(logit AUROC₁ − q_U·σ)]/2, with σ an upper confidence bound for the standard deviation of logit Â in seeded simulated studies under the equal-variance binormal model with that AUROC, every simulated study having the class counts the plan recruits, is at most W (Burton et al. 2006; Morris et al. 2019) (90 positive cases and 90 negative cases: q_U = 2.037, q_L = 2.089, σ ≤ 0.2629, half-width at the anticipated AUROC 0.0496; in 10,000 further studies under the planning model the interval covered the true AUROC in 0.965 of them and a study's own half-width was at most W in 70%; not proven to be the smallest such count); the search for the count starts at the large-sample count with the Hanley–McNeil standard error, SE² = Q₁*(A)/n₋ + Q₂*(A)/n₊ with Q₁* = A/(2 − A) − A² and Q₂* = 2A²/(1 + A) − A² at the anticipated AUROC (Hanley & McNeil 1982), 81.6 positive cases. A study's own half-width is random (above W when its standard error comes out larger than planned), so W is the half-width at the anticipated value, not a bound on every study. A study whose positive cases all score above its negative cases (Â = 1, V̂ = 0) has no interval, so the protocol should say what is reported then. The coverage is held under every score shape of the reference family; the half-width is planned under the binormal model, and with other score shapes a study's half-width differs. The AUROC endpoint was sized as a single claim, estimated at the full confidence level; no multiplicity adjustment was applied. Sample sizes count independent specimens; the entered within-part image-patch correlation (ρ_patch = 0.84) was not applied to the validation or verification requirement. Expected performance is agreement against the specified reference standard. If that standard is not the best available method for establishing the target condition (a non-reference standard in the terms of the US FDA 2007 statistical guidance on diagnostic tests), the estimates are reported as positive and negative percent agreement with it rather than as sensitivity and specificity. A held-out calibration set of p_calib = 0.10 times the evaluation cohort was added for post-hoc calibration of the deployed model (Platt, isotonic or conformal calibration), not reused for the primary accuracy inference (the cohort multiplied by 1 + p_calib = 1.10; Vovk 2005; Angelopoulos & Bates 2023); a locked model without post-hoc calibration needs no such reservation (p_calib = 0). To accommodate a pre-specified dropout rate d = 0.05, the required enrollment was inflated as n_enrolled = n_required/(1 − d), each class's count rounded up to a whole case. Operational minimums of evaluable cases were applied before the design effect, dropout and calibration reservation: 30 cases per class, 30 positive and 30 negative cases per class and 60 cases in total. The 60-case total is borrowed by analogy from Evans et al. 2022, who recommend at least 60 cases in total for whole-slide-imaging validation and do not prescribe a per-class count; the per-class minimums are calculator conventions. Under enriched sampling, this yields a total minimum cohort of 210 cases (per-class minimum (AUROC): 90); a first-order (delta-method) approximation to the 95% uncertainty interval is 149 – 298 (Oehlert 1992); it moves one input at a time, so it can understate the spread where two inputs bind together, and the simulation that replaces it draws them jointly. Enriched recruitment fixes the per-class analyzed quotas; the number of cases screened to fill them may be larger. The operating-point summary also reports PPV times sensitivity as a one-point summary; it is not the area under the precision-recall curve and did not determine the sample size. Predictive values are descriptive at the prevalence 0.500 (the entered class prevalence), reported only if sensitivity and specificity transport to that population; no interval is planned for them, because enriched sampling does not reproduce the target prevalence in the sample. These values did not determine the sample size. Calculations were performed in S.C.O.P.E. version 93.360.\n",
+    "pageErrors": []
+   }
+  },
+  {
+   "id": "K4",
+   "style": "cap-gold",
+   "sampling": "enriched",
+   "a1": 0.8,
+   "W": 0.05,
+   "note": "",
+   "parity": true,
+   "parityDifferences": [],
+   "scope": {
+    "version": "93.360",
+    "status": "ok",
+    "nTotal": 412.21052631578954,
+    "perRowEval": [
+     178,
+     178
+    ],
+    "alpha": 0.05,
+    "power": 0.8,
+    "W": 0.05,
+    "style": "cap-gold",
+    "sampling": "enriched",
+    "AUROC_1": 0.8,
+    "AUROC_0": 0.87,
+    "simStatus": "ok",
+    "key": "ap#auc|cap3|0.80000000|0.05000000|0.50000000|1.00000000|1.95996399|",
+    "rec": {
+     "key": "auc|cap3|0.80000000|0.05000000|0.50000000|1.00000000|1.95996399|",
+     "slot": 0,
+     "cap": true,
+     "alg": "ap-cap-3",
+     "metric": "auroc",
+     "status": "ok",
+     "n": 178,
+     "n0": 150.42200645013097,
+     "nFloor": 0,
+     "floorSet": false,
+     "ratio": 1.1833374929685698,
+     "bumps": 1,
+     "binds": "simulation",
+     "W": 0.05,
+     "level": 0.9500001382631877,
+     "qHi": 2.0618932058379587,
+     "qLo": 2.11897443500166,
+     "qHiEach": [
+      2.003296819255407,
+      2.0256536646783996,
+      2.0618932058379587,
+      2.055977357462377,
+      2.008010029353218,
+      2.0501295758381946,
+      2.0090786340754585
+     ],
+     "qLoEach": [
+      2.0889798559715165,
+      2.0275611816406456,
+      2.0821735768142955,
+      2.091928068183737,
+      2.079271544274813,
+      2.1162411407750534,
+      2.11897443500166
+     ],
+     "qHiSd": 0.71,
+     "qLoSd": 2,
+     "refSd": [
+      0.5,
+      0.59,
+      0.71,
+      0.84,
+      1,
+      1.41,
+      2
+     ],
+     "refFamily": "bilogistic",
+     "shapeRange": [
+      0.5,
+      2
+     ],
+     "multiplierRule": "simulated-pivot-order-statistics",
+     "multiplierIndex": [
+      194,
+      9807
+     ],
+     "studies": 10000,
+     "statistic": "logit-delong-pivot",
+     "sigma": 0.14430846732293165,
+     "sigmaUp": 0.1481650563635499,
+     "halfWidth": 0.049461753534942976,
+     "lo": 0.7466441804230116,
+     "hi": 0.8455676874928976,
+     "coverPlan": 0.9667,
+     "halfWidthAtMostW": 0.7535,
+     "noInterval": 0,
+     "checkStudies": 10000,
+     "noEstimate": null,
+     "rangeLooks": 2,
+     "acceptedLook": 2,
+     "assurance": {
+      "multipliers": 0.99
+     },
+     "minimumProven": false,
+     "natural": false,
+     "classCounts": "fixed",
+     "cases": 356,
+     "positiveShare": 0.5,
+     "estimate": "sample",
+     "negatives": 178,
+     "reps": {
+      "sel": 2000,
+      "multipliers": 10000,
+      "check": 10000
+     },
+     "seed": 20261109
+    },
+    "methods": "To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the reference standard, we sized the study as follows. The minimum sample size was determined for estimation of the area under the receiver operating characteristic curve (AUROC) centered at 0.8 to a two-sided 95% confidence-interval half-width of W = 0.05, the half-width (half the width) its interval has at the anticipated AUROC (the planning rule of every CAP metric). The estimate is the empirical AUROC (the Mann-Whitney statistic of the positive and negative scores). The interval the study reports is studentized: [expit(logit Â − q_U·S), expit(logit Â + q_L·S)], with Â the estimate, S = √V̂/(Â(1 − Â)) its standard error on the logit scale and V̂ its DeLong variance, the variances of the placement values of the positive and of the negative cases over their counts (DeLong, DeLong & Clarke-Pearson 1988), so that the standard error comes from the study's own scores and not from a score model; q_U and q_L are the largest upper and lower 2.5% points of the pivot T = (logit Â − logit AUROC)/S simulated at the anticipated AUROC for seven bilogistic score shapes (logistic scores within each class, the positive scores 0.5, 0.59, 0.71, 0.84, 1, 1.41 and 2 times as spread as the negative scores), each placed beyond its point by an allowance for the Monte-Carlo error of the simulation, so that the coverage does not rest on a score model. The count of positive cases is one at which the half-width at the anticipated AUROC, [expit(logit AUROC₁ + q_L·σ) − expit(logit AUROC₁ − q_U·σ)]/2, with σ an upper confidence bound for the standard deviation of logit Â in seeded simulated studies under the equal-variance binormal model with that AUROC, every simulated study having the class counts the plan recruits, is at most W (Burton et al. 2006; Morris et al. 2019) (178 positive cases and 178 negative cases: q_U = 2.062, q_L = 2.119, σ ≤ 0.1482, half-width at the anticipated AUROC 0.0495; in 10,000 further studies under the planning model the interval covered the true AUROC in 0.967 of them and a study's own half-width was at most W in 75%; not proven to be the smallest such count); the search for the count starts at the large-sample count with the Hanley–McNeil standard error, SE² = Q₁*(A)/n₋ + Q₂*(A)/n₊ with Q₁* = A/(2 − A) − A² and Q₂* = 2A²/(1 + A) − A² at the anticipated AUROC (Hanley & McNeil 1982), 150.4 positive cases. A study's own half-width is random (above W when its standard error comes out larger than planned), so W is the half-width at the anticipated value, not a bound on every study. A study whose positive cases all score above its negative cases (Â = 1, V̂ = 0) has no interval, so the protocol should say what is reported then. The coverage is held under every score shape of the reference family; the half-width is planned under the binormal model, and with other score shapes a study's half-width differs. The AUROC endpoint was sized as a single claim, estimated at the full confidence level; no multiplicity adjustment was applied. Sample sizes count independent specimens; the entered within-part image-patch correlation (ρ_patch = 0.84) was not applied to the validation or verification requirement. Expected performance is agreement against the specified reference standard. If that standard is not the best available method for establishing the target condition (a non-reference standard in the terms of the US FDA 2007 statistical guidance on diagnostic tests), the estimates are reported as positive and negative percent agreement with it rather than as sensitivity and specificity. A held-out calibration set of p_calib = 0.10 times the evaluation cohort was added for post-hoc calibration of the deployed model (Platt, isotonic or conformal calibration), not reused for the primary accuracy inference (the cohort multiplied by 1 + p_calib = 1.10; Vovk 2005; Angelopoulos & Bates 2023); a locked model without post-hoc calibration needs no such reservation (p_calib = 0). To accommodate a pre-specified dropout rate d = 0.05, the required enrollment was inflated as n_enrolled = n_required/(1 − d), each class's count rounded up to a whole case. Operational minimums of evaluable cases were applied before the design effect, dropout and calibration reservation: 30 cases per class, 30 positive and 30 negative cases per class and 60 cases in total. The 60-case total is borrowed by analogy from Evans et al. 2022, who recommend at least 60 cases in total for whole-slide-imaging validation and do not prescribe a per-class count; the per-class minimums are calculator conventions. Under enriched sampling, this yields a total minimum cohort of 414 cases (per-class minimum (AUROC): 178); a first-order (delta-method) approximation to the 95% uncertainty interval is 297 – 543 (Oehlert 1992); it moves one input at a time, so it can understate the spread where two inputs bind together, and the simulation that replaces it draws them jointly. Enriched recruitment fixes the per-class analyzed quotas; the number of cases screened to fill them may be larger. The operating-point summary also reports PPV times sensitivity as a one-point summary; it is not the area under the precision-recall curve and did not determine the sample size. Predictive values are descriptive at the prevalence 0.500 (the entered class prevalence), reported only if sensitivity and specificity transport to that population; no interval is planned for them, because enriched sampling does not reproduce the target prevalence in the sample. These values did not determine the sample size. Calculations were performed in S.C.O.P.E. version 93.360.\n",
+    "pageErrors": []
+   }
+  },
+  {
+   "id": "K5",
+   "style": "cap-gold",
+   "sampling": "enriched",
+   "a1": 0.97,
+   "W": 0.03,
+   "note": "a narrower interval",
+   "parity": true,
+   "parityDifferences": [],
+   "scope": {
+    "version": "93.360",
+    "status": "ok",
+    "nTotal": 257.0526315789474,
+    "perRowEval": [
+     110.99999999999999,
+     110.99999999999999
+    ],
+    "alpha": 0.05,
+    "power": 0.8,
+    "W": 0.03,
+    "style": "cap-gold",
+    "sampling": "enriched",
+    "AUROC_1": 0.97,
+    "AUROC_0": 0.87,
+    "simStatus": "ok",
+    "key": "ap#auc|cap3|0.97000000|0.03000000|0.50000000|1.00000000|1.95996399|",
+    "rec": {
+     "key": "auc|cap3|0.97000000|0.03000000|0.50000000|1.00000000|1.95996399|",
+     "slot": 0,
+     "cap": true,
+     "alg": "ap-cap-3",
+     "metric": "auroc",
+     "status": "ok",
+     "n": 111,
+     "n0": 80.9860397125566,
+     "nFloor": 0,
+     "floorSet": false,
+     "ratio": 1.370606593358211,
+     "bumps": 1,
+     "binds": "simulation",
+     "W": 0.03,
+     "level": 0.9500001382631877,
+     "qHi": 2.5949304777259337,
+     "qLo": 2.17086425777434,
+     "qHiEach": [
+      2.5949304777259337,
+      2.4756813372791266,
+      2.2868930094232356,
+      2.3039140194329066,
+      2.304791533321478,
+      2.3679885507829277,
+      2.5836543418758646
+     ],
+     "qLoEach": [
+      2.112624129352166,
+      2.160064278924789,
+      2.160079530862123,
+      2.1220330489932904,
+      2.136063854001356,
+      2.134551548512408,
+      2.17086425777434
+     ],
+     "qHiSd": 0.5,
+     "qLoSd": 2,
+     "refSd": [
+      0.5,
+      0.59,
+      0.71,
+      0.84,
+      1,
+      1.41,
+      2
+     ],
+     "refFamily": "bilogistic",
+     "shapeRange": [
+      0.5,
+      2
+     ],
+     "multiplierRule": "simulated-pivot-order-statistics",
+     "multiplierIndex": [
+      194,
+      9807
+     ],
+     "studies": 10000,
+     "statistic": "logit-delong-pivot",
+     "sigma": 0.3454315982348405,
+     "sigmaUp": 0.3546631266458143,
+     "halfWidth": 0.02896038788445432,
+     "lo": 0.9279603626667343,
+     "hi": 0.985881138435643,
+     "coverPlan": 0.9809,
+     "halfWidthAtMostW": 0.7644,
+     "noInterval": 0,
+     "checkStudies": 10000,
+     "noEstimate": null,
+     "rangeLooks": 5,
+     "acceptedLook": 2,
+     "assurance": {
+      "multipliers": 0.99
+     },
+     "minimumProven": false,
+     "natural": false,
+     "classCounts": "fixed",
+     "cases": 222,
+     "positiveShare": 0.5,
+     "estimate": "sample",
+     "negatives": 111,
+     "reps": {
+      "sel": 2000,
+      "multipliers": 10000,
+      "check": 10000
+     },
+     "seed": 20261109
+    },
+    "methods": "To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the reference standard, we sized the study as follows. The minimum sample size was determined for estimation of the area under the receiver operating characteristic curve (AUROC) centered at 0.97 to a two-sided 95% confidence-interval half-width of W = 0.03, the half-width (half the width) its interval has at the anticipated AUROC (the planning rule of every CAP metric). The estimate is the empirical AUROC (the Mann-Whitney statistic of the positive and negative scores). The interval the study reports is studentized: [expit(logit Â − q_U·S), expit(logit Â + q_L·S)], with Â the estimate, S = √V̂/(Â(1 − Â)) its standard error on the logit scale and V̂ its DeLong variance, the variances of the placement values of the positive and of the negative cases over their counts (DeLong, DeLong & Clarke-Pearson 1988), so that the standard error comes from the study's own scores and not from a score model; q_U and q_L are the largest upper and lower 2.5% points of the pivot T = (logit Â − logit AUROC)/S simulated at the anticipated AUROC for seven bilogistic score shapes (logistic scores within each class, the positive scores 0.5, 0.59, 0.71, 0.84, 1, 1.41 and 2 times as spread as the negative scores), each placed beyond its point by an allowance for the Monte-Carlo error of the simulation, so that the coverage does not rest on a score model. The count of positive cases is one at which the half-width at the anticipated AUROC, [expit(logit AUROC₁ + q_L·σ) − expit(logit AUROC₁ − q_U·σ)]/2, with σ an upper confidence bound for the standard deviation of logit Â in seeded simulated studies under the equal-variance binormal model with that AUROC, every simulated study having the class counts the plan recruits, is at most W (Burton et al. 2006; Morris et al. 2019) (111 positive cases and 111 negative cases: q_U = 2.595, q_L = 2.171, σ ≤ 0.3547, half-width at the anticipated AUROC 0.0290; in 10,000 further studies under the planning model the interval covered the true AUROC in 0.981 of them and a study's own half-width was at most W in 76%; not proven to be the smallest such count); the search for the count starts at the large-sample count with the Hanley–McNeil standard error, SE² = Q₁*(A)/n₋ + Q₂*(A)/n₊ with Q₁* = A/(2 − A) − A² and Q₂* = 2A²/(1 + A) − A² at the anticipated AUROC (Hanley & McNeil 1982), 81.0 positive cases. A study's own half-width is random (above W when its standard error comes out larger than planned), so W is the half-width at the anticipated value, not a bound on every study. A study whose positive cases all score above its negative cases (Â = 1, V̂ = 0) has no interval, so the protocol should say what is reported then. The coverage is held under every score shape of the reference family; the half-width is planned under the binormal model, and with other score shapes a study's half-width differs. The AUROC endpoint was sized as a single claim, estimated at the full confidence level; no multiplicity adjustment was applied. Sample sizes count independent specimens; the entered within-part image-patch correlation (ρ_patch = 0.84) was not applied to the validation or verification requirement. Expected performance is agreement against the specified reference standard. If that standard is not the best available method for establishing the target condition (a non-reference standard in the terms of the US FDA 2007 statistical guidance on diagnostic tests), the estimates are reported as positive and negative percent agreement with it rather than as sensitivity and specificity. A held-out calibration set of p_calib = 0.10 times the evaluation cohort was added for post-hoc calibration of the deployed model (Platt, isotonic or conformal calibration), not reused for the primary accuracy inference (the cohort multiplied by 1 + p_calib = 1.10; Vovk 2005; Angelopoulos & Bates 2023); a locked model without post-hoc calibration needs no such reservation (p_calib = 0). To accommodate a pre-specified dropout rate d = 0.05, the required enrollment was inflated as n_enrolled = n_required/(1 − d), each class's count rounded up to a whole case. Operational minimums of evaluable cases were applied before the design effect, dropout and calibration reservation: 30 cases per class, 30 positive and 30 negative cases per class and 60 cases in total. The 60-case total is borrowed by analogy from Evans et al. 2022, who recommend at least 60 cases in total for whole-slide-imaging validation and do not prescribe a per-class count; the per-class minimums are calculator conventions. Under enriched sampling, this yields a total minimum cohort of 258 cases (per-class minimum (AUROC): 111); a first-order (delta-method) approximation to the 95% uncertainty interval is 205 – 353 (Oehlert 1992); it moves one input at a time, so it can understate the spread where two inputs bind together, and the simulation that replaces it draws them jointly. Enriched recruitment fixes the per-class analyzed quotas; the number of cases screened to fill them may be larger. The operating-point summary also reports PPV times sensitivity as a one-point summary; it is not the area under the precision-recall curve and did not determine the sample size. Predictive values are descriptive at the prevalence 0.500 (the entered class prevalence), reported only if sensitivity and specificity transport to that population; no interval is planned for them, because enriched sampling does not reproduce the target prevalence in the sample. These values did not determine the sample size. Calculations were performed in S.C.O.P.E. version 93.360.\n",
+    "pageErrors": []
+   }
+  },
+  {
+   "id": "K6",
+   "style": "cap-gold",
+   "sampling": "natural",
+   "share": 0.1,
+   "a1": 0.9,
+   "W": 0.05,
+   "note": "natural sampling, positive share 0.1",
+   "parity": true,
+   "parityDifferences": [],
+   "scope": {
+    "version": "93.360",
+    "status": "ok",
+    "nTotal": 810.5263157894738,
+    "perRowEval": [
+     70.00000000000001,
+     630
+    ],
+    "alpha": 0.05,
+    "power": 0.8,
+    "W": 0.05,
+    "style": "cap-gold",
+    "sampling": "natural",
+    "AUROC_1": 0.9,
+    "AUROC_0": 0.87,
+    "simStatus": "ok",
+    "key": "ap#auc|cap3|0.90000000|0.05000000|0.10000000|9.00000000|1.95996399||nat",
+    "rec": {
+     "key": "auc|cap3|0.90000000|0.05000000|0.10000000|9.00000000|1.95996399||nat",
+     "slot": 0,
+     "cap": true,
+     "alg": "ap-cap-3",
+     "metric": "auroc",
+     "status": "ok",
+     "n": 70,
+     "n0": 69.89619478004332,
+     "nFloor": 0,
+     "floorSet": false,
+     "ratio": 1.0014851340660724,
+     "bumps": 0,
+     "binds": "large-sample",
+     "W": 0.05,
+     "level": 0.9500001382631877,
+     "qHi": 2.4286643735567655,
+     "qLo": 2.148107593915678,
+     "qHiEach": [
+      2.2461429042734125,
+      2.223782640551661,
+      2.3896565796842615,
+      2.378225434206862,
+      2.4286643735567655,
+      2.346363977451124,
+      2.2418764581110278
+     ],
+     "qLoEach": [
+      2.079252149847739,
+      1.9954109491796468,
+      1.9809163981687656,
+      2.0141946845289223,
+      2.085789333817872,
+      2.148107593915678,
+      2.132790847408878
+     ],
+     "qHiSd": 1,
+     "qLoSd": 1.41,
+     "refSd": [
+      0.5,
+      0.59,
+      0.71,
+      0.84,
+      1,
+      1.41,
+      2
+     ],
+     "refFamily": "bilogistic",
+     "shapeRange": [
+      0.5,
+      2
+     ],
+     "multiplierRule": "simulated-pivot-order-statistics",
+     "multiplierIndex": [
+      89,
+      4912
+     ],
+     "studies": 5000,
+     "statistic": "logit-delong-pivot",
+     "sigma": 0.2178538089684127,
+     "sigmaUp": 0.22549933603893837,
+     "halfWidth": 0.048550760216489686,
+     "lo": 0.8388318951984913,
+     "hi": 0.9359334156314707,
+     "coverPlan": 0.973,
+     "halfWidthAtMostW": 0.7643,
+     "noInterval": 0,
+     "checkStudies": 10000,
+     "noEstimate": {
+      "rule": "a study with fewer than two positive cases or no negative case has no estimate and counts as not covering",
+      "share": 0
+     },
+     "rangeLooks": 1,
+     "acceptedLook": 1,
+     "assurance": {
+      "multipliers": 0.99
+     },
+     "minimumProven": false,
+     "natural": true,
+     "classCounts": "binomial",
+     "cases": 700,
+     "positiveShare": 0.1,
+     "estimate": "sample",
+     "negatives": null,
+     "reps": {
+      "sel": 2000,
+      "multipliers": 5000,
+      "check": 10000
+     },
+     "seed": 20261109
+    },
+    "methods": "To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the reference standard, we sized the study as follows. The minimum sample size was determined for estimation of the area under the receiver operating characteristic curve (AUROC) centered at 0.9 to a two-sided 95% confidence-interval half-width of W = 0.05, the half-width (half the width) its interval has at the anticipated AUROC (the planning rule of every CAP metric). The estimate is the empirical AUROC (the Mann-Whitney statistic of the positive and negative scores). The interval the study reports is studentized: [expit(logit Â − q_U·S), expit(logit Â + q_L·S)], with Â the estimate, S = √V̂/(Â(1 − Â)) its standard error on the logit scale and V̂ its DeLong variance, the variances of the placement values of the positive and of the negative cases over their counts (DeLong, DeLong & Clarke-Pearson 1988), so that the standard error comes from the study's own scores and not from a score model; q_U and q_L are the largest upper and lower 2.5% points of the pivot T = (logit Â − logit AUROC)/S simulated at the anticipated AUROC for seven bilogistic score shapes (logistic scores within each class, the positive scores 0.5, 0.59, 0.71, 0.84, 1, 1.41 and 2 times as spread as the negative scores), each placed beyond its point by an allowance for the Monte-Carlo error of the simulation, so that the coverage does not rest on a score model. The count of positive cases is one at which the half-width at the anticipated AUROC, [expit(logit AUROC₁ + q_L·σ) − expit(logit AUROC₁ − q_U·σ)]/2, with σ an upper confidence bound for the standard deviation of logit Â in seeded simulated studies under the equal-variance binormal model with that AUROC (under natural sampling every simulated study draws its number of positive cases from the binomial distribution of the planned number of cases and the positive share), is at most W (Burton et al. 2006; Morris et al. 2019) (700 cases at a positive share of 0.1, about 70 positive cases expected: q_U = 2.429, q_L = 2.148, σ ≤ 0.2255, half-width at the anticipated AUROC 0.0486; in 10,000 further studies under the planning model the interval covered the true AUROC in 0.973 of them and a study's own half-width was at most W in 76%; not proven to be the smallest such count); the search for the count starts at the large-sample count with the Hanley–McNeil standard error, SE² = Q₁*(A)/n₋ + Q₂*(A)/n₊ with Q₁* = A/(2 − A) − A² and Q₂* = 2A²/(1 + A) − A² at the anticipated AUROC (Hanley & McNeil 1982), 69.9 positive cases. Under natural sampling the number of positive cases of the study is random; a study with fewer than two positive cases or no negative case has no estimate and counts as not covering in the simulation. A study's own half-width is random (above W when its standard error comes out larger than planned), so W is the half-width at the anticipated value, not a bound on every study. A study whose positive cases all score above its negative cases (Â = 1, V̂ = 0) has no interval, so the protocol should say what is reported then. The coverage is held under every score shape of the reference family; the half-width is planned under the binormal model, and with other score shapes a study's half-width differs. The AUROC endpoint was sized as a single claim, estimated at the full confidence level; no multiplicity adjustment was applied. Sample sizes count independent specimens; the entered within-part image-patch correlation (ρ_patch = 0.84) was not applied to the validation or verification requirement. Expected performance is agreement against the specified reference standard. If that standard is not the best available method for establishing the target condition (a non-reference standard in the terms of the US FDA 2007 statistical guidance on diagnostic tests), the estimates are reported as positive and negative percent agreement with it rather than as sensitivity and specificity. A held-out calibration set of p_calib = 0.10 times the evaluation cohort was added for post-hoc calibration of the deployed model (Platt, isotonic or conformal calibration), not reused for the primary accuracy inference (the cohort multiplied by 1 + p_calib = 1.10; Vovk 2005; Angelopoulos & Bates 2023); a locked model without post-hoc calibration needs no such reservation (p_calib = 0). To accommodate a pre-specified dropout rate d = 0.05, the required enrollment was inflated as n_enrolled = n_required/(1 − d), each class's count rounded up to a whole case. Operational minimums of evaluable cases were applied before the design effect, dropout and calibration reservation: 30 cases per class, 30 positive and 30 negative cases per class and 60 cases in total; under natural sampling each class's positives and negatives are its share of the cohort, so the per-class minimum applies to the rarest class or side. The 60-case total is borrowed by analogy from Evans et al. 2022, who recommend at least 60 cases in total for whole-slide-imaging validation and do not prescribe a per-class count; the per-class minimums are calculator conventions. Under natural sampling, this yields a total minimum cohort of 812 cases (per-class minimum (AUROC): 70); a first-order (delta-method) approximation to the 95% uncertainty interval is 497 – 1,347 (Oehlert 1992); it moves one input at a time, so it can understate the spread where two inputs bind together, and the simulation that replaces it draws them jointly. Class counts are planned expected counts at the anticipated prevalences; no accrual probability has been calculated. The operating-point summary also reports PPV times sensitivity as a one-point summary; it is not the area under the precision-recall curve and did not determine the sample size. Predictive values are descriptive at the prevalence 0.100 (the entered class prevalence), reported only if sensitivity and specificity transport to that population; anticipated Wilson score intervals at the expected test-positive and test-negative counts of the analysis cohort are reported (Wilson 1927; precision of predictive values at expected counts as in Whittle et al. 2025). These values did not determine the sample size. Calculations were performed in S.C.O.P.E. version 93.360.\n",
+    "pageErrors": []
+   }
+  },
+  {
+   "id": "F1",
+   "style": "fda",
+   "sampling": "enriched",
+   "a1": 0.97,
+   "a0": 0.87,
+   "note": "the default",
+   "parity": true,
+   "parityDifferences": [],
+   "scope": {
+    "version": "93.360",
+    "status": "ok",
+    "nTotal": 100.87176418786684,
+    "perRowEval": [
+     43.55826180839704,
+     43.55826180839704
+    ],
+    "alpha": 0.025,
+    "power": 0.9,
+    "W": 0.05,
+    "style": "fda",
+    "sampling": "enriched",
+    "AUROC_1": 0.97,
+    "AUROC_0": 0.87,
+    "simStatus": null,
+    "key": null,
+    "rec": null,
+    "methods": "To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the reference standard, we sized the study as follows. The minimum sample size was determined for a one-sample test of the area under the receiver operating characteristic curve (AUROC) against the performance floor, with an anticipated AUROC of 0.97 and a floor (null value) of 0.87, one-sided α = 0.025, and 90% power (1 − β), analyzed with the score form of the test, z = (Â − AUROC₀)/SE₀ with the Hanley–McNeil standard error at the floor, SE₀² = Q₁*(AUROC₀)/n₋ + Q₂*(AUROC₀)/n₊ (n₊ positive and n₋ negative evaluable cases), rejecting the floor when z exceeds z_{1−α}; this is the test that the planning equation n = (z_α√V₀ + z_β√V₁)²/(AUROC₁ − AUROC₀)² sizes, with the Hanley–McNeil variances at the floor (V₀) and at the anticipated AUROC (V₁) (Hanley & McNeil 1982; Obuchowski 1998). The equation is a large-sample approximation under that variance model, so the error rate and the power of the test depend on the distribution of the scores; it does not size a Wald test that uses the variance at the estimate (for example with the DeLong standard error, on the AUROC or the logit scale), which is a different analysis. The AUROC endpoint was sized as a single claim, tested at the full one-sided α; no multiplicity adjustment was applied. Sample sizes count independent specimens; the entered within-part image-patch correlation (ρ_patch = 0.84) was not applied to the validation or verification requirement. Expected performance is agreement against the specified reference standard. If that standard is not the best available method for establishing the target condition (a non-reference standard in the terms of the US FDA 2007 statistical guidance on diagnostic tests), the estimates are reported as positive and negative percent agreement with it rather than as sensitivity and specificity. A held-out calibration set of p_calib = 0.10 times the evaluation cohort was added for post-hoc calibration of the deployed model (Platt, isotonic or conformal calibration), not reused for the primary accuracy inference (the cohort multiplied by 1 + p_calib = 1.10; Vovk 2005; Angelopoulos & Bates 2023); a locked model without post-hoc calibration needs no such reservation (p_calib = 0). To accommodate a pre-specified dropout rate d = 0.05, the required enrollment was inflated as n_enrolled = n_required/(1 − d), each class's count rounded up to a whole case. Operational minimums of evaluable cases were applied before the design effect, dropout and calibration reservation: 30 cases per class, 30 positive and 30 negative cases per class and 60 cases in total. These minimums are calculator conventions, not regulatory requirements. Under enriched sampling, this yields a total minimum cohort of 102 cases (per-class minimum (AUROC): 44); a first-order (delta-method) approximation to the 95% uncertainty interval is 75 – 163 (Oehlert 1992); it moves one input at a time, so it can understate the spread where two inputs bind together, and the simulation that replaces it draws them jointly. Enriched recruitment fixes the per-class analyzed quotas; the number of cases screened to fill them may be larger. The operating-point summary also reports PPV times sensitivity as a one-point summary; it is not the area under the precision-recall curve and did not determine the sample size. Predictive values are descriptive at the prevalence 0.500 (the entered class prevalence), reported only if sensitivity and specificity transport to that population; no interval is planned for them, because enriched sampling does not reproduce the target prevalence in the sample. These values did not determine the sample size. Calculations were performed in S.C.O.P.E. version 93.360.\n",
+    "pageErrors": []
+   }
+  },
+  {
+   "id": "F2",
+   "style": "fda",
+   "sampling": "enriched",
+   "a1": 0.97,
+   "a0": 0.92,
+   "note": "a smaller margin",
+   "parity": true,
+   "parityDifferences": [],
+   "scope": {
+    "version": "93.360",
+    "status": "ok",
+    "nTotal": 283.65828314531353,
+    "perRowEval": [
+     122.48880408547627,
+     122.48880408547627
+    ],
+    "alpha": 0.025,
+    "power": 0.9,
+    "W": 0.05,
+    "style": "fda",
+    "sampling": "enriched",
+    "AUROC_1": 0.97,
+    "AUROC_0": 0.92,
+    "simStatus": null,
+    "key": null,
+    "rec": null,
+    "methods": "To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the reference standard, we sized the study as follows. The minimum sample size was determined for a one-sample test of the area under the receiver operating characteristic curve (AUROC) against the performance floor, with an anticipated AUROC of 0.97 and a floor (null value) of 0.92, one-sided α = 0.025, and 90% power (1 − β), analyzed with the score form of the test, z = (Â − AUROC₀)/SE₀ with the Hanley–McNeil standard error at the floor, SE₀² = Q₁*(AUROC₀)/n₋ + Q₂*(AUROC₀)/n₊ (n₊ positive and n₋ negative evaluable cases), rejecting the floor when z exceeds z_{1−α}; this is the test that the planning equation n = (z_α√V₀ + z_β√V₁)²/(AUROC₁ − AUROC₀)² sizes, with the Hanley–McNeil variances at the floor (V₀) and at the anticipated AUROC (V₁) (Hanley & McNeil 1982; Obuchowski 1998). The equation is a large-sample approximation under that variance model, so the error rate and the power of the test depend on the distribution of the scores; it does not size a Wald test that uses the variance at the estimate (for example with the DeLong standard error, on the AUROC or the logit scale), which is a different analysis. The AUROC endpoint was sized as a single claim, tested at the full one-sided α; no multiplicity adjustment was applied. Sample sizes count independent specimens; the entered within-part image-patch correlation (ρ_patch = 0.84) was not applied to the validation or verification requirement. Expected performance is agreement against the specified reference standard. If that standard is not the best available method for establishing the target condition (a non-reference standard in the terms of the US FDA 2007 statistical guidance on diagnostic tests), the estimates are reported as positive and negative percent agreement with it rather than as sensitivity and specificity. A held-out calibration set of p_calib = 0.10 times the evaluation cohort was added for post-hoc calibration of the deployed model (Platt, isotonic or conformal calibration), not reused for the primary accuracy inference (the cohort multiplied by 1 + p_calib = 1.10; Vovk 2005; Angelopoulos & Bates 2023); a locked model without post-hoc calibration needs no such reservation (p_calib = 0). To accommodate a pre-specified dropout rate d = 0.05, the required enrollment was inflated as n_enrolled = n_required/(1 − d), each class's count rounded up to a whole case. Operational minimums of evaluable cases were applied before the design effect, dropout and calibration reservation: 30 cases per class, 30 positive and 30 negative cases per class and 60 cases in total. These minimums are calculator conventions, not regulatory requirements. Under enriched sampling, this yields a total minimum cohort of 284 cases (per-class minimum (AUROC): 123); a first-order (delta-method) approximation to the 95% uncertainty interval is 171 – 715 (Oehlert 1992); it moves one input at a time, so it can understate the spread where two inputs bind together, and the simulation that replaces it draws them jointly. Enriched recruitment fixes the per-class analyzed quotas; the number of cases screened to fill them may be larger. The operating-point summary also reports PPV times sensitivity as a one-point summary; it is not the area under the precision-recall curve and did not determine the sample size. Predictive values are descriptive at the prevalence 0.500 (the entered class prevalence), reported only if sensitivity and specificity transport to that population; no interval is planned for them, because enriched sampling does not reproduce the target prevalence in the sample. These values did not determine the sample size. Calculations were performed in S.C.O.P.E. version 93.360.\n",
+    "pageErrors": []
+   }
+  },
+  {
+   "id": "F3",
+   "style": "fda",
+   "sampling": "natural",
+   "share": 0.2,
+   "a1": 0.97,
+   "a0": 0.87,
+   "note": "natural sampling, positive share 0.2",
+   "parity": true,
+   "parityDifferences": [],
+   "scope": {
+    "version": "93.360",
+    "status": "ok",
+    "nTotal": 220.98061617859935,
+    "perRowEval": [
+     38.16937915812171,
+     152.67751663248683
+    ],
+    "alpha": 0.025,
+    "power": 0.9,
+    "W": 0.05,
+    "style": "fda",
+    "sampling": "natural",
+    "AUROC_1": 0.97,
+    "AUROC_0": 0.87,
+    "simStatus": null,
+    "key": null,
+    "rec": null,
+    "methods": "To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the reference standard, we sized the study as follows. The minimum sample size was determined for a one-sample test of the area under the receiver operating characteristic curve (AUROC) against the performance floor, with an anticipated AUROC of 0.97 and a floor (null value) of 0.87, one-sided α = 0.025, and 90% power (1 − β), analyzed with the score form of the test, z = (Â − AUROC₀)/SE₀ with the Hanley–McNeil standard error at the floor, SE₀² = Q₁*(AUROC₀)/n₋ + Q₂*(AUROC₀)/n₊ (n₊ positive and n₋ negative evaluable cases), rejecting the floor when z exceeds z_{1−α}; this is the test that the planning equation n = (z_α√V₀ + z_β√V₁)²/(AUROC₁ − AUROC₀)² sizes, with the Hanley–McNeil variances at the floor (V₀) and at the anticipated AUROC (V₁) (Hanley & McNeil 1982; Obuchowski 1998). The equation is a large-sample approximation under that variance model, so the error rate and the power of the test depend on the distribution of the scores; it does not size a Wald test that uses the variance at the estimate (for example with the DeLong standard error, on the AUROC or the logit scale), which is a different analysis. The AUROC endpoint was sized as a single claim, tested at the full one-sided α; no multiplicity adjustment was applied. Sample sizes count independent specimens; the entered within-part image-patch correlation (ρ_patch = 0.84) was not applied to the validation or verification requirement. Expected performance is agreement against the specified reference standard. If that standard is not the best available method for establishing the target condition (a non-reference standard in the terms of the US FDA 2007 statistical guidance on diagnostic tests), the estimates are reported as positive and negative percent agreement with it rather than as sensitivity and specificity. A held-out calibration set of p_calib = 0.10 times the evaluation cohort was added for post-hoc calibration of the deployed model (Platt, isotonic or conformal calibration), not reused for the primary accuracy inference (the cohort multiplied by 1 + p_calib = 1.10; Vovk 2005; Angelopoulos & Bates 2023); a locked model without post-hoc calibration needs no such reservation (p_calib = 0). To accommodate a pre-specified dropout rate d = 0.05, the required enrollment was inflated as n_enrolled = n_required/(1 − d), each class's count rounded up to a whole case. Operational minimums of evaluable cases were applied before the design effect, dropout and calibration reservation: 30 cases per class, 30 positive and 30 negative cases per class and 60 cases in total; under natural sampling each class's positives and negatives are its share of the cohort, so the per-class minimum applies to the rarest class or side. These minimums are calculator conventions, not regulatory requirements. Under natural sampling, this yields a total minimum cohort of 222 cases (per-class minimum (AUROC): 39); a first-order (delta-method) approximation to the 95% uncertainty interval is 157 – 381 (Oehlert 1992); it moves one input at a time, so it can understate the spread where two inputs bind together, and the simulation that replaces it draws them jointly. Class counts are planned expected counts at the anticipated prevalences; no accrual probability has been calculated. The operating-point summary also reports PPV times sensitivity as a one-point summary; it is not the area under the precision-recall curve and did not determine the sample size. Predictive values are descriptive at the prevalence 0.200 (the entered class prevalence), reported only if sensitivity and specificity transport to that population; anticipated Wilson score intervals at the expected test-positive and test-negative counts of the analysis cohort are reported (Wilson 1927; precision of predictive values at expected counts as in Whittle et al. 2025). These values did not determine the sample size. Calculations were performed in S.C.O.P.E. version 93.360.\n",
+    "pageErrors": []
+   }
+  },
+  {
+   "id": "F4",
+   "style": "fda",
+   "sampling": "enriched",
+   "a1": 0.85,
+   "a0": 0.75,
+   "note": "the middle of the scale",
+   "parity": true,
+   "parityDifferences": [],
+   "scope": {
+    "version": "93.360",
+    "status": "ok",
+    "nTotal": 242.98180115229,
+    "perRowEval": [
+     104.92395958848884,
+     104.92395958848884
+    ],
+    "alpha": 0.025,
+    "power": 0.9,
+    "W": 0.05,
+    "style": "fda",
+    "sampling": "enriched",
+    "AUROC_1": 0.85,
+    "AUROC_0": 0.75,
+    "simStatus": null,
+    "key": null,
+    "rec": null,
+    "methods": "To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the reference standard, we sized the study as follows. The minimum sample size was determined for a one-sample test of the area under the receiver operating characteristic curve (AUROC) against the performance floor, with an anticipated AUROC of 0.85 and a floor (null value) of 0.75, one-sided α = 0.025, and 90% power (1 − β), analyzed with the score form of the test, z = (Â − AUROC₀)/SE₀ with the Hanley–McNeil standard error at the floor, SE₀² = Q₁*(AUROC₀)/n₋ + Q₂*(AUROC₀)/n₊ (n₊ positive and n₋ negative evaluable cases), rejecting the floor when z exceeds z_{1−α}; this is the test that the planning equation n = (z_α√V₀ + z_β√V₁)²/(AUROC₁ − AUROC₀)² sizes, with the Hanley–McNeil variances at the floor (V₀) and at the anticipated AUROC (V₁) (Hanley & McNeil 1982; Obuchowski 1998). The equation is a large-sample approximation under that variance model, so the error rate and the power of the test depend on the distribution of the scores; it does not size a Wald test that uses the variance at the estimate (for example with the DeLong standard error, on the AUROC or the logit scale), which is a different analysis. The AUROC endpoint was sized as a single claim, tested at the full one-sided α; no multiplicity adjustment was applied. Sample sizes count independent specimens; the entered within-part image-patch correlation (ρ_patch = 0.84) was not applied to the validation or verification requirement. Expected performance is agreement against the specified reference standard. If that standard is not the best available method for establishing the target condition (a non-reference standard in the terms of the US FDA 2007 statistical guidance on diagnostic tests), the estimates are reported as positive and negative percent agreement with it rather than as sensitivity and specificity. A held-out calibration set of p_calib = 0.10 times the evaluation cohort was added for post-hoc calibration of the deployed model (Platt, isotonic or conformal calibration), not reused for the primary accuracy inference (the cohort multiplied by 1 + p_calib = 1.10; Vovk 2005; Angelopoulos & Bates 2023); a locked model without post-hoc calibration needs no such reservation (p_calib = 0). To accommodate a pre-specified dropout rate d = 0.05, the required enrollment was inflated as n_enrolled = n_required/(1 − d), each class's count rounded up to a whole case. Operational minimums of evaluable cases were applied before the design effect, dropout and calibration reservation: 30 cases per class, 30 positive and 30 negative cases per class and 60 cases in total. These minimums are calculator conventions, not regulatory requirements. Under enriched sampling, this yields a total minimum cohort of 244 cases (per-class minimum (AUROC): 105); a first-order (delta-method) approximation to the 95% uncertainty interval is 97 – 2,504 (Oehlert 1992); it moves one input at a time, so it can understate the spread where two inputs bind together, and the simulation that replaces it draws them jointly. Enriched recruitment fixes the per-class analyzed quotas; the number of cases screened to fill them may be larger. The operating-point summary also reports PPV times sensitivity as a one-point summary; it is not the area under the precision-recall curve and did not determine the sample size. Predictive values are descriptive at the prevalence 0.500 (the entered class prevalence), reported only if sensitivity and specificity transport to that population; no interval is planned for them, because enriched sampling does not reproduce the target prevalence in the sample. These values did not determine the sample size. Calculations were performed in S.C.O.P.E. version 93.360.\n",
+    "pageErrors": []
+   }
+  }
+ ]
+}

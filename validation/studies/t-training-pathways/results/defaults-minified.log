@@ -1,0 +1,25 @@
+training-wsi single ok 1556 1,556 | n_class = max(100, (α_LC / (1 − A_target))^(1/β_LC) × τ × M_cap / f_aug) × DEFF = max(100, (6.85 / 0.050)^(1/0.66) × 1 × 1.5 / 4) × 1.20 ≈ 7
+training-wsi multi ok 1297 1,297 | n_label = max(100, (α_LC / (1 − A_target))^(1/β_LC) × τ × M_cap / f_aug) × DEFF = max(100, (6.85 / 0.050)^(1/0.66) × 1 × 1.5 / 4) × 1.20 ≈ 7
+training-wsi ordinal ok 360 360 | n_level = max(100, max(100 × 3, (α_LC / (1 − κ_w))^(1/β_LC) × τ × M_cap / f_aug) × DEFF × 1/3) = max(100, max(300, (6.85 / 0.200)^(1/0.66) ×
+training-wsi cont-segmented ok 778 778 | Per-bin n_k = max(n_floor = 30, max(100, n_LC × 1/2) × f_patch), with n_LC = max(100×2, (α_LC/(1−A_target))^(1/β_LC) × τ × M_cap / f_aug) × 
+training-wsi cont-correlation ok 777.4418560699906 778 | n_continuous = max(500, (α_LC / (1 − A_target))^(1/β_LC) × τ × M_cap / f_aug) × DEFF = max(500, (6.85 / 0.050)^(1/0.66) × 1 × 1.5 / 4) × 1.2
+training-wsi prognostic-time-to-event ok 2625 2,625 | π_T,train (Enriched, equal events per stratum, n_g ∝ 1/π_T,g) = G / Σ(1/π_T,g) = 3 / (1/0.050 + 1/0.150 + 1/0.350) = 0.102 ; β_LC_prog = β_L
+training-cnn single ok 410 410 | n_class = max(100, (α_LC / (1 − A_target))^(1/β_LC) × τ × M_cap / f_aug) × DEFF = max(100, (78.5 / 0.050)^(1/1.17) × 1 × 1.5 / 4) × 1.20 ≈ 2
+training-cnn multi ok 342 342 | n_label = max(100, (α_LC / (1 − A_target))^(1/β_LC) × τ × M_cap / f_aug) × DEFF = max(100, (78.5 / 0.050)^(1/1.17) × 1 × 1.5 / 4) × 1.20 ≈ 2
+training-cnn ordinal ok 303 303 | n_level = max(100, max(100 × 3, (α_LC / (1 − κ_w))^(1/β_LC) × τ × M_cap / f_aug) × DEFF × 1/3) = max(100, max(300, (78.5 / 0.200)^(1/1.17) ×
+training-cnn cont-segmented ok 206 206 | Per-bin n_k = max(n_floor = 30, max(100, n_LC × 1/2) × f_patch), with n_LC = max(100×2, (α_LC/(1−A_target))^(1/β_LC) × τ × M_cap / f_aug) × 
+training-cnn cont-correlation ok 600 600 | n_continuous = max(500, (α_LC / (1 − A_target))^(1/β_LC) × τ × M_cap / f_aug) × DEFF = max(500, (78.5 / 0.050)^(1/1.17) × 1 × 1.5 / 4) × 1.2
+training-cnn prognostic-time-to-event ok 2625 2,625 | π_T,train (Enriched, equal events per stratum, n_g ∝ 1/π_T,g) = G / Σ(1/π_T,g) = 3 / (1/0.050 + 1/0.150 + 1/0.350) = 0.102 ; β_LC_prog = β_L
+fine-tuning-imagenet single ok 1556 1,556 | n_class = max(50, (α_LC / (1 − A_target))^(1/β_LC) × τ × M_cap / f_aug) × DEFF = max(50, (6.85 / 0.050)^(1/0.66) × 1 × 1.5 / 4) × 1.20 ≈ 778
+fine-tuning-imagenet multi ok 1297 1,297 | n_label = max(50, (α_LC / (1 − A_target))^(1/β_LC) × τ × M_cap / f_aug) × DEFF = max(50, (6.85 / 0.050)^(1/0.66) × 1 × 1.5 / 4) × 1.20 ≈ 778
+fine-tuning-imagenet ordinal ok 180 180 | n_level = max(50, max(50 × 3, (α_LC / (1 − κ_w))^(1/β_LC) × τ × M_cap / f_aug) × DEFF × 1/3) = max(50, max(150, (6.85 / 0.200)^(1/0.66) × 1 
+fine-tuning-imagenet cont-segmented ok 778 778 | Per-bin n_k = max(n_floor = 30, max(50, n_LC × 1/2) × f_patch), with n_LC = max(50×2, (α_LC/(1−A_target))^(1/β_LC) × τ × M_cap / f_aug) × DE
+fine-tuning-imagenet cont-correlation ok 777.4418560699906 778 | n_continuous = max(100, (α_LC / (1 − A_target))^(1/β_LC) × τ × M_cap / f_aug) × DEFF = max(100, (6.85 / 0.050)^(1/0.66) × 1 × 1.5 / 4) × 1.2
+fine-tuning-imagenet prognostic-time-to-event ok 2625 2,625 | π_T,train (Enriched, equal events per stratum, n_g ∝ 1/π_T,g) = G / Σ(1/π_T,g) = 3 / (1/0.050 + 1/0.150 + 1/0.350) = 0.102 ; β_LC_prog = β_L
+fine-tuning-foundation single ok 120 120 | n_class = max(50, (α_LC / (1 − A_target))^(1/β_LC) × τ × M_cap / f_aug) × DEFF = max(50, (0.5 / 0.050)^(1/0.5) × 1 × 1.5 / 4) × 1.20 ≈ 60; n
+fine-tuning-foundation multi ok 100 100 | n_label = max(50, (α_LC / (1 − A_target))^(1/β_LC) × τ × M_cap / f_aug) × DEFF = max(50, (0.5 / 0.050)^(1/0.5) × 1 × 1.5 / 4) × 1.20 ≈ 60; n
+fine-tuning-foundation ordinal ok 180 180 | n_level = max(50, max(50 × 3, (α_LC / (1 − κ_w))^(1/β_LC) × τ × M_cap / f_aug) × DEFF × 1/3) = max(50, max(150, (0.5 / 0.200)^(1/0.5) × 1 × 
+fine-tuning-foundation cont-segmented ok 120 120 | Per-bin n_k = max(n_floor = 30, max(50, n_LC × 1/2) × f_patch), with n_LC = max(50×2, (α_LC/(1−A_target))^(1/β_LC) × τ × M_cap / f_aug) × DE
+fine-tuning-foundation cont-correlation ok 120 120 | n_continuous = max(100, (α_LC / (1 − A_target))^(1/β_LC) × τ × M_cap / f_aug) × DEFF = max(100, (0.5 / 0.050)^(1/0.5) × 1 × 1.5 / 4) × 1.20 
+fine-tuning-foundation prognostic-time-to-event ok 2625 2,625 | π_T,train (Enriched, equal events per stratum, n_g ∝ 1/π_T,g) = G / Σ(1/π_T,g) = 3 / (1/0.050 + 1/0.150 + 1/0.350) = 0.102 ; β_LC_prog = β_L
+wrote <repository root>/validation/studies/t-training-pathways/results/defaults-minified.json

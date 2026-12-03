@@ -1,0 +1,27 @@
+{
+  "name": "scope-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server that lets AI assistants use the S.C.O.P.E. sample-size calculator (Playwright-driven, stateless, share-link state).",
+  "private": true,
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "engines": {
+    "node": ">=20"
+  },
+  "main": "src/http.mjs",
+  "bin": {
+    "scope-mcp-stdio": "src/stdio.mjs"
+  },
+  "scripts": {
+    "start": "node src/http.mjs",
+    "stdio": "node src/stdio.mjs",
+    "build:catalog": "node scripts/build_catalog.mjs",
+    "test": "node --test --test-concurrency=1 --test-reporter=spec test/*.test.mjs",
+    "check": "node scripts/check_syntax.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "playwright": "1.63.0",
+    "zod": "4.6.7"
+  }
+}

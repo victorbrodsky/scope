@@ -1,0 +1,156 @@
+{
+ "version": "93.360",
+ "part0": {
+  "sequenceSeed": 20261122,
+  "draw": 4598,
+  "inputsOfThatDraw": {
+   "prev": [
+    0.5249441656696054,
+    0.47505583433039456
+   ],
+   "epsSe": 0.03717521594092937,
+   "epsSp": 0.03717521594092937,
+   "rho_1": 0.4349145115966096,
+   "rho_2": 0.44038898797926346,
+   "rho_3": 0.2959210952588924,
+   "sigma2_TR": 0.00030654013147876305,
+   "sigma2_eps": 0.003220607098152851,
+   "delta_se": 0.045296922926006025,
+   "Se": 0.9582769898297012,
+   "Sp": 0.9692664161151336,
+   "dropRate": 0.04315914495866545
+  },
+  "largestAbsoluteDifferenceFromTheListedInputs": 0
+ },
+ "part1": {
+  "baseTotal": 1674,
+  "mode": "hybrid",
+  "kernelStatus": "unattainable",
+  "kernelTotal": "Infinity",
+  "reasonCodes": [
+   "assistive-arm-unattainable"
+  ],
+  "reasonMessage": "The assistive reader arm for claim 1 cannot be powered: no case count reaches the target power: every admissible count up to 3,999,997 falls short (best power found 79.99%, a sampled maximum; target 80%) and the Hillis degrees-of-freedom bound excludes every larger count; add readers or widen the margin. Add readers, widen the margin, or route that claim entirely to the autonomous arm (Q = 0)",
+  "drawState": "unattainable",
+  "drawTotal": "Infinity"
+ },
+ "part2": [
+  {
+   "kernelStatus": "incomplete",
+   "reasonCode": "assistive-arm-search-limit",
+   "state": "unresolved"
+  },
+  {
+   "kernelStatus": "incomplete",
+   "reasonCode": "mrmc-search-limit",
+   "state": "unresolved"
+  },
+  {
+   "kernelStatus": "incomplete",
+   "reasonCode": "mrmc-floor-search-limit",
+   "state": "unresolved"
+  },
+  {
+   "kernelStatus": "incomplete",
+   "reasonCode": "sesp-search-limit",
+   "state": "unresolved"
+  },
+  {
+   "kernelStatus": "incomplete",
+   "reasonCode": "ba-search-limit",
+   "state": "unresolved"
+  },
+  {
+   "kernelStatus": "incomplete",
+   "reasonCode": "wk-search-limit",
+   "state": "unresolved"
+  },
+  {
+   "kernelStatus": "unattainable",
+   "reasonCode": "assistive-arm-unattainable",
+   "state": "unattainable"
+  },
+  {
+   "kernelStatus": "incomplete",
+   "reasonCode": null,
+   "state": "error"
+  }
+ ],
+ "armReasonCode": [
+  "assistive-arm-search-limit",
+  "assistive-arm-search-limit",
+  "assistive-arm-unattainable"
+ ],
+ "part3": {
+  "status": "incomplete",
+  "lo": "NaN",
+  "hi": "NaN",
+  "counts": {
+   "attempted": 500,
+   "finite": 499,
+   "unattainable": 0,
+   "unresolved": 1,
+   "failed": 0
+  },
+  "resolved": {
+   "n": 499,
+   "lo": 1013,
+   "hi": 1487
+  },
+  "printed": "95% UI: 1,013 – 1,487 (conditional on the 499 of 500 draws that resolved; 1 stopped at the search budget (unresolved))",
+  "markerTitle": "Simulation incomplete: 499 of 500 draws resolved (1 stopped at the search budget); the interval shown is conditional on the resolved draws."
+ },
+ "part3b": {
+  "status": "incomplete",
+  "counts": {
+   "attempted": 500,
+   "finite": 497,
+   "unattainable": 2,
+   "unresolved": 1,
+   "failed": 0
+  },
+  "resolved": {
+   "n": 499,
+   "lo": 1013,
+   "hi": 1487
+  },
+  "printed": "95% UI: 1,013 – 1,487 (conditional on the 499 of 500 draws that resolved; 2 of the resolved draws required an unattainable design and are counted as unbounded (fewer than 2.5%, so the upper limit is finite); 1 stopped at the search budget (unresolved))",
+  "markerTitle": "Simulation incomplete: 499 of 500 draws resolved (1 stopped at the search budget); 2 of the resolved draws required an unattainable design and are counted as unbounded; the interval shown is conditional on the resolved draws."
+ },
+ "build": "index.html",
+ "buildSha256": "21be6acb6befb14739bd5eabb42bf7043dfd3199db5275b3a8302b13e5f9dc74",
+ "draw": {
+  "prev": [
+   0.5249441656696054,
+   0.47505583433039456
+  ],
+  "epsSe": 0.03717521594092937,
+  "epsSp": 0.03717521594092937,
+  "rho_1": 0.4349145115966096,
+  "rho_2": 0.44038898797926346,
+  "rho_3": 0.2959210952588924,
+  "sigma2_TR": 0.00030654013147876305,
+  "sigma2_eps": 0.003220607098152851,
+  "delta_se": 0.045296922926006025,
+  "Se": 0.9582769898297012,
+  "Sp": 0.9692664161151336,
+  "dropRate": 0.04315914495866545
+ },
+ "stage2Draw4598": {
+  "buildSha256": "21be6acb6befb14739bd5eabb42bf7043dfd3199db5275b3a8302b13e5f9dc74",
+  "state": "unattainable",
+  "total": "Inf"
+ },
+ "checks": {
+  "listed_inputs_are_draw_4598_of_the_second_sequence": true,
+  "kernel_state_at_the_listed_inputs_equals_stage2": true,
+  "classifier_counts_search_limit_as_unresolved": true,
+  "unattainable_stays_unattainable": true,
+  "undeclared_reason_is_failed": true,
+  "hybrid_arm_code_keeps_search_limit": true,
+  "one_unresolved_draw_makes_the_run_incomplete": true,
+  "printed_text_is_conditional_with_the_count": true,
+  "second_case_incomplete_with_499_resolved": true,
+  "second_case_text_and_title_give_the_unattainable_draws": true
+ }
+}

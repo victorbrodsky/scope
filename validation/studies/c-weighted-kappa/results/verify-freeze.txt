@@ -1,0 +1,13 @@
+same     index.html
+same     freeze/calculator-93.36/index.html
+same     pathology-ai-sample-size-calculator.html
+same     freeze/calculator-93.36/pathology-ai-sample-size-calculator.html
+same     manual/index.html
+same     freeze/calculator-93.36/manual/index.html
+same     scope-release-notes.json
+same     CITATION.cff
+same     tour/scope-tour.js
+same     tour/scope-tour.json
+same     test-scripts-compressed/scope-test-scripts-v93.36.zip
+same     test-data/scope-ref-metadata.json
+RESULT: the files are the frozen release (see the manifest header)

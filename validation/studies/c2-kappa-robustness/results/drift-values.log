@@ -1,0 +1,23 @@
+F01 ok n=673 crit=2.0798 tables=latent/mixture/distant mode=search kH0=0.8 kH1=0.75 power=0.80695 size=0.019825 ok
+F02 ok n=1197 crit=2.1073 tables=latent/mixture/distant mode=large kH0=0.8 kH1=0.75 power=0.9133 size=0.021075 ok
+F03 ok n=1369 crit=2.0577 tables=latent/mixture/distant mode=large kH0=0.7 kH1=0.6499999999999999 power=0.90915 size=0.022425 ok
+F04 ok n=1339 crit=2.0847 tables=mixture/latent/distant mode=large kH0=0.8 kH1=0.75 power=0.8101 size=0.02185 ok
+F05 ok n=2055 crit=2.0624 tables=mixture/latent/distant mode=large kH0=0.7 kH1=0.6499999999999999 power=0.8163 size=0.021 ok
+F06 ok n=1088 crit=2.0302 tables=latent/mixture/distant mode=search kH0=0.7 kH1=0.6499999999999999 power=0.80705 size=0.02175 ok
+F07 ok n=850 crit=2.0597 tables=latent/mixture/distant mode=search kH0=0.8 kH1=0.75 power=0.90495 size=0.020675 ok
+F08 ok n=1338 crit=2.0604 tables=mixture/latent/distant mode=large kH0=0.8 kH1=0.75 power=0.90625 size=0.02245 ok
+F09 ok n=864 crit=2.0664 tables=latent/mixture/distant mode=search kH0=0.7 kH1=0.6499999999999999 power=0.81475 size=0.02325 ok
+F10 ok n=3168 crit=2.0656 tables=mixture/latent/distant mode=large kH0=0.7 kH1=0.6499999999999999 power=0.9145 size=0.0213 ok
+F11 ok n=786 crit=2.0483 tables=latent/mixture/distant mode=search kH0=0.8 kH1=0.75 power=0.90585 size=0.0201 ok
+F12 ok n=1177 crit=2.0394 tables=latent/mixture/distant mode=large kH0=0.7 kH1=0.6499999999999999 power=0.8123 size=0.021975 ok
+F13 ok n=426 crit=2.1001 tables=latent/mixture/distant mode=search kH0=0.8 kH1=0.75 power=0.8147 size=0.0224 ok
+F14 ok n=1878 crit=2.0562 tables=mixture/latent/distant mode=large kH0=0.7 kH1=0.6499999999999999 power=0.9088 size=0.02235 ok
+F15 ok n=1503 crit=2.0421 tables=mixture/latent/distant mode=large kH0=0.8 kH1=0.75 power=0.8102 size=0.021075 ok
+F16 ok n=526 crit=2.0644 tables=latent/mixture/distant mode=search kH0=0.85 kH1=0.7999999999999999 power=0.9057 size=0.0206 ok
+C01 ok n=673 crit=2.0798 tables=latent/mixture/distant mode=search kH0=0.8 kH1=0.75 power=0.80695 size=0.019825 ok
+C02 ok n=902 crit=2.0653 tables=latent/mixture/distant mode=search kH0=0.75 kH1=0.7 power=0.8103 size=0.02005 ok
+C03 ok n=1737 crit=2.0503 tables=mixture/latent/distant mode=large kH0=0.7 kH1=0.6499999999999999 power=0.9068 size=0.0219 ok
+C04 ok n=1339 crit=2.0847 tables=mixture/latent/distant mode=large kH0=0.8 kH1=0.75 power=0.8101 size=0.02185 ok
+E01 ok n=847 crit=2.0840 tables=latent/mixture/distant mode=search kH0=0.8 kH1=0.75 power=0.81985 size=0.022525 ok
+E02 ok n=3363 crit=2.0698 tables=mixture/latent/distant mode=large kH0=0.7 kH1=0.6499999999999999 power=0.9143 size=0.019425 ok
+errors 0 written validation/studies/c2-kappa-robustness/results/drift-values.json

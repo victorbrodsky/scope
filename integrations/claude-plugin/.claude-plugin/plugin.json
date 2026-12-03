@@ -1,0 +1,19 @@
+{
+  "name": "scope-sample-size",
+  "displayName": "SCOPE Sample Size",
+  "version": "93.36.0",
+  "description": "Plan the sample size of pathology AI studies with the SCOPE calculator: training sets, validation and local verification (FDA-style tests, CAP-style precision), reader studies, hybrid workflows, prognostic models and performance monitoring. Connects to the remote SCOPE MCP server and adds a skill that walks through the Study design, the inputs, the Results with their intervals, the methods paragraph, the Limited-sample scenario and sharing.",
+  "author": {
+    "name": "{{AUTHOR_NAME}}",
+    "email": "{{CONTACT_EMAIL}}",
+    "url": "https://samplesize.org/scope/"
+  },
+  "homepage": "https://samplesize.org/scope/",
+  "license": "CC-BY-SA-4.0",
+  "keywords": ["sample size", "pathology", "artificial intelligence", "validation", "verification", "reader study", "MRMC", "biostatistics", "study design", "MCP"],
+  "icon": "./assets/scope-icon.png",
+  "documentationUrl": "https://github.com/victorbrodsky/scope/blob/main/integrations/README.md",
+  "supportUrl": "https://github.com/victorbrodsky/scope/issues",
+  "privacyPolicyUrl": "https://samplesize.org/scope/privacy.html",
+  "termsOfServiceUrl": "https://samplesize.org/scope/terms.html"
+}

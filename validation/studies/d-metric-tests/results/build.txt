@@ -1,0 +1,15 @@
+Builds of SCOPE 93.36 (SCOPE_VERSION "93.360", tag v93.360) read by validation study (d) on 2026-12-01
+
+readable build  pathology-ai-sample-size-calculator.html
+  sha256  862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341
+  bytes   9354931
+
+minified build  index.html, the release's own minified copy, made from the readable build with
+  npx --yes html-minifier-terser@7.2.0 pathology-ai-sample-size-calculator.html --output index.html --collapse-whitespace --remove-comments --minify-js true --minify-css true
+  sha256  5b412123f17272a36cfa3e01b18695a34c8bae7fcbee50b05f6a8ef4100f66e7
+  bytes   5253019
+
+Both values are those of the release manifest (validation/freeze/manifest-v93.360.tsv, commit
+2138b36525cc043ce13efdff581025029e0b7f20). freeze/verify_freeze.sh confirmed before the reading that the files at the repository root are
+the frozen release. scope_values.js and scope_ap_interval.js read these two files and store the same SHA-256 values with the values read
+(results/scope-values.json, results/scope-ap-interval.json). Every value was identical on the two builds.

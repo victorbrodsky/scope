@@ -1,0 +1,15 @@
+"set","values","identical_page","within_1_to_8_page","not_reproduced_page","identical_matched","within_1_to_8_matched","not_reproduced_matched"
+"all values (printed in a source paper, or returned by its program)",85,75,6,4,81,0,4
+"values printed in a source paper",77,67,6,4,73,0,4
+"values returned by the program of a source paper (kappaSize)",8,8,0,0,8,0,0
+"family: Reader study, random readers and cases",18,18,0,0,18,0,0
+"family: Reader study, fixed readers",8,8,0,0,8,0,0
+"family: Reader study, fixed cases",10,10,0,0,10,0,0
+"family: Reader study, reader-nested",4,0,0,4,0,0,4
+"family: Calibration and R2 of a continuous output",13,13,0,0,13,0,0
+"family: Prediction-model development, time-to-event",3,3,0,0,3,0,0
+"family: O/E ratio",4,1,3,0,4,0,0
+"family: C statistic",5,3,2,0,5,0,0
+"family: Net benefit",2,1,1,0,2,0,0
+"family: Continuous-outcome development",6,6,0,0,6,0,0
+"family: Agreement among raters",12,12,0,0,12,0,0

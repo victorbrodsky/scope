@@ -1,0 +1,12 @@
+  E02 n: 234 -> 274
+  E02 n: 234 -> 274
+
+New files of this run: validation/studies/c-weighted-kappa/results/compare_builds.log, validation/studies/c-weighted-kappa/results/compare_previous_run.log, validation/studies/c-weighted-kappa/results/kappa_sim_check.log, validation/studies/c-weighted-kappa/results/run-record-final.json, validation/studies/c-weighted-kappa/results/run-times.json, validation/studies/c-weighted-kappa/results/verify-freeze.txt
+Byte-identical to the previous run (17): R-session.txt, protocol.md, results/comparison-with-previous-run.txt, scripts/compare_builds.py, scripts/compare_previous_run.py, scripts/default_floors.js, scripts/designs.json, scripts/kappa_sim.R, scripts/large_sample_count_power.R, scripts/make_summary.R, scripts/make_summary_md.py, scripts/make_sup_table.py, scripts/planner_time.js, scripts/run_c.sh, scripts/scope_values.js, summary.md, validation/tables/sup-kappa.md
+Differ only in timing fields or build identifiers (0): none
+Differ in values (15): results/cells.csv, results/critical-value-grid.csv, results/critical-value-sensitivity.csv, results/default-floors.json, results/large-sample-count-power.csv, results/per-design.csv, results/planner-time.csv, results/run-record.json, results/scope-values-enriched-minified-build.json, results/scope-values-enriched.json, results/scope-values-minified-build.json, results/scope-values.json, results/sensitivity.csv, results/summary.csv, results/textbook-test.csv
+Text files that differ (13): results/build-comparison.txt, results/implementation-checks.txt, results/kappa_sim.log, results/large-sample-count-power.log, results/make_summary.log, results/per-design.md, results/planner-time-minified.log, results/planner-time-readable.log, results/scope-values-enriched-minified-build.log, results/scope-values-enriched.log, results/scope-values-minified-build.log, results/scope-values.log, results/table.md
+
+RESULT readings: 4176 value differences in the four readings of the page (every field except timing fields and build identifiers)
+RESULT simulation: 0 of 56 cells of results/cells.csv identical to the previous run in every column
+RESULT critical-value grid: 0 of 1400 rows identical to the previous run

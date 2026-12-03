@@ -1,0 +1,250 @@
+[
+ {
+  "design": "Autonomous single-label, default page",
+  "signature_at_the_last_procedure": "validation|autonomous|initial|n/a|cap-imperfect|single|enriched|sesp|n/a|by-fdr",
+  "totals": {
+   "bonferroni": {
+    "nTotal": 349.12274797802047,
+    "card": "350",
+    "status": "ok"
+   },
+   "bh-fdr": {
+    "nTotal": 349.12274797802047,
+    "card": "350",
+    "status": "ok"
+   },
+   "holm": {
+    "nTotal": 349.12274797802047,
+    "card": "350",
+    "status": "ok"
+   },
+   "by-fdr": {
+    "nTotal": 349.12274797802047,
+    "card": "350",
+    "status": "ok"
+   }
+  },
+  "distinctTotals": 1,
+  "cardShown": true,
+  "noteShown": true,
+  "noteText": "This design makes one claim at present, so the selected correction does not change the calculation. It applies when the design has several classes, labels, ranges or strata that each carry a claim, and it stays here when those counts change.",
+  "round": "r6"
+ },
+ {
+  "design": "Autonomous single-label, FDA-style",
+  "signature_at_the_last_procedure": "validation|autonomous|initial|n/a|fda|single|enriched|sesp|n/a|by-fdr",
+  "totals": {
+   "bonferroni": {
+    "nTotal": 673.8947368421053,
+    "card": "674",
+    "status": "ok"
+   },
+   "bh-fdr": {
+    "nTotal": 673.8947368421053,
+    "card": "674",
+    "status": "ok"
+   },
+   "holm": {
+    "nTotal": 673.8947368421053,
+    "card": "674",
+    "status": "ok"
+   },
+   "by-fdr": {
+    "nTotal": 673.8947368421053,
+    "card": "674",
+    "status": "ok"
+   }
+  },
+  "distinctTotals": 1,
+  "cardShown": true,
+  "noteShown": true,
+  "noteText": "This design makes one claim at present, so the selected correction does not change the calculation. It applies when the design has several classes, labels, ranges or strata that each carry a claim, and it stays here when those counts change.",
+  "round": "r6"
+ },
+ {
+  "design": "Autonomous multi-label, FDA-style",
+  "signature_at_the_last_procedure": "validation|autonomous|initial|n/a|fda|multi|enriched|sesp|n/a|by-fdr",
+  "totals": {
+   "bonferroni": {
+    "nTotal": 1036.3157894736844,
+    "card": "1,038",
+    "status": "ok"
+   },
+   "bh-fdr": {
+    "nTotal": 883.8596491228071,
+    "card": "884",
+    "status": "ok"
+   },
+   "holm": {
+    "nTotal": 885.7894736842107,
+    "card": "886",
+    "status": "ok"
+   },
+   "by-fdr": {
+    "nTotal": 984.2105263157897,
+    "card": "986",
+    "status": "ok"
+   }
+  },
+  "distinctTotals": 4,
+  "cardShown": true,
+  "noteShown": false,
+  "noteText": "",
+  "round": "r6"
+ },
+ {
+  "design": "Autonomous continuous (binned), FDA-style",
+  "signature_at_the_last_procedure": "validation|autonomous|initial|n/a|fda|cont-segmented|enriched|n/a|n/a|by-fdr",
+  "totals": {
+   "bonferroni": {
+    "nTotal": 118.10526315789475,
+    "card": "120",
+    "status": "ok"
+   },
+   "bh-fdr": {
+    "nTotal": 101.89473684210527,
+    "card": "102",
+    "status": "ok"
+   },
+   "holm": {
+    "nTotal": 101.89473684210527,
+    "card": "102",
+    "status": "ok"
+   },
+   "by-fdr": {
+    "nTotal": 111.15789473684211,
+    "card": "112",
+    "status": "ok"
+   }
+  },
+  "distinctTotals": 3,
+  "cardShown": true,
+  "noteShown": false,
+  "noteText": "",
+  "round": "r6"
+ },
+ {
+  "design": "Autonomous prognostic, FDA-style",
+  "signature_at_the_last_procedure": "validation|autonomous|initial|n/a|fda|prognostic-time-to-event|enriched|n/a|n/a|by-fdr",
+  "totals": {
+   "bonferroni": {
+    "nTotal": 7685.680701754387,
+    "card": "7,688",
+    "status": "ok"
+   },
+   "bh-fdr": {
+    "nTotal": 6733.080701754387,
+    "card": "6,735",
+    "status": "ok"
+   },
+   "holm": {
+    "nTotal": 6733.080701754387,
+    "card": "6,735",
+    "status": "ok"
+   },
+   "by-fdr": {
+    "nTotal": 7247.880701754387,
+    "card": "7,250",
+    "status": "ok"
+   }
+  },
+  "distinctTotals": 3,
+  "cardShown": true,
+  "noteShown": false,
+  "noteText": "",
+  "round": "r6"
+ },
+ {
+  "design": "Assistive prognostic, concordance endpoint, FDA-style",
+  "signature_at_the_last_procedure": "validation|assistive|initial|n/a|fda|prognostic-time-to-event|enriched|n/a|delta-c|by-fdr",
+  "totals": {
+   "bonferroni": {
+    "nTotal": 69273,
+    "card": "69,273",
+    "status": "ok"
+   },
+   "bh-fdr": {
+    "nTotal": 56656,
+    "card": "56,656",
+    "status": "ok"
+   },
+   "holm": {
+    "nTotal": 57568,
+    "card": "57,568",
+    "status": "ok"
+   },
+   "by-fdr": {
+    "nTotal": 65172,
+    "card": "65,172",
+    "status": "ok"
+   }
+  },
+  "distinctTotals": 4,
+  "cardShown": true,
+  "noteShown": false,
+  "noteText": "",
+  "round": "r6"
+ },
+ {
+  "design": "Hybrid prognostic, concordance endpoint, FDA-style",
+  "signature_at_the_last_procedure": "validation|hybrid|initial|n/a|fda|prognostic-time-to-event|enriched|n/a|delta-c|by-fdr",
+  "totals": {
+   "bonferroni": {
+    "nTotal": 146486,
+    "card": "146,486",
+    "status": "ok"
+   },
+   "bh-fdr": {
+    "nTotal": 111472,
+    "card": "111,472",
+    "status": "ok"
+   },
+   "holm": {
+    "nTotal": 115136,
+    "card": "115,136",
+    "status": "ok"
+   },
+   "by-fdr": {
+    "nTotal": 132060,
+    "card": "132,060",
+    "status": "ok"
+   }
+  },
+  "distinctTotals": 4,
+  "cardShown": true,
+  "noteShown": false,
+  "noteText": "",
+  "round": "r6"
+ },
+ {
+  "design": "Autonomous multi-label, verification of a SaMD, FDA-style",
+  "signature_at_the_last_procedure": "verification-samd|autonomous|initial|n/a|fda|multi|enriched|sesp|n/a|by-fdr",
+  "totals": {
+   "bonferroni": {
+    "nTotal": 424.5614035087719,
+    "card": "426",
+    "status": "ok"
+   },
+   "bh-fdr": {
+    "nTotal": 366.6666666666667,
+    "card": "368",
+    "status": "ok"
+   },
+   "holm": {
+    "nTotal": 371.9298245614035,
+    "card": "372",
+    "status": "ok"
+   },
+   "by-fdr": {
+    "nTotal": 415.7894736842106,
+    "card": "416",
+    "status": "ok"
+   }
+  },
+  "distinctTotals": 4,
+  "cardShown": true,
+  "noteShown": false,
+  "noteText": "",
+  "round": "r6"
+ }
+]

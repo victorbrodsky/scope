@@ -1,0 +1,43 @@
+# S.C.O.P.E. (SCOPE): AI Sample-Size Calculator
+
+> SCOPE (Sample, Cadence, and Offset Parameter Estimator) is a published, single-page calculator that plans the sample size of pathology artificial-intelligence studies: training and fine-tuning sets, validation and local verification (FDA-style non-inferiority tests and CAP-style confidence-interval precision, with an error-free or an imperfect reference standard), reader studies of AI assistance (multi-reader multi-case), hybrid workflows, prognostic time-to-event models, and periodic or continuous performance monitoring. Version 93.36 (release 446).
+
+Every result shows its Active formula, its Semantic formula with current values, a 95% interval with the method that produced it, and a draft sample-size justification paragraph with its references. A "95% UI" is a planning (uncertainty) interval of the sample size, not a confidence interval of performance. The calculator runs in the browser and works offline; it is a planning tool, not medical or regulatory advice. Do not enter patient data.
+
+## The calculator
+
+- [Calculator](https://samplesize.org/scope/): the whole tool in one HTML page. Sections: #section-01 Study design, #section-02 Input parameters, #section-03 uncertainty-interval configuration, #section-04 Results, #section-05 Sample-size justification and methods, #section-06 Limited-sample scenario, #section-07 Glossary, #section-08 A note for patients, #section-09 References, #section-10 Safety notice.
+- [User manual](https://samplesize.org/scope/manual/): how to choose a design, every input group, how each number is calculated, intervals, reading the Results, saving and sharing.
+- [Release notes (JSON)](https://samplesize.org/scope/scope-release-notes.json): one entry per version, oldest first; the page also shows them newest first at [#release-notes](https://samplesize.org/scope/#release-notes). Sample sizes can change between versions: cite the version you used.
+
+## Share links and the JSON Download
+
+- A share link is the calculator address with `?input=<payload>`: the full Study design and only the inputs that differ from that design's defaults, gzip-compressed and base64url-encoded (compression, not encryption: anyone with the link can read its inputs). Opening it restores the plan exactly. Add `#section-04` to open it at the Results.
+- The JSON Download (the Download button) records every input, every output card with its interval and the interval's method, the version, a timestamp and a SHA-256 checksum. Uploading it (the Load button) restores the plan; plans from older versions are migrated so their saved counts reproduce.
+
+## For AI assistants: the MCP server
+
+- Endpoint: https://samplesize.org/scope/mcp (Model Context Protocol, Streamable HTTP, no sign-in). Every tool is read-only and stateless: a plan travels as `state` (a share link or its payload) and each result returns the new `state`, `shareUrl` and the links to each section. Every number comes from the calculator page; do not compute sample sizes yourself.
+- `scope_about`: version, addresses and the workflow in brief.
+- `scope_list_study_designs`: the Study-design groups and options with explainers and the current choice.
+- `scope_get_inputs`: the inputs a design shows, with ids, symbols, defaults, ranges, explainers and glossary text.
+- `scope_calculate`: apply a design and inputs; returns the Results (cards with intervals, call-outs, formulas), the justification paragraph, `state`, `shareUrl`.
+- `scope_limited_sample`: a total budget or per-row Available counts, and the trade-off sliders of section 06.
+- `scope_explain`: the three formulas, the glossary entries of their symbols and inputs, and the cited references (AMA, with links).
+- `scope_glossary`: glossary entries matching a term, symbol or slug.
+- `scope_references`: section-09 references in AMA format with links.
+- `scope_share_link`: the share link of a plan, optionally opened at a section.
+- `scope_export_plan`: the JSON Download of a plan, as a file.
+- `scope_open_plan`: open a share link or a JSON plan: design, inputs, results, and whether it opened exactly.
+- `scope_release_notes`: release-notes entries (by count, version or kind NEW, FIX, IMPROVED).
+- `scope_manual`: manual sections matching a query, with links.
+- `scope_show_calculator`: the live calculator at a section in the chat (MCP Apps view), or its link where the host has no views.
+- [Connection guide](https://github.com/victorbrodsky/scope/blob/main/integrations/README.md): Claude, ChatGPT, Gemini, Grok and other MCP clients, the plugins and the skill.
+- [Privacy policy](https://samplesize.org/scope/privacy.html) and [terms of use](https://samplesize.org/scope/terms.html) of the MCP server.
+
+## License
+
+- The calculator's code, its MCP server and every script: GNU Affero General Public License, version 3 (AGPL-3.0).
+- The documentation (the manual, the release notes, the skill, this file): Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
+- The names S.C.O.P.E. and SCOPE and the S.C.O.P.E. logos are trademarks of Victor Brodsky, which the licenses do not cover: a modified version, or a copy hosted for the public without written permission, must use another name (https://github.com/victorbrodsky/scope/blob/main/TRADEMARKS.md).
+- A software license is not a regulatory clearance. Support: https://github.com/victorbrodsky/scope/issues.

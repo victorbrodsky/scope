@@ -1,0 +1,9 @@
+Autonomous single-label, default page | card shown true | note shown true | bonferroni 350, bh-fdr 350, holm 350, by-fdr 350
+Autonomous single-label, FDA-style | card shown true | note shown true | bonferroni 674, bh-fdr 674, holm 674, by-fdr 674
+Autonomous multi-label, FDA-style | card shown true | note shown false | bonferroni 1,038, bh-fdr 884, holm 886, by-fdr 986
+Autonomous continuous (binned), FDA-style | card shown true | note shown false | bonferroni 120, bh-fdr 102, holm 102, by-fdr 112
+Autonomous prognostic, FDA-style | card shown true | note shown false | bonferroni 7,688, bh-fdr 6,735, holm 6,735, by-fdr 7,250
+Assistive prognostic, concordance endpoint, FDA-style | card shown true | note shown false | bonferroni 69,273, bh-fdr 56,656, holm 57,568, by-fdr 65,172
+Hybrid prognostic, concordance endpoint, FDA-style | card shown true | note shown false | bonferroni 146,486, bh-fdr 111,472, holm 115,136, by-fdr 132,060
+Autonomous multi-label, verification of a SaMD, FDA-style | card shown true | note shown false | bonferroni 426, bh-fdr 368, holm 372, by-fdr 416
+correction note: shown in 2 of 8 designs; in every one of them the four procedures give one Total: true; shown in a design whose Totals differ: 0; not shown in a design whose four Totals are equal: 0

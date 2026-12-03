@@ -1,0 +1,36 @@
+{
+  "note": "Design grid of validation study (c), fixed before any simulation was run (see protocol.md). style fda = one-sided alpha 0.025; cap = CAP-style with a gold reference, two-sided alpha 0.05 (the same one-sided statistic at z_0.975).",
+  "shares": {
+    "K3_equal": [0.3333333333, 0.3333333333, 0.3333333334],
+    "K3_skew": [0.6, 0.3, 0.1],
+    "K4_equal": [0.25, 0.25, 0.25, 0.25],
+    "K4_skew": [0.4, 0.3, 0.2, 0.1],
+    "K5_equal": [0.2, 0.2, 0.2, 0.2, 0.2],
+    "K5_skew": [0.35, 0.25, 0.2, 0.12, 0.08]
+  },
+  "designs": [
+    {"id": "F01", "style": "fda", "K": 3, "weights": "quadratic", "shares": "K3_equal", "model": "latent",  "kw": 0.80, "k0": 0.60, "power": 0.80, "eps": 0},
+    {"id": "F02", "style": "fda", "K": 3, "weights": "quadratic", "shares": "K3_skew",  "model": "latent",  "kw": 0.80, "k0": 0.60, "power": 0.90, "eps": 0},
+    {"id": "F03", "style": "fda", "K": 3, "weights": "linear",    "shares": "K3_equal", "model": "latent",  "kw": 0.70, "k0": 0.50, "power": 0.90, "eps": 0},
+    {"id": "F04", "style": "fda", "K": 3, "weights": "linear",    "shares": "K3_skew",  "model": "mixture", "kw": 0.80, "k0": 0.60, "power": 0.80, "eps": 0},
+    {"id": "F05", "style": "fda", "K": 3, "weights": "quadratic", "shares": "K3_equal", "model": "mixture", "kw": 0.70, "k0": 0.50, "power": 0.80, "eps": 0},
+    {"id": "F06", "style": "fda", "K": 4, "weights": "quadratic", "shares": "K4_equal", "model": "latent",  "kw": 0.70, "k0": 0.50, "power": 0.80, "eps": 0},
+    {"id": "F07", "style": "fda", "K": 4, "weights": "quadratic", "shares": "K4_skew",  "model": "latent",  "kw": 0.80, "k0": 0.60, "power": 0.90, "eps": 0},
+    {"id": "F08", "style": "fda", "K": 4, "weights": "linear",    "shares": "K4_equal", "model": "mixture", "kw": 0.80, "k0": 0.60, "power": 0.90, "eps": 0},
+    {"id": "F09", "style": "fda", "K": 4, "weights": "linear",    "shares": "K4_skew",  "model": "latent",  "kw": 0.70, "k0": 0.50, "power": 0.80, "eps": 0},
+    {"id": "F10", "style": "fda", "K": 4, "weights": "quadratic", "shares": "K4_skew",  "model": "mixture", "kw": 0.70, "k0": 0.50, "power": 0.90, "eps": 0},
+    {"id": "F11", "style": "fda", "K": 5, "weights": "quadratic", "shares": "K5_equal", "model": "latent",  "kw": 0.80, "k0": 0.60, "power": 0.90, "eps": 0},
+    {"id": "F12", "style": "fda", "K": 5, "weights": "quadratic", "shares": "K5_skew",  "model": "latent",  "kw": 0.70, "k0": 0.50, "power": 0.80, "eps": 0},
+    {"id": "F13", "style": "fda", "K": 5, "weights": "linear",    "shares": "K5_equal", "model": "latent",  "kw": 0.80, "k0": 0.60, "power": 0.80, "eps": 0},
+    {"id": "F14", "style": "fda", "K": 5, "weights": "linear",    "shares": "K5_skew",  "model": "mixture", "kw": 0.70, "k0": 0.50, "power": 0.90, "eps": 0},
+    {"id": "F15", "style": "fda", "K": 5, "weights": "quadratic", "shares": "K5_equal", "model": "mixture", "kw": 0.80, "k0": 0.60, "power": 0.80, "eps": 0},
+    {"id": "F16", "style": "fda", "K": 4, "weights": "quadratic", "shares": "K4_equal", "model": "latent",  "kw": 0.85, "k0": 0.75, "power": 0.90, "eps": 0},
+    {"id": "C01", "style": "cap", "K": 3, "weights": "quadratic", "shares": "K3_equal", "model": "latent",  "kw": 0.80, "k0": 0.65, "power": 0.80, "eps": 0},
+    {"id": "C02", "style": "cap", "K": 4, "weights": "quadratic", "shares": "K4_skew",  "model": "latent",  "kw": 0.75, "k0": 0.60, "power": 0.80, "eps": 0},
+    {"id": "C03", "style": "cap", "K": 5, "weights": "linear",    "shares": "K5_equal", "model": "mixture", "kw": 0.70, "k0": 0.55, "power": 0.90, "eps": 0},
+    {"id": "C04", "style": "cap", "K": 3, "weights": "linear",    "shares": "K3_skew",  "model": "mixture", "kw": 0.80, "k0": 0.65, "power": 0.80, "eps": 0},
+    {"id": "E01", "style": "fda", "K": 3, "weights": "quadratic", "shares": "K3_equal", "model": "latent",  "kw": 0.80, "k0": 0.60, "power": 0.80, "eps": 0.05},
+    {"id": "E02", "style": "fda", "K": 4, "weights": "quadratic", "shares": "K4_skew",  "model": "mixture", "kw": 0.70, "k0": 0.50, "power": 0.90, "eps": 0.05}
+  ],
+  "enriched_sensitivity": ["F01", "F02", "F07", "F11", "F12", "F10"]
+}

@@ -1,0 +1,12 @@
+# macOS Finder metadata
+.DS_Store
+# dependencies installed for the MCP server (mcp/) and the reproducibility scripts (reproducibility/)
+node_modules/
+reproducibility/package-lock.json
+# built by the MCP server's scripts (scripts/prepare_static.mjs, npm run build:catalog)
+/mcp/static/
+/mcp/catalog/
+# by-products of R and Python
+.Rhistory
+Rplots.pdf
+__pycache__/
