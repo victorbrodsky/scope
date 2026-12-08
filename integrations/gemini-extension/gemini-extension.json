@@ -1,6 +1,6 @@
 {
   "name": "scope-sample-size",
-  "version": "93.36.0",
+  "version": "93.37.0",
   "description": "Plan the sample size of pathology AI studies with the SCOPE calculator through its remote MCP server: Study design, inputs, Results with their intervals, the methods paragraph, the Limited-sample scenario, formulas, references and share links.",
   "mcpServers": {
     "scope": {

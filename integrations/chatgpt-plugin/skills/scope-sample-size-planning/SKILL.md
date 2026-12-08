@@ -5,7 +5,7 @@ license: CC-BY-SA-4.0
 compatibility: Needs the SCOPE MCP server (remote, Streamable HTTP, no sign-in) at https://samplesize.org/scope/mcp, or any copy of it.
 metadata:
   scope-version: "93.37"
-  scope-release: "446"
+  scope-release: "447"
   calculator: "https://samplesize.org/scope/"
 ---
 

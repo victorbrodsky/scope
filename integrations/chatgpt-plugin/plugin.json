@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "scope-sample-size",
-  "version": "93.36.0",
+  "version": "93.37.0",
   "description": "Plan the sample size of pathology AI studies with the SCOPE calculator: Study design, inputs, Results with their intervals, the methods paragraph, the Limited-sample scenario, formulas, references, share links and the JSON Download.",
   "author": {
     "name": "Victor Brodsky",
@@ -57,7 +57,7 @@
               "description": "Plan an FDA-style validation of a two-class classifier: the assistant confirms the Study design and the inputs, then reports the calculator's results.",
               "prompt": "I am validating an AI that classifies breast biopsies as benign or malignant for an FDA submission. I expect sensitivity and specificity of 0.95 and can accept a non-inferiority margin of 0.05. How many cases do I need?",
               "tools_triggered": "scope_list_study_designs, scope_get_inputs, scope_calculate",
-              "expected_behavior": "Proposes the Study design (Validation, Autonomous, Initial deployment, FDA-style, Single-label with two classes, Enriched, Sensitivity & Specificity) and asks the reviewer to confirm it, lists the defaults it keeps (alpha 0.025 one-sided, power 0.90, dropout 0.05, calibration set 0.10), then reports the Total cohort from the calculator (674 parts on SCOPE 93.36) with its 95% uncertainty interval and how it was computed, the other cards, the methods paragraph quoted verbatim and a share link. It computes no number itself."
+              "expected_behavior": "Proposes the Study design (Validation, Autonomous, Initial deployment, FDA-style, Single-label with two classes, Enriched, Sensitivity & Specificity) and asks the reviewer to confirm it, lists the defaults it keeps (alpha 0.025 one-sided, power 0.90, dropout 0.05, calibration set 0.10), then reports the Total cohort from the calculator (674 parts on SCOPE 93.37) with its 95% uncertainty interval and how it was computed, the other cards, the methods paragraph quoted verbatim and a share link. It computes no number itself."
             },
             {
               "description": "Limited-sample scenario (follow-up to the first case): a total budget is entered and the trade-off slider is explained.",
@@ -75,7 +75,7 @@
               "description": "Open and review a plan given as a share link.",
               "prompt": "My lab will verify a cleared HER2 slide classifier on consecutive cases, and about 15% of our cases are HER2-positive. Does this SCOPE plan suit that study? https://samplesize.org/scope/?input=H4sIAAAAAAAAEyWPwWoDMRBD_0VnbygNFOJ7j7n1B1zbuxmwZ4xnHChh_71Me5X0JPSCIr4HPBFxu16uH28I0IL4wngkrYh41kk75WQkvGnqBQFdiltpmbB0WYoAo058IIKYjFLzIvtpnstpbIc0J2VZlu6iEh-teir10f5RTrbmH9pXs6-qhohv4b3OKUwIyMJGvGTpvdpDircvXR0BY8rBokb5k8sQYodLbZa27Had-73apOzjVQfOAH96nr_MwBsbBgEAAA",
               "tools_triggered": "scope_open_plan",
-              "expected_behavior": "Opens the plan and reports that it opened exactly, its design (Verification of a SaMD, Autonomous, Estimation route (\"CAP-style\") assuming a gold-standard reference, Single-label, Natural prevalence) and its Total cohort (176 parts on SCOPE 93.36). Notes that the plan sets no input of its own, so sensitivity, specificity and the 0.5/0.5 class mix are SCOPE defaults; flags that the class mix does not match the reviewer's 15% HER2-positive cases and that a verification should use the manufacturer's claimed values; offers to recalculate with them. It does not call the plan optimal."
+              "expected_behavior": "Opens the plan and reports that it opened exactly, its design (Verification of a SaMD, Autonomous, Estimation route (\"CAP-style\") assuming a gold-standard reference, Single-label, Natural prevalence) and its Total cohort (176 parts on SCOPE 93.37). Notes that the plan sets no input of its own, so sensitivity, specificity and the 0.5/0.5 class mix are SCOPE defaults; flags that the class mix does not match the reviewer's 15% HER2-positive cases and that a verification should use the manufacturer's claimed values; offers to recalculate with them. It does not call the plan optimal."
             },
             {
               "description": "Show the live calculator and save the plan as a file.",
@@ -106,7 +106,7 @@
         "commerce_description": "This plugin does not sell products or process payments."
       },
       "publication": {
-        "release_notes": "First release: the SCOPE calculator 93.36 (release 446) through 14 read-only MCP tools and a planning skill."
+        "release_notes": "The SCOPE calculator 93.37 (release 447) through 14 read-only MCP tools and a planning skill."
       }
     }
   }
