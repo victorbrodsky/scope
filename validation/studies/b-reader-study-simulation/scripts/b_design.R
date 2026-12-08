@@ -1,5 +1,5 @@
 # Validation study (b), step 2: the design table. Applies the case-count rules of protocol section 2 with SCOPE's own values from the
-# frozen build (SCOPE 93.36) at the calibrated components. Uses no simulated study outcome.
+# frozen build (SCOPE 93.37) at the calibrated components. Uses no simulated study outcome.
 #   - page level (scripts/b_scope_page.js, minified build): the count the page plans when the inputs are typed into it, with the page's
 #     own report of that count. This count, capped at 600, is the case count of the cell.
 #   - function level (scripts/b_scope_predict.js, both builds): the count of the page's solver on the grid of even counts from 40 to 600
@@ -12,11 +12,11 @@
 suppressMessages({ library(MRMCaov); library(jsonlite) })
 here <- "validation/studies/b-reader-study-simulation"; source(file.path(here, "scripts/b_lib.R"))
 # the build under test: the frozen copies of the two calculator files, which must be the files of the freeze manifest
-FREEZE <- "validation/freeze"; VERSION <- "93.360"; NMIN <- 40; NMAX <- 600; STEP <- 2
-BUILDS <- c(min = file.path(FREEZE, "calculator-93.36/index.html"), src = file.path(FREEZE, "calculator-93.36/pathology-ai-sample-size-calculator.html"))
-man <- read.delim(file.path(FREEZE, "manifest-v93.360.tsv"), comment.char = "#", header = FALSE, col.names = c("sha256", "bytes", "path"), stringsAsFactors = FALSE)
+FREEZE <- "validation/freeze"; VERSION <- "93.370"; NMIN <- 40; NMAX <- 600; STEP <- 2
+BUILDS <- c(min = file.path(FREEZE, "calculator-93.37/index.html"), src = file.path(FREEZE, "calculator-93.37/pathology-ai-sample-size-calculator.html"))
+man <- read.delim(file.path(FREEZE, "manifest-v93.370.tsv"), comment.char = "#", header = FALSE, col.names = c("sha256", "bytes", "path"), stringsAsFactors = FALSE)
 SHA <- setNames(unname(tools::sha256sum(BUILDS)), names(BUILDS)); stopifnot(SHA[["min"]] == man$sha256[man$path == "index.html"], SHA[["src"]] == man$sha256[man$path == "pathology-ai-sample-size-calculator.html"])
-writeLines(c("# SHA-256 of the two builds of SCOPE 93.36 that this study measured: the frozen copies in freeze/calculator-93.36/, equal to freeze/manifest-v93.360.tsv", sprintf("%s  %s", SHA, basename(BUILDS))), file.path(here, "results/build-sha256.txt"))
+writeLines(c("# SHA-256 of the two builds of SCOPE 93.37 that this study measured: the frozen copies in freeze/calculator-93.37/, equal to freeze/manifest-v93.370.tsv", sprintf("%s  %s", SHA, basename(BUILDS))), file.path(here, "results/build-sha256.txt"))
 cal <- read.csv(file.path(here, "results/calibration-components.csv"), stringsAsFactors = FALSE); JS <- c(4, 5, 6, 10)
 comp <- function(sn, inf, J, hyp) { x <- cal[cal$structure == sn & cal$inference == inf & cal$hypothesis == hyp & (inf == "random" | cal$J == J), ]; stopifnot(nrow(x) == 1); x }
 node <- function(script, build, inF, keep) { st <- system2("node", c(file.path(here, "scripts", script), build, inF, keep)); stopifnot(st == 0); fromJSON(keep, simplifyVector = FALSE) }

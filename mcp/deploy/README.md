@@ -8,17 +8,31 @@ the calculator is at https://samplesize.org/scope/ and its MCP endpoint at https
 
 | Address | What | Served by |
 |:---|:---|:---|
-| `https://example.com/scope/` | the calculator (with `manual/`, `tour/`, `scope-release-notes.json`, `privacy.html`, `terms.html`, `llms.txt`) | Firebase Hosting (static files) |
+| `https://example.com/scope/` | the calculator (with `manual/`, `tour/`, `scope-release-notes.json`, `privacy.html`, `terms.html`, `llms.txt`, the share image `scope-homepage-og.png` and `icons/`: favicons, touch icons, web app manifest) | Firebase Hosting (static files) |
 | `https://example.com/llms.txt` | the same `llms.txt` at the site root | Firebase Hosting |
+| `https://example.com/favicon.ico`, `/apple-touch-icon.png`, `/apple-touch-icon-precomposed.png` | the icons that browsers and apps ask for by name at the site root (copies from `icons/`) | Firebase Hosting |
 | `https://example.com/`, `https://example.com/scope` | forwarded to `https://example.com/scope/` (302 for the root, a `redirects` rule of `firebase.json`; 301 without the slash, added by Hosting itself for a folder with an `index.html`) | Firebase Hosting |
 | `https://www.example.com/...` | forwarded with a 301 to `https://example.com/...`, path and query kept | Firebase Hosting (a redirect domain, added in the console) |
 | `https://example.com/scope/mcp` | the MCP endpoint for Claude and every other client (under the calculator's base path, so one address names both) | Cloud Run (Hosting rewrite) |
 | `https://example.com/scope/mcp/chatgpt` | the same server, with the view metadata ChatGPT expects | Cloud Run (Hosting rewrite of `/scope/mcp/**`) |
-| `https://example.com/healthz`, `/.well-known/openai-apps-challenge` | health; the ChatGPT domain challenge (env `OPENAI_APPS_CHALLENGE`) | Cloud Run |
+| `https://example.com/scope/healthz`, `/.well-known/openai-apps-challenge` | health; the ChatGPT domain challenge (env `OPENAI_APPS_CHALLENGE`) | Cloud Run |
+| `https://example.com/healthz` | not the health check: Google's front end, in front of Firebase Hosting and Cloud Run alike, answers the exact path `/healthz` with its own 404 before the site's rules are read, so the health check lives at the base path; `/healthz/` (with the slash) is a 301 to it | Google's front end |
 
-The calculator files are taken from the repository root at deploy time (`scripts/prepare_static.mjs`); `privacy.html` and `terms.html` come
-from `integrations/listing/privacy-policy.html` and `integrations/listing/terms-of-use.html`, and `llms.txt` from the repository root (a
-missing one is reported and not served). The calculator of 93.36 and later carries `window.SCOPE_API`; for an older
+The calculator files are taken at deploy time (`scripts/prepare_static.mjs`) from **the public repository's tree of the release**
+(`--public DIR`: its clone at the release tag, such as `~/Agent/scope`, or the folder `make_public_repo.py build` wrote), so that the site
+serves exactly the published files: the readable calculator and `tour/scope-tour.src.js` without comments, the release notes without
+build paths (#691, the owner's decision Q4). That tree's `index.html` must equal this repository's (the same release; the export never
+changes the minified build), and the staging lists the files that differ, which must be only the three the export sanitizes.
+`--from-dev` serves this development tree instead, for a test deployment. Only the files git tracks are staged from a checkout, so an
+untracked or ignored file (a compiled Python cache, a local note) is never served (#692). `privacy.html` and `terms.html` come
+from `integrations/listing/privacy-policy.html` and `integrations/listing/terms-of-use.html`, and `llms.txt` from the root of that tree (a
+missing one is reported and not served); the share images (`scope-homepage-og.png`, `manual/scope-manual-og.png`) and `icons/` come from
+this repository, which alone holds them (the public one does not, #691 Q5; made by `development-notes/site-assets/make_site_assets.py`
+and the owner). A page that names a file of its own site (its `og:image`, `twitter:image`, JSON-LD
+image, icons, manifest or canonical address) needs that file on these lists: `prepare_static.mjs` stops with an error when a staged page
+names one it did not stage, or one whose type or size differs from what the page's tags declare (`scripts/site_refs.mjs --staged`). The
+share image of 93.36 was named at `https://samplesize.org/scope/scope-homepage-og.png` and was not on the list: link previews showed no
+picture until it was added (2026-12-05). The calculator of 93.36 and later carries `window.SCOPE_API`; for an older
 build, `prepare_static.mjs` patches the staged copy when it is given a page patcher (`--patcher`). No `X-Frame-Options` header and no `frame-ancestors` policy is set anywhere, so assistants can show the
 calculator in their chat. The catalog (glossary, references, manual, release notes) is built inside the image by the Dockerfile
 (`node scripts/build_catalog.mjs`), not by the staging step.
@@ -29,21 +43,26 @@ Needs the Google Cloud CLI (`brew install --cask google-cloud-sdk`), the Firebas
 later. Sign-in is through the browser (`gcloud auth login`, `firebase login`); no key file is stored. Run it from the repository root:
 
 ```bash
-bash mcp/deploy/deploy-gcloud.sh --dry-run --project my-scope --domain example.com     # prints every command, runs none
-bash mcp/deploy/deploy-gcloud.sh --project my-scope --domain example.com --budget-usd 10
+bash mcp/deploy/deploy-gcloud.sh --from-dev --dry-run --project my-scope --domain example.com     # prints every command, runs none
+bash mcp/deploy/deploy-gcloud.sh --public ~/Agent/scope --project my-scope --domain example.com --budget-usd 10
 ```
 
 Run it on the released commit (for example `git checkout v93.360`): it prints the commit and its release tags, and it stops when a file
-it would serve (the calculator, the manual, the tour, the release notes, `llms.txt`, the listing pages, the server) differs from the
+it would serve (the calculator, the manual, the tour, the release notes, `llms.txt`, the listing pages, the share image, `icons/`, the server) differs from the
 commit, so the hosted copy is always the committed build (`--allow-dirty` overrides this).
 
 It asks for what you do not pass: project id (it offers to create one), billing (it says how to link a billing account when there is
 none), region (`us-central1`), domain, base path (`/scope`), service name (`scope-mcp`). It enables the Cloud Run, Artifact Registry,
 Cloud Build and Firebase Hosting APIs, grants the Compute Engine default service account the Cloud Run Builder role (a project created since 2024 builds with that account, which may lack the build permissions), stages the image and the hosting files, runs `gcloud run deploy --source` (Cloud Build builds the
-Dockerfile), adds Firebase to the project, writes `firebase.json` (rewrites `/scope/mcp`, `/scope/mcp/**`, `/healthz`, `/scope/healthz` and the challenge to the
-service; redirects the site root to `/scope/`; no rule for `/scope` itself, because Hosting matches a source without regard to its trailing slash, so such a rule would also catch `/scope/` and loop), runs `firebase deploy --only hosting`, prints the console steps and DNS
+Dockerfile), adds Firebase to the project, writes `firebase.json` (rewrites `/scope/mcp`, `/scope/mcp/**`, `/scope/healthz` and the challenge to the
+service; redirects the site root to `/scope/` and `/healthz/` to `/scope/healthz`; no rule for `/scope` itself, because Hosting matches a source without regard to its trailing slash, so such a rule would also catch `/scope/` and loop), runs `firebase deploy --only hosting`, prints the console steps and DNS
 records for the custom domain (and, for a domain without a subdomain, for `www.<domain>` as a redirect domain; `--no-www` leaves it out),
-and checks the result with curl (`/healthz` and an MCP `initialize` on both endpoints, the root and `www` forwarding, `/llms.txt`).
+and checks the result with curl (`/scope/healthz` and an MCP `initialize` on both endpoints, the root and `www` forwarding, `/llms.txt`) and with
+`node mcp/scripts/site_refs.mjs --live https://<domain><base>/ --root-icons --entry ...`: every address the page names on its own site is
+fetched as a browser and as Facebook's link-preview crawler (status 200, the right type, the declared size; the share image under 5 MB for X,
+with a warning over 600 KB for WhatsApp), the icons at the root, and the addresses people type (`https://<domain>/`, `http://<domain>/`,
+`https://<domain><base>`, `https://www.<domain>/`) followed redirect by redirect to the page and its share image; the script exits with
+status 1 when one fails (run that command again once a new domain is connected).
 
 | Option | Default | Meaning |
 |:---|:---|:---|
@@ -120,7 +139,19 @@ connected, then deploy again with the domain.
 
 ### Updating and removing
 
-Run the script again to deploy a new calculator build or server version. To remove: `gcloud run services delete scope-mcp --region
+Run the script again to deploy a new calculator build or server version. For a change to the site's files alone (the share image, the
+icons, the manual's tags), `--hosting-only` deploys Firebase Hosting and nothing else: no Cloud Run build, no API, IAM or budget step
+(pass the same `--project`, `--region`, `--domain`, `--base-path` and `--service`, which the rewrites name):
+
+```bash
+bash mcp/deploy/deploy-gcloud.sh --public ~/Agent/scope --hosting-only --yes --project scope-sample-size --region us-central1 --domain samplesize.org --base-path /scope --service scope-mcp
+```
+
+After a change of the share image, ask the link-preview services to read the page again (they keep a preview for days): Facebook's
+Sharing Debugger (https://developers.facebook.com/tools/debug/, "Scrape Again") and LinkedIn's Post Inspector
+(https://www.linkedin.com/post-inspector/); the other services read the page again on their own after a while.
+
+To remove: `gcloud run services delete scope-mcp --region
 us-central1`, `firebase hosting:disable --project <project>`, and delete the images in Artifact Registry.
 
 ## A virtual machine with Docker and Caddy

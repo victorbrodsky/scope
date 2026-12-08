@@ -22,7 +22,7 @@ the selection to the nearest available option and moves it back when the design 
 
 Ask: "Are you building or adapting the model, proving it works, or confirming a cleared product's claim in your lab?" The SaMD or IVD
 choice is a calculator design category, not a regulatory one: it sets different minimum-case floors (30 per class and 60 in total for
-a SaMD, a SCOPE convention; 50 positive, 50 negative and 100 in total for a binary IVD result, following CLSI EP12; 40 samples for a
+a SaMD, a SCOPE convention; 50 positive, 50 negative and 100 in total for a binary IVD result, following the 2008 edition of CLSI EP12 (its 2023 edition asks for at least 20 samples in all, which would give less precision where the minimum sets the count); 40 samples for a
 quantitative IVD result, following CLSI EP09c). In a training or fine-tuning phase, Mode, Timing, Style, the metric and the
 correction are hidden: the plan projects a learning curve to a target accuracy (Atarget), with no margin unit.
 

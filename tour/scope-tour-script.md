@@ -256,77 +256,77 @@ Stops whose page element is hidden for the current design are skipped automatica
 **Narration:** “There's even a note for patients, on why these numbers matter.”
 
 ## 36. §09 · References  `references`
-*Highlights:* §09 first references (link pulsed)  ·  *Audio:* 191.84–197.32 s (5.5 s)
+*Highlights:* §09 first references (link pulsed)  ·  *Audio:* 191.84–197.49 s (5.7 s)
 
-**Tooltip:** Over 430 numbered references, each followed by a link to the source (PubMed, DOI or publisher).
+**Tooltip:** Over 450 numbered references, each followed by a link to the source (PubMed, DOI or publisher).
 
-**Narration:** “Over four hundred thirty references, each linked to its source, back every method.”
+**Narration:** “Over four hundred fifty references, each linked to its source, back every method.”
 
 ## 37. §10 · Safety notice  `safety`
-*Highlights:* §10 Safety notice  ·  *Audio:* 197.84–203.85 s (6.0 s)
+*Highlights:* §10 Safety notice  ·  *Audio:* 198.01–204.03 s (6.0 s)
 
 **Tooltip:** S.C.O.P.E. is a planning aid. It does not replace review by a biostatistician, regulatory expert or laboratory director. Read this before relying on a result.
 
 **Narration:** “And remember: SCOPE supports planning, but doesn't replace a biostatistician's review.”
 
 ## 38. Back to the top  `backTop`
-*Highlights:* Back-to-top button + S.C.O.P.E. in the top bar  ·  *Audio:* 204.37–210.28 s (5.9 s)
+*Highlights:* Back-to-top button + S.C.O.P.E. in the top bar  ·  *Audio:* 204.54–210.46 s (5.9 s)
 
 **Tooltip:** Use this button, or tap **S.C.O.P.E.** in the top bar from anywhere, to return to the top of the page.
 
 **Narration:** “To jump back up, use this button… or tap SCOPE in the top bar, from anywhere.”
 
 ## 39. Diagnostic unit & save/load  `unitSave`
-*Highlights:* Diagnostic unit + body save/load buttons  ·  *Audio:* 210.80–218.04 s (7.2 s)
+*Highlights:* Diagnostic unit + body save/load buttons  ·  *Audio:* 210.98–218.22 s (7.2 s)
 
 **Tooltip:** The **diagnostic unit** sets what one sample means (part, slide, patch, cell, patient…). Presets pick the unit that fits the study. Beside it, **download** your whole setup as a file, or **upload** one to restore it.
 
 **Narration:** “The diagnostic unit sets what one sample means. Beside it, save your setup to a file, or load one.”
 
 ## 40. Release notes  `releaseNotes`
-*Highlights:* Release Notes (opened, then closed)  ·  *Audio:* 218.56–223.86 s (5.3 s)
+*Highlights:* Release Notes (opened, then closed)  ·  *Audio:* 218.74–224.04 s (5.3 s)
 
 **Tooltip:** Every version, newest first, with tagged fixes and features. The notes are large, so they load only when you open them and fold away with one click.
 
 **Narration:** “Release notes list every version, newest first, loading only when opened.”
 
 ## 41. Hide or show explanations  `annotations`
-*Highlights:* "?" annotations toggle (hides, then restores)  ·  *Audio:* 224.38–229.15 s (4.8 s)
+*Highlights:* "?" annotations toggle (hides, then restores)  ·  *Audio:* 224.56–229.32 s (4.8 s)
 
 **Tooltip:** This button hides most explanatory text for a compact view of just inputs and results. Tap it again to bring the explanations back.
 
 **Narration:** “This button hides the explanations for a compact view, and brings them back.”
 
 ## 42. Table of contents  `toc`
-*Highlights:* Menu → table of contents  ·  *Audio:* 229.67–232.15 s (2.5 s)
+*Highlights:* Menu → table of contents  ·  *Audio:* 229.84–232.33 s (2.5 s)
 
 **Tooltip:** The menu button opens this panel. Jump straight to any section; collapsed sections open automatically.
 
 **Narration:** “The menu opens the table of contents.”
 
 ## 43. Readability mode  `readability`
-*Highlights:* Readability mode button  ·  *Audio:* 232.67–240.14 s (7.5 s)
+*Highlights:* Readability mode button  ·  *Audio:* 232.85–240.31 s (7.5 s)
 
 **Tooltip:** Larger, higher-contrast text. It switches on automatically on phones. On bigger screens, turn it off to fit more on the page.
 
 **Narration:** “Readability mode enlarges text. It's on automatically on phones; turn it off on big screens to see more.”
 
 ## 44. Live confidence intervals  `liveCi`
-*Highlights:* Live CI button  ·  *Audio:* 240.66–243.98 s (3.3 s)
+*Highlights:* Live CI button  ·  *Audio:* 240.84–244.16 s (3.3 s)
 
 **Tooltip:** When on, the simulated ranges under each result keep updating in the background as you edit. Turn it off for snappier editing on slower devices.
 
 **Narration:** “Live intervals keep the ranges updating as you work.” (sent to ElevenLabs as “/laɪv/ intervals keep the ranges updating as you work.” so that “live” rhymes with “five”)
 
 ## 45. Save & load, here too  `tocSaveLoad`
-*Highlights:* Download / upload buttons in the menu  ·  *Audio:* 244.50–248.36 s (3.9 s)
+*Highlights:* Download / upload buttons in the menu  ·  *Audio:* 244.68–248.54 s (3.9 s)
 
 **Tooltip:** The same download and upload buttons. A setup is saved as a small, checksummed **JSON** file that records every input and the results.
 
 **Narration:** “Save and load are here too, as a small JSON file.”
 
 ## 46. Share a link  `shareLink`
-*Highlights:* Copy-link button  ·  *Audio:* 248.88–253.48 s (4.6 s)
+*Highlights:* Copy-link button  ·  *Audio:* 249.06–253.66 s (4.6 s)
 
 **Tooltip:** Copies a link that rebuilds this exact setup. Paste it into an email, chat or text message.
 **For Regulators:** Open a submitter's link or value-set file and confirm the same cohort and interval.
@@ -334,21 +334,21 @@ Stops whose page element is hidden for the current design are skipped automatica
 **Narration:** “Copy a link to your exact setup, for an email, chat, or text.”
 
 ## 47. User manual  `manual`
-*Highlights:* User manual link  ·  *Audio:* 254.00–259.03 s (5.0 s)
+*Highlights:* User manual link  ·  *Audio:* 254.18–259.21 s (5.0 s)
 
 **Tooltip:** The full manual opens in a new tab, with reading paths for students, pathologists, AI developers, biostatisticians and regulators.
 
 **Narration:** “The manual has reading paths for every role, from pathologist to regulator.”
 
 ## 48. Review before you share  `sharePreview`
-*Highlights:* "Review the shareable link parameters" (opened, then closed)  ·  *Audio:* 259.55–262.96 s (3.4 s)
+*Highlights:* "Review the shareable link parameters" (opened, then closed)  ·  *Audio:* 259.73–263.14 s (3.4 s)
 
 **Tooltip:** Lists exactly which values a shared link will carry, and copies that link too.
 
 **Narration:** “And you can preview exactly what a shared link contains.”
 
 ## 49. You're all set!  `finish`
-*Highlights:* "Where do I start?" callout with Show me!  ·  *Audio:* 263.48–269.19 s (5.7 s)
+*Highlights:* "Where do I start?" callout with Show me!  ·  *Audio:* 263.66–269.37 s (5.7 s)
 
 **Tooltip:** Replay the tour any time with **Show me!**. Now pick a preset and explore. Every number updates as you go.
 

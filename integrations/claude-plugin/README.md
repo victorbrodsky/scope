@@ -45,7 +45,7 @@ medical or regulatory advice. Have a biostatistician review a plan before the pr
 
 ## Support and terms
 
-Support: https://github.com/victorbrodsky/scope/issues. Terms of use: https://samplesize.org/scope/terms.html. Contact: {{CONTACT_EMAIL}}.
+Support: https://github.com/victorbrodsky/scope/issues. Terms of use: https://samplesize.org/scope/terms.html. Contact: victorbrodsky@gmail.com.
 
 ## License
 

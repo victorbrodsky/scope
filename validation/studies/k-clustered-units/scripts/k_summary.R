@@ -7,7 +7,7 @@
 pub <- 'validation'; dir <- file.path(pub, 'validation/k-clustered-units')
 d <- read.csv(file.path(dir, 'results', 'k-main.csv'), stringsAsFactors = FALSE); mech <- read.csv(file.path(dir, 'results', 'k-mechanisms.csv'), stringsAsFactors = FALSE)
 ex <- read.csv(file.path(dir, 'results', 'k-exact-known-rho.csv'), stringsAsFactors = FALSE); j <- read.csv(file.path(dir, 'results', 'k-joint.csv'), stringsAsFactors = FALSE)
-SV <- jsonlite::fromJSON(file.path(dir, 'results', 'scope-values.json'), simplifyVector = TRUE); stopifnot(SV$scopeVersion == '93.360')
+SV <- jsonlite::fromJSON(file.path(dir, 'results', 'scope-values.json'), simplifyVector = TRUE); stopifnot(SV$scopeVersion == '93.370')
 # Every simulated cell must have been run at the plan read from the page (results/scope-values.json): its parts and, in part 2, its units, n0 and
 # design effects (protocol, amendment of 2026-11-25). A cell whose plan differs stops the summary; it must be simulated again.
 first1 <- function(x) if (is.list(x)) x[[1]][1] else x[1]

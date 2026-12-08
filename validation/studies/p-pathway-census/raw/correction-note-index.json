@@ -28,7 +28,7 @@
   "cardShown": true,
   "noteShown": true,
   "noteText": "This design makes one claim at present, so the selected correction does not change the calculation. It applies when the design has several classes, labels, ranges or strata that each carry a claim, and it stays here when those counts change.",
-  "round": "r6"
+  "round": "r937"
  },
  {
   "design": "Autonomous single-label, FDA-style",
@@ -59,7 +59,7 @@
   "cardShown": true,
   "noteShown": true,
   "noteText": "This design makes one claim at present, so the selected correction does not change the calculation. It applies when the design has several classes, labels, ranges or strata that each carry a claim, and it stays here when those counts change.",
-  "round": "r6"
+  "round": "r937"
  },
  {
   "design": "Autonomous multi-label, FDA-style",
@@ -90,7 +90,7 @@
   "cardShown": true,
   "noteShown": false,
   "noteText": "",
-  "round": "r6"
+  "round": "r937"
  },
  {
   "design": "Autonomous continuous (binned), FDA-style",
@@ -121,7 +121,7 @@
   "cardShown": true,
   "noteShown": false,
   "noteText": "",
-  "round": "r6"
+  "round": "r937"
  },
  {
   "design": "Autonomous prognostic, FDA-style",
@@ -152,7 +152,7 @@
   "cardShown": true,
   "noteShown": false,
   "noteText": "",
-  "round": "r6"
+  "round": "r937"
  },
  {
   "design": "Assistive prognostic, concordance endpoint, FDA-style",
@@ -183,7 +183,7 @@
   "cardShown": true,
   "noteShown": false,
   "noteText": "",
-  "round": "r6"
+  "round": "r937"
  },
  {
   "design": "Hybrid prognostic, concordance endpoint, FDA-style",
@@ -214,7 +214,7 @@
   "cardShown": true,
   "noteShown": false,
   "noteText": "",
-  "round": "r6"
+  "round": "r937"
  },
  {
   "design": "Autonomous multi-label, verification of a SaMD, FDA-style",
@@ -245,6 +245,6 @@
   "cardShown": true,
   "noteShown": false,
   "noteText": "",
-  "round": "r6"
+  "round": "r937"
  }
 ]

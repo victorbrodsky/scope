@@ -12,6 +12,33 @@ The server receives only the planning values the assistant sends in a tool call,
 accounts or saved plans and does not log tool arguments. Never enter patient data. SCOPE plans studies; it is not medical or
 regulatory advice.
 
+## Add SCOPE in one or two clicks
+
+The same links as the "Add to my AI" panel of the calculator and its manual (make_install_links.py writes them).
+
+| Assistant | Action | Note |
+|:---|:---|:---|
+| Claude | [Add the connector](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=SCOPE&connectorUrl=https%3A%2F%2Fsamplesize.org%2Fscope%2Fmcp)<br>[or download the plugin](https://samplesize.org/scope/scope-sample-size-plugin.zip)<br>[and upload it](https://claude.ai/customize/plugins) | The connector form opens filled in: select Add. It brings SCOPE's skill too where Claude loads skills from connectors (beta; Pro, Max and Ultra plans). Or upload the plugin, which brings the connector and the skill together: Add, Upload plugin. |
+| Microsoft 365 Copilot (Cowork) | [Download the plugin](https://samplesize.org/scope/scope-sample-size-plugin.zip) | In Cowork: Customize, Plugins, Upload plugin (work accounts with a Microsoft 365 Copilot license; your administrator may need to allow it). |
+| ChatGPT | open [chatgpt.com/plugins](https://chatgpt.com/plugins), paste `https://samplesize.org/scope/mcp/chatgpt` | Select +, Add custom MCP server, paste the address, No authentication (plans that allow custom servers). |
+| Gemini | open [gemini.google.com/apps](https://gemini.google.com/apps), paste `https://samplesize.org/scope/mcp` | Settings, Connected apps, Add a custom app, paste the address (where Google offers custom apps). |
+| Grok | open [grok.com/connectors](https://grok.com/connectors), paste `https://samplesize.org/scope/mcp` | New Connector, Custom, paste the address. |
+| Perplexity | open [www.perplexity.ai/plugins](https://www.perplexity.ai/plugins), paste `https://samplesize.org/scope/mcp` | Add custom, Add MCP connector, paste the address, authentication None. |
+| Le Chat (Mistral) | open [chat.mistral.ai/connectors](https://chat.mistral.ai/connectors), paste `https://samplesize.org/scope/mcp` | Add Connector, Custom MCP Connector, paste the address, No authentication. |
+| GitHub Copilot (VS Code) | [Install in VS Code](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522scope%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fsamplesize.org%252Fscope%252Fmcp%2522%257D) | VS Code opens the server page: select Install. |
+| Grok Build (formerly Cursor) | Add to Grok Build: `cursor://anysphere.cursor-deeplink/mcp/install?name=scope&config=eyJ1cmwiOiJodHRwczovL3NhbXBsZXNpemUub3JnL3Njb3BlL21jcCJ9` | The app opens the server page: select Install. |
+| The skill alone (any assistant that loads Agent Skills) | [Download the skill](https://samplesize.org/scope/scope-sample-size-planning.zip) | Claude: Customize, Skills, Upload a skill. Copilot Cowork: Skills, Upload skill. It needs the connector to compute anything. |
+| VS Code Insiders | Install in VS Code Insiders: `vscode-insiders:mcp/install?%7B%22name%22%3A%22scope%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fsamplesize.org%2Fscope%2Fmcp%22%7D` |  |
+| LM Studio | Add to LM Studio: `lmstudio://add_mcp?name=scope&config=eyJ1cmwiOiJodHRwczovL3NhbXBsZXNpemUub3JnL3Njb3BlL21jcCJ9` |  |
+| Goose | Add to Goose: `goose://extension?url=https%3A%2F%2Fsamplesize.org%2Fscope%2Fmcp&type=streamable_http&id=scope&name=SCOPE&description=Sample-size%20planning%20for%20pathology%20AI%20studies` |  |
+| Kiro | [Add to Kiro](https://kiro.dev/launch/mcp/add?name=scope&config=%7B%22url%22%3A%22https%3A%2F%2Fsamplesize.org%2Fscope%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D) |  |
+| Claude Code | `claude mcp add --transport http --scope user scope https://samplesize.org/scope/mcp` | The server's skill comes with it (Claude Code 2.1.331 or later): /scope:scope-sample-size-planning. |
+| Codex | `codex mcp add scope --url https://samplesize.org/scope/mcp` |  |
+| Gemini CLI | `gemini mcp add --transport http --scope user scope https://samplesize.org/scope/mcp` |  |
+| Any other MCP client | `https://samplesize.org/scope/mcp` | Streamable HTTP, no sign-in. |
+
+A link that opens the calculator with this list shown, to send to a person: https://samplesize.org/scope/?add-skill
+
 ## What is in this folder
 
 | Folder or file | What it is | Used by |
@@ -34,9 +61,9 @@ copy that differs).
 
 | Host | How to connect | Tools | Live calculator in the chat | Skill |
 |:---|:---|:---|:---|:---|
-| Claude (web, desktop) | Custom connector by URL | All 14 | Where embedded sites are available: for a custom connector, after the person allows the calculator's origin (offered to some organizations); for a directory listing, only under a Verified listing that allows it. Otherwise the link. | Upload the skill, or use the plugin |
+| Claude (web, desktop) | Custom connector by URL | All 14 | Where embedded sites are available: for a custom connector, after the person allows the calculator's origin (offered to some organizations); for a directory listing, only under a Verified listing that allows it. Otherwise the link. | Delivered by the connector where Claude loads skills from connectors (Skills over MCP, beta: Pro, Max, Ultra); or upload the skill or the plugin |
 | Claude mobile apps | Connectors added on the web or desktop | All 14 | Not documented; the link always works | Through the account |
-| Claude Code | `claude mcp add`, or the plugin | All 14 | No (text and links) | In the plugin |
+| Claude Code | `claude mcp add`, or the plugin | All 14 | No (text and links) | Delivered by the server (Claude Code 2.1.331 or later), or in the plugin |
 | ChatGPT (web, desktop) | Custom MCP server, or the published plugin | All 14 | Yes, as an MCP App view, when the view's CSP lists the calculator's origin in `frameDomains` (the plugin review checks the iframe) | In the plugin |
 | Gemini CLI | The extension, or `gemini mcp add` | All 14 | No (text and links) | In the extension |
 | Gemini app | Developer Mode, custom MCP app | All 14 | Not documented | No |
@@ -188,7 +215,7 @@ To inspect the tools by hand, run the MCP Inspector (`npx @modelcontextprotocol/
 
 | Problem | What to do |
 |:---|:---|
-| The connector does not connect | Use the full URL with `/mcp`. Choose no authentication. Check the health page: the same host followed by `/healthz` returns `{"ok": true, ...}`. |
+| The connector does not connect | Use the full URL with `/mcp`. Choose no authentication. Check the health page: the connector's address with `/mcp` replaced by `/healthz` (for https://samplesize.org/scope/mcp, https://samplesize.org/scope/healthz) returns `{"ok": true, ...}`. |
 | The browser shows "Method not allowed" at the MCP URL | Expected: the endpoint accepts POST requests from MCP clients only. |
 | The assistant answers without SCOPE | Turn the connector on for the conversation and name it: "Use SCOPE to ...". |
 | A result says the interval is still computing | The Monte-Carlo planning interval takes longer than one call. Ask again with the same request after the wait it states; the server finishes it in the background. |

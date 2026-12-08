@@ -4,8 +4,8 @@
   "version": "93.36.0",
   "description": "Plan the sample size of pathology AI studies with the SCOPE calculator: Study design, inputs, Results with their intervals, the methods paragraph, the Limited-sample scenario, formulas, references, share links and the JSON Download.",
   "author": {
-    "name": "{{AUTHOR_NAME}}",
-    "email": "{{CONTACT_EMAIL}}",
+    "name": "Victor Brodsky",
+    "email": "victorbrodsky@gmail.com",
     "url": "https://samplesize.org/scope/"
   },
   "homepage": "https://samplesize.org/scope/",
@@ -26,7 +26,7 @@
         "displayName": "SCOPE Sample Size",
         "shortDescription": "Plan pathology AI study sizes",
         "longDescription": "SCOPE (S.C.O.P.E., Sample, Cadence, and Offset Parameter Estimator) is an open-source calculator that plans the sample size of pathology artificial-intelligence (AI) studies. With this plugin, ChatGPT uses the calculator itself: it opens the SCOPE page, makes the choices you agree on, and reports what the page computes.\n\nWhat it does: chooses the Study design with you (training, validation or local verification; autonomous, assistive or hybrid AI; FDA-style non-inferiority tests or CAP-style confidence-interval precision; single-label, multi-label, ordinal, continuous or time-to-event outputs; enriched or natural sampling); asks for the inputs that drive the size and keeps SCOPE's defaults for the rest; reports the Results (each card with its 95% interval and how it was computed) and the methods paragraph for a protocol; shows what a smaller sample can still support and how each trade-off slider moves; explains the formulas, glossary terms and references (AMA format, with links); makes share links and the JSON Download; opens and reviews a plan you give it; and summarizes the release notes and the manual. Where ChatGPT shows app views, it can open the live calculator in the chat.\n\nWho it is for: pathologists, laboratory directors, AI developers, biostatisticians and regulatory staff who plan or review a pathology AI study.\n\nLimits: SCOPE plans studies. It does not analyze collected data, diagnose patients or give medical or regulatory advice, and it does not decide whether your anticipated values are right for your study. Every number comes from the calculator; have a biostatistician review a plan before the protocol is final. It needs planning values only: never enter patient data or identifiers. No account or sign-in is needed, and the server keeps no saved plans. The calculator's code is released under AGPL-3.0-only and its documentation under CC BY-SA 4.0.",
-        "developerName": "{{AUTHOR_NAME}}",
+        "developerName": "Victor Brodsky",
         "category": "Education & Research",
         "capabilities": [
           "Choose the study design",

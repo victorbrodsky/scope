@@ -38,8 +38,8 @@ res <- do.call(rbind, out); res$mcse_size <- sqrt(res$size_sim*(1-res$size_sim)/
 res$z_size <- (res$size_sim - res$size_exact) / res$mcse_size; res$z_power <- (res$power_sim - res$power_exact) / res$mcse_power
 d0 <- dist(25, .90, .10, 10); d1 <- dist(25, .95, .10, 10); naive <- data.frame(rho=.10, parts=10, units=250, critical=235, size=sum(d0[236:length(d0)]), power=sum(d1[236:length(d1)]))
 
-# SCOPE 93.36: the page (FDA-style exact rule, two classes, 25 objects per part, Class clustering within parts = 1) and its exact clustered test
-sv <- jsonlite::fromJSON(file.path(pub, 'validation/k-clustered-units/results/scope-values.json'), simplifyVector=TRUE); stopifnot(sv$scopeVersion == '93.360')
+# SCOPE 93.37: the page (FDA-style exact rule, two classes, 25 objects per part, Class clustering within parts = 1) and its exact clustered test
+sv <- jsonlite::fromJSON(file.path(pub, 'validation/k-clustered-units/results/scope-values.json'), simplifyVector=TRUE); stopifnot(sv$scopeVersion == '93.370')
 pg <- sv$rows; pg <- pg[pg$claim == 'primary' & pg$rule == 'exact' & pg$cv_u == 0 & pg$rho_mix == 1, ]; pg <- pg[match(res$rho, pg$rho_u), ]; fx <- sv$singleClaim$exact; fx <- fx[match(res$rho, fx$rho), ]
 stopifnot(!anyNA(pg$rho_u), !anyNA(fx$rho), pg$n0 == 231, pg$crit0 == 217, abs(pg$Du - res$D_u) < 1e-9, pg$partsOneClass == res$parts_scope_plan, abs(pg$D - res$parts_scope_plan * 25 / 231) < 1e-9,   # the page's design effect and parts for one class
   fx$parts == res$parts_exact, fx$critical == res$critical, abs(fx$size - res$size_exact) < 1e-9, abs(fx$power - res$power_exact) < 1e-9)                                            # SCOPE's exact clustered test = the R values

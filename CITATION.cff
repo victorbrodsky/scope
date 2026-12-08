@@ -18,10 +18,21 @@ authors:
     given-names: Victor
     orcid: "https://orcid.org/0009-0008-7554-4391"
 license: AGPL-3.0-only
-version: "93.36"
-date-released: "2026-12-03"
+version: "93.37"
+date-released: "2026-12-08"
 url: "https://samplesize.org/scope/"
 repository-code: "https://github.com/victorbrodsky/scope"
+doi: "10.5281/zenodo.24771970"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24771970"
+    description: "All versions of S.C.O.P.E. archived on Zenodo (resolves to the newest)"
+  - type: doi
+    value: "10.5281/zenodo.24892167"
+    description: "Version 93.37 on Zenodo"
+  - type: doi
+    value: "10.5281/zenodo.24771971"
+    description: "Version 93.36, archived on Zenodo on 2026-12-03"
 keywords:
   - pathology
   - artificial intelligence

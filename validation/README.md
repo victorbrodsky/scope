@@ -1,6 +1,6 @@
 # Validation: SCOPE compared with other software, with published values and with simulation
 
-This folder holds the scripts and the data of the validation of SCOPE 93.36 that the paper reports, in two parts:
+This folder holds the scripts and the data of the validation of SCOPE 93.37 that the paper reports, in two parts:
 
 - **The comparisons** (`scripts/`, `results/`, `reference-inputs/`): SCOPE's values compared with other tools (R packages, base R
   code written from the definition of each method, the iMRMC program of the US Food and Drug Administration, pROC) and with the
@@ -9,7 +9,7 @@ This folder holds the scripts and the data of the validation of SCOPE 93.36 that
   against the power, type I error and coverage they deliver, and every pathway of the Study design section. Each study folder has its
   own README.
 
-It holds numbers, citations, and our own code and text only. The results were produced on the frozen release of SCOPE 93.36: study c, study c2, study d, study d2, study d3, study g, study k, study p, the worked examples, the comparisons L3 (registration round r6, readable build SHA-256 `af45e6a915097546f9d5e6563dee278c0a62e1528b221b284e992824460b7278`; the release of this repository); study b, study e, study q, study t, the comparisons L1, the comparisons L2 (registration round final, readable build SHA-256 `862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341`). A study of an earlier round was not run again because the later build moves none of the numbers it reports; page texts that a study captured only for the record (the Results and methods paragraphs stored by the comparisons L1) show the wording of the build it read. Each result file and run record names the SHA-256 of the build it read.
+It holds numbers, citations, and our own code and text only. The results were produced on the frozen release of SCOPE 93.37: study c, study c2, study d, study d2, study d3, study g, study k, study p, the worked examples, the comparisons L3 (registration round r6, readable build SHA-256 `af45e6a915097546f9d5e6563dee278c0a62e1528b221b284e992824460b7278`; the release of this repository); study b, study e, study q, study t, the comparisons L1, the comparisons L2 (registration round final, readable build SHA-256 `862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341`). A study of an earlier round was not run again because the later build moves none of the numbers it reports; page texts that a study captured only for the record (the Results and methods paragraphs stored by the comparisons L1) show the wording of the build it read. Each result file and run record names the SHA-256 of the build it read.
 The calculator files of this repository differ from the build of the latest round only in their site and repository addresses and in
 the comments removed from the readable source, so a re-run reads the same values; the scripts check the version, not the file's SHA-256.
 
@@ -54,7 +54,7 @@ registry of the SHA-256 values and the tag.
 | `validation/q-remaining-pathways/protocol.md` | `542df4372ff7e013b02b4e7fc7646b2378d7f23c6ae38b1df0062c689a08902c` | [`validation/studies/q-remaining-pathways/protocol.md`](studies/q-remaining-pathways/protocol.md) |
 | `validation/t-training-pathways/protocol.md` | `5ed691d0d58f1def5dc18cc84ee4c158fc8b1b24a64a78da03f2ee8fd99b0536` | [`validation/studies/t-training-pathways/protocol.md`](studies/t-training-pathways/protocol.md) |
 
-The archive: https://doi.org/10.5281/zenodo.24771971.
+The archive: https://doi.org/10.5281/zenodo.24771970.
 
 ## The comparisons
 
@@ -151,7 +151,7 @@ node validation/scripts/browser653.js
 Each browser script opens the readable and the minified build with `?liveci=0` and no network, calls the page's own functions,
 asserts that the two builds return the same values to the last bit, and writes its JSON file. `scripts/estimator.js` reads
 `results/estimator-components.csv`; `scripts/browser653.js` reads `results/imrmc-components-for-scope.json`. The scripts check that
-the page is SCOPE 93.36: to re-run them on that release, check out its tag (`git checkout v93.360`).
+the page is SCOPE 93.37: to re-run them on that release, check out its tag (`git checkout v93.370`).
 
 **2. The other tools and the comparisons** (R 4.6.1; the packages and versions of the original run: binom 1.1-2, gsDesign 3.11.0, iMRMC 2.1.0, jsonlite 2.0.0, kappaSize 1.2, MRMCaov 0.3.1, mvtnorm 1.4-2, pmsampsize 1.1.3, pmvalsampsize 0.1.0, PowerTOST 1.5-7, presize 0.3.11, pROC 1.19.1, RJafroc 2.1.2, spc 0.7.2):
 
@@ -187,7 +187,7 @@ source; no text, table or figure of a source is reproduced. The papers:
 - Smith BJ, Hillis SL. Multi-reader multi-case analysis of variance software for diagnostic performance comparison of imaging modalities. *Proc SPIE Int Soc Opt Eng*. 2020;11316:113160K. doi:10.1117/12.2549075. [https://doi.org/10.1117/12.2549075](https://doi.org/10.1117/12.2549075)
 - Archer L, Snell KIE, Ensor J, Hudda MT, Collins GS, Riley RD. Minimum sample size for external validation of a clinical prediction model with a continuous outcome. *Stat Med*. 2021;40(1):133-146. doi:10.1002/sim.8766. [https://doi.org/10.1002/sim.8766](https://doi.org/10.1002/sim.8766)
 - Riley RD, Snell KIE, Ensor J, et al. Minimum sample size for developing a multivariable prediction model: Part I - continuous outcomes. *Stat Med*. 2019;38(7):1262-1275. doi:10.1002/sim.7993. [https://doi.org/10.1002/sim.7993](https://doi.org/10.1002/sim.7993)
-- Riley RD, Snell KI, Ensor J, et al. Minimum sample size for developing a multivariable prediction model: PART II - binary and time-to-event outcomes. *Stat Med*. 2019;38(7):1276-1296. doi:10.1002/sim.7992. [https://doi.org/10.1002/sim.7992](https://doi.org/10.1002/sim.7992)
+- Riley RD, Snell KIE, Ensor J, et al. Minimum sample size for developing a multivariable prediction model: Part II - binary and time-to-event outcomes. *Stat Med*. 2019;38(7):1276-1296. doi:10.1002/sim.7992. [https://doi.org/10.1002/sim.7992](https://doi.org/10.1002/sim.7992)
 - Riley RD, Ensor J, Snell KIE, et al. Calculating the sample size required for developing a clinical prediction model. *BMJ*. 2020;368:m441. doi:10.1136/bmj.m441. [https://doi.org/10.1136/bmj.m441](https://doi.org/10.1136/bmj.m441)
 - Riley RD, Debray TPA, Collins GS, et al. Minimum sample size for external validation of a clinical prediction model with a binary outcome. *Stat Med*. 2021;40(19):4230-4251. doi:10.1002/sim.9025. [https://doi.org/10.1002/sim.9025](https://doi.org/10.1002/sim.9025)
 - Rotondi MA, Donner A. A confidence interval approach to sample size estimation for interobserver agreement studies with multiple raters and outcomes. *J Clin Epidemiol*. 2012;65(7):778-784. doi:10.1016/j.jclinepi.2011.10.019. [https://doi.org/10.1016/j.jclinepi.2011.10.019](https://doi.org/10.1016/j.jclinepi.2011.10.019)

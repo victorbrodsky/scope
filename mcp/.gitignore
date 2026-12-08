@@ -3,5 +3,7 @@ node_modules/
 catalog/
 # a local patched copy of the calculator (scripts/prepare_static.mjs)
 static/
+# a staged copy of integrations/skills/ for a local image build (docker-compose); the original stays in integrations/
+skills/
 *.log
 .DS_Store

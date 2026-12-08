@@ -1,10 +1,10 @@
-# SCOPE 93.36: Riley 2021 eq 11 (C statistic, Newcombe standard error) and eq 13 (standardized net benefit). Four values per example: the
+# SCOPE 93.37: Riley 2021 eq 11 (C statistic, Newcombe standard error) and eq 13 (standardized net benefit). Four values per example: the
 # value printed in the paper, pmvalsampsize 0.1.0, an R evaluation of the two formulas (with the package's rounding and with unrounded
 # values), and SCOPE's own functions read from the page (results/browser.json: scope_page at z = 1.959964 and an unrounded standard error,
 # as the page computes; scope_matched at the source's z = 1.96 and standard error 0.051).
 # Run from the repository root:  Rscript validation/scripts/v9330_cstat_nb_reproduce.R
 suppressMessages({library(pmvalsampsize); library(jsonlite)})
-S <- fromJSON('validation/results/browser.json', simplifyVector=FALSE); stopifnot(identical(S[[1]]$version, '93.360'), identical(toJSON(S[[1]][c('cstat','nb')]), toJSON(S[[2]][c('cstat','nb')])))
+S <- fromJSON('validation/results/browser.json', simplifyVector=FALSE); stopifnot(identical(S[[1]]$version, '93.370'), identical(toJSON(S[[1]][c('cstat','nb')]), toJSON(S[[2]][c('cstat','nb')])))
 z <- qnorm(0.975)
 seC2 <- function(C, n, phi) C*(1-C)*(1 + (n/2-1)*(1-C)/(2-C) + (n/2-1)*C/(1+C))/(as.numeric(n)^2*phi*(1-phi))
 nC_exact <- function(C, phi, width, zz=z){ n <- 2; while(2*zz*sqrt(seC2(C,n,phi)) > width) n <- n+1; n }

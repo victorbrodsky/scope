@@ -1,4 +1,4 @@
-// Validation study (d3), step 1: read SCOPE's AUROC plans for each design of the protocol from the frozen build (SCOPE 93.36, sixth build).
+// Validation study (d3), step 1: read SCOPE's AUROC plans for each design of the protocol from the frozen build (SCOPE 93.37, sixth build).
 // For each design: set the Study-design radios and the inputs through the page, calculate, wait until the simulation of the planned
 // interval has left "pending" (CAP style), and record what SCOPE publishes: the evaluable counts, the total, and for a CAP-style design the
 // claim of the planned interval (count, cases, the multipliers q_U and q_L, the half-width at the anticipated AUROC). Both builds are read and
@@ -65,7 +65,7 @@ async function runDesign(browser, build, d) {
     const ONLY = (process.env.D3_ONLY || '').split(',').filter(Boolean);
     for (const d of D.filter(x => !ONLY.length || ONLY.includes(x.id))) {
       const r = {};
-      for (const b of Object.keys(FILE)) { r[b] = await runDesign(browser, FILE[b], d); assert.equal(r[b].version, '93.360'); assert.deepEqual(r[b].pageErrors, []); }
+      for (const b of Object.keys(FILE)) { r[b] = await runDesign(browser, FILE[b], d); assert.equal(r[b].version, '93.370'); assert.deepEqual(r[b].pageErrors, []); }
       const strip = (o) => { const c = JSON.parse(JSON.stringify(o)); delete c.pageErrors; return c; };
       // parity compares values, not the order of the keys; where the builds differ, the paths of the differing values are stored with both values
       const diff = []; const walk = (a, b, p) => { if (JSON.stringify(a) === JSON.stringify(b)) return; if (a && b && typeof a === 'object' && typeof b === 'object') { for (const k of new Set([...Object.keys(a), ...Object.keys(b)])) walk(a[k], b[k], p + '.' + k); } else diff.push({ path: p, minified: a === undefined ? null : a, readable: b === undefined ? null : b }); };

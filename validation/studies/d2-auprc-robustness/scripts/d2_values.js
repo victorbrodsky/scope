@@ -1,4 +1,4 @@
-// Validation study (d2), step 1: read SCOPE's plan for each design of the protocol from the frozen build (SCOPE 93.36, sixth build).
+// Validation study (d2), step 1: read SCOPE's plan for each design of the protocol from the frozen build (SCOPE 93.37, sixth build).
 // For each design: set the Study-design radios and the inputs through the page, calculate, wait until the simulation of the planned test
 // or interval has left "pending", and record the claim SCOPE publishes (count, cases, critical value or multipliers, the stated power,
 // type I error, half-width and coverage), the evaluable counts and the methods paragraph. Both builds are read and compared (parity of
@@ -61,7 +61,7 @@ async function runDesign(browser, build, d) {
     for (const b of Object.keys(FILE)) res.builds[b] = { sha256: crypto.createHash('sha256').update(fs.readFileSync(path.resolve(FILE[b]))).digest('hex') };
     for (const d of D) {
       const r = {};
-      for (const b of Object.keys(FILE)) { r[b] = await runDesign(browser, FILE[b], d); assert.equal(r[b].version, '93.360'); assert.deepEqual(r[b].pageErrors, []); }
+      for (const b of Object.keys(FILE)) { r[b] = await runDesign(browser, FILE[b], d); assert.equal(r[b].version, '93.370'); assert.deepEqual(r[b].pageErrors, []); }
       const strip = (o) => { const c = JSON.parse(JSON.stringify(o)); delete c.pageErrors; return c; };
       // parity compares values, not the order in which the two builds wrote the keys of an object; where the builds differ, the paths of
       // the differing values are stored with both values

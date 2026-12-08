@@ -1,4 +1,4 @@
-// SCOPE 93.36: the values that the comparison scripts read from the calculator, computed with the page's own functions in Chromium on the
+// SCOPE 93.37: the values that the comparison scripts read from the calculator, computed with the page's own functions in Chromium on the
 // readable and on the compressed build; the two builds must agree to the last bit (asserted).
 // Families: Wilson planning, exact binomial designs, reader-study power (Hillis approximation, as RJafroc), prediction-model development,
 // t interval and t test for a mean, two one-sided tests, CUSUM and EWMA run lengths, the balanced-accuracy score test (large-sample count
@@ -95,7 +95,7 @@ const state = (page) => page.evaluate(() => ({ inputs: readInputs(), n: document
       r.wilsonDense = []; for (const W of [.05]) for (let k = 50; k <= 99; k++) { const pp = k / 100, z = normInv(.975); r.wilsonDense.push({ p: pp, W, n: Math.ceil(_v9308_wilsonHalfWidthN(pp, W, z)) }); }
       r.ui = { initial: { inputs: readInputs(), n: document.getElementById('nTotal').textContent, results: document.getElementById('section-04').innerText, methods: document.getElementById('section-05').innerText } }; return r;
     });
-    assert.equal(out.version, '93.360', 'the build is not SCOPE 93.36');
+    assert.equal(out.version, '93.370', 'the build is not SCOPE 93.37');
     out.sha256 = crypto.createHash('sha256').update(fs.readFileSync(path.resolve(build))).digest('hex');
     // the three statistical styles of the page as it opens, then the Assistive default
     await page.locator('label:has(input[name="style"][value="fda"])').click(); await page.waitForFunction(() => readInputs().style === 'fda', null, { timeout: T }); await settle(page);

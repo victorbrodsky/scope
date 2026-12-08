@@ -60,25 +60,25 @@
 
 | Design | Planning inputs drawn | The page's own 500-draw run (s) | 5,000 draws of the Total alone (s) | Basis |
 |---|---:|---:|---:|---|
-| Se/Sp, CAP-style, imperfect reference (default page) | 5 | 7 | 19 | measured over 5,000 draws |
-| Se/Sp, FDA-style | 3 | 7 | 22 | measured over 5,000 draws |
-| MCC, FDA-style | 3 | 114 | 72 | measured over 5,000 draws |
-| AUROC, CAP-style, gold reference | 2 | 7 | 23 | measured over 5,000 draws |
-| Multi-label Se/Sp (page defaults) | 5 | 6 | 23 | measured over 5,000 draws |
-| Ordinal weighted kappa (Gleason preset) | 2 | 20 | 21 | measured over 5,000 draws |
-| Continuous binned agreement (Ki-67 breast preset) | 3 | 27 | 63 | measured over 5,000 draws |
-| Continuous, Pearson correlation | 2 | 15 | 16 | measured over 5,000 draws |
-| Continuous, calibration and R² | 3 | 5 | 28 | measured over 5,000 draws |
-| Prognostic validation (prostate preset) | 7 | 71 | 61 | measured over 5,000 draws |
-| Assistive reader study, Se/Sp, six readers | 9 | 87 | 67 | measured over 5,000 draws |
-| Hybrid workflow, Se/Sp (default Hybrid page) | 11 | 128 | 72 | measured over 5,000 draws |
-| Fine-tuning of a pathology foundation model | 4 | 6 | 17 | measured over 5,000 draws |
-| Prognostic training set (page defaults, training on whole-slide images) | 6 | 12 | 34 | measured over 5,000 draws |
-| Periodic check, ordinal (ER preset) | 2 | 40 | 25 | measured over 5,000 draws |
-| Periodic check, Se/Sp (prostate detection preset) | 3 | 13 | 29 | measured over 5,000 draws |
-| Objects inside a part: FDA-style Se/Sp, 25 per part, within-part correlation 0.10 | 3 | 58 | 45 | measured over 5,000 draws |
-| Objects inside a part: FDA-style Se/Sp, 25 per part, within-part correlation 0.40 | 3 | 53 | 35 | measured over 5,000 draws |
-| Objects inside a part: as the row above, two parts per patient, part-level design effect 1.5 | 4 | 48 | 36 | measured over 5,000 draws |
+| Se/Sp, CAP-style, imperfect reference (default page) | 5 | 3 | 16 | measured over 5,000 draws |
+| Se/Sp, FDA-style | 3 | 3 | 18 | measured over 5,000 draws |
+| MCC, FDA-style | 3 | 63 | 64 | measured over 5,000 draws |
+| AUROC, CAP-style, gold reference | 2 | 2 | 18 | measured over 5,000 draws |
+| Multi-label Se/Sp (page defaults) | 5 | 2 | 16 | measured over 5,000 draws |
+| Ordinal weighted kappa (Gleason preset) | 2 | 8 | 18 | measured over 5,000 draws |
+| Continuous binned agreement (Ki-67 breast preset) | 3 | 13 | 58 | measured over 5,000 draws |
+| Continuous, Pearson correlation | 2 | 9 | 18 | measured over 5,000 draws |
+| Continuous, calibration and R² | 3 | 2 | 17 | measured over 5,000 draws |
+| Prognostic validation (prostate preset) | 7 | 36 | 51 | measured over 5,000 draws |
+| Assistive reader study, Se/Sp, six readers | 9 | 52 | 61 | measured over 5,000 draws |
+| Hybrid workflow, Se/Sp (default Hybrid page) | 11 | 65 | 71 | measured over 5,000 draws |
+| Fine-tuning of a pathology foundation model | 4 | 2 | 15 | measured over 5,000 draws |
+| Prognostic training set (page defaults, training on whole-slide images) | 6 | 4 | 22 | measured over 5,000 draws |
+| Periodic check, ordinal (ER preset) | 2 | 18 | 20 | measured over 5,000 draws |
+| Periodic check, Se/Sp (prostate detection preset) | 3 | 3 | 22 | measured over 5,000 draws |
+| Objects inside a part: FDA-style Se/Sp, 25 per part, within-part correlation 0.10 | 3 | 19 | 26 | measured over 5,000 draws |
+| Objects inside a part: FDA-style Se/Sp, 25 per part, within-part correlation 0.40 | 3 | 23 | 27 | measured over 5,000 draws |
+| Objects inside a part: as the row above, two parts per patient, part-level design effect 1.5 | 4 | 28 | 26 | measured over 5,000 draws |
 
 **Table E. The intervals beside the other counts.** After the page's own 500-draw run, every interval printed beside a count other than the Total (the Results cards, their copies in the sticky bar and the rows of the per-stratum table) was recomputed from draws 1 to 500 of the page's sequence by the rule the page applies to that card: (a) a card computed from the number on the Total card takes its share of that number times the printed limits of the Total; (b) any other card scaled from the Total takes its share of the rounded-up Total times the limits of the Total's draws; (c) a card whose own quantity each draw records takes the 2.5% and 97.5% points of that quantity over the draws. "Records" are the limits the page keeps for the card's quantity in the result it publishes (`confidenceIntervals.sampleSize`). Intervals of quantities that are not counts (a power, a half-width, a margin, a reader-averaging factor) are not part of the check.
 

@@ -109,10 +109,10 @@ re_same = [r for r in reopen if r.get('same')]
 
 L = []
 A = L.append
-A('# Pathway census of SCOPE 93.36: results')
+A('# Pathway census of SCOPE 93.37: results')
 A('')
 sha = lambda d, role: (d.get(role) or {}).get('sha256', '?')
-A(f'Build under test: SCOPE 93.36 (tag `v93.360`, `SCOPE_VERSION` "{", ".join(st.get("versions", []))}"), the frozen copies in `freeze/calculator-93.36/`: `index.html` (minified; SHA-256 `{sha(builds, "minified")}`) for the walk and `pathology-ai-sample-size-calculator.html` (readable; SHA-256 `{sha(builds, "readable")}`) for the comparison (`raw/builds-read.json`). Every number below is read from the files of this folder; `protocol.md` states the checks and their criteria, and `README.md` describes the method and how to re-run it. The census reads the page; nothing is simulated, so no number carries Monte Carlo error.')
+A(f'Build under test: SCOPE 93.37 (tag `v93.370`, `SCOPE_VERSION` "{", ".join(st.get("versions", []))}"), the frozen copies in `freeze/calculator-93.37/`: `index.html` (minified; SHA-256 `{sha(builds, "minified")}`) for the walk and `pathology-ai-sample-size-calculator.html` (readable; SHA-256 `{sha(builds, "readable")}`) for the comparison (`raw/builds-read.json`). Every number below is read from the files of this folder; `protocol.md` states the checks and their criteria, and `README.md` describes the method and how to re-run it. The census reads the page; nothing is simulated, so no number carries Monte Carlo error.')
 n_reread = st.get('pathways_re_read_later', 0)
 rr_ = st.get('re_read') or {}
 cl_chart = jl('clean-signatures-chart.json') or []
@@ -137,6 +137,20 @@ for _rs in st.get('rounds') or []:   # the census brought to the build of a late
     _ap = (applyres.get('round') or {}).get(_rid) or []
     _and = lambda xs: xs[0] if len(xs) == 1 else ', '.join(xs[:-1]) + ' and ' + xs[-1]
     A('')
+    if _rr.get('reproduction'):   # a later release reading every pathway again (tools/census_r937.py of the 93.37 package): not a registration round
+        _subset = len(rows) != _rs['re_read']
+        A(f'**Release {_rr.get("release", "?")}' + (', its final build' if _subset else ': every pathway read again') + f'** (a reproduction of the census on that release, not a registration round: the targets, '
+          + ('the walk' if _subset else 'the walk and every check') + ' were run unchanged, and the protocol was not registered again): '
+          + f'`index.html` SHA-256 `{sha(_bd, "minified")}` and `pathology-ai-sample-size-calculator.html` SHA-256 `{sha(_bd, "readable")}` (`raw/builds-read-{_rid}.json`). '
+          + ((f'All {_rs["re_read"]:,} pathways were read again on it' if len(rows) == _rs['re_read'] else f'The {_rs["re_read"]:,} pathways that match ' + '; '.join('`%s`' % x for x in _rr.get('selectors', [])) + (f' ({_rr["why"]})' if _rr.get('why') else '') + ' were read again on it')
+             + f' (`raw/walk-minified-{_rid}.jsonl`); their rows in `pathway-census.csv` (column `read_round`) and every count below use that reading. ')
+          + ((f'{_rs["changed_rows"]:,} of them differ from their previous reading, in ' + _and([f'{_nm.get(k, k)} ({v:,})' for k, v in sorted(_cf.items(), key=lambda kv: -kv[1])]) + ' (`census-stats.json`, `rounds`)') if _rs.get('changed_rows') else 'None of them differs from its previous reading')
+          + (f'; {_rs["unreachable_or_on_another_state"]} targets were not reached' if _rs.get('unreachable_or_on_another_state') else '') + '. '
+          + ((f'The readable-build sample\'s {(_bc.get("readable_read_on") or {}).get(_rid, 0)} pathways of this selection were read again on it too; the other checks of the study were not repeated for this layer '
+              + '(they were made on the build of the previous layer, and none of them reads what the changes of this build touch).') if not _rr.get('checks_on_this_build') else
+             (f'The checks below were made on that build: the comparison between the builds ({(_bc.get("readable_read_on") or {}).get(_rid, 0)} of {_bc.get("compared", 0)} pathways), the fresh page ({_mk(fresh)} of {len(fresh)}), the saved plans ({_mk(reopen)} of {len(reopen)} reopened, {len(_ap)} applied by the project tool), '
+              + f'the hidden radios ({_mk(hid)} of {len(hid)} cases), the note under the correction card ({_mk(_cn)} of {len(_cn)} designs) and the design texts ({_mk(list(texts.values()))} of {len(texts)} designs).')))
+        continue
     A(('**DEVELOPMENT TEST, NOT RESULTS** (a subset, `raw/%s-refresh.json`). ' % _rid if _rr.get('development_run') else '')
       + f'**The build of registration round `{_rid}`** (the deviation of {_rr.get("deviation", "?")} in `protocol.md`): `index.html` SHA-256 `{sha(_bd, "minified")}` and '
       + f'`pathology-ai-sample-size-calculator.html` SHA-256 `{sha(_bd, "readable")}` (`raw/builds-read-{_rid}.json`). The {_rs["re_read"]:,} pathways that match '

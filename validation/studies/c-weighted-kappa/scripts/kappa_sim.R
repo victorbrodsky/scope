@@ -234,7 +234,7 @@ checks <- function(sv, des) {
 # ---------- main ----------
 sv <- fromJSON(Sys.getenv("SCOPE_VALUES", file.path(RES, "scope-values.json")), simplifyVector = FALSE)   # SCOPE_VALUES: another file, for code tests only
 des <- fromJSON(file.path(DIR, "scripts", "designs.json"), simplifyVector = FALSE)
-stopifnot(all(sapply(sv$designs, function(s) identical(as.character(s$version), "93.360"))))
+stopifnot(all(sapply(sv$designs, function(s) identical(as.character(s$version), "93.370"))))
 stopifnot(all(sapply(sv$designs, function(s) isTRUE(s$check$ok))))
 if (MODE == "check") { checks(sv, des); quit(save = "no") }
 enr <- unlist(des$enriched_sensitivity)
@@ -242,7 +242,7 @@ ids <- sapply(des$designs, function(x) x$id)
 # the enriched plan the page publishes for each enriched-sensitivity design: the same simulated plan (count and critical value) and
 # per-grade collection targets N / K, recruited as whole cases
 sve <- fromJSON(file.path(RES, "scope-values-enriched.json"), simplifyVector = FALSE)
-stopifnot(identical(as.character(sve$sampling), "enriched"), all(sapply(sve$designs, function(s) isTRUE(s$check$ok) && identical(as.character(s$version), "93.360"))))
+stopifnot(identical(as.character(sve$sampling), "enriched"), all(sapply(sve$designs, function(s) isTRUE(s$check$ok) && identical(as.character(s$version), "93.370"))))
 quota_of <- function(id, s) { e <- sve$designs[[which(sapply(sve$designs, function(z) z$id) == id)]]
   stopifnot(identical(e$simStatus, "ok"), e$res$n == s$res$n, e$res$crit == s$res$crit, identical(toJSON(e$spec), toJSON(s$spec)))
   q <- ceiling(unlist(e$perRowTarget) - 1e-9); stopifnot(length(q) == s$design$K, sum(q) == as.numeric(gsub("[^0-9]", "", e$total))); q }

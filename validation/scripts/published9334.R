@@ -1,4 +1,4 @@
-# SCOPE 93.36 against published results: one row per value printed in the paper that introduced a method, or returned by that paper's own
+# SCOPE 93.37 against published results: one row per value printed in the paper that introduced a method, or returned by that paper's own
 # program for the same design (results/published.csv), and the tally of identical, near and not reproduced values
 # (results/published-tally.csv). SCOPE's values are those of results/browser.json and results/browser9334c.json (readable build; the
 # compressed build is asserted identical). Rules (logs/comparison-protocol.md): "identical" = the printed whole number, or the printed
@@ -8,8 +8,8 @@
 # Run from the repository root:  Rscript validation/scripts/published9334.R
 library(jsonlite)
 d <- 'validation'; B <- fromJSON(file.path(d,'results/browser.json'),simplifyVector=FALSE)
-b <- B[[1]]; m <- B[[2]]; stopifnot(identical(b$version,'93.360'), identical(m$version,'93.360'))
-C9 <- fromJSON(file.path(d,'results/browser9334c.json'),simplifyVector=FALSE); c1 <- C9[[1]]; stopifnot(identical(c1$version,'93.360'))
+b <- B[[1]]; m <- B[[2]]; stopifnot(identical(b$version,'93.370'), identical(m$version,'93.370'))
+C9 <- fromJSON(file.path(d,'results/browser9334c.json'),simplifyVector=FALSE); c1 <- C9[[1]]; stopifnot(identical(c1$version,'93.370'))
 keys <- c('hs','hsExact','hsT3','hsFixed','hsFixedCases','hsT3fc','hsNested','rileyPub','oe','cstat','nb','kappa')
 stopifnot(identical(toJSON(b[keys]), toJSON(m[keys])), identical(toJSON(c1[c('archerExamples','rileyPart1')]), toJSON(C9[[2]][c('archerExamples','rileyPart1')])))
 rows <- list()

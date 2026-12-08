@@ -38,6 +38,7 @@ def inline(t):
     t = re.sub(r'(?<!href=")(?<![">])(https://[^\s<),;]+[^\s<),;.]|\{\{[A-Z_]*URL\}\}[^\s<),;]*[^\s<),;.]|\{\{[A-Z_]*URL\}\})',
                lambda m: '<a href="%s">%s</a>' % (m.group(1), m.group(1)), t)
     t = t.replace('{{CONTACT_EMAIL}}', '<a href="mailto:{{CONTACT_EMAIL}}">{{CONTACT_EMAIL}}</a>')
+    t = re.sub(r'(?<![\w.%+:/">@-])([A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,})(?![\w-])', r'<a href="mailto:\1">\1</a>', t)   # a filled address (fill_contact_details.py) is linked as the placeholder was
     return t
 
 

@@ -551,12 +551,12 @@
       "id": "references",
       "file": "36-references.mp3",
       "onScreenTitle": "§09 · References",
-      "text": "Over four hundred thirty references, each linked to its source, back every method.",
-      "generatedSeconds": 5.6,
-      "trimmedSeconds": 5.475,
+      "text": "Over four hundred fifty references, each linked to its source, back every method.",
+      "generatedSeconds": 5.76,
+      "trimmedSeconds": 5.652,
       "segmentInTourAudio": [
         191.841,
-        197.316
+        197.493
       ]
     },
     {
@@ -568,8 +568,8 @@
       "generatedSeconds": 6.08,
       "trimmedSeconds": 6.012,
       "segmentInTourAudio": [
-        197.836,
-        203.848
+        198.013,
+        204.025
       ]
     },
     {
@@ -581,8 +581,8 @@
       "generatedSeconds": 6,
       "trimmedSeconds": 5.915,
       "segmentInTourAudio": [
-        204.368,
-        210.283
+        204.545,
+        210.46
       ]
     },
     {
@@ -594,8 +594,8 @@
       "generatedSeconds": 7.36,
       "trimmedSeconds": 7.24,
       "segmentInTourAudio": [
-        210.803,
-        218.043
+        210.98,
+        218.22
       ]
     },
     {
@@ -607,8 +607,8 @@
       "generatedSeconds": 5.36,
       "trimmedSeconds": 5.297,
       "segmentInTourAudio": [
-        218.563,
-        223.861
+        218.74,
+        224.038
       ]
     },
     {
@@ -620,8 +620,8 @@
       "generatedSeconds": 4.8,
       "trimmedSeconds": 4.767,
       "segmentInTourAudio": [
-        224.381,
-        229.147
+        224.558,
+        229.324
       ]
     },
     {
@@ -633,8 +633,8 @@
       "generatedSeconds": 2.64,
       "trimmedSeconds": 2.486,
       "segmentInTourAudio": [
-        229.667,
-        232.154
+        229.844,
+        232.331
       ]
     },
     {
@@ -646,8 +646,8 @@
       "generatedSeconds": 7.6,
       "trimmedSeconds": 7.465,
       "segmentInTourAudio": [
-        232.674,
-        240.138
+        232.851,
+        240.315
       ]
     },
     {
@@ -659,8 +659,8 @@
       "generatedSeconds": 3.36,
       "trimmedSeconds": 3.323,
       "segmentInTourAudio": [
-        240.658,
-        243.982
+        240.835,
+        244.159
       ],
       "note": "\"live\" here is the adjective (rhymes with \"five\"). The plain spelling was read as the verb (\"I live here\"), so the word is written in IPA: /laɪv/. Regenerated 2026-10-21 (take B)."
     },
@@ -673,8 +673,8 @@
       "generatedSeconds": 3.92,
       "trimmedSeconds": 3.861,
       "segmentInTourAudio": [
-        244.502,
-        248.362
+        244.679,
+        248.539
       ]
     },
     {
@@ -686,8 +686,8 @@
       "generatedSeconds": 4.88,
       "trimmedSeconds": 4.602,
       "segmentInTourAudio": [
-        248.882,
-        253.484
+        249.059,
+        253.662
       ]
     },
     {
@@ -699,8 +699,8 @@
       "generatedSeconds": 5.12,
       "trimmedSeconds": 5.027,
       "segmentInTourAudio": [
-        254.004,
-        259.031
+        254.182,
+        259.208
       ]
     },
     {
@@ -712,8 +712,8 @@
       "generatedSeconds": 3.52,
       "trimmedSeconds": 3.41,
       "segmentInTourAudio": [
-        259.551,
-        262.962
+        259.728,
+        263.139
       ]
     },
     {
@@ -725,8 +725,8 @@
       "generatedSeconds": 5.92,
       "trimmedSeconds": 5.71,
       "segmentInTourAudio": [
-        263.482,
-        269.191
+        263.659,
+        269.369
       ]
     }
   ],
@@ -748,6 +748,12 @@
       "clip": 36,
       "id": "references",
       "what": "Reference count updated: \"Over four hundred thirty references, each linked to its source, back every method.\" (was \"Over three hundred forty references, …\"). Tooltip text changed from \"Over 340\" to \"Over 430\". Regenerated with the same voice and model; take B of two. Stops 37-49 moved 18-19 ms earlier."
+    },
+    {
+      "date": "2026-12-04",
+      "clip": 36,
+      "id": "references",
+      "what": "Reference count updated: \"Over four hundred fifty references, each linked to its source, back every method.\" (was \"Over four hundred thirty references, …\"). Tooltip text changed from \"Over 430\" to \"Over 450\". Regenerated with the same voice and model; take A of two. Stops 37-49 moved 177-178 ms later."
     }
   ]
 }

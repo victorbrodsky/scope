@@ -10,7 +10,7 @@ From the root of the repository, run the scripts of this folder in the order its
 
 The scripts that read SCOPE drive the two calculator files of the repository root in Chromium with Playwright (`npm install --prefix validation`, then `npx --prefix validation playwright install chromium`; or set `NODE_PATH` to a folder that holds playwright) or cut SCOPE's own functions from the readable build; the R scripts load their packages at the top, and the versions of the original run are in the `R-session*.txt` files. A script that first checks that the calculator files are the frozen release (`freeze/verify_freeze.sh`, listed below where a script does) needs the archive's `frozen-build/` folder, which keeps the layout of the development repository: check the files with the archive's `release.sha256` instead.
 
-Some scripts read or name files that this repository does not hold: `freeze/calculator-93.36/` (`refresh_round.py`, `write_summary.py`); `freeze/rounds/manifest-` (`refresh_round.py`); `test-suite/tools/param_sweep.js` (`summarize_apply.py`, `write_summary.py`). The archive holds the paper package as a whole; the tools of the development test suite are not published.
+Some scripts read or name files that this repository does not hold: `freeze/calculator-93.37/` (`refresh_round.py`, `write_summary.py`); `freeze/rounds/manifest-` (`refresh_round.py`); `test-suite/tools/param_sweep.js` (`summarize_apply.py`, `write_summary.py`). The archive holds the paper package as a whole; the tools of the development test suite are not published.
 
 ## Files
 
@@ -42,6 +42,8 @@ Some scripts read or name files that this repository does not hold: `freeze/calc
 | `raw/analysis.txt` | result |
 | `raw/apply-only-summary.json` | result |
 | `raw/builds-read-r6.json` | result |
+| `raw/builds-read-r937.json` | result |
+| `raw/builds-read-r937f.json` | result |
 | `raw/builds-read.json` | result |
 | `raw/clean-signatures-chart.json` | result |
 | `raw/clean-signatures-correction.json` | result |
@@ -75,6 +77,19 @@ Some scripts read or name files that this repository does not hold: `freeze/calc
 | `raw/r6-signatures-readable.json` | result |
 | `raw/r6-signatures-widened.json` | result |
 | `raw/r6-signatures.json` | result |
+| `raw/r937-logs/apply-only.log` | result |
+| `raw/r937-logs/correction-note.log` | result |
+| `raw/r937-logs/design-texts.log` | result |
+| `raw/r937-logs/fresh-check.log` | result |
+| `raw/r937-logs/hidden-radio.log` | result |
+| `raw/r937-logs/reopen-check.log` | result |
+| `raw/r937-logs/summarize-apply.log` | result |
+| `raw/r937-logs/walk-min.log` | result |
+| `raw/r937-logs/walk-readable.log` | result |
+| `raw/r937-refresh.json` | result |
+| `raw/r937f-logs/walk-min.log` | result |
+| `raw/r937f-logs/walk-readable.log` | result |
+| `raw/r937f-refresh.json` | result |
 | `raw/radios-default.json` | result |
 | `raw/reopen-check-index.json` | result |
 | `raw/reopen-check.log` | result |
@@ -89,10 +104,14 @@ Some scripts read or name files that this repository does not hold: `freeze/calc
 | `raw/walk-minified-leaf.log` | result |
 | `raw/walk-minified-r6-widened.jsonl` | result |
 | `raw/walk-minified-r6.jsonl` | result |
+| `raw/walk-minified-r937.jsonl.gz` | result |
+| `raw/walk-minified-r937f.jsonl.gz` | result |
 | `raw/walk-minified-refresh.jsonl.gz` | result |
 | `raw/walk-minified.jsonl.gz` | result |
 | `raw/walk-minified.log` | result |
 | `raw/walk-readable-r6.jsonl` | result |
+| `raw/walk-readable-r937.jsonl` | result |
+| `raw/walk-readable-r937f.jsonl` | result |
 | `raw/walk-readable-sample.jsonl.gz` | result |
 | `raw/walk-readable-sample.log` | result |
 | `record_builds.py` | script |
@@ -114,7 +133,7 @@ Left out of this repository (the archive keeps them):
 
 ## Published methods and values it relies on
 
-- Boyd K, Eng KH, Page CD. Area under the precision-recall curve: point estimates and confidence intervals. *Machine Learning and Knowledge Discovery in Databases ECML PKDD 2013 Lecture Notes in Computer Science, vol 8190*. 2013:451-466. doi:10.1007/978-3-642-40994-3_29. [https://doi.org/10.1007/978-3-642-40994-3_29](https://doi.org/10.1007/978-3-642-40994-3_29)
+- Boyd K, Eng KH, Page CD. Area under the precision-recall curve: point estimates and confidence intervals. *Machine Learning and Knowledge Discovery in Databases: European Conference, ECML PKDD 2013, Proceedings, Part III*. 2013:451-466. doi:10.1007/978-3-642-40994-3_29. [https://doi.org/10.1007/978-3-642-40994-3_29](https://doi.org/10.1007/978-3-642-40994-3_29)
 - Carkeet A. Exact parametric confidence intervals for Bland-Altman limits of agreement. *Optom Vis Sci*. 2015;92(3):e71-e80. doi:10.1097/OPX.0000000000000513. [https://doi.org/10.1097/OPX.0000000000000513](https://doi.org/10.1097/OPX.0000000000000513)
 - Clopper CJ, Pearson ES. The use of confidence or fiducial limits illustrated in the case of the binomial. *Biometrika*. 1934;26(4):404-413. doi:10.1093/biomet/26.4.404. [https://doi.org/10.1093/biomet/26.4.404](https://doi.org/10.1093/biomet/26.4.404)
 - Cohen J. Weighted kappa: nominal scale agreement with provision for scaled disagreement or partial credit. *Psychol Bull*. 1968;70(4):213-220. doi:10.1037/h0026256. [https://doi.org/10.1037/h0026256](https://doi.org/10.1037/h0026256)

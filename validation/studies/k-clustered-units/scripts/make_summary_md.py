@@ -63,7 +63,7 @@ jx = [r for r in joint if r['scenario'] != 'as planned']
 jpos = [r for r in ja if float(r['rho_u']) > 0]
 j0 = [r for r in ja if float(r['rho_u']) == 0]
 b = H['builds']
-PL = H['plans_simulated_equal_plans_read']; assert PL['all_equal'] is True and PL['read_on'] == '93.360'
+PL = H['plans_simulated_equal_plans_read']; assert PL['all_equal'] is True and PL['read_on'] == '93.370'
 # v93.36 (#566): the sixth build sizes the Wilson score rule from its large-sample count where the clustered check does not run (variable
 # yields, CV 0.5 entered). Whether this run's plans were made so (the applied design effect above the formula's) and whether the score plans of
 # mechanism 2 met the criterion are read from the results; the registration sentence names the round of this run.
@@ -84,7 +84,7 @@ REG566 = ('registered, committed and tagged on 2026-12-01 before the final run o
 _ls566 = (lambda: '%d independent units in place of %d, times the design effect' % (LSN566[1], LSN566[0])) if LSN566 else None
 o = []
 o += ['# Validation study (k): claims on units inside a part', '',
-      'SCOPE 93.36 (runtime 93.360, tag v93.360). Values and methods text were read from the readable build `%s` (SHA-256 `%s`) and from the minified build `%s` (SHA-256 `%s`), the files of the release (`freeze/manifest-v93.360.tsv`), with identical results. '
+      'SCOPE 93.37 (runtime 93.360, tag v93.370). Values and methods text were read from the readable build `%s` (SHA-256 `%s`) and from the minified build `%s` (SHA-256 `%s`), the files of the release (`freeze/manifest-v93.370.tsv`), with identical results. '
       'Every simulation and exact computation of the study was run in full on this build, with the seeds and numbers of simulated studies of the protocol, at the plans read from it: every plan at which a cell was simulated (%d cells of part 3, %d cells of part 2, %d rows of exact values of the planned tests, %d starting plans of the exploratory grid) equals the plan read (`results/k-headline.json`, `plans_simulated_equal_plans_read`). '
       'Protocol: `protocol.md` (ADEMP; dated 2026-11-22, written before the simulations, with amendments of 2026-11-24 for the check of the plan and of 2026-11-25, 2026-11-26 and 2026-11-27 for the build the values are read on; %s). Supplementary tables: `tables/sup-units-exact.md`, `tables/sup-units-joint.md` and `tables/sup-units-estimated.md`; every table of the study: `results/k-tables.md`.'
       % (b[0]['file'], b[0]['sha256'], b[1]['file'], b[1]['sha256'], PL['main_cells'], PL['joint_cells'], PL['exact_rows'], PL['more_parts_bases'], REG566), '']

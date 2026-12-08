@@ -61,7 +61,7 @@ mk <- function(x) shape(x$fam, if (is.null(x$s)) 1 else x$s, if (is.null(x$q)) 0
 
 # ---- SCOPE's plans --------------------------------------------------------------------------------------------------------------------
 SV <- fromJSON(file.path(OUT, "scope-values.json"), simplifyVector = FALSE)
-stopifnot(all(vapply(SV$designs, function(d) isTRUE(d$parity) && d$scope$version == "93.360", logical(1))))
+stopifnot(all(vapply(SV$designs, function(d) isTRUE(d$parity) && d$scope$version == "93.370", logical(1))))
 num <- function(x) if (is.null(x)) NA_real_ else as.numeric(x)
 plans <- lapply(SV$designs, function(d) { r <- d$scope$rec; nat <- d$sampling == "natural"; share <- if (nat) 0.2 else 0.5
   stopifnot(identical(r$status, "ok"))

@@ -1,4 +1,4 @@
-// SCOPE 93.36: data for display items of the supplement, computed with SCOPE's own functions in Chromium on the readable and on the
+// SCOPE 93.37: data for display items of the supplement, computed with SCOPE's own functions in Chromium on the readable and on the
 // compressed build; bit parity of the two builds is asserted.
 // (1) reader-design curves at the Van Dyke components (Hillis & Schartz 2018 Figure 9 inputs), J = 3..30: random readers (M1), fixed readers
 //     (M2) and fixed cases (M3), each for the fully crossed, case-nested-within-reader and case-nested-within-test designs (Hillis 2014 §5.3-5.4),
@@ -81,7 +81,7 @@ const dir = path.resolve('validation');
       const bern = _v9310m_chartDesign0({ stat: 'bern', p0: 0.95, p1: 0.90 }, 'cusum', 730, 0.10, 0.05, 0.20);
       r.chartsUnit = { arl0: bern.arl0, arl1: bern.arl1, note: 'one unit per part (the per-unit chart)' };
       return r; });
-    assert.deepEqual(errors, []); assert.equal(out.version, '93.360', 'the build is not SCOPE 93.36'); all[build] = out; console.log(build, out.version, 'readers', out.readers.length, 'charts', out.charts.length); await page.close();
+    assert.deepEqual(errors, []); assert.equal(out.version, '93.370', 'the build is not SCOPE 93.37'); all[build] = out; console.log(build, out.version, 'readers', out.readers.length, 'charts', out.charts.length); await page.close();
   }
   const k = Object.keys(all); if (k.length === 2) for (const key of ['readers', 'table3', 'archer', 'archerExamples', 'charts', 'exactCheck', 'exactPoints', 'rileyPart1', 'readerCalib']) assert.deepEqual(all[k[0]][key], all[k[1]][key]);
   fs.writeFileSync(path.join(dir, 'results/' + (process.env.SCOPE_PUB_RESULT || 'browser9334c.json')), JSON.stringify(all, null, 2)); console.log('PASS: the readable and the compressed build return identical values on readers, table3, archer, archerExamples, charts, exactCheck, exactPoints, rileyPart1, readerCalib');

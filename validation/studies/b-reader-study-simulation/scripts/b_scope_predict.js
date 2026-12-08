@@ -1,5 +1,5 @@
 // Validation study (b): SCOPE's own predictions for the fully crossed reader study at a stated case count, taken from the frozen build
-// (SCOPE 93.36) through Playwright by calling the functions the page itself uses.
+// (SCOPE 93.37) through Playwright by calling the functions the page itself uses.
 // Input:  a JSON file with an array of rows {id, J, sigma2_TR, sigma2_eps, cov1, cov2, cov3, c_pilot, N, delta, inference: 'random'|'fixed'}.
 // Output: the same rows with
 //   random readers: the page's default power (the method its radio "Power of the planned reader test" has checked when the page opens:

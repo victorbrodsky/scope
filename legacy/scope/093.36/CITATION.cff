@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, including the version: sample sizes can change between versions (each release note lists them)."
+type: software
+title: "S.C.O.P.E.: Sample, Cadence, and Offset Parameter Estimator"
+abstract: >-
+  A single-page, offline-capable calculator that plans the sample size of
+  pathology artificial-intelligence (AI) studies: training sets (learning-curve
+  projection), validation and local verification (FDA-style hypothesis tests
+  and CAP-style precision targets, with or without an imperfect reference
+  standard), reader studies of AI assistance (multi-reader multi-case) and
+  hybrid workflows, and periodic or continuous performance monitoring
+  (check cadence, CUSUM, EWMA and e-process charts). It reports per-class,
+  per-label, per-level, per-bin and per-stratum requirements, Monte-Carlo
+  planning uncertainty intervals, a limited-sample analysis, and a methods
+  paragraph with references.
+authors:
+  - family-names: Brodsky
+    given-names: Victor
+    orcid: "https://orcid.org/0009-0008-7554-4391"
+license: AGPL-3.0-only
+version: "93.36"
+date-released: "2026-12-03"
+url: "https://samplesize.org/scope/"
+repository-code: "https://github.com/victorbrodsky/scope"
+keywords:
+  - pathology
+  - artificial intelligence
+  - sample size
+  - whole slide imaging
+  - diagnostic accuracy
+  - FDA validation
+  - CAP verification
+  - multi-reader multi-case
+  - performance monitoring
+  - CUSUM

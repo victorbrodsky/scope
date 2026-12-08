@@ -22,7 +22,7 @@ loaded via a namespace (and not attached):
 [1] compiler_4.6.1
 
 jsonlite 2.0.0
-run 2026-12-01 01:36:36 CST
+run 2026-12-06 13:41:28 CST
 families 1 2
 simulated studies per cell 20000
 base seed 20261122

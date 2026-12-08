@@ -65,4 +65,4 @@ the date at the top. You can stop using the service at any time by removing the 
 
 ## 9. Contact
 
-Questions: {{CONTACT_EMAIL}}. Support: https://github.com/victorbrodsky/scope/issues.
+Questions: victorbrodsky@gmail.com. Support: https://github.com/victorbrodsky/scope/issues.

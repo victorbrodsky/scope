@@ -14,7 +14,7 @@ b = json.load(open(R('scope-values-minified-build.json'), encoding='utf-8'))
 out = ['Readable build and minified build, validation study (c)', '',
        'readable build: %s, %s bytes, SHA-256 %s, read %s to %s' % (a['buildFile'], format(a['buildBytes'], ','), a['buildSha256'], a.get('started'), a.get('finished')),
        'minified build: %s, %s bytes, SHA-256 %s, read %s to %s' % (b['buildFile'], format(b['buildBytes'], ','), b['buildSha256'], b.get('started'), b.get('finished')),
-       '(both files of the frozen release, tag v93.360; the minified build was made from the readable build with html-minifier-terser 7.2.0: --collapse-whitespace --remove-comments --minify-js true --minify-css true)', '']
+       '(both files of the frozen release, tag v93.370; the minified build was made from the readable build with html-minifier-terser 7.2.0: --collapse-whitespace --remove-comments --minify-js true --minify-css true)', '']
 B = {d['id']: d for d in b['designs']}
 # The methods paragraph ends with a clause on the planning interval of the Total, which the page fills in after the count is shown
 # ("[95% uncertainty interval computing...]" until then). That interval is not part of this study, so the clause and its reference are

@@ -4,6 +4,7 @@
 import { z } from 'zod';
 import { ScopeError } from './engine.mjs';
 import { StateError, parseState, decodePayload, publicUrls, callKey, SECTION_IDS } from './state.mjs';
+import { versionCheck } from './version.mjs';
 
 export const VIEW_URI = 'ui://scope/calculator.html';
 
@@ -262,11 +263,13 @@ export function createTools({ cfg, engine, catalog, log }) {
       purpose: 'Sample sizes for training, fine-tuning, validation, verification and ongoing monitoring of pathology-AI models (FDA-style hypothesis tests and CAP/CLSI-style confidence intervals; single-label, multi-label, ordinal, continuous and prognostic tasks; autonomous, assistive and hybrid use), re-testing cadence and drift detection.',
       howItWorks: 'Each tool opens the real calculator page in a headless browser, makes the changes a person would make (clicks and typing), and reads the results the page displays. No number is computed by this server.',
       workflow: WORKFLOW, tools: tools.map((t) => t.name),
+      // #699: how this server's calculator compares with the version published at samplesize.org
+      versionCheck: versionCheck() ? versionCheck().about() : { status: 'pending', calculatorVersion: catalog.version, text: 'Version check: not started.' },
       stateNote: 'A plan travels as `state` (the share payload of the page). Pass it to the next tool; give the person the `shareUrl`.',
       limits: `Each call has a budget of about ${Math.round(cfg.callTimeoutMs / 1000)} s; a Monte-Carlo interval that takes longer keeps computing in the background, and the same call made again returns it.`,
     };
     const text = [`${data.name}, version ${data.scopeVersion} (release ${data.release}).`, data.purpose, data.howItWorks, 'Workflow:', ...WORKFLOW, data.stateNote, data.limits,
-      `Calculator: ${base}`, `Manual: ${manualUrl}`, `Release notes: ${notesUrl}`, 'SCOPE is a planning aid; its results do not replace a statistician\u0027s review or regulatory advice.'].join('\n');
+      `Calculator: ${base}`, `Manual: ${manualUrl}`, `Release notes: ${notesUrl}`, data.versionCheck.text, 'SCOPE is a planning aid; its results do not replace a statistician\u0027s review or regulatory advice.'].join('\n');
     return ok(text, data);
   });
 
@@ -541,13 +544,46 @@ export function createTools({ cfg, engine, catalog, log }) {
 }
 
 /** Wraps a tool handler: time it, turn errors into tool errors, and log only the tool name, the time and an error code. */
+/** #699: a result of any tool but scope_about carries a versionNotice (structured, and one paragraph of text) when the server's
+ *  calculator is behind, ahead of, or modified from the published version, or cannot be compared with it (#711: unknown);
+ *  otherwise it is returned unchanged. */
+export function withVersionNotice(name, r) {
+  const vc = versionCheck(), text = vc && name !== 'scope_about' ? vc.noticeText() : null;
+  if (!text || !r || r.isError) return r;
+  const out = { ...r };
+  out.structuredContent = { ...(r.structuredContent || {}), versionNotice: { status: vc.state.status, calculatorVersion: vc.mine, publishedVersion: vc.state.publishedVersion, text } };
+  out.content = Array.isArray(r.content) ? r.content.map((c, i) => (i === 0 && c.type === 'text') ? { ...c, text: c.text + '\n\n' + text } : c) : r.content;
+  return out;
+}
+
+const LEGACY_LIST = 'https://samplesize.org/legacy/scope/';
+const showV = (v) => String(v).replace(/^(\d+\.\d\d)\d*$/, '$1');
+/** #711: a tool given a plan (state) made by another calculator version says so once (text and planVersionNotice): this server opens
+ *  and computes every plan with its own version. scope_open_plan reports it among its notExactReasons; errors are left unchanged. */
+export function withPlanVersionNotice(name, args, r) {
+  const vc = versionCheck();
+  if (!vc || !vc.mine || !args || name === 'scope_open_plan' || name === 'scope_about' || !r || r.isError) return r;
+  let j = null; try { j = decodePayload(parseState(args.state)); } catch (e) { j = null; }
+  if (!j || j.v == null || String(j.v) === '') return r;
+  const plan = showV(j.v), cur = vc.mine;
+  if (plan === cur || !/^\d+\.\d\d$/.test(plan)) return r;
+  const older = Number.parseFloat(plan) < Number.parseFloat(cur);
+  const text = older
+    ? `Note for the person: this plan was made with S.C.O.P.E. ${plan}; this server runs ${cur}, so the plan is opened and computed with ${cur}, and its numbers can differ from those ${plan} showed. Earlier versions kept on the site are listed at ${LEGACY_LIST}. Say so once.`
+    : `Note for the person: this plan was made with S.C.O.P.E. ${plan}, a newer version than ${cur}, which this server runs; the plan is opened and computed with ${cur}, and its numbers can differ. Say so once.`;
+  const out = { ...r };
+  out.structuredContent = { ...(r.structuredContent || {}), planVersionNotice: { planVersion: plan, computedWith: cur, older, text } };
+  out.content = Array.isArray(r.content) ? r.content.map((c, i) => (i === 0 && c.type === 'text') ? { ...c, text: c.text + '\n\n' + text } : c) : r.content;
+  return out;
+}
+
 export function wrapHandler(name, handler, log) {
   return async (args, extra) => {
     const t0 = Date.now();
     try {
       const r = await handler(args || {}, extra);
       log.info('tool', { tool: name, ms: Date.now() - t0, ok: !r.isError });
-      return r;
+      return withVersionNotice(name, withPlanVersionNotice(name, args, r));
     } catch (e) {
       log.info('tool', { tool: name, ms: Date.now() - t0, ok: false, code: e.code || 'error' });
       // an unexpected error is logged by its type only: browser error messages can quote the values that were typed

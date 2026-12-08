@@ -1,12 +1,15 @@
 # #653: the comparisons of protocol.md, from SCOPE's values (results/scope653.json, scripts/browser653.js, readable build; the compressed
 # build is asserted identical there) and the reference programs (iMRMC 4.0.3 through scripts/imrmc653.R; pROC 1.19.1 here; the printed
 # documentation values of reference-inputs/documented-examples-printed.csv). Writes results/*.csv and prints the tallies.
-# Run from the repository root:  Rscript validation/scripts/compare653.R
+# Run from the repository root:  Rscript validation/scripts/compare653.R   (#715: the package's own folder)
 suppressMessages({ library(jsonlite); library(pROC); library(mvtnorm) })
 D <- 'validation'
 S <- fromJSON(file.path(D, 'results/scope653.json'), simplifyVector = FALSE)[['pathology-ai-sample-size-calculator.html']]
-M <- read.delim('validation/freeze/manifest-v93.360.tsv', header = FALSE, comment.char = '#', colClasses = 'character')
-stopifnot(identical(S$version, '93.360'), identical(S$sha256, M$V1[M$V3 == 'pathology-ai-sample-size-calculator.html']))   # the frozen build of the run
+MF <- 'validation/freeze/manifest-v93.370.tsv'
+if (file.exists(MF)) {   # the development repository: the run is the frozen build
+  M <- read.delim(MF, header = FALSE, comment.char = '#', colClasses = 'character')
+  stopifnot(identical(S$version, '93.370'), identical(S$sha256, M$V1[M$V3 == 'pathology-ai-sample-size-calculator.html']))
+} else stopifnot(identical(S$version, '93.370'))   # a public copy: its readable calculator is the stripped copy, which the export checks (#715)
 num <- function(x) if (is.null(x)) NA_real_ else if (is.character(x)) as.numeric(x) else x
 # ======================= Section 1: iMRMC =======================
 im <- read.csv(file.path(D, 'results/imrmc-designs.csv'))
@@ -59,7 +62,8 @@ pr <- do.call(rbind, lapply(S$auroc, function(x) { k <- x$kappa; a <- 0.025; zA 
              V0_pROC = 0.0792 * (1 + 1 / k), V0_HM_exact = hm(0.5, k), VA_pROC_binormal_approx = vOb, VA_HM = hm(x$A, k), VA_binormal_exact = binormExact(x$A, k)) }))
 write.csv(pr, file.path(D, 'results/proc-comparison.csv'), row.names = FALSE)
 # ======================= Section 3: documentation examples =======================
-P <- read.csv(file.path(D, 'reference-inputs/documented-examples-printed.csv'), stringsAsFactors = FALSE)
+PF <- file.path(D, 'reference-inputs/documented-examples-printed.csv'); if (!file.exists(PF)) PF <- file.path(D, 'results/documented-examples-printed.csv')   # public / package layout (#715)
+P <- read.csv(PF, stringsAsFactors = FALSE)
 dc <- S$docs; P$scope <- NA_real_
 for (i in seq_len(nrow(P))) { e <- P$example[i]; q <- P$quantity[i]; d <- P$design[i]
   v <- switch(e,

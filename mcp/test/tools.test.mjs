@@ -2,7 +2,13 @@
 // the calculator page itself, opened separately at the returned share link.
 import { describe, it, before, after } from 'node:test';
 import assert from 'node:assert/strict';
-import { startServer, mcpClient, call, readPage, launchBrowser } from './helpers.mjs';
+import fs from 'node:fs';
+import path from 'node:path';
+import { startServer, mcpClient, call, readPage, launchBrowser, staticDir } from './helpers.mjs';
+// the release the served calculator belongs to, from its own release notes (not a literal: a literal fails at every release)
+const NOTES = JSON.parse(fs.readFileSync(path.join(staticDir(), 'scope-release-notes.json'), 'utf8'));
+const LATEST = NOTES.releases[NOTES.releases.length - 1];
+const VER = String(LATEST.version).replace(/^(\d+\.\d\d)\d*$/, '$1'), REL = LATEST.release_number;
 import { claudeWidgetDomain } from '../src/server.mjs';
 
 const NAMES = ['scope_about', 'scope_list_study_designs', 'scope_get_inputs', 'scope_calculate', 'scope_limited_sample', 'scope_explain', 'scope_glossary',
@@ -64,7 +70,7 @@ describe('SCOPE MCP tools over Streamable HTTP', () => {
 
   it('scope_about: version, release and addresses', async () => {
     const r = await call(client, 'scope_about');
-    assert.equal(r.structuredContent.scopeVersion, '93.36'); assert.equal(r.structuredContent.release, 446);
+    assert.equal(r.structuredContent.scopeVersion, VER); assert.equal(r.structuredContent.release, REL);
     assert.equal(r.structuredContent.calculatorUrl, srv.base);
     assert.match(r.content[0].text, /Workflow/);
   });
@@ -186,7 +192,7 @@ describe('SCOPE MCP tools over Streamable HTTP', () => {
     const w = ref.structuredContent.references[0];
     assert.match(w.text, /^Wilson EB\. Probable inference/); assert.ok(w.urls[0].startsWith('https://'));
     const rn = await call(client, 'scope_release_notes', { count: 2 });
-    assert.equal(rn.structuredContent.count, 2); assert.equal(rn.structuredContent.releases[0].version, '93.36');
+    assert.equal(rn.structuredContent.count, 2); assert.equal(rn.structuredContent.releases[0].version, VER);
     const m = await call(client, 'scope_manual', { query: 'share link' });
     assert.ok(m.structuredContent.sections.length >= 1); assert.ok(m.structuredContent.sections.some((s) => s.anchor === 'saveshare'));
     assert.ok(m.structuredContent.sections[0].url.startsWith(srv.base + 'manual/#'));
@@ -205,7 +211,7 @@ describe('SCOPE MCP tools over Streamable HTTP', () => {
 
   it('HTTP: health, CORS, GET /scope/mcp refused, /mcp not served, the calculator served under the base path (ranges too)', async () => {
     const h = await (await fetch(srv.origin + '/healthz')).json();
-    assert.equal(h.ok, true); assert.equal(h.scopeVersion, '93.36');
+    assert.equal(h.ok, true); assert.equal(h.scopeVersion, VER);
     const pre = await fetch(srv.origin + '/scope/mcp', { method: 'OPTIONS' });
     assert.equal(pre.status, 204); assert.equal(pre.headers.get('access-control-allow-origin'), '*'); assert.match(pre.headers.get('access-control-expose-headers'), /Mcp-Session-Id/);
     assert.equal((await fetch(srv.origin + '/scope/mcp')).status, 405);

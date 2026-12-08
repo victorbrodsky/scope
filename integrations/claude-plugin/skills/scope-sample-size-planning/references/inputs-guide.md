@@ -121,8 +121,8 @@ check proves; Detect is the FDA-style default.
 | Id | Default | Source |
 |:---|:---|:---|
 | `diagnosticUnitsFloor` | 30 per class | A SCOPE planning convention. |
-| `positiveDiagnosticUnitFloor`, `negativeDiagnosticUnitFloor` | 30 each per class | SCOPE convention; 50 each for the IVD verification of a binary result (CLSI EP12). |
-| `diagnosticUnitsTotalCohortFloor` | 60 in total | Borrowed by analogy from the CAP whole-slide-imaging guideline (Evans 2022); 100 for a binary IVD (CLSI EP12); 40 for a quantitative IVD (CLSI EP09c). |
+| `positiveDiagnosticUnitFloor`, `negativeDiagnosticUnitFloor` | 30 each per class | SCOPE convention; 50 each for the IVD verification of a binary result (CLSI EP12, 2008 edition; the 2023 edition asks for about 10 per class, 20 in all, with less precision where the minimum sets the count). |
+| `diagnosticUnitsTotalCohortFloor` | 60 in total | Borrowed by analogy from the CAP whole-slide-imaging guideline (Evans 2022); 100 for a binary IVD (CLSI EP12, 2008 edition; the 2023 edition: 20 in all); 40 for a quantitative IVD (CLSI EP09c). |
 
 Every floor counts evaluable cases, before the design effect, dropout and the calibration set. Change a floor only when the
 protocol names its own minimum.

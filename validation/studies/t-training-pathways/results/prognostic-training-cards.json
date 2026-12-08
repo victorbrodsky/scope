@@ -168,7 +168,7 @@
      "sub": "User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 2,625 patients is expected to show 240 observed events (the Observed events column of the per-stratum table), about 200 effective events after the design effect 1.2",
      "interval": "137 – 304",
      "marker": "~",
-     "text": "TRAINING EVENTS TARGET (EPV FLOOR) 200 EPV_min · K = 20 × 10 events for coefficient stability User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 2,625 patients is expected to show 240 observed events (the Observed events column of the per-stratum table), about 200 effective events after the design effect 1.2 95% UI: ~137 – 304"
+     "text": "TRAINING EVENTS TARGET (EPV FLOOR) ? 200 EPV_min · K = 20 × 10 events for coefficient stability User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 2,625 patients is expected to show 240 observed events (the Observed events column of the per-stratum table), about 200 effective events after the design effect 1.2 95% UI: ~137 – 304"
     },
     {
      "id": "cIndexCard",
@@ -4414,7 +4414,7 @@
   },
   "errors": [],
   "build": "pathology-ai-sample-size-calculator.html",
-  "buildSha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+  "buildSha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
  },
  {
   "phase": "training-wsi",
@@ -4589,7 +4589,7 @@
      "sub": "User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 1,095 patients is expected to show 180 observed events (the Observed events column of the per-stratum table), about 151 effective events after the design effect 1.2",
      "interval": "9 – 11",
      "marker": "~",
-     "text": "TRAINING EVENTS TARGET (EPV FLOOR) 10 EPV_min · K = 1 × 10 events for coefficient stability User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 1,095 patients is expected to show 180 observed events (the Observed events column of the per-stratum table), about 151 effective events after the design effect 1.2 95% UI: ~9 – 11"
+     "text": "TRAINING EVENTS TARGET (EPV FLOOR) ? 10 EPV_min · K = 1 × 10 events for coefficient stability User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 1,095 patients is expected to show 180 observed events (the Observed events column of the per-stratum table), about 151 effective events after the design effect 1.2 95% UI: ~9 – 11"
     },
     {
      "id": "cIndexCard",
@@ -8853,7 +8853,7 @@
   },
   "errors": [],
   "build": "pathology-ai-sample-size-calculator.html",
-  "buildSha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+  "buildSha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
  },
  {
   "phase": "training-wsi",
@@ -9027,7 +9027,7 @@
      "sub": "User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 843 patients is expected to show 140 observed events (the Observed events column of the per-stratum table), about 116 effective events after the design effect 1.2",
      "interval": "2 – 67",
      "marker": "~",
-     "text": "TRAINING EVENTS TARGET (EPV FLOOR) 10 EPV_min · K = 1 × 10 events for coefficient stability User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 843 patients is expected to show 140 observed events (the Observed events column of the per-stratum table), about 116 effective events after the design effect 1.2 95% UI: ~2 – 67"
+     "text": "TRAINING EVENTS TARGET (EPV FLOOR) ? 10 EPV_min · K = 1 × 10 events for coefficient stability User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 843 patients is expected to show 140 observed events (the Observed events column of the per-stratum table), about 116 effective events after the design effect 1.2 95% UI: ~2 – 67"
     },
     {
      "id": "cIndexCard",
@@ -13273,7 +13273,7 @@
   },
   "errors": [],
   "build": "pathology-ai-sample-size-calculator.html",
-  "buildSha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+  "buildSha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
  },
  {
   "phase": "training-wsi",
@@ -13448,7 +13448,7 @@
      "sub": "User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 2,605 patients is expected to show 240 observed events (the Observed events column of the per-stratum table), about 200 effective events after the design effect 1.2",
      "interval": "137 – 304",
      "marker": "~",
-     "text": "TRAINING EVENTS TARGET (EPV FLOOR) 200 EPV_min · K = 20 × 10 events for coefficient stability User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 2,605 patients is expected to show 240 observed events (the Observed events column of the per-stratum table), about 200 effective events after the design effect 1.2 95% UI: ~137 – 304"
+     "text": "TRAINING EVENTS TARGET (EPV FLOOR) ? 200 EPV_min · K = 20 × 10 events for coefficient stability User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 2,605 patients is expected to show 240 observed events (the Observed events column of the per-stratum table), about 200 effective events after the design effect 1.2 95% UI: ~137 – 304"
     },
     {
      "id": "cIndexCard",
@@ -17694,7 +17694,7 @@
   },
   "errors": [],
   "build": "pathology-ai-sample-size-calculator.html",
-  "buildSha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+  "buildSha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
  },
  {
   "phase": "training-cnn",
@@ -17865,7 +17865,7 @@
      "sub": "User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 2,625 patients is expected to show 240 observed events (the Observed events column of the per-stratum table), about 200 effective events after the design effect 1.2",
      "interval": "137 – 304",
      "marker": "~",
-     "text": "TRAINING EVENTS TARGET (EPV FLOOR) 200 EPV_min · K = 20 × 10 events for coefficient stability User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 2,625 patients is expected to show 240 observed events (the Observed events column of the per-stratum table), about 200 effective events after the design effect 1.2 95% UI: ~137 – 304"
+     "text": "TRAINING EVENTS TARGET (EPV FLOOR) ? 200 EPV_min · K = 20 × 10 events for coefficient stability User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 2,625 patients is expected to show 240 observed events (the Observed events column of the per-stratum table), about 200 effective events after the design effect 1.2 95% UI: ~137 – 304"
     },
     {
      "id": "cIndexCard",
@@ -22111,7 +22111,7 @@
   },
   "errors": [],
   "build": "pathology-ai-sample-size-calculator.html",
-  "buildSha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+  "buildSha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
  },
  {
   "phase": "training-cnn",
@@ -22286,7 +22286,7 @@
      "sub": "User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 1,095 patients is expected to show 180 observed events (the Observed events column of the per-stratum table), about 151 effective events after the design effect 1.2",
      "interval": "9 – 11",
      "marker": "~",
-     "text": "TRAINING EVENTS TARGET (EPV FLOOR) 10 EPV_min · K = 1 × 10 events for coefficient stability User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 1,095 patients is expected to show 180 observed events (the Observed events column of the per-stratum table), about 151 effective events after the design effect 1.2 95% UI: ~9 – 11"
+     "text": "TRAINING EVENTS TARGET (EPV FLOOR) ? 10 EPV_min · K = 1 × 10 events for coefficient stability User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 1,095 patients is expected to show 180 observed events (the Observed events column of the per-stratum table), about 151 effective events after the design effect 1.2 95% UI: ~9 – 11"
     },
     {
      "id": "cIndexCard",
@@ -26550,7 +26550,7 @@
   },
   "errors": [],
   "build": "pathology-ai-sample-size-calculator.html",
-  "buildSha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+  "buildSha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
  },
  {
   "phase": "training-cnn",
@@ -26724,7 +26724,7 @@
      "sub": "User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 369 patients is expected to show 62 observed events (the Observed events column of the per-stratum table), about 51 effective events after the design effect 1.2",
      "interval": "2 – 54",
      "marker": "~",
-     "text": "TRAINING EVENTS TARGET (EPV FLOOR) 10 EPV_min · K = 1 × 10 events for coefficient stability User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 369 patients is expected to show 62 observed events (the Observed events column of the per-stratum table), about 51 effective events after the design effect 1.2 95% UI: ~2 – 54"
+     "text": "TRAINING EVENTS TARGET (EPV FLOOR) ? 10 EPV_min · K = 1 × 10 events for coefficient stability User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 369 patients is expected to show 62 observed events (the Observed events column of the per-stratum table), about 51 effective events after the design effect 1.2 95% UI: ~2 – 54"
     },
     {
      "id": "cIndexCard",
@@ -30970,7 +30970,7 @@
   },
   "errors": [],
   "build": "pathology-ai-sample-size-calculator.html",
-  "buildSha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+  "buildSha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
  },
  {
   "phase": "training-cnn",
@@ -31145,7 +31145,7 @@
      "sub": "User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 2,605 patients is expected to show 240 observed events (the Observed events column of the per-stratum table), about 200 effective events after the design effect 1.2",
      "interval": "137 – 304",
      "marker": "~",
-     "text": "TRAINING EVENTS TARGET (EPV FLOOR) 200 EPV_min · K = 20 × 10 events for coefficient stability User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 2,605 patients is expected to show 240 observed events (the Observed events column of the per-stratum table), about 200 effective events after the design effect 1.2 95% UI: ~137 – 304"
+     "text": "TRAINING EVENTS TARGET (EPV FLOOR) ? 200 EPV_min · K = 20 × 10 events for coefficient stability User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 2,605 patients is expected to show 240 observed events (the Observed events column of the per-stratum table), about 200 effective events after the design effect 1.2 95% UI: ~137 – 304"
     },
     {
      "id": "cIndexCard",
@@ -35391,7 +35391,7 @@
   },
   "errors": [],
   "build": "pathology-ai-sample-size-calculator.html",
-  "buildSha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+  "buildSha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
  },
  {
   "phase": "fine-tuning-imagenet",
@@ -35562,7 +35562,7 @@
      "sub": "User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 2,625 patients is expected to show 240 observed events (the Observed events column of the per-stratum table), about 200 effective events after the design effect 1.2",
      "interval": "137 – 304",
      "marker": "~",
-     "text": "TRAINING EVENTS TARGET (EPV FLOOR) 200 EPV_min · K = 20 × 10 events for coefficient stability User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 2,625 patients is expected to show 240 observed events (the Observed events column of the per-stratum table), about 200 effective events after the design effect 1.2 95% UI: ~137 – 304"
+     "text": "TRAINING EVENTS TARGET (EPV FLOOR) ? 200 EPV_min · K = 20 × 10 events for coefficient stability User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 2,625 patients is expected to show 240 observed events (the Observed events column of the per-stratum table), about 200 effective events after the design effect 1.2 95% UI: ~137 – 304"
     },
     {
      "id": "cIndexCard",
@@ -39808,7 +39808,7 @@
   },
   "errors": [],
   "build": "pathology-ai-sample-size-calculator.html",
-  "buildSha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+  "buildSha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
  },
  {
   "phase": "fine-tuning-imagenet",
@@ -39983,7 +39983,7 @@
      "sub": "User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 1,095 patients is expected to show 180 observed events (the Observed events column of the per-stratum table), about 151 effective events after the design effect 1.2",
      "interval": "9 – 11",
      "marker": "~",
-     "text": "TRAINING EVENTS TARGET (EPV FLOOR) 10 EPV_min · K = 1 × 10 events for coefficient stability User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 1,095 patients is expected to show 180 observed events (the Observed events column of the per-stratum table), about 151 effective events after the design effect 1.2 95% UI: ~9 – 11"
+     "text": "TRAINING EVENTS TARGET (EPV FLOOR) ? 10 EPV_min · K = 1 × 10 events for coefficient stability User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 1,095 patients is expected to show 180 observed events (the Observed events column of the per-stratum table), about 151 effective events after the design effect 1.2 95% UI: ~9 – 11"
     },
     {
      "id": "cIndexCard",
@@ -44247,7 +44247,7 @@
   },
   "errors": [],
   "build": "pathology-ai-sample-size-calculator.html",
-  "buildSha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+  "buildSha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
  },
  {
   "phase": "fine-tuning-imagenet",
@@ -44421,7 +44421,7 @@
      "sub": "User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 843 patients is expected to show 140 observed events (the Observed events column of the per-stratum table), about 116 effective events after the design effect 1.2",
      "interval": "2 – 67",
      "marker": "~",
-     "text": "TRAINING EVENTS TARGET (EPV FLOOR) 10 EPV_min · K = 1 × 10 events for coefficient stability User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 843 patients is expected to show 140 observed events (the Observed events column of the per-stratum table), about 116 effective events after the design effect 1.2 95% UI: ~2 – 67"
+     "text": "TRAINING EVENTS TARGET (EPV FLOOR) ? 10 EPV_min · K = 1 × 10 events for coefficient stability User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 843 patients is expected to show 140 observed events (the Observed events column of the per-stratum table), about 116 effective events after the design effect 1.2 95% UI: ~2 – 67"
     },
     {
      "id": "cIndexCard",
@@ -48667,7 +48667,7 @@
   },
   "errors": [],
   "build": "pathology-ai-sample-size-calculator.html",
-  "buildSha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+  "buildSha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
  },
  {
   "phase": "fine-tuning-imagenet",
@@ -48842,7 +48842,7 @@
      "sub": "User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 2,605 patients is expected to show 240 observed events (the Observed events column of the per-stratum table), about 200 effective events after the design effect 1.2",
      "interval": "137 – 304",
      "marker": "~",
-     "text": "TRAINING EVENTS TARGET (EPV FLOOR) 200 EPV_min · K = 20 × 10 events for coefficient stability User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 2,605 patients is expected to show 240 observed events (the Observed events column of the per-stratum table), about 200 effective events after the design effect 1.2 95% UI: ~137 – 304"
+     "text": "TRAINING EVENTS TARGET (EPV FLOOR) ? 200 EPV_min · K = 20 × 10 events for coefficient stability User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 2,605 patients is expected to show 240 observed events (the Observed events column of the per-stratum table), about 200 effective events after the design effect 1.2 95% UI: ~137 – 304"
     },
     {
      "id": "cIndexCard",
@@ -53088,7 +53088,7 @@
   },
   "errors": [],
   "build": "pathology-ai-sample-size-calculator.html",
-  "buildSha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+  "buildSha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
  },
  {
   "phase": "fine-tuning-foundation",
@@ -53259,7 +53259,7 @@
      "sub": "User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 2,625 patients is expected to show 240 observed events (the Observed events column of the per-stratum table), about 200 effective events after the design effect 1.2",
      "interval": "137 – 304",
      "marker": "~",
-     "text": "TRAINING EVENTS TARGET (EPV FLOOR) 200 EPV_min · K = 20 × 10 events for coefficient stability User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 2,625 patients is expected to show 240 observed events (the Observed events column of the per-stratum table), about 200 effective events after the design effect 1.2 95% UI: ~137 – 304"
+     "text": "TRAINING EVENTS TARGET (EPV FLOOR) ? 200 EPV_min · K = 20 × 10 events for coefficient stability User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 2,625 patients is expected to show 240 observed events (the Observed events column of the per-stratum table), about 200 effective events after the design effect 1.2 95% UI: ~137 – 304"
     },
     {
      "id": "cIndexCard",
@@ -57505,7 +57505,7 @@
   },
   "errors": [],
   "build": "pathology-ai-sample-size-calculator.html",
-  "buildSha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+  "buildSha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
  },
  {
   "phase": "fine-tuning-foundation",
@@ -57680,7 +57680,7 @@
      "sub": "User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 1,095 patients is expected to show 180 observed events (the Observed events column of the per-stratum table), about 151 effective events after the design effect 1.2",
      "interval": "9 – 11",
      "marker": "~",
-     "text": "TRAINING EVENTS TARGET (EPV FLOOR) 10 EPV_min · K = 1 × 10 events for coefficient stability User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 1,095 patients is expected to show 180 observed events (the Observed events column of the per-stratum table), about 151 effective events after the design effect 1.2 95% UI: ~9 – 11"
+     "text": "TRAINING EVENTS TARGET (EPV FLOOR) ? 10 EPV_min · K = 1 × 10 events for coefficient stability User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 1,095 patients is expected to show 180 observed events (the Observed events column of the per-stratum table), about 151 effective events after the design effect 1.2 95% UI: ~9 – 11"
     },
     {
      "id": "cIndexCard",
@@ -61944,7 +61944,7 @@
   },
   "errors": [],
   "build": "pathology-ai-sample-size-calculator.html",
-  "buildSha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+  "buildSha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
  },
  {
   "phase": "fine-tuning-foundation",
@@ -62118,7 +62118,7 @@
      "sub": "User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 75 patients is expected to show 12 observed events (the Observed events column of the per-stratum table), about 10 effective events after the design effect 1.2",
      "interval": "6 – 16",
      "marker": "~",
-     "text": "TRAINING EVENTS TARGET (EPV FLOOR) 10 EPV_min · K = 1 × 10 events for coefficient stability User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 75 patients is expected to show 12 observed events (the Observed events column of the per-stratum table), about 10 effective events after the design effect 1.2 95% UI: ~6 – 16"
+     "text": "TRAINING EVENTS TARGET (EPV FLOOR) ? 10 EPV_min · K = 1 × 10 events for coefficient stability User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 75 patients is expected to show 12 observed events (the Observed events column of the per-stratum table), about 10 effective events after the design effect 1.2 95% UI: ~6 – 16"
     },
     {
      "id": "cIndexCard",
@@ -66364,7 +66364,7 @@
   },
   "errors": [],
   "build": "pathology-ai-sample-size-calculator.html",
-  "buildSha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+  "buildSha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
  },
  {
   "phase": "fine-tuning-foundation",
@@ -66539,7 +66539,7 @@
      "sub": "User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 2,605 patients is expected to show 240 observed events (the Observed events column of the per-stratum table), about 200 effective events after the design effect 1.2",
      "interval": "137 – 304",
      "marker": "~",
-     "text": "TRAINING EVENTS TARGET (EPV FLOOR) 200 EPV_min · K = 20 × 10 events for coefficient stability User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 2,605 patients is expected to show 240 observed events (the Observed events column of the per-stratum table), about 200 effective events after the design effect 1.2 95% UI: ~137 – 304"
+     "text": "TRAINING EVENTS TARGET (EPV FLOOR) ? 200 EPV_min · K = 20 × 10 events for coefficient stability User-specified events floor, in events observed by T after censoring and divided by the design effect; the training cohort of 2,605 patients is expected to show 240 observed events (the Observed events column of the per-stratum table), about 200 effective events after the design effect 1.2 95% UI: ~137 – 304"
     },
     {
      "id": "cIndexCard",
@@ -70785,6 +70785,6 @@
   },
   "errors": [],
   "build": "pathology-ai-sample-size-calculator.html",
-  "buildSha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+  "buildSha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
  }
 ]

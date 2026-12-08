@@ -18,9 +18,9 @@
 | mean 1, SD 3, tolerance 10, each limit at one-sided 0.0125, n = 51 per bin | Power | 0.9035 | 0.9035 | 0.9042 (0.0021) | yes |
 | mean 1, SD 3, tolerance 10, each limit at one-sided 0.0125, n = 51 per bin; null boundary by a shifted mean (4.120) | Type I error | 0.0125 | 0.0125 | 0.0131 (0.0008) | yes |
 | mean 1, SD 3, tolerance 10, each limit at one-sided 0.0125, n = 51 per bin; null boundary by a larger SD (4.592) | Type I error | 0.0125 | 0.0095 | 0.0094 (0.0007) | yes |
-| mean 1, SD 4, tolerance 10, each limit at one-sided 0.0125, n = 381 per bin | Power | 0.8012 | 0.8012 | 0.8018 (0.0028) | yes |
-| mean 1, SD 4, tolerance 10, each limit at one-sided 0.0125, n = 381 per bin; null boundary by a shifted mean (2.160) | Type I error | 0.0125 | 0.0120 | 0.0117 (0.0008) | yes |
-| mean 1, SD 4, tolerance 10, each limit at one-sided 0.0125, n = 381 per bin; null boundary by a larger SD (4.592) | Type I error | 0.0125 | 0.0120 | 0.0126 (0.0008) | yes |
+| mean 1, SD 4, tolerance 10, each limit at one-sided 0.0125, n = 377 per bin | Power | 0.8010 | 0.8010 | 0.8005 (0.0028) | yes |
+| mean 1, SD 4, tolerance 10, each limit at one-sided 0.0125, n = 377 per bin; null boundary by a shifted mean (2.160) | Type I error | 0.0125 | 0.0125 | 0.0123 (0.0008) | yes |
+| mean 1, SD 4, tolerance 10, each limit at one-sided 0.0125, n = 377 per bin; null boundary by a larger SD (4.592) | Type I error | 0.0125 | 0.0125 | 0.0129 (0.0008) | yes |
 | mean 0, SD 3, tolerance 8, each limit at one-sided 0.0125, n = 112 per bin | Power | 0.9034 | 0.9034 | 0.9015 (0.0021) | yes |
 | mean 0, SD 3, tolerance 8, each limit at one-sided 0.0125, n = 112 per bin; null boundary by a shifted mean (2.120) | Type I error | 0.0125 | 0.0125 | 0.0131 (0.0008) | yes |
 | mean 0, SD 3, tolerance 8, each limit at one-sided 0.0125, n = 112 per bin; null boundary by a larger SD (4.082) | Type I error | 0.0125 | 0.0014 | 0.0018 (0.0003) | yes |

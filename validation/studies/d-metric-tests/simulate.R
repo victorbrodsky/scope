@@ -17,7 +17,7 @@ if (!SMOKE) { stamp <- c(paste("protocol.md sha256:", system("shasum -a 256 prot
   writeLines(c(if (nzchar(Sys.getenv("ONLY_CELLS")) && file.exists(file.path(OUT, "protocol.sha256"))) readLines(file.path(OUT, "protocol.sha256")), stamp), file.path(OUT, "protocol.sha256")) }
 
 SV <- fromJSON("results/scope-values.json", simplifyVector = FALSE)
-stopifnot(all(vapply(SV$designs, function(d) isTRUE(d$parity) && d$scope$version == "93.360" && d$scope$status == "ok", logical(1))))
+stopifnot(all(vapply(SV$designs, function(d) isTRUE(d$parity) && d$scope$version == "93.370" && d$scope$status == "ok", logical(1))))
 num <- function(x) if (is.null(x)) NA_real_ else as.numeric(x)
 FAM <- c(ba = "balanced accuracy", mcc = "MCC", f1 = "F1", auroc = "AUROC", auprc = "AUPRC")
 

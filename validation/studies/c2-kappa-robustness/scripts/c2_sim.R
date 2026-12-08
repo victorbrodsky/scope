@@ -267,10 +267,10 @@ run_cell <- function(d, p, n, crit, Ptrue, kappa_true, k0, seed, reps, s = 1) {
 des <- fromJSON(file.path(CDIR, "scripts", "designs.json"), simplifyVector = FALSE)
 ids <- sapply(des$designs, function(x) x$id)
 sv <- fromJSON(VALUES, simplifyVector = FALSE)
-manifest <- read.delim(file.path(PUB, "freeze", "manifest-v93.360.tsv"), header = FALSE, comment.char = "#", stringsAsFactors = FALSE)
+manifest <- read.delim(file.path(PUB, "freeze", "manifest-v93.370.tsv"), header = FALSE, comment.char = "#", stringsAsFactors = FALSE)
 frozenSha <- manifest$V1[manifest$V3 == "pathology-ai-sample-size-calculator.html"]
-tagLine <- grep("^# tag", readLines(file.path(PUB, "freeze", "manifest-v93.360.tsv")), value = TRUE)
-frozenVersion <- sub("^v", "", trimws(sub("^# tag", "", tagLine)))                     # v93.360 -> "93.360"
+tagLine <- grep("^# tag", readLines(file.path(PUB, "freeze", "manifest-v93.370.tsv")), value = TRUE)
+frozenVersion <- sub("^v", "", trimws(sub("^# tag", "", tagLine)))                     # v93.370 -> "93.370"
 stopifnot(length(sv$designs) == length(ids), setequal(sapply(sv$designs, function(s) s$id), ids))
 stopifnot(all(sapply(sv$designs, function(s) identical(as.character(s$version), frozenVersion))))
 stopifnot(all(sapply(sv$designs, function(s) isTRUE(s$check$ok) && identical(s$simStatus, "ok"))))
@@ -322,7 +322,7 @@ checks <- function(B) {
   out <- c(); add <- function(...) out <<- c(out, paste0(...))
   add("Implementation checks, validation study (c2). ", format(Sys.time(), "%Y-%m-%d %H:%M:%S %Z"), "; outputs in ", OUT); add("")
   add("1. Page reading: ", length(sv$designs), " designs, version ", frozenVersion, ", controls and specification equal to designs.json and simulated plan status ok in all; build SHA-256 ", sv$buildSha256,
-      if (identical(sv$buildSha256, frozenSha)) " = the readable build of freeze/manifest-v93.360.tsv" else " (NOT the frozen build: a development test of the code, C2_UNFROZEN=1)")
+      if (identical(sv$buildSha256, frozenSha)) " = the readable build of freeze/manifest-v93.370.tsv" else " (NOT the frozen build: a development test of the code, C2_UNFROZEN=1)")
   sc <- sapply(sv$designs, same_as_c)
   add("2. Study c's reading of the same build (", if (is.null(cv)) "none" else cv$buildSha256, "): ",
       if (all(is.na(sc))) "not of this build, so not compared" else sprintf("n, critical value (full precision), its order-statistic index, the reference tables and their critical values, and the planning specification identical in %d of %d designs", sum(sc, na.rm = TRUE), length(sc)))

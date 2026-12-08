@@ -113,7 +113,7 @@ dev_days = re.findall(r'^## Deviation of (\d{4}-\d{2}-\d{2})', proto, re.M)
 if DEVRUN:
     w('**DEVELOPMENT RUN: NOT RESULTS.** Written from `%s/` (fewer simulated studies and other seeds than the registered run); a test of the code only.' % RES)
     w('')
-w('SCOPE 93.36 (runtime 93.360, tag `v93.360`, the frozen release), Autonomous mode, Ordinal output, validation. Protocol: `protocol.md` (ADEMP, written before the first run;')
+w('SCOPE 93.37 (runtime 93.360, tag `v93.370`, the frozen release), Autonomous mode, Ordinal output, validation. Protocol: `protocol.md` (ADEMP, written before the first run;')
 # a later registration round that registers this protocol again with its deviation (preregister_studies.py ROUNDS; logs/preregistration-93.36-<round>.md)
 later_reg = []
 for _p in sorted(glob.glob(os.path.join(os.path.dirname(os.path.dirname(STUDY)), 'logs', 'preregistration-93.36-*.md'))):
@@ -352,7 +352,7 @@ if lsc:
           % (len(up), ', '.join(r['design_id'] for r in up), min(N(r, 'scope_count') - N(r, 'count_rounded_up') for r in up), max(N(r, 'scope_count') - N(r, 'count_rounded_up') for r in up), rng([N(r, 'r_power') for r in up], 4)))
         w('  above the target of %s, but by less than a test on 20,000 simulated studies can show. The extra cases are the price of the demonstrated power.' % F(N(up[0], 'target_power'), 2))
 w('')
-w('## Limitations that hold in SCOPE 93.36')
+w('## Limitations that hold in SCOPE 93.37')
 w('')
 w('- The count is tied to the test SCOPE names. At the same counts the textbook Wald test rejects a true null %s of the time, and the usual 1.960 with' % pct(b_t))
 w('  SCOPE\'s statistic gives a type I error of %s and changes the power by %s to %s percentage points.' % (rng(bz_t, 3), S(-100 * max(bz_p), 1), S(-100 * min(bz_p), 1)))

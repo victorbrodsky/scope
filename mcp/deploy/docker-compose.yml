@@ -3,6 +3,7 @@
 #   https://<SCOPE_DOMAIN>/scope/mcp     the MCP endpoint (Claude and other clients), /scope/mcp/chatgpt (ChatGPT), /healthz
 # Before the first start, from the server folder (mcp/ in the repository):
 #   node scripts/prepare_static.mjs --repo .. --out static        (the calculator files, with the page interface)
+#   mkdir -p skills && cp -R ../integrations/skills/scope-sample-size-planning skills/   (the Agent Skill the server delivers)
 #   cd deploy && SCOPE_DOMAIN=example.com docker compose up -d --build
 # The domain's A (and AAAA) record must point to the machine, and ports 80 and 443 must be open, for Caddy to obtain the certificate.
 services:

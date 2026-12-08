@@ -1,4 +1,4 @@
-// SCOPE 93.36: the reader study planned from the Van Dyke pilot data when the pilot components come from different covariance estimators
+// SCOPE 93.37: the reader study planned from the Van Dyke pilot data when the pilot components come from different covariance estimators
 // (results/estimator-components.csv, written by scripts/estimator_components.R). For 3 to 10 readers the case count is read with the page
 // default (the exact power of the planned analysis) and with the Hillis approximation; AUC difference 0.05, two-sided alpha 0.05,
 // power 0.80, 114 pilot cases, random readers and cases, fully crossed. Both builds; bit parity is asserted.
@@ -21,7 +21,7 @@ const H = csv[0], sets = csv.slice(1).map(r => Object.fromEntries(H.map((h, i) =
             exactCheck: e.exactCheck ? JSON.parse(JSON.stringify(e.exactCheck)) : null, psdValue: psd ? psd.ev : null }); }
         r.sets.push(row); }
       return r; }, sets);
-    assert.equal(out[f].version, '93.360'); await p.close();
+    assert.equal(out[f].version, '93.370'); await p.close();
   }
   const k = Object.keys(out); assert.deepEqual(out[k[0]], out[k[1]], 'the two builds differ');
   fs.writeFileSync(path.join(dir, 'results/browser-estimator.json'), JSON.stringify(out, null, 2));

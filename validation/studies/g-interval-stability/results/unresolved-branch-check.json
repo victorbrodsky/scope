@@ -1,5 +1,5 @@
 {
- "version": "93.360",
+ "version": "93.370",
  "part0": {
   "sequenceSeed": 20261122,
   "draw": 4598,
@@ -118,7 +118,7 @@
   "markerTitle": "Simulation incomplete: 499 of 500 draws resolved (1 stopped at the search budget); 2 of the resolved draws required an unattainable design and are counted as unbounded; the interval shown is conditional on the resolved draws."
  },
  "build": "index.html",
- "buildSha256": "21be6acb6befb14739bd5eabb42bf7043dfd3199db5275b3a8302b13e5f9dc74",
+ "buildSha256": "ecfaefb3a80b98924ca07af2a45f889fa9a5b1690c3e139b0777dbc533515b65",
  "draw": {
   "prev": [
    0.5249441656696054,
@@ -137,7 +137,7 @@
   "dropRate": 0.04315914495866545
  },
  "stage2Draw4598": {
-  "buildSha256": "21be6acb6befb14739bd5eabb42bf7043dfd3199db5275b3a8302b13e5f9dc74",
+  "buildSha256": "ecfaefb3a80b98924ca07af2a45f889fa9a5b1690c3e139b0777dbc533515b65",
   "state": "unattainable",
   "total": "Inf"
  },

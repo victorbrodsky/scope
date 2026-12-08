@@ -1,10 +1,10 @@
-// #653: SCOPE 93.36 values for the comparisons of protocol.md, computed with the page's own functions in Chromium on the readable and on
+// #653: SCOPE 93.37 values for the comparisons of protocol.md, computed with the page's own functions in Chromium on the readable and on
 // the compressed build (?liveci=0, network blocked); the two builds must return identical values (asserted).
 //   Section 1 (iMRMC): the Hillis approximation (lambda, ddf, power) and the default exact power at the 24 designs, the case counts for
 //     3 to 10 readers, and the covariance condition, all at the iMRMC components of the Van Dyke data (results/imrmc-components-for-scope.json).
 //   Section 2 (pROC): computeAUROC_FDA against the floor 0.5 on the 20-design grid.
 //   Section 3 (documentation examples): the t-test, t-interval and exact binomial functions at the printed designs.
-// Run from the repository root:  node validation/scripts/browser653.js
+// Run from the repository root:  node validation/scripts/browser653.js   (#715: the package's own folder)
 // Playwright is taken from validation/node_modules, or from the folder named in SCOPE_PLAYWRIGHT. Writes results/scope653.json.
 const fs = require('fs'), path = require('path'), assert = require('assert/strict'), crypto = require('crypto');
 const D = path.resolve('validation');
@@ -50,7 +50,7 @@ const T = 180000;
       for (let N = 110; N <= 140; N++) { const o = _v9276_binomOC(N, 0.7, 0.8, 0.05, 'exact'); r.docs.sasEx.push({ N, c: o.c, lowerCritVal: N - o.c, alpha: o.size, power: o.power }); }
       return clone(r);
     }, comp);
-    assert.equal(out.version, '93.360', 'the build is not SCOPE 93.36');
+    assert.equal(out.version, '93.370', 'the build is not SCOPE 93.37');
     out.sha256 = crypto.createHash('sha256').update(fs.readFileSync(path.resolve(build))).digest('hex');
     assert.deepEqual(errors, []); out.errors = errors; all[build] = out; await page.close();
     console.log(build, out.sha256.slice(0, 12), 'iMRMC designs', out.imrmc.length, 'counts', out.imrmcCounts.map(x => x.J + ':' + x.hillis.N + '/' + x.exact.N).join(' '), 'auroc', out.auroc.length);

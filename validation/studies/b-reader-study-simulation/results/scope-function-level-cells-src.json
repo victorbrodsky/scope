@@ -1,5 +1,5 @@
 {
- "version": "93.360",
+ "version": "93.370",
  "default_method_radio": "exact",
  "rows": [
   {
@@ -2890,5 +2890,5 @@
   }
  ],
  "build": "pathology-ai-sample-size-calculator.html",
- "sha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+ "sha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
 }

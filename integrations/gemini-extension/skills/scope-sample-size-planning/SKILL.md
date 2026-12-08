@@ -4,7 +4,7 @@ description: Plans the sample size of pathology AI studies with the SCOPE calcul
 license: CC-BY-SA-4.0
 compatibility: Needs the SCOPE MCP server (remote, Streamable HTTP, no sign-in) at https://samplesize.org/scope/mcp, or any copy of it.
 metadata:
-  scope-version: "93.36"
+  scope-version: "93.37"
   scope-release: "446"
   calculator: "https://samplesize.org/scope/"
 ---
@@ -78,6 +78,11 @@ Parameters and returned fields: [references/tools.md](references/tools.md).
 The tools keep nothing between calls. A plan's state is its share payload. Every result that changes a plan returns `state` (and
 `shareUrl`). Pass the latest `state` to the next call, so each step builds on the last. When the person gives you a share link, pass
 it as `state`. Never edit a payload by hand.
+
+When the person changes the calculator you showed in the chat (`scope_show_calculator`), for example by loading a preset or editing
+inputs, the host passes you the page's report: its `state` is the person's plan as they see it, and it names the preset last loaded.
+Use that `state` for the next call (the edited inputs alone are not the whole plan), and name the preset when you describe the plan.
+Nothing is reported while the person takes the page's guided tour, which loads a demonstration preset and then restores their plan.
 
 ## Step 1. Understand the study and choose the Study design
 
@@ -213,6 +218,20 @@ Checklist for a review: [references/reviewing-a-plan.md](references/reviewing-a-
 - `scope_release_notes` gives recent entries (filter by `version` or `kind`). Summarize the entries that matter to the person's
   design, and say that sample sizes can change between versions, so a protocol should cite the version used (`scope_about` gives it).
 - `scope_manual` finds manual sections by topic. Summarize them and give the link to the section.
+- `scope_about` also reports `versionCheck`: whether this server's calculator is the version published at https://samplesize.org/scope/.
+  When it, or a tool result's `versionNotice`, says `behind`, `ahead`, `modified` or `unknown` (the server could not confirm that it
+  is current), tell the person once which version gave the numbers and that the current calculator is at https://samplesize.org/scope/
+  (the share link's `?input=...` opens the same plan there). When it says `current` or `disabled`, say nothing about it unless asked.
+- A tool result's `planVersionNotice` says that the plan you passed as `state` was made with another version: the server opens and
+  computes it with its own version. Tell the person once, and that the other version's own numbers may differ (earlier versions
+  kept on the site are listed at https://samplesize.org/legacy/scope/).
+- **A calculator file the person attaches** (a saved copy of the page, of any version): its version is `SCOPE_VERSION` in the file
+  (also `softwareVersion` in its JSON-LD). Compare it with https://samplesize.org/scope/version.json, or say that you could not
+  check; tell the person which version the file is, and offer the current version through the SCOPE tools or
+  https://samplesize.org/scope/. Use the file itself only when the person wants that version (for example, to reproduce published
+  numbers), and name the version with every number. Never present an earlier file's numbers as the current version's.
+- A share link on https://samplesize.org/scope/ always opens the current version. A copy of the calculator that the person opens
+  elsewhere (a saved file, another site) asks the person before it checks samplesize.org for a newer version.
 
 ## Answer style
 

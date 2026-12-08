@@ -1,12 +1,12 @@
 {
  "builds": {
-  "index.html": "21be6acb6befb14739bd5eabb42bf7043dfd3199db5275b3a8302b13e5f9dc74",
-  "pathology-ai-sample-size-calculator.html": "af45e6a915097546f9d5e6563dee278c0a62e1528b221b284e992824460b7278"
+  "index.html": "ecfaefb3a80b98924ca07af2a45f889fa9a5b1690c3e139b0777dbc533515b65",
+  "pathology-ai-sample-size-calculator.html": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
  },
  "readable": [
   {
    "id": "default-cap-imperfect",
-   "version": "93.360",
+   "version": "93.370",
    "nTotalReadable": 349.12274797802047,
    "nTotalMinified": 349.12274797802047,
    "readable": {
@@ -62,7 +62,7 @@
   },
   {
    "id": "binned-ki67",
-   "version": "93.360",
+   "version": "93.370",
    "nTotalReadable": 739.4444444444445,
    "nTotalMinified": 739.4444444444445,
    "readable": {
@@ -118,7 +118,7 @@
   },
   {
    "id": "hybrid",
-   "version": "93.360",
+   "version": "93.370",
    "nTotalReadable": 1674,
    "nTotalMinified": 1674,
    "readable": {
@@ -174,7 +174,7 @@
   },
   {
    "id": "assistive-reader",
-   "version": "93.360",
+   "version": "93.370",
    "nTotalReadable": 550,
    "nTotalMinified": 550,
    "readable": {
@@ -230,7 +230,7 @@
   },
   {
    "id": "units-in-part",
-   "version": "93.360",
+   "version": "93.370",
    "nTotalReadable": 1794.7368421052633,
    "nTotalMinified": 1794.7368421052633,
    "readable": {
@@ -286,7 +286,7 @@
   },
   {
    "id": "units-in-part-040",
-   "version": "93.360",
+   "version": "93.370",
    "nTotalReadable": 5036.842105263158,
    "nTotalMinified": 5036.842105263158,
    "readable": {
@@ -342,7 +342,7 @@
   },
   {
    "id": "units-in-part-040-parts",
-   "version": "93.360",
+   "version": "93.370",
    "nTotalReadable": 7555.2631578947385,
    "nTotalMinified": 7555.2631578947385,
    "readable": {
@@ -404,7 +404,7 @@
    "nTotal": 349.12274797802047,
    "automaticRunAtDefaultLimit": {
     "finished": true,
-    "seconds": 9.185
+    "seconds": 9.14
    },
    "worker": {
     "lo": 285.691836989233,
@@ -492,7 +492,7 @@
     "shown": "285 – 577",
     "source": "main"
    },
-   "seconds": 9.185,
+   "seconds": 9.14,
    "identical": true
   },
   {
@@ -501,7 +501,7 @@
    "nTotal": 739.4444444444445,
    "automaticRunAtDefaultLimit": {
     "finished": true,
-    "seconds": 44.313
+    "seconds": 22.761
    },
    "worker": {
     "lo": 259.9143634731775,
@@ -590,7 +590,7 @@
     "shown": "261 – unbounded (35/500 draws unattainable)",
     "source": "main"
    },
-   "seconds": 44.313,
+   "seconds": 22.761,
    "identical": true
   },
   {
@@ -599,7 +599,7 @@
    "nTotal": 1674,
    "automaticRunAtDefaultLimit": {
     "finished": true,
-    "seconds": 158.114
+    "seconds": 82.94
    },
    "worker": {
     "lo": 1044,
@@ -697,7 +697,7 @@
     "shown": "1,044 – unbounded (15/500 draws unattainable)",
     "source": "main"
    },
-   "seconds": 158.114,
+   "seconds": 82.94,
    "identical": true
   },
   {
@@ -706,7 +706,7 @@
    "nTotal": 550,
    "automaticRunAtDefaultLimit": {
     "finished": true,
-    "seconds": 106.506
+    "seconds": 50.718
    },
    "worker": {
     "lo": 328,
@@ -801,7 +801,7 @@
     "shown": "328 – 1,534",
     "source": "main"
    },
-   "seconds": 106.506,
+   "seconds": 50.718,
    "identical": true
   },
   {
@@ -810,7 +810,7 @@
    "nTotal": 1794.7368421052633,
    "automaticRunAtDefaultLimit": {
     "finished": true,
-    "seconds": 54.469
+    "seconds": 27.656
    },
    "worker": {
     "lo": 1607.7422532822904,
@@ -898,7 +898,7 @@
     "shown": "1,608 – 2,487",
     "source": "main"
    },
-   "seconds": 54.469,
+   "seconds": 27.656,
    "identical": true
   },
   {
@@ -907,7 +907,7 @@
    "nTotal": 5036.842105263158,
    "automaticRunAtDefaultLimit": {
     "finished": true,
-    "seconds": 59.05
+    "seconds": 28.655
    },
    "worker": {
     "lo": 4512.050839856751,
@@ -995,7 +995,7 @@
     "shown": "4,513 – 6,978",
     "source": "main"
    },
-   "seconds": 59.05,
+   "seconds": 28.655,
    "identical": true
   },
   {
@@ -1004,7 +1004,7 @@
    "nTotal": 7555.2631578947385,
    "automaticRunAtDefaultLimit": {
     "finished": true,
-    "seconds": 67.275
+    "seconds": 30.632
    },
    "worker": {
     "lo": 6342.275781640806,
@@ -1093,7 +1093,7 @@
     "shown": "6,342 – 10,904",
     "source": "main"
    },
-   "seconds": 67.275,
+   "seconds": 30.632,
    "identical": true
   }
  ],
@@ -1185,7 +1185,7 @@
      "hi": 560.0052474100062
     }
    },
-   "secondsAfterSetup": 16.789,
+   "secondsAfterSetup": 18.851,
    "identical": true
   },
   {
@@ -1276,7 +1276,7 @@
      "hi": "Infinity"
     }
    },
-   "secondsAfterSetup": 65.054,
+   "secondsAfterSetup": 94.501,
    "identical": true
   }
  ]

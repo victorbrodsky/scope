@@ -27,7 +27,7 @@ footer { margin-top: 3rem; color: var(--muted); font-size: 0.9rem; }
 <body>
 <main>
 <h1>SCOPE privacy policy</h1>
-<p class="updated">Last updated: November 28, 2026</p>
+<p class="updated">Last updated: December 6, 2026</p>
 <p>This policy covers the SCOPE MCP server at <a href="https://samplesize.org/scope/mcp">https://samplesize.org/scope/mcp</a>, which lets AI assistants (such as Claude, ChatGPT, Gemini and Grok) use the SCOPE sample-size calculator, and the SCOPE plugins, extension and skill that connect to it. The calculator page at <a href="https://samplesize.org/scope/">https://samplesize.org/scope/</a> is covered in the section "The calculator page".</p>
 <h2>In short</h2>
 <ul>
@@ -58,7 +58,7 @@ footer { margin-top: 3rem; color: var(--muted); font-size: 0.9rem; }
 <li>Server logs (tool names, timings, sizes, error codes) and the hosting provider's request logs: kept for 30 days (the default retention of Google Cloud Logging, where the service runs), and used only to operate, secure and fix the service.</li>
 </ul>
 <h2>The calculator page</h2>
-<p>The calculator at <a href="https://samplesize.org/scope/">https://samplesize.org/scope/</a> is a static web page. Its calculations run in your browser, and it submits no inputs on its own. When it is online it may load optional fonts from Google Fonts (Google then receives your IP address and browser details) and its own manual and release-notes files. A share link carries the plan's inputs in its address: when you open it, those inputs are sent to the host of the page as part of the address and can appear in its request logs and in your browser history. Anyone with a share link can read its inputs, so keep identifiers out of plans you share.</p>
+<p>The calculator at <a href="https://samplesize.org/scope/">https://samplesize.org/scope/</a> is a static web page. Its calculations run in your browser, and it submits no inputs on its own. When it is online it may load optional fonts from Google Fonts (Google then receives your IP address and browser details) and its own manual and release-notes files. The page at <a href="https://samplesize.org/scope/">https://samplesize.org/scope/</a> and its GitHub Pages mirror also read <a href="https://samplesize.org/scope/version.json">https://samplesize.org/scope/version.json</a>, a small file that names the current version. A copy of the page opened anywhere else (a saved file, another site) first asks whether to check for a newer version and reads that file only if you agree; an earlier version kept in the legacy archive does not read it. The request carries no input and no cookie, nothing is stored in your browser, and it appears in the hosting provider's request logs like any page request. The MCP server reads the same file (once at start and every six hours) to tell an assistant whether its calculator is the published version. A share link carries the plan's inputs in its address: when you open it, those inputs are sent to the host of the page as part of the address and can appear in its request logs and in your browser history. Anyone with a share link can read its inputs, so keep identifiers out of plans you share.</p>
 <p>When an assistant shows the calculator inside the chat, the page is loaded from <a href="https://samplesize.org/scope/">https://samplesize.org/scope/</a> into your chat window. It reports the current design, the inputs you changed and the headline result to the chat window only, so that your assistant can follow what you do; it acts on no message.</p>
 <h2>Your choices</h2>
 <ul>
@@ -71,8 +71,8 @@ footer { margin-top: 3rem; color: var(--muted); font-size: 0.9rem; }
 <h2>Changes</h2>
 <p>We will post any change to this policy on this page and update the date at the top.</p>
 <h2>Contact</h2>
-<p>Questions about this policy: <a href="mailto:{{CONTACT_EMAIL}}">{{CONTACT_EMAIL}}</a>. Support: <a href="https://github.com/victorbrodsky/scope/issues">https://github.com/victorbrodsky/scope/issues</a>.</p>
-<footer>SCOPE: <a href="https://samplesize.org/scope/">https://samplesize.org/scope/</a>. This page is released under CC BY-SA 4.0.</footer>
+<p>Questions about this policy: <a href="mailto:victorbrodsky@gmail.com">victorbrodsky@gmail.com</a>. Support: <a href="https://github.com/victorbrodsky/scope/issues">https://github.com/victorbrodsky/scope/issues</a>.</p>
+<footer>SCOPE: <a href="{{PUBLIC_BASE_URL}}">{{PUBLIC_BASE_URL}}</a>. This page is released under CC BY-SA 4.0.</footer>
 </main>
 </body>
 </html>

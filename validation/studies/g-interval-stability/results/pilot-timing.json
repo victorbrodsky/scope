@@ -20,8 +20,8 @@
    "Sp",
    "dropRate"
   ],
-  "msPerDraw": 9.7,
-  "setupSeconds": 8.1,
+  "msPerDraw": 3.4,
+  "setupSeconds": 7.8,
   "errs": 0
  },
  {
@@ -43,8 +43,8 @@
    "Sp",
    "dropRate"
   ],
-  "msPerDraw": 7,
-  "setupSeconds": 10.4,
+  "msPerDraw": 3.1,
+  "setupSeconds": 9.1,
   "errs": 0
  },
  {
@@ -66,8 +66,8 @@
    "Sp",
    "dropRate"
   ],
-  "msPerDraw": 35.3,
-  "setupSeconds": 14.7,
+  "msPerDraw": 9.4,
+  "setupSeconds": 10.7,
   "errs": 0
  },
  {
@@ -88,8 +88,8 @@
    "AUROC_1",
    "dropRate"
   ],
-  "msPerDraw": 4.1,
-  "setupSeconds": 42.1,
+  "msPerDraw": 2.4,
+  "setupSeconds": 16.5,
   "errs": 0
  },
  {
@@ -113,8 +113,8 @@
    "Sp",
    "dropRate"
   ],
-  "msPerDraw": 3.5,
-  "setupSeconds": 9.9,
+  "msPerDraw": 2.8,
+  "setupSeconds": 9.1,
   "errs": 0
  },
  {
@@ -135,8 +135,8 @@
    "dropRate",
    "kappa_w"
   ],
-  "msPerDraw": 8.3,
-  "setupSeconds": 21,
+  "msPerDraw": 3.4,
+  "setupSeconds": 11.2,
   "errs": 0
  },
  {
@@ -158,8 +158,8 @@
    "contSegSigmaScale",
    "mu_d"
   ],
-  "msPerDraw": 29.5,
-  "setupSeconds": 12.8,
+  "msPerDraw": 10.5,
+  "setupSeconds": 11.4,
   "errs": 0
  },
  {
@@ -180,8 +180,8 @@
    "dropRate",
    "rhoTarget"
   ],
-  "msPerDraw": 2.3,
-  "setupSeconds": 9.4,
+  "msPerDraw": 2.5,
+  "setupSeconds": 9,
   "errs": 0
  },
  {
@@ -203,8 +203,8 @@
    "contR2Val",
    "contOutcomeSD"
   ],
-  "msPerDraw": 3.4,
-  "setupSeconds": 10.6,
+  "msPerDraw": 2.7,
+  "setupSeconds": 10.4,
   "errs": 0
  },
  {
@@ -230,8 +230,8 @@
    "r_intertest",
    "piT_strata"
   ],
-  "msPerDraw": 24,
-  "setupSeconds": 16,
+  "msPerDraw": 11,
+  "setupSeconds": 12.2,
   "errs": 0
  },
  {
@@ -259,8 +259,8 @@
    "delta_se",
    "dropRate"
   ],
-  "msPerDraw": 27.9,
-  "setupSeconds": 12.9,
+  "msPerDraw": 8.8,
+  "setupSeconds": 10.6,
   "errs": 0
  },
  {
@@ -290,8 +290,8 @@
    "Sp",
    "dropRate"
   ],
-  "msPerDraw": 34.6,
-  "setupSeconds": 13.3,
+  "msPerDraw": 14.8,
+  "setupSeconds": 10.3,
   "errs": 0
  },
  {
@@ -314,7 +314,7 @@
    "lc_beta",
    "augFactor"
   ],
-  "msPerDraw": 2,
+  "msPerDraw": 2.6,
   "setupSeconds": 9.1,
   "errs": 0
  },
@@ -340,8 +340,8 @@
    "augFactor",
    "piT_strata"
   ],
-  "msPerDraw": 7.4,
-  "setupSeconds": 13.6,
+  "msPerDraw": 4.5,
+  "setupSeconds": 11,
   "errs": 0
  },
  {
@@ -362,8 +362,8 @@
    "dropRate",
    "kappa_w"
   ],
-  "msPerDraw": 7.3,
-  "setupSeconds": 13.8,
+  "msPerDraw": 3.4,
+  "setupSeconds": 11.2,
   "errs": 0
  },
  {
@@ -385,8 +385,8 @@
    "Sp",
    "dropRate"
   ],
-  "msPerDraw": 10.2,
-  "setupSeconds": 12.4,
+  "msPerDraw": 3.6,
+  "setupSeconds": 11,
   "errs": 0
  },
  {
@@ -419,8 +419,8 @@
    "Sp",
    "dropRate"
   ],
-  "msPerDraw": 6.6,
-  "setupSeconds": 14.8,
+  "msPerDraw": 3.1,
+  "setupSeconds": 12.8,
   "errs": 0
  },
  {
@@ -453,8 +453,8 @@
    "Sp",
    "dropRate"
   ],
-  "msPerDraw": 5.5,
-  "setupSeconds": 15,
+  "msPerDraw": 8.1,
+  "setupSeconds": 13.5,
   "errs": 0
  },
  {
@@ -488,8 +488,8 @@
    "Sp",
    "dropRate"
   ],
-  "msPerDraw": 6.8,
-  "setupSeconds": 17.2,
+  "msPerDraw": 4,
+  "setupSeconds": 16.3,
   "errs": 0
  }
 ]

@@ -8,6 +8,7 @@ import { createLogger } from './log.mjs';
 import { Engine } from './engine.mjs';
 import { ensureCatalog } from './catalog.mjs';
 import { createMcpServer } from './server.mjs';
+import { VersionCheck } from './version.mjs';
 
 export async function main() {
   const cfg = loadConfig();
@@ -15,6 +16,7 @@ export async function main() {
   const engine = new Engine(cfg, log);
   engine.checkStatic();
   const catalog = await ensureCatalog(cfg, log, () => engine.browser());
+  new VersionCheck({ cfg, catalog, engine, log }).start();   // #699: not awaited
   const server = createMcpServer({ cfg, engine, catalog, log });
   const transport = new StdioServerTransport();
   const stop = async () => { try { await server.close(); } catch { /* closing */ } await engine.close(); process.exit(0); };

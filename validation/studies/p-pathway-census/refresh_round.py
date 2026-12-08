@@ -11,7 +11,7 @@ raw/walk-minified-<round>.jsonl, applied after the walk and its re-reads), and e
       (perfMetric=auprc, the AUPRC test, #665), binned (outcome=cont-segmented, the bins of a binned output, #662).
   python3 refresh_round.py run --round r6 [--min <html>] [--read <html>] [--vs <folder>] [--ap <folder>]
       the registered run, from a clean start: preregister_studies.py start p; the readings and checks below; finish p; the tables, the
-      summary and the two supplementary fragments. Builds: the frozen copies in freeze/calculator-93.36/ (verify_freeze.sh must pass).
+      summary and the two supplementary fragments. Builds: the frozen copies in freeze/calculator-93.37/ (verify_freeze.sh must pass).
   python3 refresh_round.py run --round r6 --dev [--dev-groups mode|outcome|phase;...] [--dev-limit N] [--dev-sample N] [--dev-fresh N]
                                                 [--unfrozen]
       a development test of the code on a subset (no run record; it writes the files the run writes and marks raw/<round>-refresh.json as
@@ -34,7 +34,7 @@ sys.dont_write_bytecode = True
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.abspath(os.path.join(HERE, '..', '..', '..'))
 RAW = os.path.join(HERE, 'raw')
-FREEZE = os.path.join(REPO, 'development-notes', 'publication-93.36', 'freeze')
+FREEZE = os.path.join(REPO, 'development-notes', 'publication-93.37', 'freeze')
 PRE = os.path.join(REPO, 'development-notes', 'hand-off-93-36-materials', 'scripts', 'preregister_studies.py')
 G = ['phase', 'mode', 'timing', 'continuousMethod', 'style', 'outcome', 'sampling', 'perfMetric', 'prognosticEndpoint', 'multTest']
 NAMED = {'ordinal': ('outcome=ordinal', 'the planned test for a graded output (#654)'),
@@ -217,8 +217,8 @@ def cmd_run():
     if not dv:
         sys.exit('protocol.md holds no deviation of round %s: write it first (refresh_round.py deviation --round %s --select ...)' % (rid, rid))
     dev_day, sels = dv
-    MIN = os.path.abspath(opt('--min', os.path.join(FREEZE, 'calculator-93.36', 'index.html')))
-    READ = os.path.abspath(opt('--read', os.path.join(FREEZE, 'calculator-93.36', 'pathology-ai-sample-size-calculator.html')))
+    MIN = os.path.abspath(opt('--min', os.path.join(FREEZE, 'calculator-93.37', 'index.html')))
+    READ = os.path.abspath(opt('--read', os.path.join(FREEZE, 'calculator-93.37', 'pathology-ai-sample-size-calculator.html')))
     VS = os.path.abspath(opt('--vs', os.path.join(tempfile.gettempdir(), 'census-%s-value-sets' % rid)))
     AP = os.path.abspath(opt('--ap', os.path.join(tempfile.gettempdir(), 'census-%s-apply-only' % rid)))
     L = os.path.join(RAW, '%s-logs' % rid)

@@ -24,12 +24,12 @@ loaded via a namespace (and not attached):
 jsonlite 2.0.0
 
 script: sim_q.R (each cell sets its own seed)
-families 1 2: run 2026-12-01 01:36:36 CST; 20000 simulated studies per cell; base seed 20261122
 families 3: run 2026-12-01 01:39:36 CST; 20000 simulated studies per cell; base seed 20261122
-families 4: run 2026-12-01 01:47:22 CST; 20000 simulated studies per cell; base seed 20261122
 families 5 6 7 8: run 2026-12-01 01:47:33 CST; 20000 simulated studies per cell; base seed 20261122
 families 6: run 2026-12-01 01:47:35 CST; 20000 simulated studies per cell; base seed 20261122
-families 10: run 2026-12-01 01:50:12 CST; 20000 simulated studies per cell; base seed 20261122
+families 4: run 2026-12-06 13:34:33 CST; 20000 simulated studies per cell; base seed 20261122
+families 10: run 2026-12-06 13:38:34 CST; 20000 simulated studies per cell; base seed 20261122
+families 1 2: run 2026-12-06 13:41:28 CST; 20000 simulated studies per cell; base seed 20261122
 exploratory (after the results were seen): exploratory_checks.R and exploratory_reader_level.R (200,000 simulated studies per cell, seeds 20261123 + cell index)
 SCOPE values: scope_values.js, scope_functions.js, hybrid_identities.js, hybrid_prognostic_corrections.js (Playwright from validation/node_modules, Chromium; SCOPE_VERSION 93.360, tag v93.360)
 readable build pathology-ai-sample-size-calculator.html, SHA-256 862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341

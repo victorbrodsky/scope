@@ -1,6 +1,6 @@
 {
   "pathology-ai-sample-size-calculator.html": {
-    "version": "93.360",
+    "version": "93.370",
     "readers": [
       {
         "J": 3,
@@ -4073,7 +4073,7 @@
     }
   },
   "index.html": {
-    "version": "93.360",
+    "version": "93.370",
     "readers": [
       {
         "J": 3,

@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-01T05:43:34.587Z",
+ "generated": "2026-12-06T16:40:49.990Z",
  "builds": {
   "index.html": {
-   "version": "93.360",
+   "version": "93.370",
    "points": [
     {
      "a": 0.97,
@@ -180,7 +180,7 @@
    ]
   },
   "pathology-ai-sample-size-calculator.html": {
-   "version": "93.360",
+   "version": "93.370",
    "points": [
     {
      "a": 0.97,
@@ -359,8 +359,8 @@
   }
  },
  "sha256": {
-  "index.html": "5b412123f17272a36cfa3e01b18695a34c8bae7fcbee50b05f6a8ef4100f66e7",
-  "pathology-ai-sample-size-calculator.html": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+  "index.html": "ecfaefb3a80b98924ca07af2a45f889fa9a5b1690c3e139b0777dbc533515b65",
+  "pathology-ai-sample-size-calculator.html": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
  },
  "parity": true
 }

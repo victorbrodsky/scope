@@ -1,8 +1,8 @@
 {
  "build": "pathology-ai-sample-size-calculator.html",
- "build_sha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341",
+ "build_sha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38",
  "q3a": {
-  "version": "93.360",
+  "version": "93.370",
   "N_formula": 261.89441024815665,
   "N_cases": 262,
   "n": 262,
@@ -11,7 +11,7 @@
   "variance_factor": 1.1502759587062827
  },
  "q4": {
-  "version": "93.360",
+  "version": "93.370",
   "one_row_power80": {
    "status": "ok",
    "n": 471,

@@ -3,56 +3,56 @@
   "script": "run_defaults.js",
   "build": "pathology-ai-sample-size-calculator.html",
   "kind": "readable",
-  "sha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341",
-  "bytes": 9354931,
-  "read_at": "2026-12-01T06:45:11.576Z"
+  "sha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38",
+  "bytes": 9645333,
+  "read_at": "2026-12-06T17:58:53.124Z"
  },
  {
   "script": "run_defaults.js",
   "build": "index.html",
   "kind": "minified",
-  "sha256": "5b412123f17272a36cfa3e01b18695a34c8bae7fcbee50b05f6a8ef4100f66e7",
-  "bytes": 5253019,
-  "read_at": "2026-12-01T06:47:44.391Z"
+  "sha256": "ecfaefb3a80b98924ca07af2a45f889fa9a5b1690c3e139b0777dbc533515b65",
+  "bytes": 5431086,
+  "read_at": "2026-12-06T18:02:18.008Z"
  },
  {
   "script": "run_inputs.js",
   "build": "pathology-ai-sample-size-calculator.html",
   "kind": "readable",
-  "sha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341",
-  "bytes": 9354931,
-  "read_at": "2026-12-01T06:50:04.647Z"
+  "sha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38",
+  "bytes": 9645333,
+  "read_at": "2026-12-06T18:05:19.122Z"
  },
  {
   "script": "run_prog_cards.js",
   "build": "pathology-ai-sample-size-calculator.html",
   "kind": "readable",
-  "sha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341",
-  "bytes": 9354931,
-  "read_at": "2026-12-01T06:50:53.880Z"
+  "sha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38",
+  "bytes": 9645333,
+  "read_at": "2026-12-06T18:06:18.165Z"
  },
  {
   "script": "run_grid.js A,B,C,D,E,F,G",
   "build": "pathology-ai-sample-size-calculator.html",
   "kind": "readable",
-  "sha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341",
-  "bytes": 9354931,
-  "read_at": "2026-12-01T06:55:48.548Z"
+  "sha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38",
+  "bytes": 9645333,
+  "read_at": "2026-12-06T18:13:24.293Z"
  },
  {
   "script": "run_sensitivity.js",
   "build": "pathology-ai-sample-size-calculator.html",
   "kind": "readable",
-  "sha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341",
-  "bytes": 9354931,
-  "read_at": "2026-12-01T07:13:14.236Z"
+  "sha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38",
+  "bytes": 9645333,
+  "read_at": "2026-12-06T18:35:09.216Z"
  },
  {
   "script": "run_contrasts.js all",
   "build": "pathology-ai-sample-size-calculator.html",
   "kind": "readable",
-  "sha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341",
-  "bytes": 9354931,
-  "read_at": "2026-12-01T07:18:13.662Z"
+  "sha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38",
+  "bytes": 9645333,
+  "read_at": "2026-12-06T18:40:37.772Z"
  }
 ]

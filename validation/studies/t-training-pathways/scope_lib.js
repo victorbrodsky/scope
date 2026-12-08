@@ -1,4 +1,4 @@
-// Shared Playwright helpers for the training-pathway study (SCOPE 93.36, runtime 93.360).
+// Shared Playwright helpers for the training-pathway study (SCOPE 93.37, runtime 93.360).
 // One browser page at a time; every wait is a poll on the page's own state, never a fixed sleep for a result.
 // The build is read from the repository root, or from the folder named in the environment variable SCOPE_BUILD_DIR (a copy of the
 // build taken for the run). Every script records the SHA-256 of the file it loaded (results/builds-read.json).
@@ -26,7 +26,7 @@ async function openPage(browser, build) {
   await page.goto('file://' + buildFile(build) + '?liveci=0', { timeout: 600000 });
   await page.waitForFunction(() => typeof readInputs === 'function' && window._publishedResult && typeof window.calculate === 'function', null, { timeout: 600000 });
   const v = await page.evaluate(() => SCOPE_VERSION);
-  if (v !== '93.360') throw new Error('unexpected SCOPE_VERSION ' + v);
+  if (v !== '93.370') throw new Error('unexpected SCOPE_VERSION ' + v);
   page._errors = errors;
   return page;
 }

@@ -87,7 +87,7 @@ score_oc <- function(m, C, p0, p1, rho) { N <- m * C; d0 <- sumdist(rep(m, C), p
 
 # ---------- SCOPE's plans ----------
 SV <- jsonlite::fromJSON(file.path(dir, 'results', 'scope-values.json'), simplifyVector = TRUE)
-sv <- SV$rows; svm <- SV$mixed; stopifnot(SV$scopeVersion == '93.360', all(sv$rho_mix == 1))
+sv <- SV$rows; svm <- SV$mixed; stopifnot(SV$scopeVersion == '93.370', all(sv$rho_mix == 1))
 plan_row <- function(claim, rule, cv, rho, mix = 1) { t <- if (mix >= 1) sv else svm
   r <- t[t$claim == claim & t$rule == rule & t$cv_u == cv & abs(t$rho_u - rho) < 1e-9 & abs(t$rho_mix - mix) < 1e-9, ]; stopifnot(nrow(r) == 1); r }
 # parts simulated: mechanisms 1, 2, 3 and 5 hold one class per part (Class clustering within parts = 1): the whole parts that hold one class's

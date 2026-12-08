@@ -1,4 +1,4 @@
-# Independent re-implementation of the training and fine-tuning sizing of SCOPE 93.36.
+# Independent re-implementation of the training and fine-tuning sizing of SCOPE 93.37.
 # Prognostic training: the events floor counts the events observed by the horizon after censoring (protocol.md, amendment of 2026-11-26).
 # Written from the formulas as the page documents them (the Active formula and the methods paragraph of each training design, the
 # stated range of each field; they are collected in summary.md, section "Model", and in the formula_latex column of

@@ -1,6 +1,6 @@
 {
   "pathology-ai-sample-size-calculator.html": {
-    "version": "93.360",
+    "version": "93.370",
     "sets": [
       {
         "set": "jackknife-published",
@@ -1020,7 +1020,7 @@
     ]
   },
   "index.html": {
-    "version": "93.360",
+    "version": "93.370",
     "sets": [
       {
         "set": "jackknife-published",

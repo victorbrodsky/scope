@@ -1,4 +1,4 @@
-// Study (q): read SCOPE 93.36's own values for every design of the protocol, through the page.
+// Study (q): read SCOPE 93.37's own values for every design of the protocol, through the page.
 // Each design is set the way a user sets it (radio clicks, typed fields), on a fresh page, with Live CI off.
 // Output: results/scope-values.json (full record per design, with the SHA-256 of the build that was read) and a compact line per design on stdout.
 // Run from the repository root:

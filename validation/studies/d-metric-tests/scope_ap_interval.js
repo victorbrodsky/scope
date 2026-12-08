@@ -18,7 +18,7 @@ const POINTS = [[0.97, 30, 30, 0, 0.95], [0.95, 30, 30, 0, 0.95], [0.99, 30, 30,
       await page.waitForFunction(() => typeof _v9335_apLogitInterval === 'function' && typeof SCOPE_VERSION === 'string', null, { timeout: 300000 });
       res.builds[b] = await page.evaluate((P) => ({ version: SCOPE_VERSION, points: P.map(([a, np, nn, pi, lv]) => { const r = _v9335_apLogitInterval(a, np, nn, pi, lv); return { a, nPos: np, nNeg: nn, prevalence: pi, level: lv, lo: r && r.lo, hi: r && r.hi, hw: r && r.hw, V: r && r.V, piUsed: r && r.pi }; }),
         undefinedAt: [[1, 30, 30, 0, 0.95], [0.5, 30, 30, 0, 0.95], [0.2, 30, 120, 0.2, 0.95]].map(([a, np, nn, pi, lv]) => _v9335_apLogitInterval(a, np, nn, pi, lv) === null) }), POINTS);
-      assert.equal(res.builds[b].version, '93.360'); await page.close();
+      assert.equal(res.builds[b].version, '93.370'); await page.close();
       res.sha256 = res.sha256 || {}; res.sha256[b] = require('crypto').createHash('sha256').update(fs.readFileSync(path.resolve(FILE[b]))).digest('hex');
     }
   } finally { await browser.close(); }

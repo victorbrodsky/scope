@@ -13,7 +13,7 @@ Run: python3 consistency_check.py   (after the walk; build_tables.py is not need
 import csv, gzip, json, math, os, re, collections
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-VERSION = '93.360'
+VERSION = '93.370'
 TRAIN = {'training-wsi', 'training-cnn', 'fine-tuning-imagenet', 'fine-tuning-foundation'}
 
 

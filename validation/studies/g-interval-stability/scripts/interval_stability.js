@@ -1,4 +1,4 @@
-// Validation study (g): stability and status accounting of the Total-cohort planning interval ("95% UI") of SCOPE 93.36.
+// Validation study (g): stability and status accounting of the Total-cohort planning interval ("95% UI") of SCOPE 93.37.
 // Protocol: ../protocol.md (written before the runs). Run from the repository root:
 //   export SCOPE_G_BUILDS=<folder that holds index.html (compressed build) and pathology-ai-sample-size-calculator.html (readable build)>
 //   node validation/studies/g-interval-stability/scripts/interval_stability.js pilot [id ...]    40-draw timing pilot
@@ -273,7 +273,7 @@ async function stage1(browser, base, d, log) {
   try {
     const info = await setupDesign(page, d);
     log(d.id + ' set up: Total ' + info.nTotal + ' status ' + info.status + ' (' + [info.mode, info.outcome, info.style, info.phase, info.timing].join(', ') + ')' + (info.unit ? ' unit ' + JSON.stringify(info.unit) : ''));
-    if (info.version !== '93.360') throw new Error('unexpected SCOPE_VERSION ' + info.version);
+    if (info.version !== '93.370') throw new Error('unexpected SCOPE_VERSION ' + info.version);
     if (!(info.nTotal > 0) || !Number.isFinite(info.nTotal)) throw new Error('no finite Total for ' + d.id + ': ' + JSON.stringify(info));
     if (info.K !== K_DEFAULT) throw new Error('the draws field is not at its default: ' + info.K);
     const own = await pageOwnInterval(page, info.mode);     // what the user sees at the default 500 draws and the page's seed
@@ -328,7 +328,7 @@ async function reread(browser, base, d, log) {
   try {
     const info = await setupDesign(page, d);
     log(d.id + ' set up: Total ' + info.nTotal + ' status ' + info.status + ' (' + [info.mode, info.outcome, info.style, info.phase, info.timing].join(', ') + ')');
-    if (info.version !== '93.360') throw new Error('unexpected SCOPE_VERSION ' + info.version);
+    if (info.version !== '93.370') throw new Error('unexpected SCOPE_VERSION ' + info.version);
     if (info.K !== K_DEFAULT) throw new Error('the draws field is not at its default: ' + info.K);
     if (info.nTotal !== prev.info.nTotal) throw new Error('STOP: the Total differs from the stored one: ' + prev.info.nTotal + ' -> ' + info.nTotal);
     const own = await pageOwnInterval(page, info.mode);
@@ -361,7 +361,7 @@ async function reread(browser, base, d, log) {
   const log = m => console.log(new Date().toISOString().slice(11, 19) + ' ' + m);
   log('builds from ' + BUILDS + ' ' + JSON.stringify(BUILD_SHA));
   fs.mkdirSync(path.join(OUT, 'results', 'draws'), { recursive: true });
-  if (cmd !== 'recheck') fs.writeFileSync(path.join(OUT, 'results', 'builds.json'), JSON.stringify({ note: 'SHA-256 of the two calculator files that were measured', files: BUILD_SHA, version: '93.360' }, null, 1));
+  if (cmd !== 'recheck') fs.writeFileSync(path.join(OUT, 'results', 'builds.json'), JSON.stringify({ note: 'SHA-256 of the two calculator files that were measured', files: BUILD_SHA, version: '93.370' }, null, 1));
   const pickDesigns = () => (ids.length ? ids.map(id => { const d = DESIGNS.find(x => x.id === id); if (!d) throw new Error('unknown design ' + id); return d; }) : DESIGNS);
   try {
     if (cmd === 'pilot') {   // feasibility only: set each design up and time 40 draws; no interval is computed

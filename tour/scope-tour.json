@@ -236,8 +236,8 @@
     },
     "references": {
       "title": "§09 · References",
-      "text": "Over 430 numbered references, each followed by a link to the source (PubMed, DOI or publisher).",
-      "narration": "Over four hundred thirty references, each linked to its source, back every method."
+      "text": "Over 450 numbered references, each followed by a link to the source (PubMed, DOI or publisher).",
+      "narration": "Over four hundred fifty references, each linked to its source, back every method."
     },
     "safety": {
       "title": "§10 · Safety notice",
@@ -312,11 +312,11 @@
   "audio": {
     "sources": [
       {
-        "src": "scope-tour.m4a?v=f47fbbfcfa",
+        "src": "scope-tour.m4a?v=92829c68cd",
         "type": "audio/mp4; codecs=\"mp4a.40.2\""
       },
       {
-        "src": "scope-tour.mp3?v=e34ac32861",
+        "src": "scope-tour.mp3?v=7188b5ba0e",
         "type": "audio/mpeg"
       }
     ],
@@ -464,59 +464,59 @@
       ],
       "references": [
         191.841,
-        197.316
+        197.493
       ],
       "safety": [
-        197.836,
-        203.848
+        198.013,
+        204.025
       ],
       "backTop": [
-        204.368,
-        210.283
+        204.545,
+        210.46
       ],
       "unitSave": [
-        210.803,
-        218.043
+        210.98,
+        218.22
       ],
       "releaseNotes": [
-        218.563,
-        223.861
+        218.74,
+        224.038
       ],
       "annotations": [
-        224.381,
-        229.147
+        224.558,
+        229.324
       ],
       "toc": [
-        229.667,
-        232.154
+        229.844,
+        232.331
       ],
       "readability": [
-        232.674,
-        240.138
+        232.851,
+        240.315
       ],
       "liveCi": [
-        240.658,
-        243.982
+        240.835,
+        244.159
       ],
       "tocSaveLoad": [
-        244.502,
-        248.362
+        244.679,
+        248.539
       ],
       "shareLink": [
-        248.882,
-        253.484
+        249.059,
+        253.662
       ],
       "manual": [
-        254.004,
-        259.031
+        254.182,
+        259.208
       ],
       "sharePreview": [
-        259.551,
-        262.962
+        259.728,
+        263.139
       ],
       "finish": [
-        263.482,
-        269.191
+        263.659,
+        269.369
       ]
     },
     "clipDir": "audio-segments/small",
@@ -608,7 +608,7 @@
       "glossary": "c8374a4d5d",
       "glossEntry": "64df68ca13",
       "patients": "05b5ed8ce3",
-      "references": "1244424633",
+      "references": "6bc733fee0",
       "safety": "2e9f15258a",
       "backTop": "a9779c16a8",
       "unitSave": "3a7c77658a",
@@ -623,6 +623,6 @@
       "sharePreview": "08bee66038",
       "finish": "7ec48f8dc6"
     },
-    "totalSeconds": 269.59
+    "totalSeconds": 269.77
   }
 }

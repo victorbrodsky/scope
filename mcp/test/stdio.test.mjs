@@ -11,7 +11,7 @@ describe('stdio transport', () => {
   before(async () => {
     client = new Client({ name: 'scope-mcp-stdio-test', version: '1.0.0' });
     await client.connect(new StdioClientTransport({ command: process.execPath, args: [path.join(SERVER_DIR, 'src', 'stdio.mjs')], cwd: SERVER_DIR, stderr: 'ignore',
-      env: { ...process.env, STATIC_DIR: staticDir(), PUBLIC_BASE_URL: 'https://example.org/scope/', LOG_LEVEL: 'warn' } }));
+      env: { ...process.env, STATIC_DIR: staticDir(), PUBLIC_BASE_URL: 'https://example.org/scope/', LOG_LEVEL: 'warn', SCOPE_VERSION_CHECK: '0' } }));
   });
   after(async () => { try { await client.close(); } catch { /* closed */ } });
 

@@ -12,6 +12,7 @@ import { loadConfig } from './config.mjs';
 import { createLogger } from './log.mjs';
 import { Engine } from './engine.mjs';
 import { ensureCatalog } from './catalog.mjs';
+import { VersionCheck } from './version.mjs';
 import { createMcpServer, SERVER_VERSION } from './server.mjs';
 
 const MAX_BODY = 6 * 1024 * 1024;
@@ -120,6 +121,7 @@ export async function main(overrides = {}) {
   const engine = new Engine(cfg, log);
   engine.checkStatic();
   const catalog = await ensureCatalog(cfg, log, () => engine.browser());
+  new VersionCheck({ cfg, catalog, engine, log }).start();   // #699: not awaited
   const app = createApp({ cfg, engine, catalog, log });
   app.requestTimeout = 0; app.headersTimeout = 65000; app.keepAliveTimeout = 65000;
   await new Promise((r) => app.listen(cfg.port, cfg.host, r));

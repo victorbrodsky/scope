@@ -1,14 +1,14 @@
 pathways 8988 primary 1983
-distinct (status, Total, formula-200, methods-200): 946
-distinct (status, Total, formula-200): 786
-distinct Totals: 511
+distinct (status, Total, formula-200, methods-200): 934
+distinct (status, Total, formula-200): 774
+distinct Totals: 507
 
 === A. One radio varied (the other nine equal): share of value pairs with identical status, Total and Active formula (first 200 chars)
 
--- phase: pairs 8274, identical 2803
+-- phase: pairs 8274, identical 2813
     ('autonomous', 'multi', 'continuous') 392/1632 e.g. ('verification-samd', 'verification-ivd', '426', 'verification-samd|autonomous|continuous|cusum|fda|multi|enriched|sesp|n/a|bonferroni')
     ('autonomous', 'single', 'continuous') 288/1632 e.g. ('verification-samd', 'verification-ivd', '268', 'verification-samd|autonomous|continuous|cusum|fda|single|enriched|sesp|n/a|bonferroni')
-    ('autonomous', 'multi', 'periodic') 192/408 e.g. ('verification-samd', 'verification-ivd', '672', 'verification-samd|autonomous|periodic|n/a|fda|multi|enriched|sesp|n/a|bonferroni')
+    ('autonomous', 'multi', 'periodic') 200/408 e.g. ('verification-samd', 'verification-ivd', '672', 'verification-samd|autonomous|periodic|n/a|fda|multi|enriched|sesp|n/a|bonferroni')
     ('autonomous', 'single', 'periodic') 176/408 e.g. ('verification-samd', 'verification-ivd', '450', 'verification-samd|autonomous|periodic|n/a|fda|single|enriched|sesp|n/a|bonferroni')
     ('assistive', 'single', 'continuous') 168/264 e.g. ('verification-samd', 'verification-ivd', '446', 'verification-samd|assistive|continuous|cusum|fda|single|enriched|sesp|n/a|n/a')
     ('assistive', 'multi', 'continuous') 160/240 e.g. ('verification-samd', 'verification-ivd', '632', 'verification-samd|assistive|continuous|cusum|fda|multi|enriched|sesp|n/a|n/a')
@@ -21,7 +21,7 @@ distinct Totals: 511
     ('autonomous', 'single', 'initial') 72/408 e.g. ('verification-samd', 'verification-ivd', '268', 'verification-samd|autonomous|initial|n/a|fda|single|enriched|sesp|n/a|bonferroni')
     ('autonomous', 'cont-segmented', 'periodic') 56/72 e.g. ('verification-samd', 'verification-ivd', '188', 'verification-samd|autonomous|periodic|n/a|fda|cont-segmented|enriched|n/a|n/a|bonferroni')
     ('hybrid', 'single', 'periodic') 50/78 e.g. ('verification-samd', 'verification-ivd', '1,264', 'verification-samd|hybrid|periodic|n/a|fda|single|enriched|sesp|n/a|n/a')
-    ('hybrid', 'multi', 'periodic') 46/72 e.g. ('verification-samd', 'verification-ivd', '1,888', 'verification-samd|hybrid|periodic|n/a|fda|multi|enriched|sesp|n/a|n/a')
+    ('hybrid', 'multi', 'periodic') 48/72 e.g. ('verification-samd', 'verification-ivd', '1,888', 'verification-samd|hybrid|periodic|n/a|fda|multi|enriched|sesp|n/a|n/a')
     ('assistive', 'single', 'initial') 42/66 e.g. ('verification-samd', 'verification-ivd', '446', 'verification-samd|assistive|initial|n/a|fda|single|enriched|sesp|n/a|n/a')
     ('assistive', 'single', 'periodic') 42/66 e.g. ('verification-samd', 'verification-ivd', '446', 'verification-samd|assistive|periodic|n/a|fda|single|enriched|sesp|n/a|n/a')
     ('assistive', 'multi', 'initial') 40/60 e.g. ('verification-samd', 'verification-ivd', '632', 'verification-samd|assistive|initial|n/a|fda|multi|enriched|sesp|n/a|n/a')
@@ -114,17 +114,17 @@ distinct Totals: 511
     ('hybrid', 'verification IVD', 'ordinal', 'continuous') 24/24 e.g. ('cusum', 'sprt', '1,266', 'verification-ivd|hybrid|continuous|cusum|fda|ordinal|enriched|n/a|n/a|n/a')
     ('hybrid', 'validation', 'cont-segmented', 'continuous') 24/24 e.g. ('cusum', 'sprt', '5,100', 'validation|hybrid|continuous|cusum|fda|cont-segmented|enriched|n/a|n/a|n/a')
 
--- style: pairs 7008, identical 2246
+-- style: pairs 7008, identical 2300
     ('autonomous', 'verification SaMD', 'single', 'continuous') 160/512 e.g. ('cap-imperfect', 'cap-gold', '176', 'verification-samd|autonomous|continuous|cusum|cap-imperfect|single|enriched|sesp|n/a|bonferroni')
     ('autonomous', 'verification IVD', 'single', 'continuous') 160/512 e.g. ('cap-imperfect', 'cap-gold', '176', 'verification-ivd|autonomous|continuous|cusum|cap-imperfect|single|enriched|sesp|n/a|bonferroni')
     ('autonomous', 'verification SaMD', 'multi', 'continuous') 160/512 e.g. ('cap-imperfect', 'cap-gold', '286', 'verification-samd|autonomous|continuous|cusum|cap-imperfect|multi|enriched|sesp|n/a|bonferroni')
     ('autonomous', 'verification IVD', 'multi', 'continuous') 160/512 e.g. ('cap-imperfect', 'cap-gold', '286', 'verification-ivd|autonomous|continuous|cusum|cap-imperfect|multi|enriched|sesp|n/a|bonferroni')
     ('assistive', 'verification SaMD', 'prognostic-time-to-event', 'continuous') 136/136 e.g. ('fda', 'cap-gold', '53,698', 'verification-samd|assistive|continuous|cusum|fda|prognostic-time-to-event|enriched|n/a|delta-c|bonferroni')
     ('hybrid', 'verification SaMD', 'prognostic-time-to-event', 'continuous') 136/136 e.g. ('fda', 'cap-gold', '114,370', 'verification-samd|hybrid|continuous|cusum|fda|prognostic-time-to-event|enriched|n/a|delta-c|bonferroni')
+    ('autonomous', 'verification SaMD', 'single', 'periodic') 112/128 e.g. ('cap-imperfect', 'cap-gold', '450', 'verification-samd|autonomous|periodic|n/a|cap-imperfect|single|enriched|sesp|n/a|bonferroni')
+    ('autonomous', 'verification IVD', 'single', 'periodic') 112/128 e.g. ('cap-imperfect', 'cap-gold', '450', 'verification-ivd|autonomous|periodic|n/a|cap-imperfect|single|enriched|sesp|n/a|bonferroni')
+    ('autonomous', 'verification SaMD', 'multi', 'periodic') 112/128 e.g. ('cap-imperfect', 'cap-gold', '672', 'verification-samd|autonomous|periodic|n/a|cap-imperfect|multi|enriched|sesp|n/a|bonferroni')
     ('autonomous', 'verification IVD', 'multi', 'periodic') 112/128 e.g. ('cap-imperfect', 'cap-gold', '672', 'verification-ivd|autonomous|periodic|n/a|cap-imperfect|multi|enriched|sesp|n/a|bonferroni')
-    ('autonomous', 'verification SaMD', 'single', 'periodic') 96/128 e.g. ('cap-imperfect', 'cap-gold', '450', 'verification-samd|autonomous|periodic|n/a|cap-imperfect|single|enriched|sesp|n/a|bonferroni')
-    ('autonomous', 'verification IVD', 'single', 'periodic') 96/128 e.g. ('cap-imperfect', 'cap-gold', '450', 'verification-ivd|autonomous|periodic|n/a|cap-imperfect|single|enriched|sesp|n/a|bonferroni')
-    ('autonomous', 'verification SaMD', 'multi', 'periodic') 96/128 e.g. ('cap-imperfect', 'cap-gold', '672', 'verification-samd|autonomous|periodic|n/a|cap-imperfect|multi|enriched|sesp|n/a|bonferroni')
     ('assistive', 'verification SaMD', 'single', 'continuous') 56/56 e.g. ('fda', 'cap-imperfect', '446', 'verification-samd|assistive|continuous|cusum|fda|single|enriched|sesp|n/a|n/a')
     ('assistive', 'verification IVD', 'single', 'continuous') 56/56 e.g. ('fda', 'cap-imperfect', '446', 'verification-ivd|assistive|continuous|cusum|fda|single|enriched|sesp|n/a|n/a')
     ('autonomous', 'verification SaMD', 'single', 'initial') 40/128 e.g. ('cap-imperfect', 'cap-gold', '176', 'verification-samd|autonomous|initial|n/a|cap-imperfect|single|enriched|sesp|n/a|bonferroni')
@@ -140,20 +140,20 @@ distinct Totals: 511
     ('autonomous', 'verification IVD', 'cont-segmented', 'continuous') 32/96 e.g. ('cap-imperfect', 'cap-gold', '104', 'verification-ivd|autonomous|continuous|cusum|cap-imperfect|cont-segmented|enriched|n/a|n/a|bonferroni')
     ('autonomous', 'verification SaMD', 'cont-segmented', 'periodic') 24/24 e.g. ('fda', 'cap-imperfect', '188', 'verification-samd|autonomous|periodic|n/a|fda|cont-segmented|enriched|n/a|n/a|bonferroni')
     ('autonomous', 'verification IVD', 'cont-segmented', 'periodic') 24/24 e.g. ('fda', 'cap-imperfect', '188', 'verification-ivd|autonomous|periodic|n/a|fda|cont-segmented|enriched|n/a|n/a|bonferroni')
+    ('hybrid', 'verification SaMD', 'single', 'periodic') 16/16 e.g. ('fda', 'cap-imperfect', '1,264', 'verification-samd|hybrid|periodic|n/a|fda|single|enriched|sesp|n/a|n/a')
+    ('hybrid', 'verification IVD', 'single', 'periodic') 16/16 e.g. ('fda', 'cap-imperfect', '1,264', 'verification-ivd|hybrid|periodic|n/a|fda|single|enriched|sesp|n/a|n/a')
     ('assistive', 'verification SaMD', 'single', 'initial') 14/14 e.g. ('fda', 'cap-imperfect', '446', 'verification-samd|assistive|initial|n/a|fda|single|enriched|sesp|n/a|n/a')
     ('assistive', 'verification SaMD', 'single', 'periodic') 14/14 e.g. ('fda', 'cap-imperfect', '446', 'verification-samd|assistive|periodic|n/a|fda|single|enriched|sesp|n/a|n/a')
     ('assistive', 'verification IVD', 'single', 'initial') 14/14 e.g. ('fda', 'cap-imperfect', '446', 'verification-ivd|assistive|initial|n/a|fda|single|enriched|sesp|n/a|n/a')
     ('assistive', 'verification IVD', 'single', 'periodic') 14/14 e.g. ('fda', 'cap-imperfect', '446', 'verification-ivd|assistive|periodic|n/a|fda|single|enriched|sesp|n/a|n/a')
-    ('hybrid', 'verification SaMD', 'single', 'periodic') 14/16 e.g. ('fda', 'cap-imperfect', '1,264', 'verification-samd|hybrid|periodic|n/a|fda|single|enriched|sesp|n/a|n/a')
-    ('hybrid', 'verification IVD', 'single', 'periodic') 14/16 e.g. ('fda', 'cap-imperfect', '1,264', 'verification-ivd|hybrid|periodic|n/a|fda|single|enriched|sesp|n/a|n/a')
     ('autonomous', 'verification SaMD', 'cont-correlation', 'continuous') 12/12 e.g. ('fda', 'cap-imperfect', '43', 'verification-samd|autonomous|continuous|cusum|fda|cont-correlation|n/a|n/a|n/a|n/a')
     ('autonomous', 'verification IVD', 'cont-correlation', 'continuous') 12/12 e.g. ('fda', 'cap-imperfect', '43', 'verification-ivd|autonomous|continuous|cusum|fda|cont-correlation|n/a|n/a|n/a|n/a')
     ('hybrid', 'verification SaMD', 'multi', 'periodic') 12/12 e.g. ('fda', 'cap-gold', '1,888', 'verification-samd|hybrid|periodic|n/a|fda|multi|enriched|sesp|n/a|n/a')
+    ('hybrid', 'verification IVD', 'multi', 'periodic') 12/12 e.g. ('fda', 'cap-gold', '1,888', 'verification-ivd|hybrid|periodic|n/a|fda|multi|enriched|sesp|n/a|n/a')
     ('assistive', 'verification SaMD', 'multi', 'initial') 10/10 e.g. ('fda', 'cap-gold', '632', 'verification-samd|assistive|initial|n/a|fda|multi|enriched|sesp|n/a|n/a')
     ('assistive', 'verification SaMD', 'multi', 'periodic') 10/10 e.g. ('fda', 'cap-gold', '632', 'verification-samd|assistive|periodic|n/a|fda|multi|enriched|sesp|n/a|n/a')
     ('assistive', 'verification IVD', 'multi', 'initial') 10/10 e.g. ('fda', 'cap-gold', '632', 'verification-ivd|assistive|initial|n/a|fda|multi|enriched|sesp|n/a|n/a')
     ('assistive', 'verification IVD', 'multi', 'periodic') 10/10 e.g. ('fda', 'cap-gold', '632', 'verification-ivd|assistive|periodic|n/a|fda|multi|enriched|sesp|n/a|n/a')
-    ('hybrid', 'verification IVD', 'multi', 'periodic') 10/12 e.g. ('fda', 'cap-gold', '1,888', 'verification-ivd|hybrid|periodic|n/a|fda|multi|enriched|sesp|n/a|n/a')
     ('autonomous', 'verification SaMD', 'ordinal', 'continuous') 8/24 e.g. ('cap-imperfect', 'cap-gold', '96', 'verification-samd|autonomous|continuous|cusum|cap-imperfect|ordinal|enriched|n/a|n/a|n/a')
 
 -- outcome: pairs 3502, identical 185
@@ -164,7 +164,7 @@ distinct Totals: 511
     ('autonomous', 'verification SaMD', 'initial') 12/140 e.g. ('single', 'multi', '100', 'verification-samd|autonomous|initial|n/a|cap-imperfect|single|enriched|ba|n/a|bh-fdr')
     ('autonomous', 'verification IVD', 'initial') 12/136 e.g. ('single', 'multi', '106', 'verification-ivd|autonomous|initial|n/a|cap-imperfect|single|enriched|ba|n/a|bh-fdr')
 
--- sampling: pairs 4429, identical 1457
+-- sampling: pairs 4429, identical 1454
     ('autonomous', 'verification SaMD', 'single', 'continuous') 80/272 e.g. ('enriched', 'natural', '268', 'verification-samd|autonomous|continuous|cusum|fda|single|enriched|sesp|n/a|bonferroni')
     ('autonomous', 'verification IVD', 'single', 'continuous') 80/272 e.g. ('enriched', 'natural', '268', 'verification-ivd|autonomous|continuous|cusum|fda|single|enriched|sesp|n/a|bonferroni')
     ('autonomous', 'validation', 'single', 'continuous') 64/272 e.g. ('enriched', 'natural', '674', 'validation|autonomous|continuous|cusum|fda|single|enriched|sesp|n/a|bonferroni')

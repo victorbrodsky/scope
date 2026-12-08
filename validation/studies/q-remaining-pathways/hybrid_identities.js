@@ -1,4 +1,4 @@
-// Study (q), family 9: the two Hybrid identities of SCOPE 93.36, for the Total and for its planning interval.
+// Study (q), family 9: the two Hybrid identities of SCOPE 93.37, for the Total and for its planning interval.
 // For each output type and style, at the page defaults and with unequal shares (SHARES below, fixed before the run), and for the two-class output also
 // with the Hybrid arms pre-assigned (the enriched, arm-stratified routing; page defaults and unequal shares): the Autonomous design, the
 // Assistive design, and the Hybrid workflow with every case routed to the AI (Q = 0 on every row or stratum) and with every case routed to readers

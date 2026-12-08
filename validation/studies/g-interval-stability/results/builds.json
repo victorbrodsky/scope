@@ -1,8 +1,8 @@
 {
  "note": "SHA-256 of the two calculator files that were measured",
  "files": {
-  "index.html": "21be6acb6befb14739bd5eabb42bf7043dfd3199db5275b3a8302b13e5f9dc74",
-  "pathology-ai-sample-size-calculator.html": "af45e6a915097546f9d5e6563dee278c0a62e1528b221b284e992824460b7278"
+  "index.html": "ecfaefb3a80b98924ca07af2a45f889fa9a5b1690c3e139b0777dbc533515b65",
+  "pathology-ai-sample-size-calculator.html": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
  },
- "version": "93.360"
+ "version": "93.370"
 }

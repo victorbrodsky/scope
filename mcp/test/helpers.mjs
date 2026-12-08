@@ -31,7 +31,7 @@ export async function startServer(env = {}) {
   const base = `http://127.0.0.1:${port}/scope/`;
   const proc = spawn(process.execPath, [path.join(SERVER_DIR, 'src', 'http.mjs')], {
     cwd: SERVER_DIR, stdio: ['ignore', 'ignore', 'pipe'],
-    env: { ...process.env, PORT: String(port), HOST: '127.0.0.1', PUBLIC_BASE_URL: base, SERVE_STATIC: '1', STATIC_DIR: staticDir(), LOG_LEVEL: 'warn', ...env },
+    env: { ...process.env, PORT: String(port), HOST: '127.0.0.1', PUBLIC_BASE_URL: base, SERVE_STATIC: '1', STATIC_DIR: staticDir(), LOG_LEVEL: 'warn', SCOPE_VERSION_CHECK: '0', ...env },   // #699: the tests never ask samplesize.org
   });
   let stderr = ''; proc.stderr.on('data', (c) => { stderr += c; if (stderr.length > 20000) stderr = stderr.slice(-20000); });
   const t0 = Date.now();

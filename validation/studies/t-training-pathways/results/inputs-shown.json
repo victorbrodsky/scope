@@ -216,7 +216,7 @@
       "max": "200"
      }
     ],
-    "explain": "Minimum number of evaluable parts in each class, counted before DEFF, dropout and the calibration reservation. Default 30, a SCOPE planning convention for the normal approximation (50 for IVD verification, CLSI EP12-A2); set to 0 to disable."
+    "explain": "Minimum number of evaluable parts in each class, counted before DEFF, dropout and the calibration reservation. Default 30, a SCOPE planning convention for the normal approximation (50 for IVD verification, from CLSI EP12-A2 of 2008; its 2023 edition asks for about 10 per class, with less precision where the minimum sets the count); set to 0 to disable."
    },
    {
     "group": "grp_agreementStudyType",
@@ -252,7 +252,7 @@
   "status": "ok",
   "nLCcard": "nLC (learning-curve component) ?1,555includes the learning-curve minimum (100 per class) and the design effect; before the per-class minimum and rounding up; not the final cohort⌈max(floor, (αLC/(1−Atarget))1/βLC · τ · Mcap / faug) · DEFF · N⌉ (SCOPE heuristic)95% UI: ~346 – 9,962",
   "ciDials": [],
-  "buildSha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+  "buildSha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
  },
  {
   "phase": "training-wsi",
@@ -471,7 +471,7 @@
       "max": "200"
      }
     ],
-    "explain": "Minimum number of evaluable parts in each class, counted before DEFF, dropout and the calibration reservation. Default 30, a SCOPE planning convention for the normal approximation (50 for IVD verification, CLSI EP12-A2); set to 0 to disable."
+    "explain": "Minimum number of evaluable parts in each class, counted before DEFF, dropout and the calibration reservation. Default 30, a SCOPE planning convention for the normal approximation (50 for IVD verification, from CLSI EP12-A2 of 2008; its 2023 edition asks for about 10 per class, with less precision where the minimum sets the count); set to 0 to disable."
    },
    {
     "group": "grp_labelsPerPartInput",
@@ -521,7 +521,7 @@
   "status": "ok",
   "nLCcard": "nLC (learning-curve component) ?1,296includes the learning-curve minimum (100 per label) and the design effect; before the per-label minimum and rounding up; not the final cohort⌈max(floor, (αLC/(1−Atarget))1/βLC · τ · Mcap / faug) · DEFF · N⁄Lper_part⌉ (SCOPE heuristic)95% UI: ~288 – 8,302",
   "ciDials": [],
-  "buildSha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+  "buildSha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
  },
  {
   "phase": "training-wsi",
@@ -726,7 +726,7 @@
       "max": "200"
      }
     ],
-    "explain": "Minimum number of evaluable cases in each ordinal level, counted before DEFF, dropout and the calibration reservation. Default 30, a SCOPE planning convention for the normal approximation (50 for IVD verification, CLSI EP12-A2); set to 0 to disable."
+    "explain": "Minimum number of evaluable cases in each ordinal level, counted before DEFF, dropout and the calibration reservation. Default 30, a SCOPE planning convention for the normal approximation (50 for IVD verification, from CLSI EP12-A2 of 2008; its 2023 edition asks for about 10 per class, with less precision where the minimum sets the count); set to 0 to disable."
    },
    {
     "group": "grp_agreementStudyType",
@@ -807,7 +807,7 @@
   "status": "ok",
   "nLCcard": "nLC (learning-curve component) ?360the whole training set, set by the learning-curve minimum (100 per level): the design effect, the per-level minimum and rounding up are included(αLC/(1−κw))1/βLC · τ · Mcap / faug → per ordinal level (κw target), ×DEFF, aggregated across k levels to the cohort (SCO",
   "ciDials": [],
-  "buildSha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+  "buildSha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
  },
  {
   "phase": "training-wsi",
@@ -1026,7 +1026,7 @@
       "max": "200"
      }
     ],
-    "explain": "Minimum number of evaluable parts in each class, counted before DEFF, dropout and the calibration reservation. Default 30, a SCOPE planning convention for the normal approximation (50 for IVD verification, CLSI EP12-A2); set to 0 to disable."
+    "explain": "Minimum number of evaluable parts in each class, counted before DEFF, dropout and the calibration reservation. Default 30, a SCOPE planning convention for the normal approximation (50 for IVD verification, from CLSI EP12-A2 of 2008; its 2023 edition asks for about 10 per class, with less precision where the minimum sets the count); set to 0 to disable."
    }
   ],
   "timingShown": false,
@@ -1035,7 +1035,7 @@
   "status": "ok",
   "nLCcard": "nLC (learning-curve component) ?778includes the learning-curve minimum (100 per bin) and the design effect; before the per-bin minimum and rounding up; not the final cohort⌈max(floorbin·K, (αLC/(1−Atarget))1/βLC · τ · Mcap / faug) · DEFF⌉ (SCOPE heuristic)95% UI: ~191 – 4,980",
   "ciDials": [],
-  "buildSha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+  "buildSha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
  },
  {
   "phase": "training-wsi",
@@ -1241,7 +1241,7 @@
   "status": "ok",
   "nLCcard": null,
   "ciDials": [],
-  "buildSha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+  "buildSha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
  },
  {
   "phase": "training-wsi",
@@ -1503,7 +1503,7 @@
   "status": "ok",
   "nLCcard": "nLC (learning-curve component) ?138patients; the events floor sets the training set, not this term(αLC/(1−Ctarget))1/βLC,prog · τ · Mcap / faug (SCOPE heuristic)95% UI: ~37 – 663",
   "ciDials": [],
-  "buildSha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+  "buildSha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
  },
  {
   "phase": "training-cnn",
@@ -1729,7 +1729,7 @@
       "max": "200"
      }
     ],
-    "explain": "Minimum number of evaluable parts in each class, counted before DEFF, dropout and the calibration reservation. Default 30, a SCOPE planning convention for the normal approximation (50 for IVD verification, CLSI EP12-A2); set to 0 to disable."
+    "explain": "Minimum number of evaluable parts in each class, counted before DEFF, dropout and the calibration reservation. Default 30, a SCOPE planning convention for the normal approximation (50 for IVD verification, from CLSI EP12-A2 of 2008; its 2023 edition asks for about 10 per class, with less precision where the minimum sets the count); set to 0 to disable."
    },
    {
     "group": "grp_agreementStudyType",
@@ -1765,7 +1765,7 @@
   "status": "ok",
   "nLCcard": "nLC (learning-curve component) ?486includes the learning-curve minimum (100 per class) and the design effect; before the patch factor, the per-class minimum and rounding up; not the final cohort⌈max(floor, (αLC/(1−Atarget))1/βLC · τ · Mcap / faug) · DEFF · N⌉ (SCOPE heuristic)95% UI: ~184 – 2,373",
   "ciDials": [],
-  "buildSha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+  "buildSha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
  },
  {
   "phase": "training-cnn",
@@ -1991,7 +1991,7 @@
       "max": "200"
      }
     ],
-    "explain": "Minimum number of evaluable parts in each class, counted before DEFF, dropout and the calibration reservation. Default 30, a SCOPE planning convention for the normal approximation (50 for IVD verification, CLSI EP12-A2); set to 0 to disable."
+    "explain": "Minimum number of evaluable parts in each class, counted before DEFF, dropout and the calibration reservation. Default 30, a SCOPE planning convention for the normal approximation (50 for IVD verification, from CLSI EP12-A2 of 2008; its 2023 edition asks for about 10 per class, with less precision where the minimum sets the count); set to 0 to disable."
    },
    {
     "group": "grp_labelsPerPartInput",
@@ -2041,7 +2041,7 @@
   "status": "ok",
   "nLCcard": "nLC (learning-curve component) ?405includes the learning-curve minimum (100 per label) and the design effect; before the patch factor, the per-label minimum and rounding up; not the final cohort⌈max(floor, (αLC/(1−Atarget))1/βLC · τ · Mcap / faug) · DEFF · N⁄Lper_part⌉ (SCOPE heuristic)95% UI: ~153 ",
   "ciDials": [],
-  "buildSha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+  "buildSha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
  },
  {
   "phase": "training-cnn",
@@ -2253,7 +2253,7 @@
       "max": "200"
      }
     ],
-    "explain": "Minimum number of evaluable cases in each ordinal level, counted before DEFF, dropout and the calibration reservation. Default 30, a SCOPE planning convention for the normal approximation (50 for IVD verification, CLSI EP12-A2); set to 0 to disable."
+    "explain": "Minimum number of evaluable cases in each ordinal level, counted before DEFF, dropout and the calibration reservation. Default 30, a SCOPE planning convention for the normal approximation (50 for IVD verification, from CLSI EP12-A2 of 2008; its 2023 edition asks for about 10 per class, with less precision where the minimum sets the count); set to 0 to disable."
    },
    {
     "group": "grp_agreementStudyType",
@@ -2334,7 +2334,7 @@
   "status": "ok",
   "nLCcard": "nLC (learning-curve component) ?303the whole training set, set by the learning-curve minimum (100 per level): the design effect, the patch factor, the per-level minimum and rounding up are included(αLC/(1−κw))1/βLC · τ · Mcap / faug → per ordinal level (κw target), ×DEFF, aggregated across k levels ",
   "ciDials": [],
-  "buildSha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+  "buildSha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
  },
  {
   "phase": "training-cnn",
@@ -2560,7 +2560,7 @@
       "max": "200"
      }
     ],
-    "explain": "Minimum number of evaluable parts in each class, counted before DEFF, dropout and the calibration reservation. Default 30, a SCOPE planning convention for the normal approximation (50 for IVD verification, CLSI EP12-A2); set to 0 to disable."
+    "explain": "Minimum number of evaluable parts in each class, counted before DEFF, dropout and the calibration reservation. Default 30, a SCOPE planning convention for the normal approximation (50 for IVD verification, from CLSI EP12-A2 of 2008; its 2023 edition asks for about 10 per class, with less precision where the minimum sets the count); set to 0 to disable."
    }
   ],
   "timingShown": false,
@@ -2569,7 +2569,7 @@
   "status": "ok",
   "nLCcard": "nLC (learning-curve component) ?243includes the learning-curve minimum (100 per bin) and the design effect; before the patch factor, the per-bin minimum and rounding up; not the final cohort⌈max(floorbin·K, (αLC/(1−Atarget))1/βLC · τ · Mcap / faug) · DEFF⌉ (SCOPE heuristic)95% UI: ~228 – 1,188",
   "ciDials": [],
-  "buildSha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+  "buildSha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
  },
  {
   "phase": "training-cnn",
@@ -2775,7 +2775,7 @@
   "status": "ok",
   "nLCcard": null,
   "ciDials": [],
-  "buildSha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+  "buildSha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
  },
  {
   "phase": "training-cnn",
@@ -3037,7 +3037,7 @@
   "status": "ok",
   "nLCcard": "nLC (learning-curve component) ?122patients; the events floor sets the training set, not this term(αLC/(1−Ctarget))1/βLC,prog · τ · Mcap / faug (SCOPE heuristic)95% UI: ~36 – 542",
   "ciDials": [],
-  "buildSha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+  "buildSha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
  },
  {
   "phase": "fine-tuning-imagenet",
@@ -3270,7 +3270,7 @@
       "max": "200"
      }
     ],
-    "explain": "Minimum number of evaluable parts in each class, counted before DEFF, dropout and the calibration reservation. Default 30, a SCOPE planning convention for the normal approximation (50 for IVD verification, CLSI EP12-A2); set to 0 to disable."
+    "explain": "Minimum number of evaluable parts in each class, counted before DEFF, dropout and the calibration reservation. Default 30, a SCOPE planning convention for the normal approximation (50 for IVD verification, from CLSI EP12-A2 of 2008; its 2023 edition asks for about 10 per class, with less precision where the minimum sets the count); set to 0 to disable."
    },
    {
     "group": "grp_agreementStudyType",
@@ -3306,7 +3306,7 @@
   "status": "ok",
   "nLCcard": "nLC (learning-curve component) ?1,555includes the learning-curve minimum (50 per class) and the design effect; before the per-class minimum and rounding up; not the final cohort⌈max(floor, (αLC/(1−Atarget))1/βLC · τ · Mcap / faug) · DEFF · N⌉ (SCOPE heuristic)95% UI: ~346 – 9,962",
   "ciDials": [],
-  "buildSha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+  "buildSha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
  },
  {
   "phase": "fine-tuning-imagenet",
@@ -3539,7 +3539,7 @@
       "max": "200"
      }
     ],
-    "explain": "Minimum number of evaluable parts in each class, counted before DEFF, dropout and the calibration reservation. Default 30, a SCOPE planning convention for the normal approximation (50 for IVD verification, CLSI EP12-A2); set to 0 to disable."
+    "explain": "Minimum number of evaluable parts in each class, counted before DEFF, dropout and the calibration reservation. Default 30, a SCOPE planning convention for the normal approximation (50 for IVD verification, from CLSI EP12-A2 of 2008; its 2023 edition asks for about 10 per class, with less precision where the minimum sets the count); set to 0 to disable."
    },
    {
     "group": "grp_labelsPerPartInput",
@@ -3589,7 +3589,7 @@
   "status": "ok",
   "nLCcard": "nLC (learning-curve component) ?1,296includes the learning-curve minimum (50 per label) and the design effect; before the per-label minimum and rounding up; not the final cohort⌈max(floor, (αLC/(1−Atarget))1/βLC · τ · Mcap / faug) · DEFF · N⁄Lper_part⌉ (SCOPE heuristic)95% UI: ~288 – 8,302",
   "ciDials": [],
-  "buildSha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+  "buildSha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
  },
  {
   "phase": "fine-tuning-imagenet",
@@ -3808,7 +3808,7 @@
       "max": "200"
      }
     ],
-    "explain": "Minimum number of evaluable cases in each ordinal level, counted before DEFF, dropout and the calibration reservation. Default 30, a SCOPE planning convention for the normal approximation (50 for IVD verification, CLSI EP12-A2); set to 0 to disable."
+    "explain": "Minimum number of evaluable cases in each ordinal level, counted before DEFF, dropout and the calibration reservation. Default 30, a SCOPE planning convention for the normal approximation (50 for IVD verification, from CLSI EP12-A2 of 2008; its 2023 edition asks for about 10 per class, with less precision where the minimum sets the count); set to 0 to disable."
    },
    {
     "group": "grp_agreementStudyType",
@@ -3889,7 +3889,7 @@
   "status": "ok",
   "nLCcard": "nLC (learning-curve component) ?180the whole training set, set by the learning-curve minimum (50 per level): the design effect, the per-level minimum and rounding up are included(αLC/(1−κw))1/βLC · τ · Mcap / faug → per ordinal level (κw target), ×DEFF, aggregated across k levels to the cohort (SCOP",
   "ciDials": [],
-  "buildSha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+  "buildSha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
  },
  {
   "phase": "fine-tuning-imagenet",
@@ -4122,7 +4122,7 @@
       "max": "200"
      }
     ],
-    "explain": "Minimum number of evaluable parts in each class, counted before DEFF, dropout and the calibration reservation. Default 30, a SCOPE planning convention for the normal approximation (50 for IVD verification, CLSI EP12-A2); set to 0 to disable."
+    "explain": "Minimum number of evaluable parts in each class, counted before DEFF, dropout and the calibration reservation. Default 30, a SCOPE planning convention for the normal approximation (50 for IVD verification, from CLSI EP12-A2 of 2008; its 2023 edition asks for about 10 per class, with less precision where the minimum sets the count); set to 0 to disable."
    }
   ],
   "timingShown": false,
@@ -4131,7 +4131,7 @@
   "status": "ok",
   "nLCcard": "nLC (learning-curve component) ?778includes the learning-curve minimum (50 per bin) and the design effect; before the per-bin minimum and rounding up; not the final cohort⌈max(floorbin·K, (αLC/(1−Atarget))1/βLC · τ · Mcap / faug) · DEFF⌉ (SCOPE heuristic)95% UI: ~173 – 4,980",
   "ciDials": [],
-  "buildSha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+  "buildSha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
  },
  {
   "phase": "fine-tuning-imagenet",
@@ -4351,7 +4351,7 @@
   "status": "ok",
   "nLCcard": null,
   "ciDials": [],
-  "buildSha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+  "buildSha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
  },
  {
   "phase": "fine-tuning-imagenet",
@@ -4627,7 +4627,7 @@
   "status": "ok",
   "nLCcard": "nLC (learning-curve component) ?138patients; the events floor sets the training set, not this term(αLC/(1−Ctarget))1/βLC,prog · τ · Mcap / faug (SCOPE heuristic)95% UI: ~37 – 663",
   "ciDials": [],
-  "buildSha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+  "buildSha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
  },
  {
   "phase": "fine-tuning-foundation",
@@ -4860,7 +4860,7 @@
       "max": "200"
      }
     ],
-    "explain": "Minimum number of evaluable parts in each class, counted before DEFF, dropout and the calibration reservation. Default 30, a SCOPE planning convention for the normal approximation (50 for IVD verification, CLSI EP12-A2); set to 0 to disable."
+    "explain": "Minimum number of evaluable parts in each class, counted before DEFF, dropout and the calibration reservation. Default 30, a SCOPE planning convention for the normal approximation (50 for IVD verification, from CLSI EP12-A2 of 2008; its 2023 edition asks for about 10 per class, with less precision where the minimum sets the count); set to 0 to disable."
    },
    {
     "group": "grp_agreementStudyType",
@@ -4896,7 +4896,7 @@
   "status": "ok",
   "nLCcard": "nLC (learning-curve component) ?120set by the learning-curve minimum (50 per class) and the design effect; before the per-class minimum and rounding up; not the final cohort⌈max(floor, (αLC/(1−Atarget))1/βLC · τ · Mcap / faug) · DEFF · N⌉ (SCOPE heuristic)95% UI: ~114 – 297",
   "ciDials": [],
-  "buildSha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+  "buildSha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
  },
  {
   "phase": "fine-tuning-foundation",
@@ -5129,7 +5129,7 @@
       "max": "200"
      }
     ],
-    "explain": "Minimum number of evaluable parts in each class, counted before DEFF, dropout and the calibration reservation. Default 30, a SCOPE planning convention for the normal approximation (50 for IVD verification, CLSI EP12-A2); set to 0 to disable."
+    "explain": "Minimum number of evaluable parts in each class, counted before DEFF, dropout and the calibration reservation. Default 30, a SCOPE planning convention for the normal approximation (50 for IVD verification, from CLSI EP12-A2 of 2008; its 2023 edition asks for about 10 per class, with less precision where the minimum sets the count); set to 0 to disable."
    },
    {
     "group": "grp_labelsPerPartInput",
@@ -5179,7 +5179,7 @@
   "status": "ok",
   "nLCcard": "nLC (learning-curve component) ?100set by the learning-curve minimum (50 per label) and the design effect; before the per-label minimum and rounding up; not the final cohort⌈max(floor, (αLC/(1−Atarget))1/βLC · τ · Mcap / faug) · DEFF · N⁄Lper_part⌉ (SCOPE heuristic)95% UI: ~95 – 248",
   "ciDials": [],
-  "buildSha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+  "buildSha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
  },
  {
   "phase": "fine-tuning-foundation",
@@ -5398,7 +5398,7 @@
       "max": "200"
      }
     ],
-    "explain": "Minimum number of evaluable cases in each ordinal level, counted before DEFF, dropout and the calibration reservation. Default 30, a SCOPE planning convention for the normal approximation (50 for IVD verification, CLSI EP12-A2); set to 0 to disable."
+    "explain": "Minimum number of evaluable cases in each ordinal level, counted before DEFF, dropout and the calibration reservation. Default 30, a SCOPE planning convention for the normal approximation (50 for IVD verification, from CLSI EP12-A2 of 2008; its 2023 edition asks for about 10 per class, with less precision where the minimum sets the count); set to 0 to disable."
    },
    {
     "group": "grp_agreementStudyType",
@@ -5479,7 +5479,7 @@
   "status": "ok",
   "nLCcard": "nLC (learning-curve component) ?180the whole training set, set by the learning-curve minimum (50 per level): the design effect, the per-level minimum and rounding up are included(αLC/(1−κw))1/βLC · τ · Mcap / faug → per ordinal level (κw target), ×DEFF, aggregated across k levels to the cohort (SCOP",
   "ciDials": [],
-  "buildSha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+  "buildSha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
  },
  {
   "phase": "fine-tuning-foundation",
@@ -5712,7 +5712,7 @@
       "max": "200"
      }
     ],
-    "explain": "Minimum number of evaluable parts in each class, counted before DEFF, dropout and the calibration reservation. Default 30, a SCOPE planning convention for the normal approximation (50 for IVD verification, CLSI EP12-A2); set to 0 to disable."
+    "explain": "Minimum number of evaluable parts in each class, counted before DEFF, dropout and the calibration reservation. Default 30, a SCOPE planning convention for the normal approximation (50 for IVD verification, from CLSI EP12-A2 of 2008; its 2023 edition asks for about 10 per class, with less precision where the minimum sets the count); set to 0 to disable."
    }
   ],
   "timingShown": false,
@@ -5721,7 +5721,7 @@
   "status": "ok",
   "nLCcard": "nLC (learning-curve component) ?120set by the learning-curve minimum (50 per bin) and the design effect; before the per-bin minimum and rounding up; not the final cohort⌈max(floorbin·K, (αLC/(1−Atarget))1/βLC · τ · Mcap / faug) · DEFF⌉ (SCOPE heuristic)95% UI: ~114 – 131",
   "ciDials": [],
-  "buildSha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+  "buildSha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
  },
  {
   "phase": "fine-tuning-foundation",
@@ -5941,7 +5941,7 @@
   "status": "ok",
   "nLCcard": null,
   "ciDials": [],
-  "buildSha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+  "buildSha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
  },
  {
   "phase": "fine-tuning-foundation",
@@ -6217,6 +6217,6 @@
   "status": "ok",
   "nLCcard": "nLC (learning-curve component) ?2patients; the events floor sets the training set, not this term(αLC/(1−Ctarget))1/βLC,prog · τ · Mcap / faug (SCOPE heuristic)95% UI: ~1 – 4",
   "ciDials": [],
-  "buildSha256": "862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341"
+  "buildSha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
  }
 ]

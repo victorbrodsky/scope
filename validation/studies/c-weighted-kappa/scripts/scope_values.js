@@ -76,7 +76,7 @@ const near = (a, b, tol) => Math.abs(Number(a) - Number(b)) <= (tol || 1e-9);
     for (const [k, v] of [['kappa_w', d.kw], ['kappa_0', d.k0], ['power', d.power], ['N', d.K], ['epsGrade', d.eps], ['ordinalFloor', 0], ['diagnosticUnitsFloor', 0], ['diagnosticUnitsTotalCohortFloor', 0], ['dropRate', 0], ['pCalib', 0], ['DEFF', 1], ['alpha', d.style === 'fda' ? 0.025 : 0.05]]) if (!near(f[k], v)) bad.push(k + '=' + f[k]);
     if (!(Array.isArray(sp.p) && sp.p.length === d.K && sp.p.every((v, i) => near(v, shares[i], 1e-9)))) bad.push('spec.p=' + JSON.stringify(sp.p));
     if (!near(sp.kH0, d.k0) || !near(sp.kH1, d.kw) || sp.scheme !== d.weights || sp.st !== d.model || !near(sp.eG, d.eps) || !near(sp.target, d.power) || !near(sp.za, 1.959963984540054, 1e-6)) bad.push('spec=' + JSON.stringify({ kH0: sp.kH0, kH1: sp.kH1, scheme: sp.scheme, st: sp.st, eG: sp.eG, target: sp.target, za: sp.za }));
-    if (r.version !== '93.360') bad.push('version=' + r.version);
+    if (r.version !== '93.370') bad.push('version=' + r.version);
     const dl = r.download && r.download.simulation && r.download.simulation.analysis;
     // the Download record of the planned test (#654: the Wald test of ln(1 - kappa_w), its reference tables and their critical values) equals the published result
     const dlSame = !!(dl && r.res && dl.criticalValue === r.res.crit && r.download.simulation.n === r.res.n && r.download.plannedTest === 'ord-sim-3' && dl.algorithm === r.res.alg

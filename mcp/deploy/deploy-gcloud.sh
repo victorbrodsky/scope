@@ -1,23 +1,39 @@
 #!/usr/bin/env bash
 # Deploys the SCOPE MCP server to Google Cloud Run and the calculator to Firebase Hosting on your own domain:
-#   https://<domain><base>/       the calculator (and privacy.html, terms.html, llms.txt; /llms.txt at the site root too)
+#   https://<domain><base>/       the calculator (and privacy.html, terms.html, llms.txt, the share image scope-homepage-og.png and icons/;
+#                                 /llms.txt, /favicon.ico, /apple-touch-icon.png and /apple-touch-icon-precomposed.png at the site root too)
 #   https://<domain><base>/mcp          the MCP endpoint for Claude and every other client (Firebase Hosting rewrites it to Cloud Run)
 #   https://<domain><base>/mcp/chatgpt  the same server with the view metadata ChatGPT expects (for example /scope/mcp/chatgpt)
 #   https://<domain>/ and https://<domain><base>   forwarded to https://<domain><base>/; for a domain without a subdomain (such as
 #   samplesize.org), https://www.<domain>/... forwarded (301, path and query kept) to https://<domain>/... (a redirect domain, set in the console)
 # SCOPE's own deployment: --domain samplesize.org --base-path /scope (https://samplesize.org/scope/, https://samplesize.org/scope/mcp).
 # Run it from the repository root (the folder that holds pathology-ai-sample-size-calculator.html):
-#   bash mcp/deploy/deploy-gcloud.sh [--dry-run] [--project ID] [--region R] [--domain D] [--base-path /scope] [--service scope-mcp]
+#   bash mcp/deploy/deploy-gcloud.sh (--public DIR | --from-dev) [--dry-run] [--project ID] [--region R] [--domain D] [--base-path /scope] [--service scope-mcp]
 #        [--create-project] [--billing instance|request] [--max-instances 1] [--min-instances 0] [--memory 2Gi] [--budget-usd N] [--yes]
 #        [--allow-dirty]   (deploy files that differ from the commit; by default the hosted copy must be the committed build)
 #        [--no-www]        (do not list the www.<domain> redirect domain among the console steps)
+#        [--hosting-only]  (deploy only the site's files to Firebase Hosting: no Cloud Run build, no API, IAM or budget step; the
+#                          rewrites still name --service and --region; for a change to the site's files alone)
+#        [--with-legacy]   (also stage, deploy and verify the legacy copies listed in legacy/scope/published.txt under
+#                          /legacy/scope/: each version's exact files, its notice pages and the Legacy Archive page; #691)
+#        [--stage-only]    (stage everything and write firebase.json, then stop before any sign-in or deployment: preview the site
+#                          with "firebase emulators:start --only hosting" in the staged hosting folder)
+#        --public DIR | --from-dev
+#                          where the calculator's files come from. --public DIR (#691 Q4): the public repository's tree of this release
+#                          (its clone at the release tag, for example ~/Agent/scope, or the folder make_public_repo.py build wrote),
+#                          so that the site serves exactly the public files (the readable sources without comments, the release notes
+#                          without build paths); the site's own share images and icons still come from this repository, which alone
+#                          holds them (#691 Q5). Its index.html must equal this repository's (the same release). --from-dev serves this
+#                          development tree instead (for a test deployment). One of the two is required.
+# Before the deployment, every address a page names on its own site (share image, icons, manifest) must be a staged file
+# (scripts/site_refs.mjs --staged); after it, each is fetched from the live site, and the script exits with status 1 if one fails.
 # Every value can also come from the environment: SCOPE_PROJECT, SCOPE_REGION, SCOPE_DOMAIN, SCOPE_BASE_PATH, SCOPE_SERVICE,
 # SCOPE_BILLING, SCOPE_MAX_INSTANCES, SCOPE_MIN_INSTANCES, SCOPE_MEMORY, SCOPE_BUDGET_USD. Costs and the choices: deploy/README.md.
 # --dry-run prints every command (and every file it would write) without running anything.
 # Works with the bash 3.2 of macOS. Sign-in is through the browser (gcloud auth login, firebase login); no key file is stored.
 set -euo pipefail
 
-DRY=0; YES=0; CREATE=0; ALLOW_DIRTY=0; NO_WWW=0
+DRY=0; YES=0; CREATE=0; ALLOW_DIRTY=0; NO_WWW=0; HOSTING_ONLY=0; FROM_DEV=0; PUBLIC_TREE="${SCOPE_PUBLIC_TREE:-}"; WITH_LEGACY=0; STAGE_ONLY=0
 PROJECT="${SCOPE_PROJECT:-}"; REGION="${SCOPE_REGION:-}"; DOMAIN="${SCOPE_DOMAIN:-}"; BASE_PATH="${SCOPE_BASE_PATH:-}"; SERVICE="${SCOPE_SERVICE:-}"
 BILLING_MODE="${SCOPE_BILLING:-instance}"; MAX_INSTANCES="${SCOPE_MAX_INSTANCES:-1}"; MIN_INSTANCES="${SCOPE_MIN_INSTANCES:-0}"; BUDGET_USD="${SCOPE_BUDGET_USD:-}"
 MEMORY="${SCOPE_MEMORY:-2Gi}"
@@ -33,6 +49,11 @@ while [ $# -gt 0 ]; do
     --create-project) CREATE=1 ;;
     --allow-dirty) ALLOW_DIRTY=1 ;;
     --no-www) NO_WWW=1 ;;
+    --hosting-only) HOSTING_ONLY=1 ;;
+    --public) PUBLIC_TREE="$2"; shift ;;
+    --from-dev) FROM_DEV=1 ;;
+    --with-legacy) WITH_LEGACY=1 ;;
+    --stage-only) STAGE_ONLY=1; HOSTING_ONLY=1 ;;
     --billing) BILLING_MODE="$2"; shift ;;
     --max-instances) MAX_INSTANCES="$2"; shift ;;
     --min-instances) MIN_INSTANCES="$2"; shift ;;
@@ -94,7 +115,7 @@ say "Checking the repository and the tools"
 note "repository: $REPO_ROOT"; note "server:     $SERVER_DIR"
 # The hosted copy must be the committed (released) build: no uncommitted change to a file it serves.
 if command -v git >/dev/null 2>&1 && git -C "$REPO_ROOT" rev-parse --git-dir >/dev/null 2>&1; then
-  DIRTY="$(git -C "$REPO_ROOT" status --porcelain -- index.html pathology-ai-sample-size-calculator.html scope-release-notes.json manual tour llms.txt integrations/listing "${SERVER_DIR#$REPO_ROOT/}" 2>/dev/null || true)"
+  DIRTY="$(git -C "$REPO_ROOT" status --porcelain -- index.html pathology-ai-sample-size-calculator.html scope-release-notes.json manual tour llms.txt integrations/listing scope-homepage-og.png icons og legacy "${SERVER_DIR#$REPO_ROOT/}" 2>/dev/null || true)"
   TAGS="$(git -C "$REPO_ROOT" tag --points-at HEAD 2>/dev/null | tr '\n' ' ')"
   VER="$(grep -o 'SCOPE_VERSION = "[^"]*"' "$REPO_ROOT/pathology-ai-sample-size-calculator.html" | head -1)"
   note "commit:     $(git -C "$REPO_ROOT" rev-parse --short HEAD) ${TAGS:+(tags: $TAGS)}; $VER"
@@ -104,6 +125,28 @@ if command -v git >/dev/null 2>&1 && git -C "$REPO_ROOT" rev-parse --git-dir >/d
     if [ "$ALLOW_DIRTY" -eq 1 ] || [ "$DRY" -eq 1 ]; then note "(continuing: --allow-dirty or --dry-run)"; else die "commit these files (or pass --allow-dirty): the hosted copy must be the committed build"; fi
   fi
 fi
+# The calculator's files: the public tree of this release (#691 Q4), or this development tree when asked for explicitly.
+if [ -n "$PUBLIC_TREE" ] && [ "$FROM_DEV" -eq 1 ]; then die "pass --public DIR or --from-dev, not both"; fi
+if [ -n "$PUBLIC_TREE" ]; then
+  [ -f "$PUBLIC_TREE/index.html" ] && [ -f "$PUBLIC_TREE/pathology-ai-sample-size-calculator.html" ] \
+    || die "--public $PUBLIC_TREE: not a public tree (it lacks index.html or pathology-ai-sample-size-calculator.html)"
+  PUBLIC_TREE="$(cd "$PUBLIC_TREE" && pwd)"
+  cmp -s "$PUBLIC_TREE/index.html" "$REPO_ROOT/index.html" \
+    || die "the public tree's index.html differs from this repository's: it is not this release (check out the public tag of this version, or build the export)"
+  if git -C "$PUBLIC_TREE" rev-parse --git-dir >/dev/null 2>&1; then
+    [ -z "$(git -C "$PUBLIC_TREE" status --porcelain 2>/dev/null)" ] || die "the public tree $PUBLIC_TREE has local changes: the site serves the published files only"
+    note "public tree: $PUBLIC_TREE, commit $(git -C "$PUBLIC_TREE" rev-parse --short HEAD) (tags: $(git -C "$PUBLIC_TREE" tag --points-at HEAD 2>/dev/null | tr '\n' ' '))"
+  else
+    note "public tree: $PUBLIC_TREE (an export folder, not a git clone)"
+  fi
+  CALC_SRC="$PUBLIC_TREE"
+elif [ "$FROM_DEV" -eq 1 ]; then
+  CALC_SRC="$REPO_ROOT"
+  note "the calculator's files come from this development tree (--from-dev): the comments and build paths that the public export removes are served"
+else
+  die "pass --public <the public tree of this release> (the site serves the public repository's files; #691) or --from-dev (a test deployment)"
+fi
+
 missing_tool=0
 if ! command -v gcloud >/dev/null 2>&1; then
   note "gcloud (Google Cloud CLI) is not installed. Install it with Homebrew:  brew install --cask google-cloud-sdk"
@@ -123,6 +166,10 @@ if [ "$missing_tool" -eq 1 ]; then
 fi
 
 # ---- 1. sign-in, project, billing ---------------------------------------------------------------------------------------------
+if [ "$STAGE_ONLY" -eq 1 ]; then
+  say "Staging only (--stage-only): no sign-in, no project, billing or cloud step"
+  PROJECT="${PROJECT:-scope-stage-only}"
+else
 say "Google Cloud sign-in"
 if [ "$DRY" -eq 1 ]; then
   run gcloud auth list --filter=status:ACTIVE --format='value(account)'
@@ -154,7 +201,9 @@ else
   fi
 fi
 run gcloud config set project "$PROJECT"
+fi
 
+if [ "$STAGE_ONLY" -eq 0 ]; then
 say "Billing (Cloud Run needs a billing account; the free tiers still apply)"
 if [ "$DRY" -eq 1 ]; then
   run gcloud billing projects describe "$PROJECT" --format='value(billingEnabled)'
@@ -171,6 +220,7 @@ else
     [ -n "$ACC" ] || die "link a billing account, then run the script again"
     run gcloud billing projects link "$PROJECT" --billing-account="$ACC"
   else note "billing is enabled"; fi
+fi
 fi
 
 # ---- 2. the choices ---------------------------------------------------------------------------------------------------------
@@ -201,9 +251,12 @@ else
   note "billing: instance-based (CPU for the whole life of an instance, billed for that life): a slow interval finishes in the background"
 fi
 note "instances: at most $MAX_INSTANCES, at least $MIN_INSTANCES$([ "$MAX_INSTANCES" -gt 1 ] && printf ' (with more than one instance, the reuse of a background result is best effort)')"
-confirm "Deploy with these settings?" || die "stopped"
+[ "$STAGE_ONLY" -eq 1 ] || confirm "Deploy with these settings?" || die "stopped"
 
 # ---- 3. APIs ----------------------------------------------------------------------------------------------------------------
+if [ "$HOSTING_ONLY" -eq 1 ]; then
+  say "Hosting only (--hosting-only): no API, IAM, Cloud Run or budget step; the MCP server stays as deployed"
+else
 say "Enabling the APIs"
 run gcloud services enable run.googleapis.com artifactregistry.googleapis.com cloudbuild.googleapis.com firebasehosting.googleapis.com --project "$PROJECT"
 # A project created since 2024 builds with the Compute Engine default service account, which may lack the build permissions
@@ -214,6 +267,7 @@ else PNUM="$(gcloud projects describe "$PROJECT" --format='value(projectNumber)'
 SA_DOMAIN=developer.gserviceaccount.com   # the Compute Engine default service account is <project number>-compute at this domain
 run gcloud projects add-iam-policy-binding "$PROJECT" --member="serviceAccount:$PNUM-compute@$SA_DOMAIN" \
   --role=roles/run.builder --condition=None --quiet --format='value(etag)'
+fi
 
 # ---- 4. stage the build ------------------------------------------------------------------------------------------------------
 say "Staging the server image and the hosting files"
@@ -222,20 +276,36 @@ IMG="$STAGE/server"; PUB="$STAGE/hosting/public"; SITE="$PUB$BASE_PATH"
 run mkdir -p "$IMG" "$SITE"
 for f in package.json package-lock.json Dockerfile .dockerignore; do run cp "$SERVER_DIR/$f" "$IMG/$f"; done
 run cp -R "$SERVER_DIR/src" "$SERVER_DIR/scripts" "$IMG/"
+# #688: the Agent Skill the server delivers with its tools (Skills over MCP), from integrations/skills/ of the commit
+run mkdir -p "$IMG/skills"
+run cp -R "$REPO_ROOT/integrations/skills/scope-sample-size-planning" "$IMG/skills/"
 # the calculator files from the repository root; the page interface is inserted into this copy when the build lacks it
-run node "$SERVER_DIR/scripts/prepare_static.mjs" --repo "$REPO_ROOT" --out "$IMG/static"
+run node "$SERVER_DIR/scripts/prepare_static.mjs" --repo "$CALC_SRC" --assets "$REPO_ROOT" --out "$IMG/static"
 run cp -R "$IMG/static/." "$SITE/"
 if [ "$DRY" -eq 1 ]; then
   note "(prepare_static copies, when present: llms.txt, CITATION.cff, LICENSE, LICENSE-docs, NOTICE, TRADEMARKS.md, integrations/listing/privacy-policy.html as privacy.html,"
-  note " integrations/listing/terms-of-use.html as terms.html; it reports each one that is missing)"
-  run test -f "$REPO_ROOT/llms.txt"
-  note "(dry run: when it exists, llms.txt is also copied to the site root:)"; run cp "$REPO_ROOT/llms.txt" "$PUB/llms.txt"
+  note " integrations/listing/terms-of-use.html as terms.html; it reports each one that is missing), the share image scope-homepage-og.png and icons/,"
+  note " and stops if a page names a file of its own site that it did not stage)"
+  run test -f "$CALC_SRC/llms.txt"
+  note "(dry run: when it exists, llms.txt is also copied to the site root:)"; run cp "$CALC_SRC/llms.txt" "$PUB/llms.txt"
 else
-  if [ -f "$REPO_ROOT/llms.txt" ]; then run cp "$REPO_ROOT/llms.txt" "$PUB/llms.txt"; else note "warning: llms.txt is missing at the repository root (not served)"; fi
+  if [ -f "$CALC_SRC/llms.txt" ]; then run cp "$CALC_SRC/llms.txt" "$PUB/llms.txt"; else note "warning: llms.txt is missing at the root of $CALC_SRC (not served)"; fi
   for f in privacy.html terms.html; do [ -f "$SITE/$f" ] || note "warning: $f is missing (integrations/listing/ in the repository); it will not be served"; done
 fi
+# the icons that browsers and apps ask for by name at the domain root (icons/ is served at the base path, by prepare_static)
+for f in favicon.ico apple-touch-icon.png; do
+  if [ -f "$REPO_ROOT/icons/$f" ]; then run cp "$REPO_ROOT/icons/$f" "$PUB/$f"; else note "warning: icons/$f is missing (development-notes/site-assets/make_site_assets.py makes it)"; fi
+done
+if [ -f "$REPO_ROOT/icons/apple-touch-icon.png" ]; then run cp "$REPO_ROOT/icons/apple-touch-icon.png" "$PUB/apple-touch-icon-precomposed.png"; fi
+# every address a staged page names on its own site must be a staged file (prepare_static checked the base path; this adds the root)
+run node "$SERVER_DIR/scripts/site_refs.mjs" --staged "$SITE" --root "$PUB"
+# #691: the published legacy copies under /legacy/scope/: each version's exact files (checked against its manifest), which stay
+# bit-identical to their public release tag, its notice pages around them, the orange cards and icons, and the Legacy Archive page
+if [ "$WITH_LEGACY" -eq 1 ]; then run python3 "$HERE/release_versions.py" --root "$REPO_ROOT" stage --pub "$PUB" --site "https://$DOMAIN"; fi
 
 # ---- 5. Cloud Run -----------------------------------------------------------------------------------------------------------
+RUN_URL=""
+if [ "$HOSTING_ONLY" -eq 0 ]; then
 say "Deploying the MCP server to Cloud Run (Cloud Build builds the image; the first build takes several minutes)"
 run gcloud run deploy "$SERVICE" --source "$IMG" --region "$REGION" --project "$PROJECT" \
   --memory "$MEMORY" --cpu 2 --concurrency 4 --timeout 120 --min-instances "$MIN_INSTANCES" --max-instances "$MAX_INSTANCES" \
@@ -244,27 +314,39 @@ run gcloud run deploy "$SERVICE" --source "$IMG" --region "$REGION" --project "$
 if [ "$DRY" -eq 1 ]; then RUN_URL="https://$SERVICE-<hash>-$REGION.a.run.app"; run gcloud run services describe "$SERVICE" --region "$REGION" --format='value(status.url)';
 else RUN_URL="$(gcloud run services describe "$SERVICE" --region "$REGION" --project "$PROJECT" --format='value(status.url)')"; fi
 note "Cloud Run address: $RUN_URL"
+fi
 
 # ---- 6. Firebase Hosting ----------------------------------------------------------------------------------------------------
-say "Firebase sign-in and project"
-if [ "$DRY" -eq 1 ]; then
+if [ "$STAGE_ONLY" -eq 1 ]; then :
+elif [ "$DRY" -eq 1 ]; then
+  say "Firebase sign-in and project"
   run firebase login:list
   note "(dry run: if no account is signed in, the script runs:)"; run firebase login
   run firebase projects:list --json
   note "(dry run: if Firebase is not yet added to the project, the script runs:)"; run firebase projects:addfirebase "$PROJECT"
 else
+  say "Firebase sign-in and project"
   if firebase login:list 2>/dev/null | grep -qi 'no authorized accounts'; then run firebase login; fi
   if ! firebase projects:list --json 2>/dev/null | grep -q "\"projectId\": *\"$PROJECT\""; then run firebase projects:addfirebase "$PROJECT"; fi
 fi
 
 say "Writing the Hosting configuration"
 RW="{ \"serviceId\": \"$SERVICE\", \"region\": \"$REGION\" }"
-if [ -n "$BASE_PATH" ]; then HEALTH_RW="{ \"source\": \"$BASE_PATH/healthz\", \"run\": $RW },"; else HEALTH_RW=""; fi
+# The health check: Google's front end, in front of Firebase Hosting and Cloud Run alike, answers the exact path /healthz itself with
+# Google's 404 before Hosting's redirects or rewrites are read (tested 2026-12-05 on samplesize.org and *.web.app), so the server's
+# health check is reachable at <base>/healthz only (the address the documents name). With a base path, the root's /healthz rewrite is
+# dropped (it never reached the server) and a /healthz redirect (Hosting matches it with or without the slash) serves /healthz/,
+# which the front end lets through, with a 301 to <base>/healthz;
+# without a base path the rewrite stays (a server outside Google's front end answers /healthz).
+if [ -n "$BASE_PATH" ]; then HEALTH_RW="{ \"source\": \"$BASE_PATH/healthz\", \"run\": $RW },"; ROOT_HEALTH_RW=""; else HEALTH_RW=""; ROOT_HEALTH_RW="{ \"source\": \"/healthz\", \"run\": $RW },"; fi
 if [ -n "$BASE_PATH" ]; then
   # Only the site root is redirected. Hosting itself answers $BASE_PATH with a 301 to $BASE_PATH/ (a folder with an index.html), and a
   # redirect whose source is $BASE_PATH also matches $BASE_PATH/ (Hosting ignores the trailing slash when it matches), which loops.
-  REDIRECTS="[ { \"source\": \"/\", \"destination\": \"$BASE_PATH/\", \"type\": 302 } ]"
+  REDIRECTS="[ { \"source\": \"/\", \"destination\": \"$BASE_PATH/\", \"type\": 302 }, { \"source\": \"/healthz\", \"destination\": \"$BASE_PATH/healthz\", \"type\": 301 } ]"
 else REDIRECTS="[]"; fi
+# /legacy (and /legacy/) lead to the Legacy Archive page while legacy copies are served (#691); a 302, so that the address can later
+# serve something else (Hosting matches a source with or without its trailing slash; the destination is another path, so no loop)
+if [ "$WITH_LEGACY" -eq 1 ]; then REDIRECTS="${REDIRECTS%]}, { \"source\": \"/legacy\", \"destination\": \"/legacy/scope/\", \"type\": 302 } ]"; REDIRECTS="${REDIRECTS/\[, /[ }"; fi
 write_file "$STAGE/hosting/firebase.json" <<EOF
 {
   "hosting": {
@@ -274,11 +356,16 @@ write_file "$STAGE/hosting/firebase.json" <<EOF
     "rewrites": [
       { "source": "$BASE_PATH/mcp", "run": $RW },
       { "source": "$BASE_PATH/mcp/**", "run": $RW },
-      { "source": "/healthz", "run": $RW }, $HEALTH_RW
+      $ROOT_HEALTH_RW $HEALTH_RW
       { "source": "/.well-known/openai-apps-challenge", "run": $RW }
     ],
     "headers": [
-      { "source": "**/*.@(html|json|txt)", "headers": [ { "key": "Cache-Control", "value": "public, max-age=300" } ] }
+      { "source": "**/*.@(html|json|txt)", "headers": [ { "key": "Cache-Control", "value": "public, max-age=300" } ] },
+      { "source": "$BASE_PATH/version.json", "headers": [ { "key": "Access-Control-Allow-Origin", "value": "*" } ] },
+      { "source": "$BASE_PATH/icons/site.webmanifest", "headers": [ { "key": "Access-Control-Allow-Origin", "value": "*" } ] },
+      { "source": "/legacy/**", "headers": [ { "key": "X-Robots-Tag", "value": "noindex" } ] },
+      { "source": "/legacy/scope/*/app/**", "headers": [ { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" },
+        { "key": "Content-Security-Policy", "value": "frame-ancestors 'self'" } ] }
     ]
   }
 }
@@ -287,6 +374,15 @@ write_file "$STAGE/hosting/.firebaserc" <<EOF
 { "projects": { "default": "$PROJECT" } }
 EOF
 note "No X-Frame-Options header is set, so assistants can show the calculator in their chat."
+note "Headers: version.json and the web-app manifest may be read from any origin (the version check of saved copies; every copy links the site's manifest, #704); /legacy/** is out of search results"
+note "(X-Robots-Tag noindex), and the exact files of a legacy copy are cached for a year (they never change) and are framed only by its own"
+note "notice page (Content-Security-Policy frame-ancestors 'self', #710)."
+if [ "$STAGE_ONLY" -eq 1 ]; then
+  say "Staged only (--stage-only): nothing deployed"
+  note "Staged site: $PUB"
+  note "Preview it with the Hosting emulator (its headers and redirects as deployed): cd $STAGE/hosting && firebase emulators:start --only hosting"
+  exit 0
+fi
 
 say "Deploying the calculator to Firebase Hosting"
 if [ "$DRY" -eq 1 ]; then printf '+ cd %q\n' "$STAGE/hosting"; run firebase deploy --only hosting --project "$PROJECT" --non-interactive;
@@ -326,7 +422,9 @@ esac
 
 # ---- 8. a budget alert --------------------------------------------------------------------------------------------------------
 say "Budget alert (recommended)"
-if [ -n "$BUDGET_USD" ]; then
+if [ "$HOSTING_ONLY" -eq 1 ]; then
+  note "(--hosting-only: skipped)"
+elif [ -n "$BUDGET_USD" ]; then
   if [ "$DRY" -eq 1 ]; then BA="billingAccounts/XXXXXX-XXXXXX-XXXXXX"; run gcloud billing projects describe "$PROJECT" --format='value(billingAccountName)';
   else BA="$(gcloud billing projects describe "$PROJECT" --format='value(billingAccountName)')"; fi
   run gcloud services enable billingbudgets.googleapis.com --project "$PROJECT"
@@ -342,14 +440,30 @@ fi
 # ---- 9. checks --------------------------------------------------------------------------------------------------------------
 say "Checks (run them again once the domain is connected)"
 INIT='{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-06-18","capabilities":{},"clientInfo":{"name":"curl","version":"1.0"}}}'
-for H in "$RUN_URL" "https://$DOMAIN"; do
-  run curl -sS --max-time 60 "$H/healthz"
+for H in ${RUN_URL:+"$RUN_URL"} "https://$DOMAIN"; do
+  # <base>/healthz: Cloud Run's front end reserves /healthz itself (and some other paths that end in z) and answers it with Google's 404
+  run curl -sS --max-time 60 "$H$BASE_PATH/healthz"
   run curl -sS --max-time 60 -X POST "$H$BASE_PATH/mcp" -H 'Content-Type: application/json' -H 'Accept: application/json, text/event-stream' -d "$INIT"
   run curl -sS --max-time 60 -X POST "$H$BASE_PATH/mcp/chatgpt" -H 'Content-Type: application/json' -H 'Accept: application/json, text/event-stream' -d "$INIT"
 done
 run curl -sSI --max-time 30 "$PUBLIC_BASE_URL"
 if [ -n "$BASE_PATH" ]; then run curl -sSI --max-time 30 "https://$DOMAIN/"; fi            # 302, Location: $BASE_PATH/
 run curl -sS --max-time 30 -o /dev/null -w '%{http_code}\n' "https://$DOMAIN/llms.txt"   # 200
+if [ -n "$BASE_PATH" ]; then run curl -sS --max-time 30 -o /dev/null -w '%{http_code} -> %{redirect_url}\n' "https://$DOMAIN/healthz/"; fi   # 301 -> <base>/healthz
 if [ -n "$WWW" ]; then run curl -sSI --max-time 30 "https://$WWW$BASE_PATH/?check=1"; fi   # 301, Location: $PUBLIC_BASE_URL?check=1
+# every address the page names on its own site, fetched as a browser and as a link-preview crawler (status, type, size), the icons at
+# the domain root, and the addresses people type, followed redirect by redirect to the page with its share image
+SITE_CHECK=0
+if ! run node "$SERVER_DIR/scripts/site_refs.mjs" --live "$PUBLIC_BASE_URL" --root-icons --entry "https://$DOMAIN/" --entry "http://$DOMAIN/" \
+  ${BASE_PATH:+--entry "https://$DOMAIN$BASE_PATH"} ${WWW:+--entry "https://$WWW/"}; then SITE_CHECK=1; fi
+# the legacy copies, file by file against their manifests, the notice pages, the cards, the archive page, and in three browsers
+if [ "$WITH_LEGACY" -eq 1 ]; then
+  if ! run python3 "$HERE/release_versions.py" --root "$REPO_ROOT" verify --site "https://$DOMAIN" --browser; then SITE_CHECK=1; fi
+fi
 say "Done. MCP endpoints: https://$DOMAIN$BASE_PATH/mcp and https://$DOMAIN$BASE_PATH/mcp/chatgpt   Calculator: $PUBLIC_BASE_URL"
 note "Staged files: $STAGE (delete when no longer needed)"
+if [ "$SITE_CHECK" -ne 0 ]; then
+  note "THE SITE CHECK FAILED (above): a file that a page names is missing or wrong on the live site (before the domain is connected, run"
+  note "  node $SERVER_DIR/scripts/site_refs.mjs --live $PUBLIC_BASE_URL --root-icons  again once it is)"
+  exit 1
+fi

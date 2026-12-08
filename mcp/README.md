@@ -8,13 +8,15 @@ its read-only interface `window.SCOPE_API` (a script block of the calculator pag
 therefore comes from the same page a person uses.
 
 - **Stateless.** A plan travels as `state`, the page's own share payload; every result returns the new `state`, the `shareUrl` on the
-  public calculator address and `sectionUrls`.
+  public calculator address and `sectionUrls`. A plan made with another calculator version is opened and computed with the server's
+  own version, and the result says so once (`planVersionNotice`; `scope_open_plan` lists it among `notExactReasons`).
 - **14 tools** (all read-only): `scope_about`, `scope_list_study_designs`, `scope_get_inputs`, `scope_calculate`, `scope_limited_sample`,
   `scope_explain`, `scope_glossary`, `scope_references`, `scope_share_link`, `scope_export_plan`, `scope_open_plan`, `scope_release_notes`,
   `scope_manual`, `scope_show_calculator`. The usual order: list designs, get inputs, calculate, limited sample, explain, show.
 - **A view** (MCP Apps, `ui://scope/calculator.html`, `text/html;profile=mcp-app`): `scope_show_calculator` shows the live calculator in
-  the chat, tells the assistant what the person changes there (`ui/update-model-context`), and falls back to a link when the host does
-  not show embedded sites.
+  the chat, tells the assistant what the person changes there (`ui/update-model-context`: the design, the preset last loaded and the
+  plan itself as `state`, to pass to any tool; nothing while the person takes the guided tour), and falls back to a link when the host
+  does not show embedded sites.
 - **Two endpoints**, the same server, under the calculator's base path: `/scope/mcp` (Claude and every other client; the view's
   `_meta.ui.domain` is Claude's sandbox host derived from the server address) and `/scope/mcp/chatgpt` (the view's domain is an origin,
   also as `openai/widgetDomain`). With the calculator at the site root they are `/mcp` and `/mcp/chatgpt`.
@@ -29,6 +31,7 @@ therefore comes from the same page a person uses.
 | `src/engine.mjs` | the Playwright engine: one Chromium, a pool of fresh contexts, person-like changes with clear errors, the budget, the background jobs and the cache |
 | `src/tools.mjs` | the 14 tools: Zod input schemas, model-facing descriptions, text summaries (`content`) and data (`structuredContent`) |
 | `src/server.mjs` | the MCP server (tools and the view resource, per endpoint flavor) |
+| `src/skills.mjs` | Skills over MCP (the extension `io.modelcontextprotocol/skills`): SCOPE's Agent Skill as `skill://` resources, `skills/list` and `skills/get` with each file's SHA-256 and size, the capability, a strict frontmatter parser |
 | `src/http.mjs` | Streamable HTTP (stateless JSON responses), CORS, `/healthz`, `/llms.txt`, the OpenAI challenge, the calculator files with `SERVE_STATIC=1` |
 | `src/stdio.mjs` | the same server over stdio, for local clients |
 | `src/view.html` | the MCP Apps view (self-contained, inline script and style only) |
@@ -80,10 +83,13 @@ build:catalog` builds it ahead (`STATIC_DIR` selects the build).
 | `BACKGROUND_CAP_MS`, `BACKGROUND_MAX_JOBS` | `180000`, `POOL_SIZE` | how long and how many pages may keep computing an interval after their call returned |
 | `RESULT_CACHE_TTL_MS`, `RESULT_CACHE_MAX` | `600000`, `32` | the in-memory cache of finished results |
 | `CATALOG_DIR` | `./catalog` | where the catalog is built and read |
+| `SKILLS_DIR` | `./skills` (the image), else `../integrations/skills` (a checkout) | the Agent Skills the server delivers; `""` turns the extension off |
 | `CLAUDE_MCP_URL` | `PUBLIC_BASE_URL` followed by `mcp` | the exact address Claude connects to (its view sandbox domain is derived from it) |
 | `OPENAI_WIDGET_DOMAIN` | the origin of `PUBLIC_BASE_URL` | the view's dedicated origin for ChatGPT |
 | `OPENAI_APPS_CHALLENGE` | none | the token answered at `/.well-known/openai-apps-challenge` |
 | `LOG_LEVEL` | `info` | `error`, `warn`, `info`, `debug`; logs carry tool names, times and error codes, never arguments |
+| `SCOPE_VERSION_CHECK` | on | `0` (or `false`, `no`, `off`) turns off the version check: once at start (up to 3 attempts, a minute apart) and every 6 hours, the server reads https://samplesize.org/scope/version.json (one request for a small file; nothing else is sent) and compares it with its calculator's version and file. `scope_about` reports the result (`versionCheck`); every other tool's result carries a `versionNotice` only when the calculator is behind the published version, ahead of it (a preview), modified, or cannot be compared with it (`unknown`: the file could not be reached or read), so that the assistant tells the person |
+| `SCOPE_VERSION_URL`, `SCOPE_VERSION_CHECK_GAP_MS`, `SCOPE_VERSION_CHECK_TIMEOUT_MS`, `SCOPE_VERSION_CHECK_EVERY_MS` | the address above, `60000`, `10000`, `21600000` | the file, the wait between attempts, each attempt's time limit and the interval of the checks (`0`: once) |
 
 ## Tests
 
@@ -95,7 +101,8 @@ STATIC_DIR=/path/to/patched/calculator npm test
 `window.SCOPE_API`. The suites start the server on a random local port with `SERVE_STATIC=1` and check every tool's numbers against the
 calculator page itself (opened in a separate browser at the returned share link), the share-link and JSON round trips, the errors, the
 background completion of a slow interval and the reuse of an in-flight call, the stdio transport, the view (a fake MCP Apps host on
-another origin) and its fallback, and the view metadata of both endpoints. At most two browsers run at a time; the whole run takes about
+another origin) and its fallback, the view metadata of both endpoints, and the skills (the capability, `skills/list`, `skills/get`, every
+file byte for byte against its digest, both endpoints, and the extension off with `SKILLS_DIR=""`). At most two browsers run at a time; the whole run takes about
 two minutes.
 
 ## Deploy

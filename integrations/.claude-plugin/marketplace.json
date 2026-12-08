@@ -2,8 +2,8 @@
   "name": "scope-tools",
   "description": "SCOPE sample-size planning for pathology AI studies: the SCOPE MCP server and its planning skill.",
   "owner": {
-    "name": "{{AUTHOR_NAME}}",
-    "email": "{{CONTACT_EMAIL}}",
+    "name": "Victor Brodsky",
+    "email": "victorbrodsky@gmail.com",
     "url": "https://samplesize.org/scope/"
   },
   "plugins": [

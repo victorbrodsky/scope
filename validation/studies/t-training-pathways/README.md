@@ -10,7 +10,7 @@ From the root of the repository: `bash validation/studies/t-training-pathways/ru
 
 The scripts that read SCOPE drive the two calculator files of the repository root in Chromium with Playwright (`npm install --prefix validation`, then `npx --prefix validation playwright install chromium`; or set `NODE_PATH` to a folder that holds playwright) or cut SCOPE's own functions from the readable build; the R scripts load their packages at the top, and the versions of the original run are in the `R-session*.txt` files. A script that first checks that the calculator files are the frozen release (`freeze/verify_freeze.sh`, listed below where a script does) needs the archive's `frozen-build/` folder, which keeps the layout of the development repository: check the files with the archive's `release.sha256` instead.
 
-Some scripts read or name files that this repository does not hold: `freeze/manifest-v93.360.tsv` (`make_summary.py`); `freeze/verify_freeze.sh` (`run_all.sh`, `run_page_reads.sh`). The archive holds the paper package as a whole; the tools of the development test suite are not published.
+Some scripts read or name files that this repository does not hold: `freeze/manifest-v93.370.tsv` (`make_summary.py`); `freeze/verify_freeze.sh` (`run_all.sh`, `run_page_reads.sh`). The archive holds the paper package as a whole; the tools of the development test suite are not published.
 
 ## Files
 
@@ -58,6 +58,7 @@ Some scripts read or name files that this repository does not hold: `freeze/mani
 | `results/run_page_reads.log` | result |
 | `results/sensitivity.log` | result |
 | `results/simulate.log` | result |
+| `results/stored-inputs-check.json` | result |
 | `results/tables.log` | result |
 | `results/tables.md` | result |
 | `run_all.sh` | script |
@@ -85,4 +86,4 @@ Left out of this repository (the archive keeps them):
 - Cho J, Lee K, Shin E, Choy G, Do S. How much data is needed to train a medical image deep learning system to achieve necessary high accuracy?. 2015. doi:10.48550/arXiv.1511.06348. [https://doi.org/10.48550/arXiv.1511.06348](https://doi.org/10.48550/arXiv.1511.06348)
 - Figueroa RL, Zeng-Treitler Q, Kandula S, Ngo LH. Predicting sample size required for classification performance. *BMC Med Inform Decis Mak*. 2012;12(1):8. doi:10.1186/1472-6947-12-8. [https://doi.org/10.1186/1472-6947-12-8](https://doi.org/10.1186/1472-6947-12-8)
 - Riley RD, Snell KIE, Ensor J, et al. Minimum sample size for developing a multivariable prediction model: Part I - continuous outcomes. *Stat Med*. 2019;38(7):1262-1275. doi:10.1002/sim.7993. [https://doi.org/10.1002/sim.7993](https://doi.org/10.1002/sim.7993)
-- Riley RD, Snell KI, Ensor J, et al. Minimum sample size for developing a multivariable prediction model: PART II - binary and time-to-event outcomes. *Stat Med*. 2019;38(7):1276-1296. doi:10.1002/sim.7992. [https://doi.org/10.1002/sim.7992](https://doi.org/10.1002/sim.7992)
+- Riley RD, Snell KIE, Ensor J, et al. Minimum sample size for developing a multivariable prediction model: Part II - binary and time-to-event outcomes. *Stat Med*. 2019;38(7):1276-1296. doi:10.1002/sim.7992. [https://doi.org/10.1002/sim.7992](https://doi.org/10.1002/sim.7992)

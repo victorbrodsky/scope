@@ -1,0 +1,354 @@
+{
+  "schema": 1,
+  "name": "SCOPE",
+  "server": "https://samplesize.org/scope/mcp",
+  "chatgptServer": "https://samplesize.org/scope/mcp/chatgpt",
+  "skillZip": "https://samplesize.org/scope/scope-sample-size-planning.zip",
+  "pluginZip": "https://samplesize.org/scope/scope-sample-size-plugin.zip",
+  "guide": "https://samplesize.org/scope/manual/#ai-assistant",
+  "directLink": "https://samplesize.org/scope/?add-skill",
+  "urlParam": "add-skill",
+  "linkCopyText": "Copy a link to this list to clipboard",
+  "linkCopied": "Link copied to the clipboard: whoever opens it sees this list.",
+  "exampleCopyText": "Copy an example request to clipboard",
+  "exampleCopied": "Example copied to the clipboard: paste it into your assistant once SCOPE is added.",
+  "examplePrompt": "Use the SCOPE connector to plan the validation of an AI that classifies prostate biopsies as benign or cancer. We expect a sensitivity and a specificity of 0.95 and want to show that each exceeds 0.90. Ask me for anything else you need, then give me the Results, the methods paragraph and a share link.",
+  "directLead": "To send someone straight to this list:",
+  "buttonText": "Add to my AI assistant",
+  "buttonTip": "Add SCOPE to Claude, ChatGPT, Gemini, Grok, Copilot and other AI assistants",
+  "panelTitle": "Add SCOPE to your AI assistant",
+  "panelIntro": "Each link opens your assistant's own form, filled in where the assistant allows it; you review it and confirm. SCOPE needs no sign-in, and every number your assistant reports comes from this calculator. Where the assistant loads skills from connectors, the connector also brings SCOPE's skill (the workflow it follows).",
+  "guideLead": "More assistants and every step:",
+  "guideText": "the manual",
+  "touchNote": "On a computer, this list also offers code editors and command-line tools.",
+  "manualMasthead": "Add SCOPE to your AI assistant.",
+  "manualLead": "To connect it, use the link for your assistant: each opens the assistant's own form, filled in where the assistant allows it, and you review it and confirm (adding a connector is always your own step; an assistant cannot add one for you).",
+  "llmsLead": "Links a person can use to add the SCOPE connector, and optionally its skill, to an assistant. Each opens the assistant's own form, filled in where the assistant allows it; the person reviews and confirms it. Adding a connector is always the person's own step: an assistant cannot add one for them, but it can give them the link below.",
+  "guideTableLead": "The same links as the \"Add to my AI\" panel of the calculator and its manual (make_install_links.py writes them).",
+  "entries": [
+    {
+      "id": "claude",
+      "group": "Chat assistants",
+      "tier": "panel",
+      "label": "Claude",
+      "actions": [
+        {
+          "type": "open",
+          "text": "Add the connector",
+          "href": "https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=SCOPE&connectorUrl=https%3A%2F%2Fsamplesize.org%2Fscope%2Fmcp"
+        },
+        {
+          "type": "download",
+          "text": "or download the plugin",
+          "href": "https://samplesize.org/scope/scope-sample-size-plugin.zip"
+        },
+        {
+          "type": "open",
+          "text": "and upload it",
+          "href": "https://claude.ai/customize/plugins"
+        }
+      ],
+      "note": "The connector form opens filled in: select Add. It brings SCOPE's skill too where Claude loads skills from connectors (beta; Pro, Max and Ultra plans). Or upload the plugin, which brings the connector and the skill together: Add, Upload plugin.",
+      "source": "https://claude.com/docs/connectors/building/directory-vs-custom (connector); https://claude.com/docs/plugins/overview (Upload plugin)",
+      "verified": "2026-12-04",
+      "desktopOnly": false
+    },
+    {
+      "id": "copilot-cowork",
+      "group": "Chat assistants",
+      "tier": "panel",
+      "label": "Microsoft 365 Copilot (Cowork)",
+      "actions": [
+        {
+          "type": "download",
+          "text": "Download the plugin",
+          "href": "https://samplesize.org/scope/scope-sample-size-plugin.zip"
+        }
+      ],
+      "note": "In Cowork: Customize, Plugins, Upload plugin (work accounts with a Microsoft 365 Copilot license; your administrator may need to allow it).",
+      "source": "https://learn.microsoft.com/en-us/microsoft-365/copilot/cowork/cowork-customize",
+      "verified": "2026-12-04",
+      "desktopOnly": false
+    },
+    {
+      "id": "chatgpt",
+      "group": "Chat assistants",
+      "tier": "panel",
+      "label": "ChatGPT",
+      "actions": [
+        {
+          "type": "copy-open",
+          "text": "Copy the address to clipboard, open ChatGPT",
+          "href": "https://chatgpt.com/plugins",
+          "copy": "https://samplesize.org/scope/mcp/chatgpt",
+          "copied": "Address copied to the clipboard: paste it into the form that opened."
+        }
+      ],
+      "note": "Select +, Add custom MCP server, paste the address, No authentication (plans that allow custom servers).",
+      "source": "https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt",
+      "verified": "2026-12-04",
+      "desktopOnly": false
+    },
+    {
+      "id": "gemini",
+      "group": "Chat assistants",
+      "tier": "panel",
+      "label": "Gemini",
+      "actions": [
+        {
+          "type": "copy-open",
+          "text": "Copy the address to clipboard, open Gemini",
+          "href": "https://gemini.google.com/apps",
+          "copy": "https://samplesize.org/scope/mcp",
+          "copied": "Address copied to the clipboard: paste it into the form that opened."
+        }
+      ],
+      "note": "Settings, Connected apps, Add a custom app, paste the address (where Google offers custom apps).",
+      "source": "https://support.google.com/gemini/answer/17209137",
+      "verified": "2026-12-04",
+      "desktopOnly": false
+    },
+    {
+      "id": "grok",
+      "group": "Chat assistants",
+      "tier": "panel",
+      "label": "Grok",
+      "actions": [
+        {
+          "type": "copy-open",
+          "text": "Copy the address to clipboard, open Grok",
+          "href": "https://grok.com/connectors",
+          "copy": "https://samplesize.org/scope/mcp",
+          "copied": "Address copied to the clipboard: paste it into the form that opened."
+        }
+      ],
+      "note": "New Connector, Custom, paste the address.",
+      "source": "https://docs.grok.com/grok/connectors",
+      "verified": "2026-12-04",
+      "desktopOnly": false
+    },
+    {
+      "id": "perplexity",
+      "group": "Chat assistants",
+      "tier": "panel",
+      "label": "Perplexity",
+      "actions": [
+        {
+          "type": "copy-open",
+          "text": "Copy the address to clipboard, open Perplexity",
+          "href": "https://www.perplexity.ai/plugins",
+          "copy": "https://samplesize.org/scope/mcp",
+          "copied": "Address copied to the clipboard: paste it into the form that opened."
+        }
+      ],
+      "note": "Add custom, Add MCP connector, paste the address, authentication None.",
+      "source": "https://www.perplexity.ai/plugins",
+      "verified": "2026-12-04",
+      "desktopOnly": false
+    },
+    {
+      "id": "le-chat",
+      "group": "Chat assistants",
+      "tier": "panel",
+      "label": "Le Chat (Mistral)",
+      "actions": [
+        {
+          "type": "copy-open",
+          "text": "Copy the address to clipboard, open Le Chat",
+          "href": "https://chat.mistral.ai/connectors",
+          "copy": "https://samplesize.org/scope/mcp",
+          "copied": "Address copied to the clipboard: paste it into the form that opened."
+        }
+      ],
+      "note": "Add Connector, Custom MCP Connector, paste the address, No authentication.",
+      "source": "https://docs.mistral.ai/le-chat/knowledge-integrations/connectors/mcp-connectors",
+      "verified": "2026-12-04",
+      "desktopOnly": false
+    },
+    {
+      "id": "github-copilot",
+      "group": "Code editors (on a computer)",
+      "tier": "panel",
+      "label": "GitHub Copilot (VS Code)",
+      "actions": [
+        {
+          "type": "open",
+          "text": "Install in VS Code",
+          "href": "https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522scope%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fsamplesize.org%252Fscope%252Fmcp%2522%257D"
+        }
+      ],
+      "note": "VS Code opens the server page: select Install.",
+      "source": "https://code.visualstudio.com/api/extension-guides/ai/mcp",
+      "verified": "2026-12-04",
+      "desktopOnly": true
+    },
+    {
+      "id": "grok-build",
+      "group": "Code editors (on a computer)",
+      "tier": "panel",
+      "label": "Grok Build (formerly Cursor)",
+      "actions": [
+        {
+          "type": "app",
+          "text": "Add to Grok Build",
+          "href": "cursor://anysphere.cursor-deeplink/mcp/install?name=scope&config=eyJ1cmwiOiJodHRwczovL3NhbXBsZXNpemUub3JnL3Njb3BlL21jcCJ9"
+        }
+      ],
+      "note": "The app opens the server page: select Install.",
+      "source": "https://docs.grok.com/build/agents-window/mcp/install-links",
+      "verified": "2026-12-04",
+      "desktopOnly": true
+    },
+    {
+      "id": "skill-only",
+      "group": "Chat assistants",
+      "tier": "guide",
+      "label": "The skill alone (any assistant that loads Agent Skills)",
+      "actions": [
+        {
+          "type": "download",
+          "text": "Download the skill",
+          "href": "https://samplesize.org/scope/scope-sample-size-planning.zip"
+        }
+      ],
+      "note": "Claude: Customize, Skills, Upload a skill. Copilot Cowork: Skills, Upload skill. It needs the connector to compute anything.",
+      "source": "https://support.claude.com/en/articles/12512180-use-skills-in-claude",
+      "verified": "2026-12-04",
+      "desktopOnly": false
+    },
+    {
+      "id": "vscode-insiders",
+      "group": "Code editors (on a computer)",
+      "tier": "guide",
+      "label": "VS Code Insiders",
+      "actions": [
+        {
+          "type": "app",
+          "text": "Install in VS Code Insiders",
+          "href": "vscode-insiders:mcp/install?%7B%22name%22%3A%22scope%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fsamplesize.org%2Fscope%2Fmcp%22%7D"
+        }
+      ],
+      "source": "https://code.visualstudio.com/api/extension-guides/ai/mcp",
+      "verified": "2026-12-04",
+      "desktopOnly": true
+    },
+    {
+      "id": "lm-studio",
+      "group": "Code editors (on a computer)",
+      "tier": "guide",
+      "label": "LM Studio",
+      "actions": [
+        {
+          "type": "app",
+          "text": "Add to LM Studio",
+          "href": "lmstudio://add_mcp?name=scope&config=eyJ1cmwiOiJodHRwczovL3NhbXBsZXNpemUub3JnL3Njb3BlL21jcCJ9"
+        }
+      ],
+      "source": "https://lmstudio.ai/docs/app/mcp/deeplink",
+      "verified": "2026-12-04",
+      "desktopOnly": true
+    },
+    {
+      "id": "goose",
+      "group": "Code editors (on a computer)",
+      "tier": "guide",
+      "label": "Goose",
+      "actions": [
+        {
+          "type": "app",
+          "text": "Add to Goose",
+          "href": "goose://extension?url=https%3A%2F%2Fsamplesize.org%2Fscope%2Fmcp&type=streamable_http&id=scope&name=SCOPE&description=Sample-size%20planning%20for%20pathology%20AI%20studies"
+        }
+      ],
+      "source": "https://goose-docs.ai",
+      "verified": "2026-12-04",
+      "desktopOnly": true
+    },
+    {
+      "id": "kiro",
+      "group": "Code editors (on a computer)",
+      "tier": "guide",
+      "label": "Kiro",
+      "actions": [
+        {
+          "type": "open",
+          "text": "Add to Kiro",
+          "href": "https://kiro.dev/launch/mcp/add?name=scope&config=%7B%22url%22%3A%22https%3A%2F%2Fsamplesize.org%2Fscope%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D"
+        }
+      ],
+      "source": "https://kiro.dev/docs/mcp/",
+      "verified": "2026-12-04",
+      "desktopOnly": true
+    },
+    {
+      "id": "claude-code",
+      "group": "Command line (on a computer)",
+      "tier": "panel",
+      "label": "Claude Code",
+      "actions": [
+        {
+          "type": "copy",
+          "text": "Copy the command to clipboard",
+          "copy": "claude mcp add --transport http --scope user scope https://samplesize.org/scope/mcp",
+          "copied": "Command copied to the clipboard: run it in a terminal."
+        }
+      ],
+      "note": "The server's skill comes with it (Claude Code 2.1.331 or later): /scope:scope-sample-size-planning.",
+      "source": "https://code.claude.com/docs/en/mcp",
+      "verified": "2026-12-04",
+      "desktopOnly": true
+    },
+    {
+      "id": "codex",
+      "group": "Command line (on a computer)",
+      "tier": "panel",
+      "label": "Codex",
+      "actions": [
+        {
+          "type": "copy",
+          "text": "Copy the command to clipboard",
+          "copy": "codex mcp add scope --url https://samplesize.org/scope/mcp",
+          "copied": "Command copied to the clipboard: run it in a terminal."
+        }
+      ],
+      "source": "https://learn.chatgpt.com/docs/extend/mcp",
+      "verified": "2026-12-04",
+      "desktopOnly": true
+    },
+    {
+      "id": "gemini-cli",
+      "group": "Command line (on a computer)",
+      "tier": "panel",
+      "label": "Gemini CLI",
+      "actions": [
+        {
+          "type": "copy",
+          "text": "Copy the command to clipboard",
+          "copy": "gemini mcp add --transport http --scope user scope https://samplesize.org/scope/mcp",
+          "copied": "Command copied to the clipboard: run it in a terminal."
+        }
+      ],
+      "source": "https://geminicli.com/docs/tools/mcp-server/",
+      "verified": "2026-12-04",
+      "desktopOnly": true
+    },
+    {
+      "id": "other",
+      "group": "Command line (on a computer)",
+      "tier": "panel",
+      "label": "Any other MCP client",
+      "actions": [
+        {
+          "type": "copy",
+          "text": "Copy the address to clipboard",
+          "copy": "https://samplesize.org/scope/mcp",
+          "copied": "Address copied to the clipboard."
+        }
+      ],
+      "note": "Streamable HTTP, no sign-in.",
+      "source": "https://modelcontextprotocol.io/specification/2025-06-18/basic/transports",
+      "verified": "2026-12-04",
+      "desktopOnly": true
+    }
+  ]
+}

@@ -21,7 +21,7 @@ page_row <- function(o, z) { a <- z$assistive; ck <- if (!is.null(a$exactCheck))
 PG <- do.call(rbind, lapply(pg, function(o) do.call(rbind, lapply(o$plans, function(z) page_row(o, z))))); rownames(PG) <- NULL
 write.csv(PG, file.path(here, "results/scope-page-plans.csv"), row.names = FALSE)
 pmin <- PG[PG$build == "index.html", ]; psrc <- PG[PG$build != "index.html", ]; nc <- c("N_cases", "achieved_power", "power_exact_at_N", "power_hillis_at_N", "false_positive_rate_at_N", "N_hillis", "power_exact_at_hillis_count")
-stopifnot(identical(pmin$plan_id, psrc$plan_id), identical(pmin$total_displayed, psrc$total_displayed), identical(pmin$status, psrc$status), all(PG$inputs_confirmed), all(PG$scope_version == "93.360"))
+stopifnot(identical(pmin$plan_id, psrc$plan_id), identical(pmin$total_displayed, psrc$total_displayed), identical(pmin$status, psrc$status), all(PG$inputs_confirmed), all(PG$scope_version == "93.370"))
 page_parity <- max(abs(as.matrix(pmin[, nc]) - as.matrix(psrc[, nc])), na.rm = TRUE)
 mth <- sapply(pg$min$plans, function(z) z$methods); mths <- sapply(pg$src$plans, function(z) z$methods)
 cat(sprintf("page-level plans: %d per build; identical displayed totals on both builds; largest numerical difference %.3g; methods paragraphs identical on both builds: %s\n", nrow(pmin), page_parity, identical(mth, mths)))

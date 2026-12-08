@@ -1,0 +1,753 @@
+{
+  "_readme": [
+    "Narration spec for the S.C.O.P.E. guided tour. One entry per tour stop, in tour order.",
+    "To change a line: edit \"text\" here, regenerate that clip with the settings in \"generation\", save it under the same \"file\" name, then run rebuild-audio.py (see \"rebuild\").",
+    "The \"text\" of each clip must also be copied into steps.<id>.narration in scope-tour.json so the two files stay in sync.",
+    "Adding or removing a stop also needs a matching entry in scope-tour.json and a step definition in scope-tour.js."
+  ],
+  "generation": {
+    "provider": "ElevenLabs (Text to Speech)",
+    "model_id": "eleven_v4",
+    "voice_id": "lxYfHSkYm1EzQzGhdbfc",
+    "language_code": "en",
+    "voice_settings": "Model defaults. eleven_v4 has no stability/similarity/style sliders; tone is steered by the inline audio tags and punctuation in each line.",
+    "output_format": "mp3, 44.1 kHz (ElevenLabs default)",
+    "one_clip_per_stop": "Generate each line as its own clip. Do not merge lines: the tour plays each stop's segment separately.",
+    "how_it_was_run": "ElevenLabs Flows (flow \"S.C.O.P.E. guided tour narration\", id JAuATfD9cJ8eN8iyYiIt), one TTS node per line. The same text works in the ElevenLabs Text to Speech page or the API (POST /v1/text-to-speech/{voice_id} with \"model_id\": \"eleven_v4\").",
+    "pronunciation_method": "Inline IPA between slashes inside the text, e.g. \"/laɪv/\" (eleven_v4 and eleven_v3). Respelling (e.g. \"lyve\") is the fallback for older models. No pronunciation dictionary is used."
+  },
+  "style": {
+    "voice_direction": "Warm, welcoming, professional and quietly excited; a knowledgeable colleague showing a tool they are proud of. Medium pace, natural pauses, no hype.",
+    "audio_tags": {
+      "[warmly]": "Opening line only (stop 1).",
+      "[excited]": "Closing line only (stop 49).",
+      "rule": "Use tags sparingly; everything else is untagged so the delivery stays even and professional."
+    },
+    "pauses": [
+      "A colon gives a short beat after a section name (\"Mode: does the AI…\").",
+      "An ellipsis (…) at the end of a line means the next stop finishes the sentence; the next line then starts in lower case (\"…each class needs…\" → \"and the total cohort…\"). Keep these pairs together when editing.",
+      "An ellipsis mid-line gives a longer, deliberate pause (\"instead of ninety… and watch\").",
+      "The tour adds 0.12 s of silence before and 0.40 s after each clip, so do not pad lines with extra punctuation."
+    ],
+    "length": "One or two short sentences per stop, about 8–20 words (3–8 s). The whole tour runs about 4.5 minutes; keep it under 5.",
+    "wording": "Plain words a bright high-school student can follow. No version numbers, except when describing release notes."
+  },
+  "pronunciation": [
+    {
+      "write": "/laɪv/ intervals",
+      "not": "Live intervals",
+      "why": "Words with two pronunciations (live, read, lead, record) can come out wrong. eleven_v4 reads IPA written between slashes, so \"/laɪv/\" is said like \"five\" with an L. Use this whenever a regenerated clip mispronounces a word; it is the method the ElevenLabs v4 guide recommends, needs no pronunciation dictionary, and is kept in the exact text sent for that clip."
+    },
+    {
+      "write": "SCOPE",
+      "not": "S.C.O.P.E.",
+      "why": "Spoken as the word \"scope\". Dotted letters make the voice spell it out."
+    },
+    {
+      "write": "her two",
+      "not": "HER2",
+      "why": "The marker is said \"her two\"; \"HER2\" can be read as \"her\" or letter by letter."
+    },
+    {
+      "write": "FDA, CAP, AI",
+      "why": "Short all-caps initialisms are reliably spelled out letter by letter."
+    },
+    {
+      "write": "JSON",
+      "why": "Kept as written (normally read \"jay-son\"). If a regenerated clip spells it out, write \"jay-son\" instead."
+    },
+    {
+      "write": "Q",
+      "why": "Single letter, read as the letter name. If a regenerated clip stumbles, write \"queue\"."
+    },
+    {
+      "write": "eighty percent, ninety, three hundred forty",
+      "not": "80%, 0.90, 340",
+      "why": "Spell out numbers and percentages so they are read the way a person would say them."
+    },
+    {
+      "write": "plus and minus",
+      "not": "+ / -",
+      "why": "Symbols are skipped or misread."
+    },
+    {
+      "write": "the margin",
+      "not": "δ, Δ",
+      "why": "Greek letters and math symbols are read literally or skipped; name the idea instead."
+    }
+  ],
+  "rebuild": {
+    "script": "rebuild-audio.py (needs Python 3 and ffmpeg)",
+    "usage": "python3 rebuild-audio.py scope-tour-narration.json <folder with the 49 numbered clips> scope-tour.json <output folder> [--export-clips <folder>]",
+    "what_it_does": [
+      "Trims leading/trailing silence from each clip (silenceremove, RMS, -45 dB, keeps ~60–80 ms of breath).",
+      "Joins the clips in order with 0.12 s of silence before and 0.40 s after each one, mono 44.1 kHz.",
+      "Normalizes the whole track to -16 LUFS (loudnorm I=-16, TP=-1.5, LRA=11).",
+      "Encodes scope-tour.m4a (AAC 64 kb/s, faststart) and scope-tour.mp3 (MP3 64 kb/s).",
+      "Writes the new start/end time of every stop into audio.segments (and audio.totalSeconds) of scope-tour.json.",
+      "Adds a version tag to the audio addresses in scope-tour.json (scope-tour.m4a?v=<content hash>), so browsers that cached the old audio download the new one.",
+      "With --export-clips, also writes each clip as heard in the tour (the top level of scope-tour-audio-clips.zip)."
+    ],
+    "deploy": "Upload the new scope-tour.m4a, scope-tour.mp3 and scope-tour.json next to scope-tour.js. Optionally rebuild scope-tour.js too: it keeps a backup copy of scope-tour.json that is used only if that file cannot be loaded."
+  },
+  "clips": [
+    {
+      "n": 1,
+      "id": "welcome",
+      "file": "01-welcome.mp3",
+      "onScreenTitle": "Welcome to S.C.O.P.E.",
+      "text": "[warmly] Welcome to SCOPE! It tells you how many samples your pathology AI study needs, on any device. Let's take a quick tour.",
+      "generatedSeconds": 8.08,
+      "trimmedSeconds": 7.827,
+      "segmentInTourAudio": [
+        0.12,
+        7.947
+      ]
+    },
+    {
+      "n": 2,
+      "id": "preset",
+      "file": "02-preset.mp3",
+      "onScreenTitle": "Start with a preset",
+      "text": "Start with a preset: type a marker, like her two, and pick a scenario. Every field fills in with cited values.",
+      "generatedSeconds": 8.08,
+      "trimmedSeconds": 7.968,
+      "segmentInTourAudio": [
+        8.467,
+        16.435
+      ]
+    },
+    {
+      "n": 3,
+      "id": "shyPreset",
+      "file": "03-shyPreset.mp3",
+      "onScreenTitle": "Presets follow you",
+      "text": "Scroll down, and this bar keeps presets one tap away.",
+      "generatedSeconds": 4.08,
+      "trimmedSeconds": 3.959,
+      "segmentInTourAudio": [
+        16.955,
+        20.914
+      ]
+    },
+    {
+      "n": 4,
+      "id": "phase",
+      "file": "04-phase.mp3",
+      "onScreenTitle": "Phase",
+      "text": "Study design starts with the phase: are you training, validating, or verifying an AI?",
+      "generatedSeconds": 6.48,
+      "trimmedSeconds": 6.212,
+      "segmentInTourAudio": [
+        21.434,
+        27.646
+      ]
+    },
+    {
+      "n": 5,
+      "id": "mode",
+      "file": "05-mode.mp3",
+      "onScreenTitle": "Mode",
+      "text": "Mode: does the AI work alone, assist a pathologist, or both?",
+      "generatedSeconds": 5.12,
+      "trimmedSeconds": 5.06,
+      "segmentInTourAudio": [
+        28.166,
+        33.226
+      ]
+    },
+    {
+      "n": 6,
+      "id": "timing",
+      "file": "06-timing.mp3",
+      "onScreenTitle": "Timing",
+      "text": "Timing: first deployment, or ongoing monitoring to catch drift.",
+      "generatedSeconds": 4.96,
+      "trimmedSeconds": 4.897,
+      "segmentInTourAudio": [
+        33.746,
+        38.643
+      ]
+    },
+    {
+      "n": 7,
+      "id": "style",
+      "file": "07-style.mp3",
+      "onScreenTitle": "Statistical style",
+      "text": "FDA style asks, is it good enough? CAP style asks, how precisely can we measure it?",
+      "generatedSeconds": 7.6,
+      "trimmedSeconds": 7.472,
+      "segmentInTourAudio": [
+        39.163,
+        46.635
+      ]
+    },
+    {
+      "n": 8,
+      "id": "outcome",
+      "file": "08-outcome.mp3",
+      "onScreenTitle": "Output type",
+      "text": "Output type: what the AI produces, from a diagnosis to a survival prediction.",
+      "generatedSeconds": 6,
+      "trimmedSeconds": 5.9,
+      "segmentInTourAudio": [
+        47.155,
+        53.055
+      ]
+    },
+    {
+      "n": 9,
+      "id": "sampling",
+      "file": "09-sampling.mp3",
+      "onScreenTitle": "Sampling design",
+      "text": "Sampling: enrich with rare cases, or take cases as they naturally come.",
+      "generatedSeconds": 5.76,
+      "trimmedSeconds": 5.639,
+      "segmentInTourAudio": [
+        53.575,
+        59.214
+      ]
+    },
+    {
+      "n": 10,
+      "id": "perfMetric",
+      "file": "10-perfMetric.mp3",
+      "onScreenTitle": "Performance metric",
+      "text": "Then, the metric your study is judged by…",
+      "generatedSeconds": 3.04,
+      "trimmedSeconds": 2.912,
+      "segmentInTourAudio": [
+        59.734,
+        62.646
+      ]
+    },
+    {
+      "n": 11,
+      "id": "multTest",
+      "file": "11-multTest.mp3",
+      "onScreenTitle": "Multiple-testing correction",
+      "text": "and a correction, shown when applicable, for testing several claims at once.",
+      "generatedSeconds": 4.88,
+      "trimmedSeconds": 4.761,
+      "segmentInTourAudio": [
+        63.166,
+        67.927
+      ]
+    },
+    {
+      "n": 12,
+      "id": "inputs",
+      "file": "12-inputs.mp3",
+      "onScreenTitle": "§02 · Input parameters",
+      "text": "Input parameters: only the fields your design needs appear.",
+      "generatedSeconds": 4.4,
+      "trimmedSeconds": 4.256,
+      "segmentInTourAudio": [
+        68.447,
+        72.703
+      ]
+    },
+    {
+      "n": 13,
+      "id": "power",
+      "file": "13-power.mp3",
+      "onScreenTitle": "Power",
+      "text": "Power is your study's chance of success. More power means more samples.",
+      "generatedSeconds": 5.36,
+      "trimmedSeconds": 5.27,
+      "segmentInTourAudio": [
+        73.223,
+        78.493
+      ]
+    },
+    {
+      "n": 14,
+      "id": "margin",
+      "file": "14-margin.mp3",
+      "onScreenTitle": "Non-inferiority margin",
+      "text": "The margin is how much worse than the benchmark you'd accept. Tighter margins need more samples.",
+      "generatedSeconds": 6.32,
+      "trimmedSeconds": 6.16,
+      "segmentInTourAudio": [
+        79.013,
+        85.173
+      ]
+    },
+    {
+      "n": 15,
+      "id": "help",
+      "file": "15-help.mp3",
+      "onScreenTitle": "Definitions on demand",
+      "text": "Hover or tap any question mark for a definition.",
+      "generatedSeconds": 3.28,
+      "trimmedSeconds": 3.167,
+      "segmentInTourAudio": [
+        85.693,
+        88.86
+      ]
+    },
+    {
+      "n": 16,
+      "id": "stepper",
+      "file": "16-stepper.mp3",
+      "onScreenTitle": "Steppers, ranges & checks",
+      "text": "Type a value, or use plus and minus. Out-of-range values are flagged, never silently changed.",
+      "generatedSeconds": 7.6,
+      "trimmedSeconds": 7.451,
+      "segmentInTourAudio": [
+        89.38,
+        96.831
+      ]
+    },
+    {
+      "n": 17,
+      "id": "table",
+      "file": "17-table.mp3",
+      "onScreenTitle": "Per-class table",
+      "text": "This table sets per-class values, like each class's prevalence.",
+      "generatedSeconds": 4.56,
+      "trimmedSeconds": 4.475,
+      "segmentInTourAudio": [
+        97.351,
+        101.826
+      ]
+    },
+    {
+      "n": 18,
+      "id": "coverage",
+      "file": "18-coverage.mp3",
+      "onScreenTitle": "Coverage & Q",
+      "text": "Lower coverage, and more columns appear, like Q, the share of cases a person rechecks.",
+      "generatedSeconds": 6.4,
+      "trimmedSeconds": 6.312,
+      "segmentInTourAudio": [
+        102.346,
+        108.658
+      ]
+    },
+    {
+      "n": 19,
+      "id": "uiConfig",
+      "file": "19-uiConfig.mp3",
+      "onScreenTitle": "§03 · Uncertainty intervals",
+      "text": "Every result comes with a range. Here, experts can tune the uncertainty behind it.",
+      "generatedSeconds": 6,
+      "trimmedSeconds": 5.874,
+      "segmentInTourAudio": [
+        109.178,
+        115.052
+      ]
+    },
+    {
+      "n": 20,
+      "id": "stickyBar",
+      "file": "20-stickyBar.mp3",
+      "onScreenTitle": "Results stay in view",
+      "text": "This bar keeps your key numbers in view while you adjust.",
+      "generatedSeconds": 3.44,
+      "trimmedSeconds": 3.316,
+      "segmentInTourAudio": [
+        115.572,
+        118.887
+      ]
+    },
+    {
+      "n": 21,
+      "id": "perClassMin",
+      "file": "21-perClassMin.mp3",
+      "onScreenTitle": "§04 · Results: per-class minimum",
+      "text": "Results update instantly. The per-class minimum is the fewest cases each class needs…",
+      "generatedSeconds": 6.4,
+      "trimmedSeconds": 6.295,
+      "segmentInTourAudio": [
+        119.407,
+        125.702
+      ]
+    },
+    {
+      "n": 22,
+      "id": "totalCohort",
+      "file": "22-totalCohort.mp3",
+      "onScreenTitle": "Total cohort & its range",
+      "text": "and the total cohort is the number to plan around. The range below shows how much it could shift.",
+      "generatedSeconds": 6.24,
+      "trimmedSeconds": 6.163,
+      "segmentInTourAudio": [
+        126.222,
+        132.385
+      ]
+    },
+    {
+      "n": 23,
+      "id": "opPoint",
+      "file": "23-opPoint.mp3",
+      "onScreenTitle": "Operating-point summary",
+      "text": "The operating-point summary translates your targets into other familiar metrics.",
+      "generatedSeconds": 4.88,
+      "trimmedSeconds": 4.811,
+      "segmentInTourAudio": [
+        132.905,
+        137.716
+      ]
+    },
+    {
+      "n": 24,
+      "id": "activeFormula",
+      "file": "24-activeFormula.mp3",
+      "onScreenTitle": "Active formula",
+      "text": "SCOPE always shows its work: here's the exact formula…",
+      "generatedSeconds": 3.76,
+      "trimmedSeconds": 3.669,
+      "segmentInTourAudio": [
+        138.236,
+        141.906
+      ]
+    },
+    {
+      "n": 25,
+      "id": "semantic",
+      "file": "25-semantic.mp3",
+      "onScreenTitle": "Semantic formula",
+      "text": "the same math in clear symbols…",
+      "generatedSeconds": 2.64,
+      "trimmedSeconds": 2.391,
+      "segmentInTourAudio": [
+        142.426,
+        144.817
+      ]
+    },
+    {
+      "n": 26,
+      "id": "semanticValues",
+      "file": "26-semanticValues.mp3",
+      "onScreenTitle": "Semantic formula with current values",
+      "text": "and with your numbers plugged in.",
+      "generatedSeconds": 2.08,
+      "trimmedSeconds": 1.988,
+      "segmentInTourAudio": [
+        145.337,
+        147.325
+      ]
+    },
+    {
+      "n": 27,
+      "id": "methodsFields",
+      "file": "27-methodsFields.mp3",
+      "onScreenTitle": "§05 · Justification & methods",
+      "text": "Next, SCOPE drafts your methods paragraph…",
+      "generatedSeconds": 3.28,
+      "trimmedSeconds": 3.003,
+      "segmentInTourAudio": [
+        147.845,
+        150.848
+      ]
+    },
+    {
+      "n": 28,
+      "id": "methodsOut",
+      "file": "28-methodsOut.mp3",
+      "onScreenTitle": "Your draft paragraph",
+      "text": "ready to review, and copy in one click.",
+      "generatedSeconds": 3.12,
+      "trimmedSeconds": 3.064,
+      "segmentInTourAudio": [
+        151.368,
+        154.432
+      ]
+    },
+    {
+      "n": 29,
+      "id": "limited",
+      "file": "29-limited.mp3",
+      "onScreenTitle": "§06 · Limited-sample scenario",
+      "text": "Have fewer cases? This section works backward from what you have.",
+      "generatedSeconds": 4.56,
+      "trimmedSeconds": 4.467,
+      "segmentInTourAudio": [
+        154.952,
+        159.419
+      ]
+    },
+    {
+      "n": 30,
+      "id": "shortfall",
+      "file": "30-shortfall.mp3",
+      "onScreenTitle": "Enter what you have",
+      "text": "Let's halve this class's count. The card flags the shortfall, and explains what you can still claim.",
+      "generatedSeconds": 6.32,
+      "trimmedSeconds": 6.187,
+      "segmentInTourAudio": [
+        159.939,
+        166.126
+      ]
+    },
+    {
+      "n": 31,
+      "id": "slider",
+      "file": "31-slider.mp3",
+      "onScreenTitle": "Margin ↔ power trade-off",
+      "text": "This slider trades the margin you can claim against power.",
+      "generatedSeconds": 3.68,
+      "trimmedSeconds": 3.574,
+      "segmentInTourAudio": [
+        166.646,
+        170.22
+      ]
+    },
+    {
+      "n": 32,
+      "id": "sliderMove",
+      "file": "32-sliderMove.mp3",
+      "onScreenTitle": "Trade a little power",
+      "text": "Accept eighty percent power instead of ninety… and watch the margin tighten.",
+      "generatedSeconds": 5.04,
+      "trimmedSeconds": 4.91,
+      "segmentInTourAudio": [
+        170.74,
+        175.65
+      ]
+    },
+    {
+      "n": 33,
+      "id": "glossary",
+      "file": "33-glossary.mp3",
+      "onScreenTitle": "§07 · Glossary",
+      "text": "The glossary explains hundreds of terms in plain language.",
+      "generatedSeconds": 3.92,
+      "trimmedSeconds": 3.856,
+      "segmentInTourAudio": [
+        176.17,
+        180.026
+      ]
+    },
+    {
+      "n": 34,
+      "id": "glossEntry",
+      "file": "34-glossEntry.mp3",
+      "onScreenTitle": "Inside an entry",
+      "text": "Each entry covers what it is, why it matters, its effect on sample size, and where to read more.",
+      "generatedSeconds": 6.64,
+      "trimmedSeconds": 6.538,
+      "segmentInTourAudio": [
+        180.546,
+        187.084
+      ]
+    },
+    {
+      "n": 35,
+      "id": "patients",
+      "file": "35-patients.mp3",
+      "onScreenTitle": "§08 · A note for patients",
+      "text": "There's even a note for patients, on why these numbers matter.",
+      "generatedSeconds": 3.84,
+      "trimmedSeconds": 3.717,
+      "segmentInTourAudio": [
+        187.604,
+        191.321
+      ]
+    },
+    {
+      "n": 36,
+      "id": "references",
+      "file": "36-references.mp3",
+      "onScreenTitle": "§09 · References",
+      "text": "Over four hundred thirty references, each linked to its source, back every method.",
+      "generatedSeconds": 5.6,
+      "trimmedSeconds": 5.475,
+      "segmentInTourAudio": [
+        191.841,
+        197.316
+      ]
+    },
+    {
+      "n": 37,
+      "id": "safety",
+      "file": "37-safety.mp3",
+      "onScreenTitle": "§10 · Safety notice",
+      "text": "And remember: SCOPE supports planning, but doesn't replace a biostatistician's review.",
+      "generatedSeconds": 6.08,
+      "trimmedSeconds": 6.012,
+      "segmentInTourAudio": [
+        197.836,
+        203.848
+      ]
+    },
+    {
+      "n": 38,
+      "id": "backTop",
+      "file": "38-backTop.mp3",
+      "onScreenTitle": "Back to the top",
+      "text": "To jump back up, use this button… or tap SCOPE in the top bar, from anywhere.",
+      "generatedSeconds": 6,
+      "trimmedSeconds": 5.915,
+      "segmentInTourAudio": [
+        204.368,
+        210.283
+      ]
+    },
+    {
+      "n": 39,
+      "id": "unitSave",
+      "file": "39-unitSave.mp3",
+      "onScreenTitle": "Diagnostic unit & save/load",
+      "text": "The diagnostic unit sets what one sample means. Beside it, save your setup to a file, or load one.",
+      "generatedSeconds": 7.36,
+      "trimmedSeconds": 7.24,
+      "segmentInTourAudio": [
+        210.803,
+        218.043
+      ]
+    },
+    {
+      "n": 40,
+      "id": "releaseNotes",
+      "file": "40-releaseNotes.mp3",
+      "onScreenTitle": "Release notes",
+      "text": "Release notes list every version, newest first, loading only when opened.",
+      "generatedSeconds": 5.36,
+      "trimmedSeconds": 5.297,
+      "segmentInTourAudio": [
+        218.563,
+        223.861
+      ]
+    },
+    {
+      "n": 41,
+      "id": "annotations",
+      "file": "41-annotations.mp3",
+      "onScreenTitle": "Hide or show explanations",
+      "text": "This button hides the explanations for a compact view, and brings them back.",
+      "generatedSeconds": 4.8,
+      "trimmedSeconds": 4.767,
+      "segmentInTourAudio": [
+        224.381,
+        229.147
+      ]
+    },
+    {
+      "n": 42,
+      "id": "toc",
+      "file": "42-toc.mp3",
+      "onScreenTitle": "Table of contents",
+      "text": "The menu opens the table of contents.",
+      "generatedSeconds": 2.64,
+      "trimmedSeconds": 2.486,
+      "segmentInTourAudio": [
+        229.667,
+        232.154
+      ]
+    },
+    {
+      "n": 43,
+      "id": "readability",
+      "file": "43-readability.mp3",
+      "onScreenTitle": "Readability mode",
+      "text": "Readability mode enlarges text. It's on automatically on phones; turn it off on big screens to see more.",
+      "generatedSeconds": 7.6,
+      "trimmedSeconds": 7.465,
+      "segmentInTourAudio": [
+        232.674,
+        240.138
+      ]
+    },
+    {
+      "n": 44,
+      "id": "liveCi",
+      "file": "44-liveCi.mp3",
+      "onScreenTitle": "Live confidence intervals",
+      "text": "/laɪv/ intervals keep the ranges updating as you work.",
+      "generatedSeconds": 3.36,
+      "trimmedSeconds": 3.323,
+      "segmentInTourAudio": [
+        240.658,
+        243.982
+      ],
+      "note": "\"live\" here is the adjective (rhymes with \"five\"). The plain spelling was read as the verb (\"I live here\"), so the word is written in IPA: /laɪv/. Regenerated 2026-10-21 (take B)."
+    },
+    {
+      "n": 45,
+      "id": "tocSaveLoad",
+      "file": "45-tocSaveLoad.mp3",
+      "onScreenTitle": "Save & load, here too",
+      "text": "Save and load are here too, as a small JSON file.",
+      "generatedSeconds": 3.92,
+      "trimmedSeconds": 3.861,
+      "segmentInTourAudio": [
+        244.502,
+        248.362
+      ]
+    },
+    {
+      "n": 46,
+      "id": "shareLink",
+      "file": "46-shareLink.mp3",
+      "onScreenTitle": "Share a link",
+      "text": "Copy a link to your exact setup, for an email, chat, or text.",
+      "generatedSeconds": 4.88,
+      "trimmedSeconds": 4.602,
+      "segmentInTourAudio": [
+        248.882,
+        253.484
+      ]
+    },
+    {
+      "n": 47,
+      "id": "manual",
+      "file": "47-manual.mp3",
+      "onScreenTitle": "User manual",
+      "text": "The manual has reading paths for every role, from pathologist to regulator.",
+      "generatedSeconds": 5.12,
+      "trimmedSeconds": 5.027,
+      "segmentInTourAudio": [
+        254.004,
+        259.031
+      ]
+    },
+    {
+      "n": 48,
+      "id": "sharePreview",
+      "file": "48-sharePreview.mp3",
+      "onScreenTitle": "Review before you share",
+      "text": "And you can preview exactly what a shared link contains.",
+      "generatedSeconds": 3.52,
+      "trimmedSeconds": 3.41,
+      "segmentInTourAudio": [
+        259.551,
+        262.962
+      ]
+    },
+    {
+      "n": 49,
+      "id": "finish",
+      "file": "49-finish.mp3",
+      "onScreenTitle": "You're all set!",
+      "text": "[excited] That's the tour! Replay it any time with Show me. Now pick a preset, and explore!",
+      "generatedSeconds": 5.92,
+      "trimmedSeconds": 5.71,
+      "segmentInTourAudio": [
+        263.482,
+        269.191
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-10-21",
+      "clip": 44,
+      "id": "liveCi",
+      "what": "Regenerated so \"live\" is the adjective (rhymes with \"five\"); text now uses /laɪv/. Stops 44-49 moved 8 ms later."
+    },
+    {
+      "date": "2026-10-29",
+      "clip": 11,
+      "id": "multTest",
+      "what": "New wording: \"and a correction, shown when applicable, for testing several claims at once.\" (was \"and a correction for testing several claims at once.\"). Regenerated with the same voice and model; take A of two."
+    },
+    {
+      "date": "2026-11-17",
+      "clip": 36,
+      "id": "references",
+      "what": "Reference count updated: \"Over four hundred thirty references, each linked to its source, back every method.\" (was \"Over three hundred forty references, …\"). Tooltip text changed from \"Over 340\" to \"Over 430\". Regenerated with the same voice and model; take B of two. Stops 37-49 moved 18-19 ms earlier."
+    }
+  ]
+}

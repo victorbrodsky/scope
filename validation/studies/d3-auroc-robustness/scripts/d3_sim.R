@@ -15,7 +15,7 @@ ST <- "validation/studies/d3-auroc-robustness"
 OUT <- Sys.getenv("D3_OUT", file.path(ST, "results")); FACT <- as.numeric(Sys.getenv("D3_REPS", "1")); CORES <- as.integer(Sys.getenv("D3_CORES", "4"))
 NSIM <- max(1000L, as.integer(round(20000 * FACT)))
 SV <- jsonlite::fromJSON(file.path(OUT, "scope-values.json"), simplifyVector = FALSE)
-stopifnot(all(vapply(SV$designs, function(d) isTRUE(d$parity) && identical(d$scope$version, "93.360"), logical(1))))
+stopifnot(all(vapply(SV$designs, function(d) isTRUE(d$parity) && identical(d$scope$version, "93.370"), logical(1))))
 logit <- function(p) log(p / (1 - p)); expit <- function(x) 1 / (1 + exp(-x))
 auc_delong <- function(pos, neg) { m <- length(pos); n <- length(neg); r_all <- rank(c(pos, neg)); r_pos <- rank(pos); r_neg <- rank(neg)
   v10 <- (r_all[1:m] - r_pos) / n; v01 <- 1 - (r_all[(m + 1):(m + n)] - r_neg) / m; c(auc = mean(v10), var = var(v10) / m + var(v01) / n) }

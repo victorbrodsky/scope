@@ -25,7 +25,7 @@ row = lambda ph, o: [x for x in tp if x['phase'] == ph and x['output'] == o][0]
 cnn = row('training-cnn', 'single-label'); a_c, b_c = float(cnn['alpha_LC']), float(cnn['beta_LC'])
 acc = lambda n: 100 * (1 - a_c * n ** (-b_c))            # accuracy the CNN constants give at n images per class
 SRC = {
- 'training-wsi': 'SCOPE illustrative constants. Campanella 2019 (weakly supervised whole-slide classification) motivates the setting; per SCOPE it trained ImageNet-initialized networks on 100 to 8,000 slides and fits no curve.',
+ 'training-wsi': 'SCOPE illustrative constants. The setting follows Campanella 2019 (weakly supervised whole-slide classification), who trained ImageNet-initialized networks on 100 to 8,000 prostate slides and reported the error at each size without fitting a curve.',
  'training-cnn': 'SCOPE constants back-calculated to approximately reproduce two predictions SCOPE quotes from Cho 2015 (CT images of six anatomical classes, six training-set sizes from 5 to 200): about 98%% accuracy at 1,000 and 99.5%% at 4,092 images per class. The constants give %.1f%% and %.1f%%. Cho 2015 does not report the constants.' % (acc(1000), acc(4092)),
  'fine-tuning-imagenet': 'The whole-slide constants, because the study that motivates them already used ImageNet-initialized networks; the pretraining multiplier defaults to 1.0 (no reduction) and is lowered only on local evidence.',
  'fine-tuning-foundation': 'SCOPE illustrative flatter constants. Chen 2024 (the UNI model) reports data-efficient fine-tuning but no learning-curve constants.'}
@@ -47,7 +47,7 @@ out.append('|---|---|---|---|---|---|---|')
 for ph in PH:
     r0 = row(ph, 'single-label'); rc = row(ph, 'continuous, whole range')
     tot = '; '.join('%s (%s)' % (fmt(row(ph, o)['total_default']), shortb(row(ph, o)['what_sets_the_total'])) for o in outs)
-    out.append('| %s | %s, %s | %s | %s | %s (%s) | %s | %s |' % (PL[ph], r0['alpha_LC'], r0['beta_LC'], UNITC[ph], r0['tau'] if ph.startswith('fine') else 'not read', r0['n_LC_min'], rc['n_LC_min'], tot, SRC[ph]))
+    out.append('| %s | %s, %s | %s | %s | %s (%s) | %s | %s |' % (PL[ph], r0['alpha_LC'], r0['beta_LC'], UNITC[ph], r0['tau'] if ph.startswith('fine') else 'does not apply (no pretrained model)', r0['n_LC_min'], rc['n_LC_min'], tot, SRC[ph]))
 out.append('')
 d0 = dflt[('training-wsi', 'single')]; dp = dflt[('training-wsi', 'prognostic-time-to-event')]; do_ = dflt[('training-wsi', 'ordinal')]
 need(all(dflt[(ph, o)]['nClasses'] == (3 if o == 'ordinal' else 2) for ph in PH for o in ('single', 'multi', 'ordinal', 'cont-segmented')), 'defaults: two classes, labels or bins, three ordinal levels')
@@ -205,7 +205,7 @@ if any(r['mode'] == 'autonomous' for r in pc):
         % (pfv['OERatioPrecision'], pfver['OERatioPrecision'], round(pver['verif-floor']), round(pver['verif-floor']), round(pver['epv']), rv['n_events_min']),
      'fda': 'As above. The calibration slope sets the pooled validation requirement (%d events) in both styles; the FDA-style validation adds the paired test of the time-dependent AUC against a comparator, pooled and in each stratum, which raises the Total.' % rvf['n_events_min']}
     WHAT = {
-     (S, 'cap-imperfect'): 'Verification: the reference-error rates start at 0 instead of 0.05 and no calibration set is reserved (0.10 in validation). IVD: minimums of 50 positive, 50 negative and 100 in total (CLSI EP12-A2) instead of 30, 30 and 60; not binding here. Periodic check: an exact test that detects a drop of 0.05 with power 0.80. Continuous: the window is the validation size (objective Validate) with a CUSUM chart calibrated to an in-control run length of 730.',
+     (S, 'cap-imperfect'): 'Verification: the reference-error rates start at 0 instead of 0.05 and no calibration set is reserved (0.10 in validation). IVD: minimums of 50 positive, 50 negative and 100 in total (CLSI EP12-A2, 2008; the 2023 edition asks for at least 20 samples in all) instead of 30, 30 and 60; not binding here. Periodic check: an exact test that detects a drop of 0.05 with power 0.80. Continuous: the window is the validation size (objective Validate) with a CUSUM chart calibrated to an in-control run length of 730.',
      (S, 'fda'): 'Verification: margin 0.07 instead of 0.05, power 0.80 instead of 0.90, no calibration reservation. IVD: the CLSI EP12-A2 minimums, not binding here. Periodic check: %d per class detect a drop of 0.05 with power 0.90 (exact rule), no reservation. Continuous: the validation size and a chart.' % per_class,
      (B, 'cap-imperfect'): 'Verification: no calibration reservation; study-total minimum 40 (CLSI EP09c) instead of 60. Periodic check: detects a shift of the mean difference of 1 unit with power 0.80. Continuous: the validation size and a chart.',
      (B, 'fda'): 'Validation: limits of agreement within the tolerance (power 0.90). Verification: a different claim, the mean difference within plus or minus 1 unit by two one-sided tests at an anticipated bias of 0 (power 0.80), which needs more cases. Periodic check: a bias drift of 1 unit, power 0.90.',

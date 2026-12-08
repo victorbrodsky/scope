@@ -1,0 +1,75 @@
+S.C.O.P.E.: Sample, Cadence, and Offset Parameter Estimator
+Copyright © 2026 Victor Brodsky, MD
+https://github.com/victorbrodsky/scope
+
+LICENSES
+
+Code (the calculator, the guided tour's program, the MCP server, the test
+suite and every script): GNU Affero General Public License, version 3 only
+(AGPL-3.0-only), with the additional terms below. Full text: LICENSE.
+
+Documentation (the user manual, the release notes, the feature lists, the
+guided tour's narration text and audio, the texts of the AI-assistant
+connectors, and the project's notes): Creative Commons Attribution-
+ShareAlike 4.0 International (CC BY-SA 4.0). Full text: LICENSE-docs, with
+copies in manual/LICENSE.txt and tour/audio-segments/LICENSE.txt.
+
+Not covered by these licenses:
+- the S.C.O.P.E. names and logos, which are trademarks of Victor Brodsky:
+  see TRADEMARKS.md;
+- the manuscript, supplement and cover letter of the paper under
+  development-notes/publication-*/, with its figures, tables and
+  equations: their rights are settled with the journal;
+- third-party material, which keeps its own license.
+
+REUSE.toml states the license of every file in machine-readable form
+(REUSE Specification 3.3); the license texts are in LICENSES/.
+
+
+ADDITIONAL TERMS UNDER SECTION 7 OF THE GNU AGPL, VERSION 3
+
+These terms supplement the GNU Affero General Public License, version 3,
+for the code of S.C.O.P.E. They apply to every copy of the code and to
+every work based on it, whether conveyed or made available to users over
+a network.
+
+1. Notices and attribution (section 7(b)). You must preserve, in the
+   Appropriate Legal Notices that the work displays (in the calculator,
+   the last paragraph of its Safety notice) and in the source files that
+   carry them:
+   (a) the copyright notice "Copyright © 2026 Victor Brodsky, MD" (written
+       "Copyright (C) 2026 Victor Brodsky, MD" where only plain text is
+       available);
+   (b) the address of the original source,
+       https://github.com/victorbrodsky/scope, which a modified
+       version states as "Based on S.C.O.P.E. (Sample, Cadence, and
+       Offset Parameter Estimator) by Victor Brodsky, MD,
+       https://github.com/victorbrodsky/scope"; and
+   (c) the statements of the Safety notice that the software is provided
+       as is, without warranty of any kind, and that it is not medical
+       advice and is not intended for the diagnosis or care of any
+       patient.
+
+2. Marking of modified versions (section 7(c)). A modified version must be
+   marked in reasonable ways as different from the original version, and
+   must not misrepresent the origin of its results:
+   (a) its name must not be, or contain in any letter case, "S.C.O.P.E.",
+       "SCOPE" or "Sample, Cadence, and Offset Parameter Estimator", and
+       it must not display the S.C.O.P.E. logos listed in TRADEMARKS.md
+       (the favicon embedded in the calculator page is one of them);
+   (b) the first page or screen it displays, and its Appropriate Legal
+       Notices, must state that it is a modified version of S.C.O.P.E.
+       and that its results can differ from those of S.C.O.P.E.; and
+   (c) the texts it generates (for example the methods paragraph, the
+       suggested citation and the metadata of saved plans) must not name
+       S.C.O.P.E. as the source of its results.
+   A version is unmodified only if each of its files is identical, byte
+   for byte, to the file of a release tagged in the repository above.
+
+3. Trademarks (section 7(e)). This License grants no rights under
+   trademark law to use the names "S.C.O.P.E.", "SCOPE" or "Sample,
+   Cadence, and Offset Parameter Estimator", or the S.C.O.P.E. logos.
+   Their use is governed by TRADEMARKS.md.
+
+These terms are part of the License for this code, as section 7 of the
+GNU AGPL permits; section 8 of the License applies to any breach of them.

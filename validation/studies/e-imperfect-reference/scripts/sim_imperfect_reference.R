@@ -13,7 +13,7 @@ svf  <- fromJSON(file.path(RES, "scope-values.json"), simplifyVector = FALSE)
 sv   <- svf$designs
 NSIM <- 100000L
 SEED <- 20261122L
-stopifnot(all(vapply(sv, function(g) identical(g$version, "93.360"), logical(1))))
+stopifnot(all(vapply(sv, function(g) identical(g$version, "93.370"), logical(1))))
 t_start <- Sys.time(); say <- function(...) cat(format(Sys.time(), "%H:%M:%S"), ..., "\n")
 
 ## ------------------------------------------------------------------ analysis (independent implementation) -----------

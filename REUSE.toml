@@ -43,6 +43,10 @@ path = [
   "llms.txt",
   "CITATION.cff",
   "NOTICE",
+  ".claude-plugin/**",
+  "legacy/scope/index.html",
+  "legacy/scope/*.json",
+  "legacy/scope/published.txt",
 ]
 precedence = "aggregate"
 SPDX-FileCopyrightText = "2026 Victor Brodsky, MD"
@@ -57,6 +61,7 @@ path = [
   "development-notes/publication*/figures/**",
   "development-notes/publication*/tables/**",
   "development-notes/publication*/equations/**",
+  "development-notes/publication*/backup/**",
 ]
 precedence = "aggregate"
 SPDX-FileCopyrightText = "2026 Victor Brodsky, MD"
@@ -97,7 +102,14 @@ SPDX-License-Identifier = "AGPL-3.0-only"
 [[annotations]]
 path = [
   "scope-homepage-og.png",
+  "scope-homepage-og-backup-original-color.png",
+  "manual/scope-manual-og.png",
   "scope-homepage-neon-og.png",
+  "icons/*.png",
+  "icons/*.ico",
+  "icons/*.svg",
+  "og/*.png",
+  "legacy/scope/icons/*",
   "**/integrations/assets/**",
   "**/integrations/*/assets/**",
 ]
@@ -120,6 +132,44 @@ SPDX-License-Identifier = "AGPL-3.0-only AND LicenseRef-SCOPE-Trademarks"
 # 5c. Documentation pages that embed the favicon (the connectors' listing pages).
 [[annotations]]
 path = "**/integrations/listing/*.html"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Victor Brodsky, MD"
+SPDX-License-Identifier = "CC-BY-SA-4.0 AND LicenseRef-SCOPE-Trademarks"
+
+# 5d. The legacy copies (legacy/scope/<version>/, the exact files of an earlier release; #691) keep the licenses of the files they
+#     copy: code AGPL-3.0-only (the "**" rule and rule 4), documentation CC-BY-SA-4.0, and the calculator and the listing pages with
+#     the trademark notice of the favicon they embed.
+[[annotations]]
+path = [
+  "legacy/scope/*/manual/**",
+  "legacy/scope/*/tour/scope-tour.json",
+  "legacy/scope/*/tour/scope-tour-narration.json",
+  "legacy/scope/*/tour/scope-tour.m4a",
+  "legacy/scope/*/tour/scope-tour.mp3",
+  "legacy/scope/*/tour/audio-segments/**",
+  "legacy/scope/*/scope-release-notes.json",
+  "legacy/scope/*/llms.txt",
+  "legacy/scope/*/CITATION.cff",
+  "legacy/scope/*/NOTICE",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Victor Brodsky, MD"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = [
+  "legacy/scope/*/pathology-ai-sample-size-calculator.html",
+  "legacy/scope/*/index.html",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Victor Brodsky, MD"
+SPDX-License-Identifier = "AGPL-3.0-only AND LicenseRef-SCOPE-Trademarks"
+
+[[annotations]]
+path = [
+  "legacy/scope/*/privacy.html",
+  "legacy/scope/*/terms.html",
+]
 precedence = "aggregate"
 SPDX-FileCopyrightText = "2026 Victor Brodsky, MD"
 SPDX-License-Identifier = "CC-BY-SA-4.0 AND LicenseRef-SCOPE-Trademarks"

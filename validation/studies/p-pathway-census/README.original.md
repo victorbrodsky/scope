@@ -1,12 +1,12 @@
 # Pathway census of SCOPE 93.36 (Study design, section 01)
 
-A census of every reachable combination of the Study design radio buttons of SCOPE 93.36 (runtime `SCOPE_VERSION` "93.360", tag `v93.360`), at the page's default inputs for that combination. It answers three questions for the manuscript:
+A census of every reachable combination of the Study design radio buttons of SCOPE 93.36 (runtime `SCOPE_VERSION` "93.370", tag `v93.370`), at the page's default inputs for that combination. It answers three questions for the manuscript:
 
 1. how many formula pathways the Study design section offers;
 2. which calculation engine (row of the engine table of the supplement) each pathway uses;
 3. whether every pathway returns a count, or a stated reason, at its default inputs, identically on the minified and the readable build, on a fresh page, and after a saved plan is reopened.
 
-Nothing here edits the calculator. The scripts only load the two builds (`index.html`, minified, and `pathology-ai-sample-size-calculator.html`, readable) in headless Chromium with `?liveci=0`. The run read the frozen pair of `freeze/calculator-93.36/` after `freeze/verify_freeze.sh` had confirmed that the files at the repository root are the frozen ones; `raw/builds-read.json` holds the SHA-256 of both files, and `summary.md` quotes it. `protocol.md` was written before the walk and states the checks and their criteria; `summary.md` holds the results.
+Nothing here edits the calculator. The scripts only load the two builds (`index.html`, minified, and `pathology-ai-sample-size-calculator.html`, readable) in headless Chromium with `?liveci=0`. The run read the frozen pair of `freeze/calculator-93.37/` after `freeze/verify_freeze.sh` had confirmed that the files at the repository root are the frozen ones; `raw/builds-read.json` holds the SHA-256 of both files, and `summary.md` quotes it. `protocol.md` was written before the walk and states the checks and their criteria; `summary.md` holds the results.
 
 ## Files
 
@@ -40,7 +40,7 @@ From the repository root (Node with the Playwright of `validation/node_modules`,
 
 ```bash
 D=validation/studies/p-pathway-census
-B=$PWD/validation/freeze/calculator-93.36   # the frozen pair of builds
+B=$PWD/validation/freeze/calculator-93.37   # the frozen pair of builds
 MIN=$B/index.html; READ=$B/pathology-ai-sample-size-calculator.html
 VS=<an empty folder for the saved plans>; AP=<an empty folder for the output of the apply tool>
 export NODE_PATH=$PWD/validation/node_modules

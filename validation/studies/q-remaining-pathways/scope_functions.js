@@ -1,4 +1,4 @@
-// Study (q): SCOPE 93.36 values that the page does not print for a design of the protocol.
+// Study (q): SCOPE 93.37 values that the page does not print for a design of the protocol.
 //  q3a: the correlated-correlations formula for ONE reader (the page's own function computeAssistiveContCorrelation with J = 1 and no
 //       reader-benefit spread), and its power at the whole-number count (the page's Fisher-z power model).
 //  q4:  the page's own exact one-sample binomial design of the covered-case accuracy rule at a fixed covered count.

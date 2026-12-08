@@ -1,0 +1,1510 @@
+{
+ "round": "r937",
+ "development_run": false,
+ "reproduction": true,
+ "release": "93.37",
+ "deviation": null,
+ "selectors": [
+  "every pathway of pathway-census.csv"
+ ],
+ "selected": {
+  "every pathway": 8988
+ },
+ "read_again": 8988,
+ "builds": {
+  "minified": {
+   "file": "index.html",
+   "sha256": "ecfaefb3a80b98924ca07af2a45f889fa9a5b1690c3e139b0777dbc533515b65",
+   "bytes": 5431086
+  },
+  "readable": {
+   "file": "pathology-ai-sample-size-calculator.html",
+   "sha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38",
+   "bytes": 9645333
+  }
+ },
+ "readable_sample": 457,
+ "compared_outside_selection": {
+  "readable": 0,
+  "fresh": 0
+ },
+ "outside_differences": [],
+ "widened_groups": [],
+ "checks_on_this_build": {
+  "fresh": 45,
+  "saved_plans": 307,
+  "design_texts": "all",
+  "hidden_radio": 71,
+  "correction_note": 8
+ },
+ "started_utc": "2026-12-06T17:36:21Z",
+ "seconds": {
+  "walk_all": 7648,
+  "walk_readable": 2161,
+  "fresh_check": 577,
+  "correction_note": 82,
+  "hidden_radio": 912,
+  "design_texts": 575,
+  "reopen_check": 1825,
+  "apply_only": 1430
+ },
+ "load_average": null,
+ "result": {
+  "round": "r937",
+  "re_read": 8988,
+  "identical": 8853,
+  "changed_rows": 135,
+  "changed_fields": {
+   "nTotal": 40,
+   "ids": 135,
+   "card": 30,
+   "formula": 23
+  },
+  "changed": [
+   {
+    "signature": "validation|autonomous|periodic|n/a|fda|single|enriched|auroc|n/a|bonferroni",
+    "fields": [
+     "nTotal",
+     "ids"
+    ],
+    "total_before": 410.3153694445578,
+    "total_after": 410.5263157894737,
+    "card_before": "412",
+    "card_after": "412"
+   },
+   {
+    "signature": "validation|autonomous|periodic|n/a|fda|single|natural|auroc|n/a|bonferroni",
+    "fields": [
+     "nTotal",
+     "ids"
+    ],
+    "total_before": 410.3153694445578,
+    "total_after": 410.5263157894737,
+    "card_before": "412",
+    "card_after": "412"
+   },
+   {
+    "signature": "validation|autonomous|periodic|n/a|fda|multi|enriched|auroc|n/a|bonferroni",
+    "fields": [
+     "nTotal",
+     "card",
+     "formula",
+     "ids"
+    ],
+    "total_before": 489.0746487648427,
+    "total_after": 490.5263157894737,
+    "card_before": "490",
+    "card_after": "492"
+   },
+   {
+    "signature": "validation|hybrid|periodic|n/a|fda|single|enriched|auroc|n/a|n/a",
+    "fields": [
+     "formula",
+     "ids"
+    ],
+    "total_before": 2178,
+    "total_after": 2178,
+    "card_before": "2,178",
+    "card_after": "2,178"
+   },
+   {
+    "signature": "validation|autonomous|periodic|n/a|fda|multi|natural|auroc|n/a|bonferroni",
+    "fields": [
+     "nTotal",
+     "card",
+     "formula",
+     "ids"
+    ],
+    "total_before": 489.0746487648427,
+    "total_after": 490.5263157894737,
+    "card_before": "490",
+    "card_after": "491"
+   },
+   {
+    "signature": "validation|hybrid|periodic|n/a|fda|single|natural|auroc|n/a|n/a",
+    "fields": [
+     "formula",
+     "ids"
+    ],
+    "total_before": 2178,
+    "total_after": 2178,
+    "card_before": "2,178",
+    "card_after": "2,178"
+   },
+   {
+    "signature": "validation|hybrid|periodic|n/a|fda|multi|enriched|auroc|n/a|n/a",
+    "fields": [
+     "formula",
+     "ids"
+    ],
+    "total_before": 4466,
+    "total_after": 4466,
+    "card_before": "4,466",
+    "card_after": "4,466"
+   },
+   {
+    "signature": "validation|hybrid|periodic|n/a|fda|multi|natural|auroc|n/a|n/a",
+    "fields": [
+     "formula",
+     "ids"
+    ],
+    "total_before": 4466,
+    "total_after": 4466,
+    "card_before": "4,466",
+    "card_after": "4,466"
+   },
+   {
+    "signature": "verification-samd|autonomous|periodic|n/a|fda|single|enriched|auroc|n/a|bonferroni",
+    "fields": [
+     "nTotal",
+     "card",
+     "ids"
+    ],
+    "total_before": 315.21648608145154,
+    "total_after": 326.3157894736842,
+    "card_before": "316",
+    "card_after": "328"
+   },
+   {
+    "signature": "verification-samd|autonomous|periodic|n/a|fda|single|natural|auroc|n/a|bonferroni",
+    "fields": [
+     "nTotal",
+     "card",
+     "ids"
+    ],
+    "total_before": 315.21648608145154,
+    "total_after": 334.7368421052632,
+    "card_before": "316",
+    "card_after": "336"
+   },
+   {
+    "signature": "verification-samd|hybrid|periodic|n/a|fda|single|enriched|auroc|n/a|n/a",
+    "fields": [
+     "formula",
+     "ids"
+    ],
+    "total_before": 1264,
+    "total_after": 1264,
+    "card_before": "1,264",
+    "card_after": "1,264"
+   },
+   {
+    "signature": "verification-samd|autonomous|periodic|n/a|fda|multi|enriched|auroc|n/a|bonferroni",
+    "fields": [
+     "nTotal",
+     "card",
+     "formula",
+     "ids"
+    ],
+    "total_before": 384.9879534970164,
+    "total_after": 421.0526315789474,
+    "card_before": "386",
+    "card_after": "422"
+   },
+   {
+    "signature": "verification-samd|autonomous|periodic|n/a|fda|multi|natural|auroc|n/a|bonferroni",
+    "fields": [
+     "nTotal",
+     "card",
+     "formula",
+     "ids"
+    ],
+    "total_before": 384.9879534970164,
+    "total_after": 412.63157894736844,
+    "card_before": "385",
+    "card_after": "413"
+   },
+   {
+    "signature": "verification-samd|hybrid|periodic|n/a|fda|single|natural|auroc|n/a|n/a",
+    "fields": [
+     "formula",
+     "ids"
+    ],
+    "total_before": 1264,
+    "total_after": 1264,
+    "card_before": "1,264",
+    "card_after": "1,264"
+   },
+   {
+    "signature": "verification-ivd|autonomous|periodic|n/a|fda|single|enriched|auroc|n/a|bonferroni",
+    "fields": [
+     "nTotal",
+     "card",
+     "ids"
+    ],
+    "total_before": 315.21648608145154,
+    "total_after": 326.3157894736842,
+    "card_before": "316",
+    "card_after": "328"
+   },
+   {
+    "signature": "verification-ivd|autonomous|periodic|n/a|fda|single|natural|auroc|n/a|bonferroni",
+    "fields": [
+     "nTotal",
+     "card",
+     "ids"
+    ],
+    "total_before": 315.21648608145154,
+    "total_after": 334.7368421052632,
+    "card_before": "316",
+    "card_after": "336"
+   },
+   {
+    "signature": "verification-ivd|hybrid|periodic|n/a|fda|single|enriched|auroc|n/a|n/a",
+    "fields": [
+     "formula",
+     "ids"
+    ],
+    "total_before": 1264,
+    "total_after": 1264,
+    "card_before": "1,264",
+    "card_after": "1,264"
+   },
+   {
+    "signature": "verification-ivd|hybrid|periodic|n/a|fda|single|natural|auroc|n/a|n/a",
+    "fields": [
+     "formula",
+     "ids"
+    ],
+    "total_before": 1264,
+    "total_after": 1264,
+    "card_before": "1,264",
+    "card_after": "1,264"
+   },
+   {
+    "signature": "verification-ivd|hybrid|periodic|n/a|fda|multi|enriched|auroc|n/a|n/a",
+    "fields": [
+     "formula",
+     "ids"
+    ],
+    "total_before": 1888,
+    "total_after": 1888,
+    "card_before": "1,888",
+    "card_after": "1,888"
+   },
+   {
+    "signature": "verification-ivd|hybrid|periodic|n/a|fda|multi|natural|auroc|n/a|n/a",
+    "fields": [
+     "formula",
+     "ids"
+    ],
+    "total_before": 1888,
+    "total_after": 1888,
+    "card_before": "1,888",
+    "card_after": "1,888"
+   },
+   {
+    "signature": "verification-ivd|autonomous|initial|n/a|fda|ordinal|enriched|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 94.73684210526318,
+    "total_after": 94.73684210526318,
+    "card_before": "96",
+    "card_after": "96"
+   },
+   {
+    "signature": "verification-ivd|autonomous|initial|n/a|cap-imperfect|ordinal|enriched|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 94.73684210526318,
+    "total_after": 94.73684210526318,
+    "card_before": "96",
+    "card_after": "96"
+   },
+   {
+    "signature": "verification-ivd|autonomous|initial|n/a|cap-gold|ordinal|enriched|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 94.73684210526318,
+    "total_after": 94.73684210526318,
+    "card_before": "96",
+    "card_after": "96"
+   },
+   {
+    "signature": "verification-ivd|autonomous|initial|n/a|fda|ordinal|natural|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 94.73684210526318,
+    "total_after": 94.73684210526318,
+    "card_before": "96",
+    "card_after": "96"
+   },
+   {
+    "signature": "verification-ivd|autonomous|initial|n/a|cap-imperfect|ordinal|natural|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 94.73684210526318,
+    "total_after": 94.73684210526318,
+    "card_before": "96",
+    "card_after": "96"
+   },
+   {
+    "signature": "verification-ivd|autonomous|initial|n/a|cap-gold|ordinal|natural|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 94.73684210526318,
+    "total_after": 94.73684210526318,
+    "card_before": "96",
+    "card_after": "96"
+   },
+   {
+    "signature": "verification-ivd|autonomous|periodic|n/a|fda|ordinal|enriched|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 724.2105263157895,
+    "total_after": 724.2105263157895,
+    "card_before": "726",
+    "card_after": "726"
+   },
+   {
+    "signature": "verification-ivd|autonomous|periodic|n/a|cap-imperfect|ordinal|enriched|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 724.2105263157895,
+    "total_after": 724.2105263157895,
+    "card_before": "726",
+    "card_after": "726"
+   },
+   {
+    "signature": "verification-ivd|autonomous|periodic|n/a|cap-gold|ordinal|enriched|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 724.2105263157895,
+    "total_after": 724.2105263157895,
+    "card_before": "726",
+    "card_after": "726"
+   },
+   {
+    "signature": "verification-ivd|autonomous|periodic|n/a|fda|ordinal|natural|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 724.2105263157895,
+    "total_after": 724.2105263157895,
+    "card_before": "726",
+    "card_after": "726"
+   },
+   {
+    "signature": "verification-ivd|autonomous|periodic|n/a|cap-imperfect|ordinal|natural|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 724.2105263157895,
+    "total_after": 724.2105263157895,
+    "card_before": "726",
+    "card_after": "726"
+   },
+   {
+    "signature": "verification-ivd|autonomous|periodic|n/a|cap-gold|ordinal|natural|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 724.2105263157895,
+    "total_after": 724.2105263157895,
+    "card_before": "726",
+    "card_after": "726"
+   },
+   {
+    "signature": "verification-ivd|autonomous|continuous|cusum|fda|ordinal|enriched|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 94.73684210526318,
+    "total_after": 94.73684210526318,
+    "card_before": "96",
+    "card_after": "96"
+   },
+   {
+    "signature": "verification-ivd|autonomous|continuous|cusum|cap-imperfect|ordinal|enriched|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 94.73684210526318,
+    "total_after": 94.73684210526318,
+    "card_before": "96",
+    "card_after": "96"
+   },
+   {
+    "signature": "verification-ivd|autonomous|continuous|cusum|cap-gold|ordinal|enriched|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 94.73684210526318,
+    "total_after": 94.73684210526318,
+    "card_before": "96",
+    "card_after": "96"
+   },
+   {
+    "signature": "verification-ivd|autonomous|continuous|cusum|fda|ordinal|natural|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 94.73684210526318,
+    "total_after": 94.73684210526318,
+    "card_before": "96",
+    "card_after": "96"
+   },
+   {
+    "signature": "verification-ivd|autonomous|continuous|cusum|cap-imperfect|ordinal|natural|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 94.73684210526318,
+    "total_after": 94.73684210526318,
+    "card_before": "96",
+    "card_after": "96"
+   },
+   {
+    "signature": "verification-ivd|autonomous|continuous|cusum|cap-gold|ordinal|natural|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 94.73684210526318,
+    "total_after": 94.73684210526318,
+    "card_before": "96",
+    "card_after": "96"
+   },
+   {
+    "signature": "verification-ivd|autonomous|continuous|sprt|fda|ordinal|enriched|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 94.73684210526318,
+    "total_after": 94.73684210526318,
+    "card_before": "96",
+    "card_after": "96"
+   },
+   {
+    "signature": "verification-ivd|autonomous|continuous|ewma|fda|ordinal|enriched|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 94.73684210526318,
+    "total_after": 94.73684210526318,
+    "card_before": "96",
+    "card_after": "96"
+   },
+   {
+    "signature": "verification-ivd|autonomous|continuous|eprocess|fda|ordinal|enriched|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 94.73684210526318,
+    "total_after": 94.73684210526318,
+    "card_before": "96",
+    "card_after": "96"
+   },
+   {
+    "signature": "verification-ivd|assistive|initial|n/a|fda|ordinal|enriched|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 447,
+    "total_after": 447,
+    "card_before": "447",
+    "card_after": "447"
+   },
+   {
+    "signature": "verification-ivd|assistive|initial|n/a|cap-gold|ordinal|enriched|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 447,
+    "total_after": 447,
+    "card_before": "447",
+    "card_after": "447"
+   },
+   {
+    "signature": "verification-ivd|assistive|initial|n/a|fda|ordinal|natural|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 447,
+    "total_after": 447,
+    "card_before": "447",
+    "card_after": "447"
+   },
+   {
+    "signature": "verification-ivd|assistive|initial|n/a|cap-gold|ordinal|natural|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 447,
+    "total_after": 447,
+    "card_before": "447",
+    "card_after": "447"
+   },
+   {
+    "signature": "verification-ivd|assistive|periodic|n/a|fda|ordinal|enriched|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 447,
+    "total_after": 447,
+    "card_before": "447",
+    "card_after": "447"
+   },
+   {
+    "signature": "verification-ivd|assistive|periodic|n/a|cap-gold|ordinal|enriched|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 447,
+    "total_after": 447,
+    "card_before": "447",
+    "card_after": "447"
+   },
+   {
+    "signature": "verification-ivd|assistive|periodic|n/a|fda|ordinal|natural|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 447,
+    "total_after": 447,
+    "card_before": "447",
+    "card_after": "447"
+   },
+   {
+    "signature": "verification-ivd|assistive|periodic|n/a|cap-gold|ordinal|natural|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 447,
+    "total_after": 447,
+    "card_before": "447",
+    "card_after": "447"
+   },
+   {
+    "signature": "verification-ivd|assistive|continuous|cusum|fda|ordinal|enriched|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 447,
+    "total_after": 447,
+    "card_before": "447",
+    "card_after": "447"
+   },
+   {
+    "signature": "verification-ivd|assistive|continuous|cusum|cap-gold|ordinal|enriched|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 447,
+    "total_after": 447,
+    "card_before": "447",
+    "card_after": "447"
+   },
+   {
+    "signature": "verification-ivd|assistive|continuous|cusum|fda|ordinal|natural|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 447,
+    "total_after": 447,
+    "card_before": "447",
+    "card_after": "447"
+   },
+   {
+    "signature": "verification-ivd|assistive|continuous|cusum|cap-gold|ordinal|natural|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 447,
+    "total_after": 447,
+    "card_before": "447",
+    "card_after": "447"
+   },
+   {
+    "signature": "verification-ivd|assistive|continuous|sprt|fda|ordinal|enriched|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 447,
+    "total_after": 447,
+    "card_before": "447",
+    "card_after": "447"
+   },
+   {
+    "signature": "verification-ivd|assistive|continuous|ewma|fda|ordinal|enriched|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 447,
+    "total_after": 447,
+    "card_before": "447",
+    "card_after": "447"
+   },
+   {
+    "signature": "verification-ivd|assistive|continuous|eprocess|fda|ordinal|enriched|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 447,
+    "total_after": 447,
+    "card_before": "447",
+    "card_after": "447"
+   },
+   {
+    "signature": "verification-ivd|hybrid|initial|n/a|fda|ordinal|enriched|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 1266,
+    "total_after": 1266,
+    "card_before": "1,266",
+    "card_after": "1,266"
+   },
+   {
+    "signature": "verification-ivd|hybrid|initial|n/a|cap-gold|ordinal|enriched|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 1266,
+    "total_after": 1266,
+    "card_before": "1,266",
+    "card_after": "1,266"
+   },
+   {
+    "signature": "verification-ivd|hybrid|initial|n/a|fda|ordinal|natural|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 1266,
+    "total_after": 1266,
+    "card_before": "1,266",
+    "card_after": "1,266"
+   },
+   {
+    "signature": "verification-ivd|hybrid|initial|n/a|cap-gold|ordinal|natural|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 1266,
+    "total_after": 1266,
+    "card_before": "1,266",
+    "card_after": "1,266"
+   },
+   {
+    "signature": "verification-ivd|hybrid|periodic|n/a|fda|ordinal|enriched|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 1775,
+    "total_after": 1775,
+    "card_before": "1,775",
+    "card_after": "1,775"
+   },
+   {
+    "signature": "verification-ivd|hybrid|periodic|n/a|cap-gold|ordinal|enriched|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 1775,
+    "total_after": 1775,
+    "card_before": "1,775",
+    "card_after": "1,775"
+   },
+   {
+    "signature": "verification-ivd|hybrid|periodic|n/a|fda|ordinal|natural|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 1775,
+    "total_after": 1775,
+    "card_before": "1,775",
+    "card_after": "1,775"
+   },
+   {
+    "signature": "verification-ivd|hybrid|periodic|n/a|cap-gold|ordinal|natural|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 1775,
+    "total_after": 1775,
+    "card_before": "1,775",
+    "card_after": "1,775"
+   },
+   {
+    "signature": "verification-ivd|hybrid|continuous|cusum|fda|ordinal|enriched|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 1266,
+    "total_after": 1266,
+    "card_before": "1,266",
+    "card_after": "1,266"
+   },
+   {
+    "signature": "verification-ivd|hybrid|continuous|cusum|cap-gold|ordinal|enriched|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 1266,
+    "total_after": 1266,
+    "card_before": "1,266",
+    "card_after": "1,266"
+   },
+   {
+    "signature": "verification-ivd|hybrid|continuous|cusum|fda|ordinal|natural|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 1266,
+    "total_after": 1266,
+    "card_before": "1,266",
+    "card_after": "1,266"
+   },
+   {
+    "signature": "verification-ivd|hybrid|continuous|cusum|cap-gold|ordinal|natural|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 1266,
+    "total_after": 1266,
+    "card_before": "1,266",
+    "card_after": "1,266"
+   },
+   {
+    "signature": "verification-ivd|hybrid|continuous|sprt|fda|ordinal|enriched|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 1266,
+    "total_after": 1266,
+    "card_before": "1,266",
+    "card_after": "1,266"
+   },
+   {
+    "signature": "verification-ivd|hybrid|continuous|ewma|fda|ordinal|enriched|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 1266,
+    "total_after": 1266,
+    "card_before": "1,266",
+    "card_after": "1,266"
+   },
+   {
+    "signature": "verification-ivd|hybrid|continuous|eprocess|fda|ordinal|enriched|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 1266,
+    "total_after": 1266,
+    "card_before": "1,266",
+    "card_after": "1,266"
+   },
+   {
+    "signature": "validation|autonomous|periodic|n/a|fda|single|enriched|auroc|n/a|bh-fdr",
+    "fields": [
+     "nTotal",
+     "ids"
+    ],
+    "total_before": 410.3153694445578,
+    "total_after": 410.5263157894737,
+    "card_before": "412",
+    "card_after": "412"
+   },
+   {
+    "signature": "validation|autonomous|periodic|n/a|fda|single|enriched|auroc|n/a|by-fdr",
+    "fields": [
+     "nTotal",
+     "ids"
+    ],
+    "total_before": 410.3153694445578,
+    "total_after": 410.5263157894737,
+    "card_before": "412",
+    "card_after": "412"
+   },
+   {
+    "signature": "validation|autonomous|periodic|n/a|fda|single|enriched|auroc|n/a|holm",
+    "fields": [
+     "nTotal",
+     "ids"
+    ],
+    "total_before": 410.3153694445578,
+    "total_after": 410.5263157894737,
+    "card_before": "412",
+    "card_after": "412"
+   },
+   {
+    "signature": "validation|autonomous|periodic|n/a|fda|single|natural|auroc|n/a|bh-fdr",
+    "fields": [
+     "nTotal",
+     "ids"
+    ],
+    "total_before": 410.3153694445578,
+    "total_after": 410.5263157894737,
+    "card_before": "412",
+    "card_after": "412"
+   },
+   {
+    "signature": "validation|autonomous|periodic|n/a|fda|single|natural|auroc|n/a|by-fdr",
+    "fields": [
+     "nTotal",
+     "ids"
+    ],
+    "total_before": 410.3153694445578,
+    "total_after": 410.5263157894737,
+    "card_before": "412",
+    "card_after": "412"
+   },
+   {
+    "signature": "validation|autonomous|periodic|n/a|fda|single|natural|auroc|n/a|holm",
+    "fields": [
+     "nTotal",
+     "ids"
+    ],
+    "total_before": 410.3153694445578,
+    "total_after": 410.5263157894737,
+    "card_before": "412",
+    "card_after": "412"
+   },
+   {
+    "signature": "validation|autonomous|periodic|n/a|fda|multi|enriched|auroc|n/a|bh-fdr",
+    "fields": [
+     "nTotal",
+     "ids"
+    ],
+    "total_before": 418.6791370301254,
+    "total_after": 418.94736842105266,
+    "card_before": "420",
+    "card_after": "420"
+   },
+   {
+    "signature": "validation|autonomous|periodic|n/a|fda|multi|enriched|auroc|n/a|by-fdr",
+    "fields": [
+     "nTotal",
+     "card",
+     "formula",
+     "ids"
+    ],
+    "total_before": 464.80401016465487,
+    "total_after": 473.68421052631584,
+    "card_before": "466",
+    "card_after": "474"
+   },
+   {
+    "signature": "validation|autonomous|periodic|n/a|fda|multi|enriched|auroc|n/a|holm",
+    "fields": [
+     "nTotal",
+     "card",
+     "formula",
+     "ids"
+    ],
+    "total_before": 423.25243908214804,
+    "total_after": 425.2631578947369,
+    "card_before": "424",
+    "card_after": "426"
+   },
+   {
+    "signature": "validation|autonomous|periodic|n/a|fda|multi|natural|auroc|n/a|bh-fdr",
+    "fields": [
+     "nTotal",
+     "ids"
+    ],
+    "total_before": 418.6791370301254,
+    "total_after": 418.94736842105266,
+    "card_before": "419",
+    "card_after": "419"
+   },
+   {
+    "signature": "validation|autonomous|periodic|n/a|fda|multi|natural|auroc|n/a|by-fdr",
+    "fields": [
+     "nTotal",
+     "card",
+     "ids"
+    ],
+    "total_before": 464.80401016465487,
+    "total_after": 465.2631578947369,
+    "card_before": "465",
+    "card_after": "466"
+   },
+   {
+    "signature": "validation|autonomous|periodic|n/a|fda|multi|natural|auroc|n/a|holm",
+    "fields": [
+     "nTotal",
+     "card",
+     "formula",
+     "ids"
+    ],
+    "total_before": 423.25243908214804,
+    "total_after": 425.2631578947369,
+    "card_before": "424",
+    "card_after": "426"
+   },
+   {
+    "signature": "verification-samd|autonomous|periodic|n/a|fda|single|enriched|auroc|n/a|bh-fdr",
+    "fields": [
+     "nTotal",
+     "card",
+     "ids"
+    ],
+    "total_before": 315.21648608145154,
+    "total_after": 326.3157894736842,
+    "card_before": "316",
+    "card_after": "328"
+   },
+   {
+    "signature": "verification-samd|autonomous|periodic|n/a|fda|single|enriched|auroc|n/a|by-fdr",
+    "fields": [
+     "nTotal",
+     "card",
+     "ids"
+    ],
+    "total_before": 315.21648608145154,
+    "total_after": 326.3157894736842,
+    "card_before": "316",
+    "card_after": "328"
+   },
+   {
+    "signature": "verification-samd|autonomous|periodic|n/a|fda|single|enriched|auroc|n/a|holm",
+    "fields": [
+     "nTotal",
+     "card",
+     "ids"
+    ],
+    "total_before": 315.21648608145154,
+    "total_after": 326.3157894736842,
+    "card_before": "316",
+    "card_after": "328"
+   },
+   {
+    "signature": "verification-samd|autonomous|periodic|n/a|fda|single|natural|auroc|n/a|bh-fdr",
+    "fields": [
+     "nTotal",
+     "card",
+     "ids"
+    ],
+    "total_before": 315.21648608145154,
+    "total_after": 334.7368421052632,
+    "card_before": "316",
+    "card_after": "336"
+   },
+   {
+    "signature": "verification-samd|autonomous|periodic|n/a|fda|single|natural|auroc|n/a|by-fdr",
+    "fields": [
+     "nTotal",
+     "card",
+     "ids"
+    ],
+    "total_before": 315.21648608145154,
+    "total_after": 334.7368421052632,
+    "card_before": "316",
+    "card_after": "336"
+   },
+   {
+    "signature": "verification-samd|autonomous|periodic|n/a|fda|single|natural|auroc|n/a|holm",
+    "fields": [
+     "nTotal",
+     "card",
+     "ids"
+    ],
+    "total_before": 315.21648608145154,
+    "total_after": 334.7368421052632,
+    "card_before": "316",
+    "card_after": "336"
+   },
+   {
+    "signature": "verification-samd|assistive|continuous|ewma|cap-gold|ordinal|enriched|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 447,
+    "total_after": 447,
+    "card_before": "447",
+    "card_after": "447"
+   },
+   {
+    "signature": "verification-samd|autonomous|periodic|n/a|fda|multi|enriched|auroc|n/a|bh-fdr",
+    "fields": [
+     "nTotal",
+     "card",
+     "formula",
+     "ids"
+    ],
+    "total_before": 328.73361764978665,
+    "total_after": 347.3684210526316,
+    "card_before": "330",
+    "card_after": "348"
+   },
+   {
+    "signature": "verification-samd|autonomous|periodic|n/a|fda|multi|enriched|auroc|n/a|by-fdr",
+    "fields": [
+     "nTotal",
+     "card",
+     "formula",
+     "ids"
+    ],
+    "total_before": 369.6034752177221,
+    "total_after": 391.5789473684211,
+    "card_before": "370",
+    "card_after": "392"
+   },
+   {
+    "signature": "verification-samd|autonomous|periodic|n/a|fda|multi|enriched|auroc|n/a|holm",
+    "fields": [
+     "nTotal",
+     "card",
+     "formula",
+     "ids"
+    ],
+    "total_before": 334.2861837611128,
+    "total_after": 362.10526315789474,
+    "card_before": "336",
+    "card_after": "364"
+   },
+   {
+    "signature": "verification-samd|autonomous|periodic|n/a|fda|multi|natural|auroc|n/a|bh-fdr",
+    "fields": [
+     "nTotal",
+     "card",
+     "formula",
+     "ids"
+    ],
+    "total_before": 328.73361764978665,
+    "total_after": 360,
+    "card_before": "329",
+    "card_after": "360"
+   },
+   {
+    "signature": "verification-samd|autonomous|periodic|n/a|fda|multi|natural|auroc|n/a|by-fdr",
+    "fields": [
+     "nTotal",
+     "card",
+     "formula",
+     "ids"
+    ],
+    "total_before": 369.6034752177221,
+    "total_after": 397.89473684210526,
+    "card_before": "370",
+    "card_after": "398"
+   },
+   {
+    "signature": "verification-samd|autonomous|periodic|n/a|fda|multi|natural|auroc|n/a|holm",
+    "fields": [
+     "nTotal",
+     "card",
+     "formula",
+     "ids"
+    ],
+    "total_before": 334.2861837611128,
+    "total_after": 370.5263157894737,
+    "card_before": "335",
+    "card_after": "371"
+   },
+   {
+    "signature": "verification-ivd|autonomous|periodic|n/a|fda|single|enriched|auroc|n/a|bh-fdr",
+    "fields": [
+     "nTotal",
+     "card",
+     "ids"
+    ],
+    "total_before": 315.21648608145154,
+    "total_after": 326.3157894736842,
+    "card_before": "316",
+    "card_after": "328"
+   },
+   {
+    "signature": "verification-ivd|autonomous|periodic|n/a|fda|single|enriched|auroc|n/a|by-fdr",
+    "fields": [
+     "nTotal",
+     "card",
+     "ids"
+    ],
+    "total_before": 315.21648608145154,
+    "total_after": 326.3157894736842,
+    "card_before": "316",
+    "card_after": "328"
+   },
+   {
+    "signature": "verification-ivd|autonomous|periodic|n/a|fda|single|enriched|auroc|n/a|holm",
+    "fields": [
+     "nTotal",
+     "card",
+     "ids"
+    ],
+    "total_before": 315.21648608145154,
+    "total_after": 326.3157894736842,
+    "card_before": "316",
+    "card_after": "328"
+   },
+   {
+    "signature": "verification-ivd|autonomous|periodic|n/a|fda|single|natural|auroc|n/a|bh-fdr",
+    "fields": [
+     "nTotal",
+     "card",
+     "ids"
+    ],
+    "total_before": 315.21648608145154,
+    "total_after": 334.7368421052632,
+    "card_before": "316",
+    "card_after": "336"
+   },
+   {
+    "signature": "verification-ivd|autonomous|periodic|n/a|fda|single|natural|auroc|n/a|by-fdr",
+    "fields": [
+     "nTotal",
+     "card",
+     "ids"
+    ],
+    "total_before": 315.21648608145154,
+    "total_after": 334.7368421052632,
+    "card_before": "316",
+    "card_after": "336"
+   },
+   {
+    "signature": "verification-ivd|autonomous|periodic|n/a|fda|single|natural|auroc|n/a|holm",
+    "fields": [
+     "nTotal",
+     "card",
+     "ids"
+    ],
+    "total_before": 315.21648608145154,
+    "total_after": 334.7368421052632,
+    "card_before": "316",
+    "card_after": "336"
+   },
+   {
+    "signature": "verification-ivd|autonomous|continuous|eprocess|cap-gold|ordinal|enriched|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 94.73684210526318,
+    "total_after": 94.73684210526318,
+    "card_before": "96",
+    "card_after": "96"
+   },
+   {
+    "signature": "verification-ivd|autonomous|continuous|ewma|cap-gold|ordinal|enriched|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 94.73684210526318,
+    "total_after": 94.73684210526318,
+    "card_before": "96",
+    "card_after": "96"
+   },
+   {
+    "signature": "verification-ivd|autonomous|continuous|sprt|cap-gold|ordinal|enriched|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 94.73684210526318,
+    "total_after": 94.73684210526318,
+    "card_before": "96",
+    "card_after": "96"
+   },
+   {
+    "signature": "verification-ivd|autonomous|continuous|eprocess|cap-gold|ordinal|natural|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 94.73684210526318,
+    "total_after": 94.73684210526318,
+    "card_before": "96",
+    "card_after": "96"
+   },
+   {
+    "signature": "verification-ivd|autonomous|continuous|ewma|cap-gold|ordinal|natural|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 94.73684210526318,
+    "total_after": 94.73684210526318,
+    "card_before": "96",
+    "card_after": "96"
+   },
+   {
+    "signature": "verification-ivd|autonomous|continuous|sprt|cap-gold|ordinal|natural|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 94.73684210526318,
+    "total_after": 94.73684210526318,
+    "card_before": "96",
+    "card_after": "96"
+   },
+   {
+    "signature": "verification-ivd|autonomous|continuous|eprocess|cap-imperfect|ordinal|enriched|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 94.73684210526318,
+    "total_after": 94.73684210526318,
+    "card_before": "96",
+    "card_after": "96"
+   },
+   {
+    "signature": "verification-ivd|autonomous|continuous|ewma|cap-imperfect|ordinal|enriched|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 94.73684210526318,
+    "total_after": 94.73684210526318,
+    "card_before": "96",
+    "card_after": "96"
+   },
+   {
+    "signature": "verification-ivd|autonomous|continuous|sprt|cap-imperfect|ordinal|enriched|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 94.73684210526318,
+    "total_after": 94.73684210526318,
+    "card_before": "96",
+    "card_after": "96"
+   },
+   {
+    "signature": "verification-ivd|autonomous|continuous|eprocess|cap-imperfect|ordinal|natural|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 94.73684210526318,
+    "total_after": 94.73684210526318,
+    "card_before": "96",
+    "card_after": "96"
+   },
+   {
+    "signature": "verification-ivd|autonomous|continuous|ewma|cap-imperfect|ordinal|natural|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 94.73684210526318,
+    "total_after": 94.73684210526318,
+    "card_before": "96",
+    "card_after": "96"
+   },
+   {
+    "signature": "verification-ivd|autonomous|continuous|sprt|cap-imperfect|ordinal|natural|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 94.73684210526318,
+    "total_after": 94.73684210526318,
+    "card_before": "96",
+    "card_after": "96"
+   },
+   {
+    "signature": "verification-ivd|autonomous|continuous|eprocess|fda|ordinal|natural|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 94.73684210526318,
+    "total_after": 94.73684210526318,
+    "card_before": "96",
+    "card_after": "96"
+   },
+   {
+    "signature": "verification-ivd|autonomous|continuous|ewma|fda|ordinal|natural|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 94.73684210526318,
+    "total_after": 94.73684210526318,
+    "card_before": "96",
+    "card_after": "96"
+   },
+   {
+    "signature": "verification-ivd|autonomous|continuous|sprt|fda|ordinal|natural|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 94.73684210526318,
+    "total_after": 94.73684210526318,
+    "card_before": "96",
+    "card_after": "96"
+   },
+   {
+    "signature": "verification-ivd|assistive|continuous|eprocess|cap-gold|ordinal|enriched|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 447,
+    "total_after": 447,
+    "card_before": "447",
+    "card_after": "447"
+   },
+   {
+    "signature": "verification-ivd|assistive|continuous|ewma|cap-gold|ordinal|enriched|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 447,
+    "total_after": 447,
+    "card_before": "447",
+    "card_after": "447"
+   },
+   {
+    "signature": "verification-ivd|assistive|continuous|sprt|cap-gold|ordinal|enriched|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 447,
+    "total_after": 447,
+    "card_before": "447",
+    "card_after": "447"
+   },
+   {
+    "signature": "verification-ivd|assistive|continuous|eprocess|cap-gold|ordinal|natural|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 447,
+    "total_after": 447,
+    "card_before": "447",
+    "card_after": "447"
+   },
+   {
+    "signature": "verification-ivd|assistive|continuous|ewma|cap-gold|ordinal|natural|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 447,
+    "total_after": 447,
+    "card_before": "447",
+    "card_after": "447"
+   },
+   {
+    "signature": "verification-ivd|assistive|continuous|sprt|cap-gold|ordinal|natural|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 447,
+    "total_after": 447,
+    "card_before": "447",
+    "card_after": "447"
+   },
+   {
+    "signature": "verification-ivd|assistive|continuous|eprocess|fda|ordinal|natural|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 447,
+    "total_after": 447,
+    "card_before": "447",
+    "card_after": "447"
+   },
+   {
+    "signature": "verification-ivd|assistive|continuous|ewma|fda|ordinal|natural|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 447,
+    "total_after": 447,
+    "card_before": "447",
+    "card_after": "447"
+   },
+   {
+    "signature": "verification-ivd|assistive|continuous|sprt|fda|ordinal|natural|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 447,
+    "total_after": 447,
+    "card_before": "447",
+    "card_after": "447"
+   },
+   {
+    "signature": "verification-ivd|hybrid|continuous|eprocess|cap-gold|ordinal|enriched|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 1266,
+    "total_after": 1266,
+    "card_before": "1,266",
+    "card_after": "1,266"
+   },
+   {
+    "signature": "verification-ivd|hybrid|continuous|ewma|cap-gold|ordinal|enriched|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 1266,
+    "total_after": 1266,
+    "card_before": "1,266",
+    "card_after": "1,266"
+   },
+   {
+    "signature": "verification-ivd|hybrid|continuous|sprt|cap-gold|ordinal|enriched|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 1266,
+    "total_after": 1266,
+    "card_before": "1,266",
+    "card_after": "1,266"
+   },
+   {
+    "signature": "verification-ivd|hybrid|continuous|eprocess|cap-gold|ordinal|natural|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 1266,
+    "total_after": 1266,
+    "card_before": "1,266",
+    "card_after": "1,266"
+   },
+   {
+    "signature": "verification-ivd|hybrid|continuous|ewma|cap-gold|ordinal|natural|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 1266,
+    "total_after": 1266,
+    "card_before": "1,266",
+    "card_after": "1,266"
+   },
+   {
+    "signature": "verification-ivd|hybrid|continuous|sprt|cap-gold|ordinal|natural|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 1266,
+    "total_after": 1266,
+    "card_before": "1,266",
+    "card_after": "1,266"
+   },
+   {
+    "signature": "verification-ivd|hybrid|continuous|eprocess|fda|ordinal|natural|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 1266,
+    "total_after": 1266,
+    "card_before": "1,266",
+    "card_after": "1,266"
+   },
+   {
+    "signature": "verification-ivd|hybrid|continuous|ewma|fda|ordinal|natural|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 1266,
+    "total_after": 1266,
+    "card_before": "1,266",
+    "card_after": "1,266"
+   },
+   {
+    "signature": "verification-ivd|hybrid|continuous|sprt|fda|ordinal|natural|n/a|n/a|n/a",
+    "fields": [
+     "ids"
+    ],
+    "total_before": 1266,
+    "total_after": 1266,
+    "card_before": "1,266",
+    "card_after": "1,266"
+   }
+  ],
+  "unreachable_or_on_another_state": 0
+ }
+}

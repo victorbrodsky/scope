@@ -1,5 +1,5 @@
 source,design_id,quantity,readable_build,minified_build,equal
-scope-values,q10a-rb-random-6,version,93.360,93.360,TRUE
+scope-values,q10a-rb-random-6,version,93.370,93.370,TRUE
 scope-values,q10a-rb-random-6,published total,142,142,TRUE
 scope-values,q10a-rb-random-6,status,ok,ok,TRUE
 scope-values,q10a-rb-random-6,status reason codes,,,TRUE
@@ -10,7 +10,7 @@ scope-values,q10a-rb-random-6,Active formula (white space collapsed),"Reader stu
 scope-values,q10a-rb-random-6,evaluable reader cases,134,134,TRUE
 scope-values,q10a-rb-random-6,reader power at the count,0.9005164831510039,0.9005164831510039,TRUE
 scope-values,q10a-rb-random-6,evaluable reader cases (correlation claim),134,134,TRUE
-scope-values,q10b-rb-random-6-hillis,version,93.360,93.360,TRUE
+scope-values,q10b-rb-random-6-hillis,version,93.370,93.370,TRUE
 scope-values,q10b-rb-random-6-hillis,published total,135,135,TRUE
 scope-values,q10b-rb-random-6-hillis,status,ok,ok,TRUE
 scope-values,q10b-rb-random-6-hillis,status reason codes,,,TRUE
@@ -21,7 +21,7 @@ scope-values,q10b-rb-random-6-hillis,Active formula (white space collapsed),"Rea
 scope-values,q10b-rb-random-6-hillis,evaluable reader cases,128,128,TRUE
 scope-values,q10b-rb-random-6-hillis,reader power at the count,0.9001177187473263,0.9001177187473263,TRUE
 scope-values,q10b-rb-random-6-hillis,evaluable reader cases (correlation claim),128,128,TRUE
-scope-values,q10c-rb-random-5,version,93.360,93.360,TRUE
+scope-values,q10c-rb-random-5,version,93.370,93.370,TRUE
 scope-values,q10c-rb-random-5,published total,208,208,TRUE
 scope-values,q10c-rb-random-5,status,ok,ok,TRUE
 scope-values,q10c-rb-random-5,status reason codes,,,TRUE
@@ -32,7 +32,7 @@ scope-values,q10c-rb-random-5,Active formula (white space collapsed),"Reader stu
 scope-values,q10c-rb-random-5,evaluable reader cases,197,197,TRUE
 scope-values,q10c-rb-random-5,reader power at the count,0.9001741838147789,0.9001741838147789,TRUE
 scope-values,q10c-rb-random-5,evaluable reader cases (correlation claim),197,197,TRUE
-scope-values,q10d-rb-random-4,version,93.360,93.360,TRUE
+scope-values,q10d-rb-random-4,version,93.370,93.370,TRUE
 scope-values,q10d-rb-random-4,published total,None,None,TRUE
 scope-values,q10d-rb-random-4,status,unattainable,unattainable,TRUE
 scope-values,q10d-rb-random-4,status reason codes,mrmc-unattainable,mrmc-unattainable,TRUE
@@ -41,7 +41,7 @@ scope-values,q10d-rb-random-4,step and page errors,,,TRUE
 scope-values,q10d-rb-random-4,methods paragraph (white space collapsed; without the planning-interval clause),No sample size was computed: the requested target is not attainable under the current inputs.The integrated power of the ... [371 characters],No sample size was computed: the requested target is not attainable under the current inputs.The integrated power of the ... [371 characters],TRUE
 scope-values,q10d-rb-random-4,Active formula (white space collapsed),Sample size unavailable: Target not attainable.,Sample size unavailable: Target not attainable.,TRUE
 scope-values,q10d-rb-random-4,evaluable reader cases,0,0,TRUE
-scope-values,q10e-rb-fixed-6,version,93.360,93.360,TRUE
+scope-values,q10e-rb-fixed-6,version,93.370,93.370,TRUE
 scope-values,q10e-rb-fixed-6,published total,83,83,TRUE
 scope-values,q10e-rb-fixed-6,status,ok,ok,TRUE
 scope-values,q10e-rb-fixed-6,status reason codes,,,TRUE
@@ -52,7 +52,7 @@ scope-values,q10e-rb-fixed-6,Active formula (white space collapsed),"Reader stud
 scope-values,q10e-rb-fixed-6,evaluable reader cases,78,78,TRUE
 scope-values,q10e-rb-fixed-6,reader power at the count,0.9034357911113277,0.9034357911113277,TRUE
 scope-values,q10e-rb-fixed-6,evaluable reader cases (correlation claim),78,78,TRUE
-scope-values,q10f-rb-random-6-cap,version,93.360,93.360,TRUE
+scope-values,q10f-rb-random-6-cap,version,93.370,93.370,TRUE
 scope-values,q10f-rb-random-6-cap,published total,90,90,TRUE
 scope-values,q10f-rb-random-6-cap,status,ok,ok,TRUE
 scope-values,q10f-rb-random-6-cap,status reason codes,,,TRUE
@@ -63,7 +63,7 @@ scope-values,q10f-rb-random-6-cap,Active formula (white space collapsed),"Reader
 scope-values,q10f-rb-random-6-cap,evaluable reader cases,85,85,TRUE
 scope-values,q10f-rb-random-6-cap,reader power at the count,0.8013395151675867,0.8013395151675867,TRUE
 scope-values,q10f-rb-random-6-cap,evaluable reader cases (correlation claim),85,85,TRUE
-scope-values,q10g-rb-periodic-drift,version,93.360,93.360,TRUE
+scope-values,q10g-rb-periodic-drift,version,93.370,93.370,TRUE
 scope-values,q10g-rb-periodic-drift,published total,497,497,TRUE
 scope-values,q10g-rb-periodic-drift,status,ok,ok,TRUE
 scope-values,q10g-rb-periodic-drift,status reason codes,,,TRUE
@@ -72,9 +72,9 @@ scope-values,q10g-rb-periodic-drift,step and page errors,,,TRUE
 scope-values,q10g-rb-periodic-drift,methods paragraph (white space collapsed; without the planning-interval clause),To monitor the mean signed error of readers assisted by the artificial intelligence (AI) quantification model in a conti ... [2997 characters],To monitor the mean signed error of readers assisted by the artificial intelligence (AI) quantification model in a conti ... [2997 characters],TRUE
 scope-values,q10g-rb-periodic-drift,Active formula (white space collapsed),"Drift check of the aided readers' mean signed error (one-sample t test; the laboratory's own readers, fixed):e = referen ... [1808 characters]","Drift check of the aided readers' mean signed error (one-sample t test; the laboratory's own readers, fixed):e = referen ... [1808 characters]",TRUE
 scope-values,q10g-rb-periodic-drift,evaluable reader cases,472,472,TRUE
-scope-values,q10g-rb-periodic-drift,reader power at the count,0.9004495818439225,0.9004495818439225,TRUE
+scope-values,q10g-rb-periodic-drift,reader power at the count,0.900449581843749,0.900449581843749,TRUE
 scope-values,q10g-rb-periodic-drift,evaluable reader cases (correlation claim),472,472,TRUE
-scope-values,q10h-rb-periodic-drift-cap,version,93.360,93.360,TRUE
+scope-values,q10h-rb-periodic-drift-cap,version,93.370,93.370,TRUE
 scope-values,q10h-rb-periodic-drift-cap,published total,372,372,TRUE
 scope-values,q10h-rb-periodic-drift-cap,status,ok,ok,TRUE
 scope-values,q10h-rb-periodic-drift-cap,status reason codes,,,TRUE
@@ -83,9 +83,9 @@ scope-values,q10h-rb-periodic-drift-cap,step and page errors,,,TRUE
 scope-values,q10h-rb-periodic-drift-cap,methods paragraph (white space collapsed; without the planning-interval clause),To monitor the mean signed error of readers assisted by the artificial intelligence (AI) quantification model in a conti ... [3001 characters],To monitor the mean signed error of readers assisted by the artificial intelligence (AI) quantification model in a conti ... [3001 characters],TRUE
 scope-values,q10h-rb-periodic-drift-cap,Active formula (white space collapsed),"Drift check of the aided readers' mean signed error (one-sample t test; the laboratory's own readers, fixed):e = referen ... [1806 characters]","Drift check of the aided readers' mean signed error (one-sample t test; the laboratory's own readers, fixed):e = referen ... [1806 characters]",TRUE
 scope-values,q10h-rb-periodic-drift-cap,evaluable reader cases,353,353,TRUE
-scope-values,q10h-rb-periodic-drift-cap,reader power at the count,0.8005493895061856,0.8005493895061856,TRUE
+scope-values,q10h-rb-periodic-drift-cap,reader power at the count,0.8005493895055161,0.8005493895055161,TRUE
 scope-values,q10h-rb-periodic-drift-cap,evaluable reader cases (correlation claim),353,353,TRUE
-scope-values,q1a-corr-fda-default,version,93.360,93.360,TRUE
+scope-values,q1a-corr-fda-default,version,93.370,93.370,TRUE
 scope-values,q1a-corr-fda-default,published total,63.1578947368421,63.1578947368421,TRUE
 scope-values,q1a-corr-fda-default,status,ok,ok,TRUE
 scope-values,q1a-corr-fda-default,status reason codes,,,TRUE
@@ -93,7 +93,7 @@ scope-values,q1a-corr-fda-default,Total Cohort card,64,64,TRUE
 scope-values,q1a-corr-fda-default,step and page errors,,,TRUE
 scope-values,q1a-corr-fda-default,methods paragraph (white space collapsed; without the planning-interval clause),"To validate the artificial intelligence (AI) quantification model, an autonomous continuous measurement (Pearson correla ... [1411 characters]","To validate the artificial intelligence (AI) quantification model, an autonomous continuous measurement (Pearson correla ... [1411 characters]",TRUE
 scope-values,q1a-corr-fda-default,Active formula (white space collapsed),Pearson r (Fisher z): n = ((z_α + z_β) / (F(ρ_target) − F(ρ_threshold)))² + 3 = ((1.960 + 1.282) / 0.5756)² + 3 = 34.71  ... [338 characters],Pearson r (Fisher z): n = ((z_α + z_β) / (F(ρ_target) − F(ρ_threshold)))² + 3 = ((1.960 + 1.282) / 0.5756)² + 3 = 34.71  ... [338 characters],TRUE
-scope-values,q1b-corr-fda-0.90-vs-0.80,version,93.360,93.360,TRUE
+scope-values,q1b-corr-fda-0.90-vs-0.80,version,93.370,93.370,TRUE
 scope-values,q1b-corr-fda-0.90-vs-0.80,published total,63.1578947368421,63.1578947368421,TRUE
 scope-values,q1b-corr-fda-0.90-vs-0.80,status,ok,ok,TRUE
 scope-values,q1b-corr-fda-0.90-vs-0.80,status reason codes,,,TRUE
@@ -101,7 +101,7 @@ scope-values,q1b-corr-fda-0.90-vs-0.80,Total Cohort card,64,64,TRUE
 scope-values,q1b-corr-fda-0.90-vs-0.80,step and page errors,,,TRUE
 scope-values,q1b-corr-fda-0.90-vs-0.80,methods paragraph (white space collapsed; without the planning-interval clause),"To validate the artificial intelligence (AI) quantification model, an autonomous continuous measurement (Pearson correla ... [1409 characters]","To validate the artificial intelligence (AI) quantification model, an autonomous continuous measurement (Pearson correla ... [1409 characters]",TRUE
 scope-values,q1b-corr-fda-0.90-vs-0.80,Active formula (white space collapsed),Pearson r (Fisher z): n = ((z_α + z_β) / (F(ρ_target) − F(ρ_threshold)))² + 3 = ((1.960 + 0.842) / 0.3736)² + 3 = 59.23  ... [338 characters],Pearson r (Fisher z): n = ((z_α + z_β) / (F(ρ_target) − F(ρ_threshold)))² + 3 = ((1.960 + 0.842) / 0.3736)² + 3 = 59.23  ... [338 characters],TRUE
-scope-values,q1c-corr-cap-default,version,93.360,93.360,TRUE
+scope-values,q1c-corr-cap-default,version,93.370,93.370,TRUE
 scope-values,q1c-corr-cap-default,published total,63.1578947368421,63.1578947368421,TRUE
 scope-values,q1c-corr-cap-default,status,ok,ok,TRUE
 scope-values,q1c-corr-cap-default,status reason codes,,,TRUE
@@ -109,7 +109,7 @@ scope-values,q1c-corr-cap-default,Total Cohort card,64,64,TRUE
 scope-values,q1c-corr-cap-default,step and page errors,,,TRUE
 scope-values,q1c-corr-cap-default,methods paragraph (white space collapsed; without the planning-interval clause),"To validate the artificial intelligence (AI) quantification model, an autonomous continuous measurement (Pearson correla ... [1412 characters]","To validate the artificial intelligence (AI) quantification model, an autonomous continuous measurement (Pearson correla ... [1412 characters]",TRUE
 scope-values,q1c-corr-cap-default,Active formula (white space collapsed),Pearson r (Fisher z): n = ((z_α + z_β) / (F(ρ_target) − F(ρ_threshold)))² + 3 = ((1.960 + 0.842) / 0.5756)² + 3 = 26.69  ... [338 characters],Pearson r (Fisher z): n = ((z_α + z_β) / (F(ρ_target) − F(ρ_threshold)))² + 3 = ((1.960 + 0.842) / 0.5756)² + 3 = 26.69  ... [338 characters],TRUE
-scope-values,q1d-corr-fda-rhoref-0.90,version,93.360,93.360,TRUE
+scope-values,q1d-corr-fda-rhoref-0.90,version,93.370,93.370,TRUE
 scope-values,q1d-corr-fda-rhoref-0.90,published total,87.448863120175,87.448863120175,TRUE
 scope-values,q1d-corr-fda-rhoref-0.90,status,ok,ok,TRUE
 scope-values,q1d-corr-fda-rhoref-0.90,status reason codes,,,TRUE
@@ -117,34 +117,34 @@ scope-values,q1d-corr-fda-rhoref-0.90,Total Cohort card,88,88,TRUE
 scope-values,q1d-corr-fda-rhoref-0.90,step and page errors,,,TRUE
 scope-values,q1d-corr-fda-rhoref-0.90,methods paragraph (white space collapsed; without the planning-interval clause),"To validate the artificial intelligence (AI) quantification model, an autonomous continuous measurement (Pearson correla ... [1524 characters]","To validate the artificial intelligence (AI) quantification model, an autonomous continuous measurement (Pearson correla ... [1524 characters]",TRUE
 scope-values,q1d-corr-fda-rhoref-0.90,Active formula (white space collapsed),Pearson r (Fisher z): n = ((z_α + z_β) / (F(ρ_target·√ρ_ref) − F(ρ_threshold·√ρ_ref)))² + 3 [reference reliability ρ_ref ... [444 characters],Pearson r (Fisher z): n = ((z_α + z_β) / (F(ρ_target·√ρ_ref) − F(ρ_threshold·√ρ_ref)))² + 3 [reference reliability ρ_ref ... [444 characters],TRUE
-scope-values,q2a-loa-fda-default,version,93.360,93.360,TRUE
+scope-values,q2a-loa-fda-default,version,93.370,93.370,TRUE
 scope-values,q2a-loa-fda-default,published total,118.10526315789475,118.10526315789475,TRUE
 scope-values,q2a-loa-fda-default,status,ok,ok,TRUE
 scope-values,q2a-loa-fda-default,status reason codes,,,TRUE
 scope-values,q2a-loa-fda-default,Total Cohort card,120,120,TRUE
 scope-values,q2a-loa-fda-default,step and page errors,,,TRUE
-scope-values,q2a-loa-fda-default,methods paragraph (white space collapsed; without the planning-interval clause),"To validate the artificial intelligence (AI) quantification model, an autonomous continuous measurement (segmented), aga ... [3042 characters]","To validate the artificial intelligence (AI) quantification model, an autonomous continuous measurement (segmented), aga ... [3042 characters]",TRUE
+scope-values,q2a-loa-fda-default,methods paragraph (white space collapsed; without the planning-interval clause),"To validate the artificial intelligence (AI) quantification model, an autonomous continuous measurement (segmented), aga ... [3225 characters]","To validate the artificial intelligence (AI) quantification model, an autonomous continuous measurement (segmented), aga ... [3225 characters]",TRUE
 scope-values,q2a-loa-fda-default,Active formula (white space collapsed),"n_k = min{ n : P(x̄ − k·s > −Δ and x̄ + k·s < Δ) ≥ 1 − β }, k = t_{1−α, n−1}(z_γ·√n)/√n (the exact one-sided confidence  ... [878 characters]","n_k = min{ n : P(x̄ − k·s > −Δ and x̄ + k·s < Δ) ≥ 1 − β }, k = t_{1−α, n−1}(z_γ·√n)/√n (the exact one-sided confidence  ... [878 characters]",TRUE
 scope-values,q2a-loa-fda-default,ranges,"[{""binIdx"": 0, ""nMin"": 51, ""nMin_raw"": 51, ""nPatchFloor"": 51, ""nTarget"": 59.052631578947384, ""name"": ""Bin 1"", ""regime3"": ... [334 characters]","[{""binIdx"": 0, ""nMin"": 51, ""nMin_raw"": 51, ""nPatchFloor"": 51, ""nTarget"": 59.052631578947384, ""name"": ""Bin 1"", ""regime3"": ... [334 characters]",TRUE
-scope-values,q2b-loa-fda-sigma4-power80,version,93.360,93.360,TRUE
-scope-values,q2b-loa-fda-sigma4-power80,published total,882.3157894736844,882.3157894736844,TRUE
+scope-values,q2b-loa-fda-sigma4-power80,version,93.370,93.370,TRUE
+scope-values,q2b-loa-fda-sigma4-power80,published total,873.0526315789475,873.0526315789475,TRUE
 scope-values,q2b-loa-fda-sigma4-power80,status,ok,ok,TRUE
 scope-values,q2b-loa-fda-sigma4-power80,status reason codes,,,TRUE
-scope-values,q2b-loa-fda-sigma4-power80,Total Cohort card,884,884,TRUE
+scope-values,q2b-loa-fda-sigma4-power80,Total Cohort card,874,874,TRUE
 scope-values,q2b-loa-fda-sigma4-power80,step and page errors,,,TRUE
-scope-values,q2b-loa-fda-sigma4-power80,methods paragraph (white space collapsed; without the planning-interval clause),"To validate the artificial intelligence (AI) quantification model, an autonomous continuous measurement (segmented), aga ... [3043 characters]","To validate the artificial intelligence (AI) quantification model, an autonomous continuous measurement (segmented), aga ... [3043 characters]",TRUE
+scope-values,q2b-loa-fda-sigma4-power80,methods paragraph (white space collapsed; without the planning-interval clause),"To validate the artificial intelligence (AI) quantification model, an autonomous continuous measurement (segmented), aga ... [3226 characters]","To validate the artificial intelligence (AI) quantification model, an autonomous continuous measurement (segmented), aga ... [3226 characters]",TRUE
 scope-values,q2b-loa-fda-sigma4-power80,Active formula (white space collapsed),"n_k = min{ n : P(x̄ − k·s > −Δ and x̄ + k·s < Δ) ≥ 1 − β }, k = t_{1−α, n−1}(z_γ·√n)/√n (the exact one-sided confidence  ... [884 characters]","n_k = min{ n : P(x̄ − k·s > −Δ and x̄ + k·s < Δ) ≥ 1 − β }, k = t_{1−α, n−1}(z_γ·√n)/√n (the exact one-sided confidence  ... [884 characters]",TRUE
-scope-values,q2b-loa-fda-sigma4-power80,ranges,"[{""binIdx"": 0, ""nMin"": 381, ""nMin_raw"": 381, ""nPatchFloor"": 381, ""nTarget"": 441.1578947368422, ""name"": ""Bin 1"", ""regime3 ... [338 characters]","[{""binIdx"": 0, ""nMin"": 381, ""nMin_raw"": 381, ""nPatchFloor"": 381, ""nTarget"": 441.1578947368422, ""name"": ""Bin 1"", ""regime3 ... [338 characters]",TRUE
-scope-values,q2c-loa-fda-mu0-tol8,version,93.360,93.360,TRUE
+scope-values,q2b-loa-fda-sigma4-power80,ranges,"[{""binIdx"": 0, ""nMin"": 377, ""nMin_raw"": 377, ""nPatchFloor"": 377, ""nTarget"": 436.5263157894738, ""name"": ""Bin 1"", ""regime3 ... [338 characters]","[{""binIdx"": 0, ""nMin"": 377, ""nMin_raw"": 377, ""nPatchFloor"": 377, ""nTarget"": 436.5263157894738, ""name"": ""Bin 1"", ""regime3 ... [338 characters]",TRUE
+scope-values,q2c-loa-fda-mu0-tol8,version,93.370,93.370,TRUE
 scope-values,q2c-loa-fda-mu0-tol8,published total,259.3684210526316,259.3684210526316,TRUE
 scope-values,q2c-loa-fda-mu0-tol8,status,ok,ok,TRUE
 scope-values,q2c-loa-fda-mu0-tol8,status reason codes,,,TRUE
 scope-values,q2c-loa-fda-mu0-tol8,Total Cohort card,260,260,TRUE
 scope-values,q2c-loa-fda-mu0-tol8,step and page errors,,,TRUE
-scope-values,q2c-loa-fda-mu0-tol8,methods paragraph (white space collapsed; without the planning-interval clause),"To validate the artificial intelligence (AI) quantification model, an autonomous continuous measurement (segmented), aga ... [3042 characters]","To validate the artificial intelligence (AI) quantification model, an autonomous continuous measurement (segmented), aga ... [3042 characters]",TRUE
+scope-values,q2c-loa-fda-mu0-tol8,methods paragraph (white space collapsed; without the planning-interval clause),"To validate the artificial intelligence (AI) quantification model, an autonomous continuous measurement (segmented), aga ... [3225 characters]","To validate the artificial intelligence (AI) quantification model, an autonomous continuous measurement (segmented), aga ... [3225 characters]",TRUE
 scope-values,q2c-loa-fda-mu0-tol8,Active formula (white space collapsed),"n_k = min{ n : P(x̄ − k·s > −Δ and x̄ + k·s < Δ) ≥ 1 − β }, k = t_{1−α, n−1}(z_γ·√n)/√n (the exact one-sided confidence  ... [883 characters]","n_k = min{ n : P(x̄ − k·s > −Δ and x̄ + k·s < Δ) ≥ 1 − β }, k = t_{1−α, n−1}(z_γ·√n)/√n (the exact one-sided confidence  ... [883 characters]",TRUE
 scope-values,q2c-loa-fda-mu0-tol8,ranges,"[{""binIdx"": 0, ""nMin"": 112, ""nMin_raw"": 112, ""nPatchFloor"": 112, ""nTarget"": 129.6842105263158, ""name"": ""Bin 1"", ""regime3 ... [336 characters]","[{""binIdx"": 0, ""nMin"": 112, ""nMin_raw"": 112, ""nPatchFloor"": 112, ""nTarget"": 129.6842105263158, ""name"": ""Bin 1"", ""regime3 ... [336 characters]",TRUE
-scope-values,q2d-bias-cap-default,version,93.360,93.360,TRUE
+scope-values,q2d-bias-cap-default,version,93.370,93.370,TRUE
 scope-values,q2d-bias-cap-default,published total,113.47368421052633,113.47368421052633,TRUE
 scope-values,q2d-bias-cap-default,status,ok,ok,TRUE
 scope-values,q2d-bias-cap-default,status reason codes,,,TRUE
@@ -153,7 +153,7 @@ scope-values,q2d-bias-cap-default,step and page errors,,,TRUE
 scope-values,q2d-bias-cap-default,methods paragraph (white space collapsed; without the planning-interval clause),"To validate the artificial intelligence (AI) quantification model, an autonomous continuous measurement (segmented), aga ... [2461 characters]","To validate the artificial intelligence (AI) quantification model, an autonomous continuous measurement (segmented), aga ... [2461 characters]",TRUE
 scope-values,q2d-bias-cap-default,Active formula (white space collapsed),"Per-bin n_k = max(n_floor, min{n : t_97.5%,n−1 · σ_d,k / √n ≤ W_bias}), the smallest count whose t interval for the mean ... [695 characters]","Per-bin n_k = max(n_floor, min{n : t_97.5%,n−1 · σ_d,k / √n ≤ W_bias}), the smallest count whose t interval for the mean ... [695 characters]",TRUE
 scope-values,q2d-bias-cap-default,ranges,"[{""nMin"": 49, ""nMin_raw"": 49, ""nPatchFloor"": 49, ""nTarget"": 56.73684210526316, ""name"": ""Bin 1"", ""regime3"": false, ""sigma ... [272 characters]","[{""nMin"": 49, ""nMin_raw"": 49, ""nPatchFloor"": 49, ""nTarget"": 56.73684210526316, ""name"": ""Bin 1"", ""regime3"": false, ""sigma ... [272 characters]",TRUE
-scope-values,q2e-bias-cap-sigma5-W1.5,version,93.360,93.360,TRUE
+scope-values,q2e-bias-cap-sigma5-W1.5,version,93.370,93.370,TRUE
 scope-values,q2e-bias-cap-sigma5-W1.5,published total,136.63157894736844,136.63157894736844,TRUE
 scope-values,q2e-bias-cap-sigma5-W1.5,status,ok,ok,TRUE
 scope-values,q2e-bias-cap-sigma5-W1.5,status reason codes,,,TRUE
@@ -162,7 +162,7 @@ scope-values,q2e-bias-cap-sigma5-W1.5,step and page errors,,,TRUE
 scope-values,q2e-bias-cap-sigma5-W1.5,methods paragraph (white space collapsed; without the planning-interval clause),"To validate the artificial intelligence (AI) quantification model, an autonomous continuous measurement (segmented), aga ... [2463 characters]","To validate the artificial intelligence (AI) quantification model, an autonomous continuous measurement (segmented), aga ... [2463 characters]",TRUE
 scope-values,q2e-bias-cap-sigma5-W1.5,Active formula (white space collapsed),"Per-bin n_k = max(n_floor, min{n : t_97.5%,n−1 · σ_d,k / √n ≤ W_bias}), the smallest count whose t interval for the mean ... [696 characters]","Per-bin n_k = max(n_floor, min{n : t_97.5%,n−1 · σ_d,k / √n ≤ W_bias}), the smallest count whose t interval for the mean ... [696 characters]",TRUE
 scope-values,q2e-bias-cap-sigma5-W1.5,ranges,"[{""nMin"": 59, ""nMin_raw"": 59, ""nPatchFloor"": 59, ""nTarget"": 68.31578947368422, ""name"": ""Bin 1"", ""regime3"": false, ""sigma ... [276 characters]","[{""nMin"": 59, ""nMin_raw"": 59, ""nPatchFloor"": 59, ""nTarget"": 68.31578947368422, ""name"": ""Bin 1"", ""regime3"": false, ""sigma ... [276 characters]",TRUE
-scope-values,q3-hybrid-corr-fda,version,93.360,93.360,TRUE
+scope-values,q3-hybrid-corr-fda,version,93.370,93.370,TRUE
 scope-values,q3-hybrid-corr-fda,published total,732,732,TRUE
 scope-values,q3-hybrid-corr-fda,status,ok,ok,TRUE
 scope-values,q3-hybrid-corr-fda,status reason codes,,,TRUE
@@ -170,7 +170,7 @@ scope-values,q3-hybrid-corr-fda,Total Cohort card,732,732,TRUE
 scope-values,q3-hybrid-corr-fda,step and page errors,,,TRUE
 scope-values,q3-hybrid-corr-fda,methods paragraph (white space collapsed; without the planning-interval clause),To size a hybrid deferral workflow in which the artificial intelligence (AI) quantification model handles a fraction (1  ... [6941 characters],To size a hybrid deferral workflow in which the artificial intelligence (AI) quantification model handles a fraction (1  ... [6941 characters],TRUE
 scope-values,q3-hybrid-corr-fda,Active formula (white space collapsed),Hybrid cont-correlation: two-arm workflow (natural sampling):Autonomous arm: Fisher-z test of the AI-reference correlati ... [2178 characters],Hybrid cont-correlation: two-arm workflow (natural sampling):Autonomous arm: Fisher-z test of the AI-reference correlati ... [2178 characters],TRUE
-scope-values,q3-hybrid-corr-fda-hillis,version,93.360,93.360,TRUE
+scope-values,q3-hybrid-corr-fda-hillis,version,93.370,93.370,TRUE
 scope-values,q3-hybrid-corr-fda-hillis,published total,690,690,TRUE
 scope-values,q3-hybrid-corr-fda-hillis,status,ok,ok,TRUE
 scope-values,q3-hybrid-corr-fda-hillis,status reason codes,,,TRUE
@@ -178,7 +178,7 @@ scope-values,q3-hybrid-corr-fda-hillis,Total Cohort card,690,690,TRUE
 scope-values,q3-hybrid-corr-fda-hillis,step and page errors,,,TRUE
 scope-values,q3-hybrid-corr-fda-hillis,methods paragraph (white space collapsed; without the planning-interval clause),To size a hybrid deferral workflow in which the artificial intelligence (AI) quantification model handles a fraction (1  ... [6292 characters],To size a hybrid deferral workflow in which the artificial intelligence (AI) quantification model handles a fraction (1  ... [6292 characters],TRUE
 scope-values,q3-hybrid-corr-fda-hillis,Active formula (white space collapsed),Hybrid cont-correlation: two-arm workflow (natural sampling):Autonomous arm: Fisher-z test of the AI-reference correlati ... [2013 characters],Hybrid cont-correlation: two-arm workflow (natural sampling):Autonomous arm: Fisher-z test of the AI-reference correlati ... [2013 characters],TRUE
-scope-values,q3-reader-corr-random-cap,version,93.360,93.360,TRUE
+scope-values,q3-reader-corr-random-cap,version,93.370,93.370,TRUE
 scope-values,q3-reader-corr-random-cap,published total,167,167,TRUE
 scope-values,q3-reader-corr-random-cap,status,ok,ok,TRUE
 scope-values,q3-reader-corr-random-cap,status reason codes,,,TRUE
@@ -187,7 +187,7 @@ scope-values,q3-reader-corr-random-cap,step and page errors,,,TRUE
 scope-values,q3-reader-corr-random-cap,methods paragraph (white space collapsed; without the planning-interval clause),To evaluate whether assistance from the artificial intelligence (AI) quantification model improves reader performance in ... [4372 characters],To evaluate whether assistance from the artificial intelligence (AI) quantification model improves reader performance in ... [4372 characters],TRUE
 scope-values,q3-reader-corr-random-cap,Active formula (white space collapsed),Cont-correlation Assistive (Meng-Rosenthal 1992 / Steiger 1980; Obuchowski-Rockette / Hillis 2007 random readers):z(r) = ... [2421 characters],Cont-correlation Assistive (Meng-Rosenthal 1992 / Steiger 1980; Obuchowski-Rockette / Hillis 2007 random readers):z(r) = ... [2421 characters],TRUE
 scope-values,q3-reader-corr-random-cap,evaluable reader cases (correlation claim),158,158,TRUE
-scope-values,q3-reader-corr-random-cap-hillis,version,93.360,93.360,TRUE
+scope-values,q3-reader-corr-random-cap-hillis,version,93.370,93.370,TRUE
 scope-values,q3-reader-corr-random-cap-hillis,published total,165,165,TRUE
 scope-values,q3-reader-corr-random-cap-hillis,status,ok,ok,TRUE
 scope-values,q3-reader-corr-random-cap-hillis,status reason codes,,,TRUE
@@ -196,7 +196,7 @@ scope-values,q3-reader-corr-random-cap-hillis,step and page errors,,,TRUE
 scope-values,q3-reader-corr-random-cap-hillis,methods paragraph (white space collapsed; without the planning-interval clause),To evaluate whether assistance from the artificial intelligence (AI) quantification model improves reader performance in ... [3726 characters],To evaluate whether assistance from the artificial intelligence (AI) quantification model improves reader performance in ... [3726 characters],TRUE
 scope-values,q3-reader-corr-random-cap-hillis,Active formula (white space collapsed),Cont-correlation Assistive (Meng-Rosenthal 1992 / Steiger 1980; Obuchowski-Rockette / Hillis 2007 random readers):z(r) = ... [2120 characters],Cont-correlation Assistive (Meng-Rosenthal 1992 / Steiger 1980; Obuchowski-Rockette / Hillis 2007 random readers):z(r) = ... [2120 characters],TRUE
 scope-values,q3-reader-corr-random-cap-hillis,evaluable reader cases (correlation claim),156,156,TRUE
-scope-values,q3-reader-corr-random-default,version,93.360,93.360,TRUE
+scope-values,q3-reader-corr-random-default,version,93.370,93.370,TRUE
 scope-values,q3-reader-corr-random-default,published total,256,256,TRUE
 scope-values,q3-reader-corr-random-default,status,ok,ok,TRUE
 scope-values,q3-reader-corr-random-default,status reason codes,,,TRUE
@@ -205,7 +205,7 @@ scope-values,q3-reader-corr-random-default,step and page errors,,,TRUE
 scope-values,q3-reader-corr-random-default,methods paragraph (white space collapsed; without the planning-interval clause),To evaluate whether assistance from the artificial intelligence (AI) quantification model improves reader performance in ... [4425 characters],To evaluate whether assistance from the artificial intelligence (AI) quantification model improves reader performance in ... [4425 characters],TRUE
 scope-values,q3-reader-corr-random-default,Active formula (white space collapsed),Cont-correlation Assistive (Meng-Rosenthal 1992 / Steiger 1980; Obuchowski-Rockette / Hillis 2007 random readers):z(r) = ... [2425 characters],Cont-correlation Assistive (Meng-Rosenthal 1992 / Steiger 1980; Obuchowski-Rockette / Hillis 2007 random readers):z(r) = ... [2425 characters],TRUE
 scope-values,q3-reader-corr-random-default,evaluable reader cases (correlation claim),243,243,TRUE
-scope-values,q3-reader-corr-random-hillis,version,93.360,93.360,TRUE
+scope-values,q3-reader-corr-random-hillis,version,93.370,93.370,TRUE
 scope-values,q3-reader-corr-random-hillis,published total,250,250,TRUE
 scope-values,q3-reader-corr-random-hillis,status,ok,ok,TRUE
 scope-values,q3-reader-corr-random-hillis,status reason codes,,,TRUE
@@ -214,7 +214,7 @@ scope-values,q3-reader-corr-random-hillis,step and page errors,,,TRUE
 scope-values,q3-reader-corr-random-hillis,methods paragraph (white space collapsed; without the planning-interval clause),To evaluate whether assistance from the artificial intelligence (AI) quantification model improves reader performance in ... [3776 characters],To evaluate whether assistance from the artificial intelligence (AI) quantification model improves reader performance in ... [3776 characters],TRUE
 scope-values,q3-reader-corr-random-hillis,Active formula (white space collapsed),Cont-correlation Assistive (Meng-Rosenthal 1992 / Steiger 1980; Obuchowski-Rockette / Hillis 2007 random readers):z(r) = ... [2121 characters],Cont-correlation Assistive (Meng-Rosenthal 1992 / Steiger 1980; Obuchowski-Rockette / Hillis 2007 random readers):z(r) = ... [2121 characters],TRUE
 scope-values,q3-reader-corr-random-hillis,evaluable reader cases (correlation claim),237,237,TRUE
-scope-values,q4a-sp-one-row,version,93.360,93.360,TRUE
+scope-values,q4a-sp-one-row,version,93.370,93.370,TRUE
 scope-values,q4a-sp-one-row,published total,1582,1582,TRUE
 scope-values,q4a-sp-one-row,status,ok,ok,TRUE
 scope-values,q4a-sp-one-row,status reason codes,,,TRUE
@@ -230,7 +230,7 @@ scope-values,q4a-sp-one-row,selective prediction: primary metric claims,[],[],TR
 scope-values,q4a-sp-one-row,selective prediction: primary per-range claims,[],[],TRUE
 scope-values,q4a-sp-one-row,selective prediction: primary probabilities,[],[],TRUE
 scope-values,q4a-sp-one-row,selective prediction: whole-number rule,"{""E"": 165.84539909198494, ""ch"": 0, ""infl"": 1.1578947368421053, ""rows"": [{""c"": 0.8, ""row"": 0, ""s"": 0.5}]}","{""E"": 165.84539909198494, ""ch"": 0, ""infl"": 1.1578947368421053, ""rows"": [{""c"": 0.8, ""row"": 0, ""s"": 0.5}]}",TRUE
-scope-values,q4b-sp-two-rows,version,93.360,93.360,TRUE
+scope-values,q4b-sp-two-rows,version,93.370,93.370,TRUE
 scope-values,q4b-sp-two-rows,published total,1962,1962,TRUE
 scope-values,q4b-sp-two-rows,status,ok,ok,TRUE
 scope-values,q4b-sp-two-rows,status reason codes,,,TRUE
@@ -246,13 +246,13 @@ scope-values,q4b-sp-two-rows,selective prediction: primary metric claims,[],[],T
 scope-values,q4b-sp-two-rows,selective prediction: primary per-range claims,[],[],TRUE
 scope-values,q4b-sp-two-rows,selective prediction: primary probabilities,[],[],TRUE
 scope-values,q4b-sp-two-rows,selective prediction: whole-number rule,"{""E"": 165.84539909198494, ""ch"": 0, ""infl"": 1.1578947368421053, ""rows"": [{""c"": 0.8, ""row"": 0, ""s"": 0.5}, {""c"": 0.8, ""row"": 1, ""s"": 0.5}]}","{""E"": 165.84539909198494, ""ch"": 0, ""infl"": 1.1578947368421053, ""rows"": [{""c"": 0.8, ""row"": 0, ""s"": 0.5}, {""c"": 0.8, ""row"": 1, ""s"": 0.5}]}",TRUE
-scope-values,q4c-sp-two-rows-fda-power90,version,93.360,93.360,TRUE
+scope-values,q4c-sp-two-rows-fda-power90,version,93.370,93.370,TRUE
 scope-values,q4c-sp-two-rows-fda-power90,published total,2437,2437,TRUE
 scope-values,q4c-sp-two-rows-fda-power90,status,ok,ok,TRUE
 scope-values,q4c-sp-two-rows-fda-power90,status reason codes,,,TRUE
 scope-values,q4c-sp-two-rows-fda-power90,Total Cohort card,"2,438","2,438",TRUE
 scope-values,q4c-sp-two-rows-fda-power90,step and page errors,,,TRUE
-scope-values,q4c-sp-two-rows-fda-power90,methods paragraph (white space collapsed; without the planning-interval clause),"To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the referenc ... [5331 characters]","To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the referenc ... [5331 characters]",TRUE
+scope-values,q4c-sp-two-rows-fda-power90,methods paragraph (white space collapsed; without the planning-interval clause),"To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the referenc ... [5541 characters]","To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the referenc ... [5541 characters]",TRUE
 scope-values,q4c-sp-two-rows-fda-power90,Active formula (white space collapsed),n_TP = min{ n : rule clears p0 = Se − δ = 0.900 at α_eff = 0.0250 and P(X ≥ c | Se = 0.95) ≥ 0.90 } [Wilson score rule ( ... [2965 characters],n_TP = min{ n : rule clears p0 = Se − δ = 0.900 at α_eff = 0.0250 and P(X ≥ c | Se = 0.95) ≥ 0.90 } [Wilson score rule ( ... [2965 characters],TRUE
 scope-values,q4c-sp-two-rows-fda-power90,selective prediction: total,2437,2437,TRUE
 scope-values,q4c-sp-two-rows-fda-power90,selective prediction: claims,"[{""comps"": [{""b"": 0.4318181818181818, ""p"": 0.8, ""row"": 0}], ""kind"": ""covered-accuracy"", ""model"": ""quota"", ""row"": 0, ""rul ... [398 characters]","[{""comps"": [{""b"": 0.4318181818181818, ""p"": 0.8, ""row"": 0}], ""kind"": ""covered-accuracy"", ""model"": ""quota"", ""row"": 0, ""rul ... [398 characters]",TRUE
@@ -262,7 +262,7 @@ scope-values,q4c-sp-two-rows-fda-power90,sensitivity / specificity design,"{""al
 scope-values,q4c-sp-two-rows-fda-power90,selective prediction: primary metric claims,[],[],TRUE
 scope-values,q4c-sp-two-rows-fda-power90,selective prediction: primary per-range claims,[],[],TRUE
 scope-values,q4c-sp-two-rows-fda-power90,selective prediction: primary probabilities,"[{""kind"": ""primary-positive"", ""power"": 0.9998791613272957, ""row"": 0, ""size"": 0.0223381421437107}, {""kind"": ""primary-nega ... [388 characters]","[{""kind"": ""primary-positive"", ""power"": 0.9998791613272957, ""row"": 0, ""size"": 0.0223381421437107}, {""kind"": ""primary-nega ... [388 characters]",TRUE
-scope-values,q4d-sp-natural-cap-0.1-0.9,version,93.360,93.360,TRUE
+scope-values,q4d-sp-natural-cap-0.1-0.9,version,93.370,93.370,TRUE
 scope-values,q4d-sp-natural-cap-0.1-0.9,published total,9722,9722,TRUE
 scope-values,q4d-sp-natural-cap-0.1-0.9,status,ok,ok,TRUE
 scope-values,q4d-sp-natural-cap-0.1-0.9,status reason codes,,,TRUE
@@ -278,13 +278,13 @@ scope-values,q4d-sp-natural-cap-0.1-0.9,selective prediction: primary metric cla
 scope-values,q4d-sp-natural-cap-0.1-0.9,selective prediction: primary per-range claims,[],[],TRUE
 scope-values,q4d-sp-natural-cap-0.1-0.9,selective prediction: primary probabilities,[],[],TRUE
 scope-values,q4d-sp-natural-cap-0.1-0.9,selective prediction: whole-number rule,"{""E"": 829.226995459925, ""ch"": 0, ""infl"": 1.1578947368421053, ""rows"": [{""c"": 0.8, ""row"": 0, ""s"": 1}, {""c"": 0.8, ""row"": 1, ""s"": 1}]}","{""E"": 829.226995459925, ""ch"": 0, ""infl"": 1.1578947368421053, ""rows"": [{""c"": 0.8, ""row"": 0, ""s"": 1}, {""c"": 0.8, ""row"": 1, ""s"": 1}]}",TRUE
-scope-values,q4e-sp-natural-fda-0.3-0.7,version,93.360,93.360,TRUE
+scope-values,q4e-sp-natural-fda-0.3-0.7,version,93.370,93.370,TRUE
 scope-values,q4e-sp-natural-fda-0.3-0.7,published total,4104,4104,TRUE
 scope-values,q4e-sp-natural-fda-0.3-0.7,status,ok,ok,TRUE
 scope-values,q4e-sp-natural-fda-0.3-0.7,status reason codes,,,TRUE
 scope-values,q4e-sp-natural-fda-0.3-0.7,Total Cohort card,"4,105","4,105",TRUE
 scope-values,q4e-sp-natural-fda-0.3-0.7,step and page errors,,,TRUE
-scope-values,q4e-sp-natural-fda-0.3-0.7,methods paragraph (white space collapsed; without the planning-interval clause),"To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the referenc ... [5457 characters]","To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the referenc ... [5457 characters]",TRUE
+scope-values,q4e-sp-natural-fda-0.3-0.7,methods paragraph (white space collapsed; without the planning-interval clause),"To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the referenc ... [5718 characters]","To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the referenc ... [5718 characters]",TRUE
 scope-values,q4e-sp-natural-fda-0.3-0.7,Active formula (white space collapsed),n_TP = min{ n : rule clears p0 = Se − δ = 0.900 at α_eff = 0.0250 and P(X ≥ c | Se = 0.95) ≥ 0.90 } [Wilson score rule ( ... [3141 characters],n_TP = min{ n : rule clears p0 = Se − δ = 0.900 at α_eff = 0.0250 and P(X ≥ c | Se = 0.95) ≥ 0.90 } [Wilson score rule ( ... [3141 characters],TRUE
 scope-values,q4e-sp-natural-fda-0.3-0.7,selective prediction: total,4104,4104,TRUE
 scope-values,q4e-sp-natural-fda-0.3-0.7,selective prediction: claims,"[{""comps"": [{""b"": 0.8636363636363636, ""p"": 0.24, ""row"": 0}], ""kind"": ""covered-accuracy"", ""model"": ""natural"", ""row"": 0, "" ... [418 characters]","[{""comps"": [{""b"": 0.8636363636363636, ""p"": 0.24, ""row"": 0}], ""kind"": ""covered-accuracy"", ""model"": ""natural"", ""row"": 0, "" ... [418 characters]",TRUE
@@ -294,13 +294,13 @@ scope-values,q4e-sp-natural-fda-0.3-0.7,sensitivity / specificity design,"{""alp
 scope-values,q4e-sp-natural-fda-0.3-0.7,selective prediction: primary metric claims,[],[],TRUE
 scope-values,q4e-sp-natural-fda-0.3-0.7,selective prediction: primary per-range claims,[],[],TRUE
 scope-values,q4e-sp-natural-fda-0.3-0.7,selective prediction: primary probabilities,"[{""kind"": ""primary-positive"", ""power"": 0.9998935420992178, ""row"": 0, ""size"": 0.02240988169102736}, {""kind"": ""primary-neg ... [394 characters]","[{""kind"": ""primary-positive"", ""power"": 0.9998935420992178, ""row"": 0, ""size"": 0.02240988169102736}, {""kind"": ""primary-neg ... [394 characters]",TRUE
-scope-values,q4f-sp-fda-margin-0.02,version,93.360,93.360,TRUE
+scope-values,q4f-sp-fda-margin-0.02,version,93.370,93.370,TRUE
 scope-values,q4f-sp-fda-margin-0.02,published total,4426,4426,TRUE
 scope-values,q4f-sp-fda-margin-0.02,status,ok,ok,TRUE
 scope-values,q4f-sp-fda-margin-0.02,status reason codes,,,TRUE
 scope-values,q4f-sp-fda-margin-0.02,Total Cohort card,"4,426","4,426",TRUE
 scope-values,q4f-sp-fda-margin-0.02,step and page errors,,,TRUE
-scope-values,q4f-sp-fda-margin-0.02,methods paragraph (white space collapsed; without the planning-interval clause),"To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the referenc ... [5254 characters]","To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the referenc ... [5254 characters]",TRUE
+scope-values,q4f-sp-fda-margin-0.02,methods paragraph (white space collapsed; without the planning-interval clause),"To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the referenc ... [5462 characters]","To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the referenc ... [5462 characters]",TRUE
 scope-values,q4f-sp-fda-margin-0.02,Active formula (white space collapsed),n_TP = min{ n : rule clears p0 = Se − δ = 0.930 at α_eff = 0.0250 and P(X ≥ c | Se = 0.95) ≥ 0.90 } [Wilson score rule ( ... [3017 characters],n_TP = min{ n : rule clears p0 = Se − δ = 0.930 at α_eff = 0.0250 and P(X ≥ c | Se = 0.95) ≥ 0.90 } [Wilson score rule ( ... [3017 characters],TRUE
 scope-values,q4f-sp-fda-margin-0.02,selective prediction: total,4426,4426,TRUE
 scope-values,q4f-sp-fda-margin-0.02,selective prediction: claims,"[{""comps"": [{""b"": 0.4318181818181817, ""p"": 0.8, ""row"": 0}], ""kind"": ""covered-accuracy"", ""model"": ""quota"", ""row"": 0, ""rul ... [398 characters]","[{""comps"": [{""b"": 0.4318181818181817, ""p"": 0.8, ""row"": 0}], ""kind"": ""covered-accuracy"", ""model"": ""quota"", ""row"": 0, ""rul ... [398 characters]",TRUE
@@ -310,13 +310,13 @@ scope-values,q4f-sp-fda-margin-0.02,sensitivity / specificity design,"{""alphaEf
 scope-values,q4f-sp-fda-margin-0.02,selective prediction: primary metric claims,[],[],TRUE
 scope-values,q4f-sp-fda-margin-0.02,selective prediction: primary per-range claims,[],[],TRUE
 scope-values,q4f-sp-fda-margin-0.02,selective prediction: primary probabilities,"[{""kind"": ""primary-positive"", ""power"": 0.9000896161004398, ""row"": 0, ""size"": 0.022538589691121505}, {""kind"": ""primary-ne ... [396 characters]","[{""kind"": ""primary-positive"", ""power"": 0.9000896161004398, ""row"": 0, ""size"": 0.022538589691121505}, {""kind"": ""primary-ne ... [396 characters]",TRUE
-scope-values,q4g-sp-cap-lower-limit,version,93.360,93.360,TRUE
+scope-values,q4g-sp-cap-lower-limit,version,93.370,93.370,TRUE
 scope-values,q4g-sp-cap-lower-limit,published total,556,556,TRUE
 scope-values,q4g-sp-cap-lower-limit,status,ok,ok,TRUE
 scope-values,q4g-sp-cap-lower-limit,status reason codes,,,TRUE
 scope-values,q4g-sp-cap-lower-limit,Total Cohort card,556,556,TRUE
 scope-values,q4g-sp-cap-lower-limit,step and page errors,,,TRUE
-scope-values,q4g-sp-cap-lower-limit,methods paragraph (white space collapsed; without the planning-interval clause),"To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the referenc ... [5742 characters]","To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the referenc ... [5742 characters]",TRUE
+scope-values,q4g-sp-cap-lower-limit,methods paragraph (white space collapsed; without the planning-interval clause),"To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the referenc ... [5960 characters]","To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the referenc ... [5960 characters]",TRUE
 scope-values,q4g-sp-cap-lower-limit,Active formula (white space collapsed),"n_TP = max(30, min{ n : P(L(X, n) ≥ p_min = 0.9 | Se = 0.95) ≥ 0.80 }) [exact Clopper-Pearson lower limit = exact one-si ... [3244 characters]","n_TP = max(30, min{ n : P(L(X, n) ≥ p_min = 0.9 | Se = 0.95) ≥ 0.80 }) [exact Clopper-Pearson lower limit = exact one-si ... [3244 characters]",TRUE
 scope-values,q4g-sp-cap-lower-limit,selective prediction: total,556,556,TRUE
 scope-values,q4g-sp-cap-lower-limit,selective prediction: claims,"[{""comps"": [{""b"": 0.4318181818181817, ""p"": 0.8, ""row"": 0}], ""kind"": ""covered-accuracy"", ""model"": ""quota"", ""row"": 0, ""rul ... [394 characters]","[{""comps"": [{""b"": 0.4318181818181817, ""p"": 0.8, ""row"": 0}], ""kind"": ""covered-accuracy"", ""model"": ""quota"", ""row"": 0, ""rul ... [394 characters]",TRUE
@@ -326,7 +326,7 @@ scope-values,q4g-sp-cap-lower-limit,lower-limit design,"{""allocation"": 179, ""
 scope-values,q4g-sp-cap-lower-limit,selective prediction: primary metric claims,[],[],TRUE
 scope-values,q4g-sp-cap-lower-limit,selective prediction: primary per-range claims,[],[],TRUE
 scope-values,q4g-sp-cap-lower-limit,selective prediction: primary probabilities,"[{""kind"": ""primary-positive"", ""power"": 0.8016899079709183, ""row"": 0, ""size"": 0.038124572582120826}, {""kind"": ""primary-ne ... [396 characters]","[{""kind"": ""primary-positive"", ""power"": 0.8016899079709183, ""row"": 0, ""size"": 0.038124572582120826}, {""kind"": ""primary-ne ... [396 characters]",TRUE
-scope-values,q4h-sp-binned-tolerance,version,93.360,93.360,TRUE
+scope-values,q4h-sp-binned-tolerance,version,93.370,93.370,TRUE
 scope-values,q4h-sp-binned-tolerance,published total,885,885,TRUE
 scope-values,q4h-sp-binned-tolerance,status,ok,ok,TRUE
 scope-values,q4h-sp-binned-tolerance,status reason codes,,,TRUE
@@ -343,7 +343,7 @@ scope-values,q4h-sp-binned-tolerance,selective prediction: primary metric claims
 scope-values,q4h-sp-binned-tolerance,selective prediction: primary per-range claims,[],[],TRUE
 scope-values,q4h-sp-binned-tolerance,selective prediction: primary probabilities,[],[],TRUE
 scope-values,q4h-sp-binned-tolerance,selective prediction: whole-number rule,"{""E"": 98.00000000000001, ""ch"": 0, ""infl"": 1.1578947368421053, ""rows"": [{""c"": 0.8, ""row"": 0, ""s"": 0.5}, {""c"": 0.8, ""row"": 1, ""s"": 0.5}]}","{""E"": 98.00000000000001, ""ch"": 0, ""infl"": 1.1578947368421053, ""rows"": [{""c"": 0.8, ""row"": 0, ""s"": 0.5}, {""c"": 0.8, ""row"": 1, ""s"": 0.5}]}",TRUE
-scope-values,q4i-sp-binned-default-precision,version,93.360,93.360,TRUE
+scope-values,q4i-sp-binned-default-precision,version,93.370,93.370,TRUE
 scope-values,q4i-sp-binned-default-precision,published total,1582,1582,TRUE
 scope-values,q4i-sp-binned-default-precision,status,ok,ok,TRUE
 scope-values,q4i-sp-binned-default-precision,status reason codes,,,TRUE
@@ -360,7 +360,7 @@ scope-values,q4i-sp-binned-default-precision,selective prediction: primary metri
 scope-values,q4i-sp-binned-default-precision,selective prediction: primary per-range claims,[],[],TRUE
 scope-values,q4i-sp-binned-default-precision,selective prediction: primary probabilities,[],[],TRUE
 scope-values,q4i-sp-binned-default-precision,selective prediction: whole-number rule,"{""E"": 98.00000000000001, ""ch"": 0, ""infl"": 1.1578947368421053, ""rows"": [{""c"": 0.8, ""row"": 0, ""s"": 0.5}, {""c"": 0.8, ""row"": 1, ""s"": 0.5}]}","{""E"": 98.00000000000001, ""ch"": 0, ""infl"": 1.1578947368421053, ""rows"": [{""c"": 0.8, ""row"": 0, ""s"": 0.5}, {""c"": 0.8, ""row"": 1, ""s"": 0.5}]}",TRUE
-scope-values,q4j-sp-metric-ba-fda,version,93.360,93.360,TRUE
+scope-values,q4j-sp-metric-ba-fda,version,93.370,93.370,TRUE
 scope-values,q4j-sp-metric-ba-fda,published total,443,443,TRUE
 scope-values,q4j-sp-metric-ba-fda,status,ok,ok,TRUE
 scope-values,q4j-sp-metric-ba-fda,status reason codes,,,TRUE
@@ -375,13 +375,13 @@ scope-values,q4j-sp-metric-ba-fda,selective prediction: per-row record,"[{""A_ta
 scope-values,q4j-sp-metric-ba-fda,selective prediction: primary metric claims,"[{""args"": {""d0"": 0.7999999999999999, ""p1"": 0.95, ""p2"": 0.050000000000000044, ""zA"": 1.959963986120195}, ""fam"": ""ba"", ""joi ... [288 characters]","[{""args"": {""d0"": 0.7999999999999999, ""p1"": 0.95, ""p2"": 0.050000000000000044, ""zA"": 1.959963986120195}, ""fam"": ""ba"", ""joi ... [288 characters]",TRUE
 scope-values,q4j-sp-metric-ba-fda,selective prediction: primary per-range claims,[],[],TRUE
 scope-values,q4j-sp-metric-ba-fda,selective prediction: primary probabilities,"[{""fam"": ""ba"", ""kind"": ""primary-metric"", ""omitted"": 6.960424157361994e-08, ""power"": 0.9012933730029727, ""quad"": ""exact"", ""row"": 0}]","[{""fam"": ""ba"", ""kind"": ""primary-metric"", ""omitted"": 6.960424157361994e-08, ""power"": 0.9012933730029727, ""quad"": ""exact"", ""row"": 0}]",TRUE
-scope-values,q4k-sp-bin-loa-fda,version,93.360,93.360,TRUE
+scope-values,q4k-sp-bin-loa-fda,version,93.370,93.370,TRUE
 scope-values,q4k-sp-bin-loa-fda,published total,149,149,TRUE
 scope-values,q4k-sp-bin-loa-fda,status,ok,ok,TRUE
 scope-values,q4k-sp-bin-loa-fda,status reason codes,,,TRUE
 scope-values,q4k-sp-bin-loa-fda,Total Cohort card,150,150,TRUE
 scope-values,q4k-sp-bin-loa-fda,step and page errors,,,TRUE
-scope-values,q4k-sp-bin-loa-fda,methods paragraph (white space collapsed; without the planning-interval clause),"To validate the artificial intelligence (AI) quantification model, an autonomous continuous measurement (segmented), aga ... [4626 characters]","To validate the artificial intelligence (AI) quantification model, an autonomous continuous measurement (segmented), aga ... [4626 characters]",TRUE
+scope-values,q4k-sp-bin-loa-fda,methods paragraph (white space collapsed; without the planning-interval clause),"To validate the artificial intelligence (AI) quantification model, an autonomous continuous measurement (segmented), aga ... [4818 characters]","To validate the artificial intelligence (AI) quantification model, an autonomous continuous measurement (segmented), aga ... [4818 characters]",TRUE
 scope-values,q4k-sp-bin-loa-fda,Active formula (white space collapsed),"n_k = min{ n : P(x̄ − k·s > −Δ and x̄ + k·s < Δ) ≥ 1 − β }, k = t_{1−α, n−1}(z_γ·√n)/√n (the exact one-sided confidence  ... [2642 characters]","n_k = min{ n : P(x̄ − k·s > −Δ and x̄ + k·s < Δ) ≥ 1 − β }, k = t_{1−α, n−1}(z_γ·√n)/√n (the exact one-sided confidence  ... [2642 characters]",TRUE
 scope-values,q4k-sp-bin-loa-fda,selective prediction: total,149,149,TRUE
 scope-values,q4k-sp-bin-loa-fda,selective prediction: claims,"[{""comps"": [{""b"": 0.4318181818181817, ""p"": 0.8, ""row"": 0}], ""kind"": ""covered-accuracy"", ""model"": ""quota"", ""row"": 0, ""rul ... [276 characters]","[{""comps"": [{""b"": 0.4318181818181817, ""p"": 0.8, ""row"": 0}], ""kind"": ""covered-accuracy"", ""model"": ""quota"", ""row"": 0, ""rul ... [276 characters]",TRUE
@@ -390,8 +390,8 @@ scope-values,q4k-sp-bin-loa-fda,selective prediction: per-row record,"[{""A_targ
 scope-values,q4k-sp-bin-loa-fda,ranges,"[{""binIdx"": 0, ""nMin"": 51, ""nMin_raw"": 51, ""nPatchFloor"": 51, ""nTarget"": 59.052631578947384, ""name"": ""Bin 1"", ""regime3"": ... [334 characters]","[{""binIdx"": 0, ""nMin"": 51, ""nMin_raw"": 51, ""nPatchFloor"": 51, ""nTarget"": 59.052631578947384, ""name"": ""Bin 1"", ""regime3"": ... [334 characters]",TRUE
 scope-values,q4k-sp-bin-loa-fda,selective prediction: primary metric claims,[],[],TRUE
 scope-values,q4k-sp-bin-loa-fda,selective prediction: primary per-range claims,"[{""comps"": [{""b"": 0.4318181818181817, ""p"": 0.8, ""row"": 0}], ""kind"": ""primary-bin"", ""model"": ""quota"", ""row"": 0, ""rule"": { ... [418 characters]","[{""comps"": [{""b"": 0.4318181818181817, ""p"": 0.8, ""row"": 0}], ""kind"": ""primary-bin"", ""model"": ""quota"", ""row"": 0, ""rule"": { ... [418 characters]",TRUE
-scope-values,q4k-sp-bin-loa-fda,selective prediction: primary probabilities,"[{""kind"": ""primary-bin"", ""power"": 0.902573480289287, ""row"": 0}, {""kind"": ""primary-bin"", ""power"": 0.902573480289287, ""row"": 1}]","[{""kind"": ""primary-bin"", ""power"": 0.902573480289287, ""row"": 0}, {""kind"": ""primary-bin"", ""power"": 0.902573480289287, ""row"": 1}]",TRUE
-scope-values,q4l-sp-metric-mcc-fda,version,93.360,93.360,TRUE
+scope-values,q4k-sp-bin-loa-fda,selective prediction: primary probabilities,"[{""kind"": ""primary-bin"", ""power"": 0.9025734802908894, ""row"": 0}, {""kind"": ""primary-bin"", ""power"": 0.9025734802908894, ""row"": 1}]","[{""kind"": ""primary-bin"", ""power"": 0.9025734802908894, ""row"": 0}, {""kind"": ""primary-bin"", ""power"": 0.9025734802908894, ""row"": 1}]",TRUE
+scope-values,q4l-sp-metric-mcc-fda,version,93.370,93.370,TRUE
 scope-values,q4l-sp-metric-mcc-fda,published total,443,443,TRUE
 scope-values,q4l-sp-metric-mcc-fda,status,ok,ok,TRUE
 scope-values,q4l-sp-metric-mcc-fda,status reason codes,,,TRUE
@@ -406,7 +406,7 @@ scope-values,q4l-sp-metric-mcc-fda,selective prediction: per-row record,"[{""A_t
 scope-values,q4l-sp-metric-mcc-fda,selective prediction: primary metric claims,"[{""args"": {""M0"": 0.8, ""a"": 0.95, ""alpha"": 0.02499993086840613, ""b"": 0.95, ""pT"": null, ""samp"": ""enriched""}, ""fam"": ""mcc"", ... [293 characters]","[{""args"": {""M0"": 0.8, ""a"": 0.95, ""alpha"": 0.02499993086840613, ""b"": 0.95, ""pT"": null, ""samp"": ""enriched""}, ""fam"": ""mcc"", ... [293 characters]",TRUE
 scope-values,q4l-sp-metric-mcc-fda,selective prediction: primary per-range claims,[],[],TRUE
 scope-values,q4l-sp-metric-mcc-fda,selective prediction: primary probabilities,"[{""fam"": ""mcc"", ""kind"": ""primary-metric"", ""omitted"": 6.960424157361994e-08, ""power"": 0.9004161959730022, ""quad"": ""exact"", ""row"": 0}]","[{""fam"": ""mcc"", ""kind"": ""primary-metric"", ""omitted"": 6.960424157361994e-08, ""power"": 0.9004161959730022, ""quad"": ""exact"", ""row"": 0}]",TRUE
-scope-values,q4m-sp-metric-f1-fda,version,93.360,93.360,TRUE
+scope-values,q4m-sp-metric-f1-fda,version,93.370,93.370,TRUE
 scope-values,q4m-sp-metric-f1-fda,published total,454,454,TRUE
 scope-values,q4m-sp-metric-f1-fda,status,ok,ok,TRUE
 scope-values,q4m-sp-metric-f1-fda,status reason codes,,,TRUE
@@ -421,7 +421,7 @@ scope-values,q4m-sp-metric-f1-fda,selective prediction: per-row record,"[{""A_ta
 scope-values,q4m-sp-metric-f1-fda,selective prediction: primary metric claims,"[{""args"": {""M0"": 0.9, ""a"": 0.9500000000000001, ""alpha"": 0.02499993086840613, ""b"": 0.9499999999999998, ""pT"": null, ""samp"" ... [320 characters]","[{""args"": {""M0"": 0.9, ""a"": 0.9500000000000001, ""alpha"": 0.02499993086840613, ""b"": 0.9499999999999998, ""pT"": null, ""samp"" ... [320 characters]",TRUE
 scope-values,q4m-sp-metric-f1-fda,selective prediction: primary per-range claims,[],[],TRUE
 scope-values,q4m-sp-metric-f1-fda,selective prediction: primary probabilities,"[{""fam"": ""f1"", ""kind"": ""primary-metric"", ""omitted"": 5.5365762086171525e-08, ""power"": 0.9010387640464601, ""quad"": ""exact"", ""row"": 0}]","[{""fam"": ""f1"", ""kind"": ""primary-metric"", ""omitted"": 5.5365762086171525e-08, ""power"": 0.9010387640464601, ""quad"": ""exact"", ""row"": 0}]",TRUE
-scope-values,q4n-sp-expected-auroc-fda,version,93.360,93.360,TRUE
+scope-values,q4n-sp-expected-auroc-fda,version,93.370,93.370,TRUE
 scope-values,q4n-sp-expected-auroc-fda,published total,357,357,TRUE
 scope-values,q4n-sp-expected-auroc-fda,status,ok,ok,TRUE
 scope-values,q4n-sp-expected-auroc-fda,status reason codes,,,TRUE
@@ -437,7 +437,7 @@ scope-values,q4n-sp-expected-auroc-fda,selective prediction: primary metric clai
 scope-values,q4n-sp-expected-auroc-fda,selective prediction: primary per-range claims,[],[],TRUE
 scope-values,q4n-sp-expected-auroc-fda,selective prediction: primary probabilities,[],[],TRUE
 scope-values,q4n-sp-expected-auroc-fda,selective prediction: whole-number rule,"{""E"": 244.97760817095255, ""ch"": 0, ""infl"": 1.1578947368421055, ""rows"": [{""c"": 0.8, ""row"": 0, ""s"": 0.5}, {""c"": 0.8, ""row"": 1, ""s"": 0.5}]}","{""E"": 244.97760817095255, ""ch"": 0, ""infl"": 1.1578947368421055, ""rows"": [{""c"": 0.8, ""row"": 0, ""s"": 0.5}, {""c"": 0.8, ""row"": 1, ""s"": 0.5}]}",TRUE
-scope-values,q4o-sp-expected-drift-sesp-fda,version,93.360,93.360,TRUE
+scope-values,q4o-sp-expected-drift-sesp-fda,version,93.370,93.370,TRUE
 scope-values,q4o-sp-expected-drift-sesp-fda,published total,777,777,TRUE
 scope-values,q4o-sp-expected-drift-sesp-fda,status,ok,ok,TRUE
 scope-values,q4o-sp-expected-drift-sesp-fda,status reason codes,,,TRUE
@@ -453,7 +453,7 @@ scope-values,q4o-sp-expected-drift-sesp-fda,sensitivity / specificity design,"{"
 scope-values,q4o-sp-expected-drift-sesp-fda,selective prediction: primary metric claims,[],[],TRUE
 scope-values,q4o-sp-expected-drift-sesp-fda,selective prediction: primary per-range claims,[],[],TRUE
 scope-values,q4o-sp-expected-drift-sesp-fda,selective prediction: primary probabilities,"[{""kind"": ""primary-positive"", ""power"": 0.9003551628594828, ""row"": 0, ""size"": 0.01923392535502317}, {""kind"": ""primary-neg ... [392 characters]","[{""kind"": ""primary-positive"", ""power"": 0.9003551628594828, ""row"": 0, ""size"": 0.01923392535502317}, {""kind"": ""primary-neg ... [392 characters]",TRUE
-scope-values,q4p-sp-metric-ba-fda-natural,version,93.360,93.360,TRUE
+scope-values,q4p-sp-metric-ba-fda-natural,version,93.370,93.370,TRUE
 scope-values,q4p-sp-metric-ba-fda-natural,published total,561,561,TRUE
 scope-values,q4p-sp-metric-ba-fda-natural,status,ok,ok,TRUE
 scope-values,q4p-sp-metric-ba-fda-natural,status reason codes,,,TRUE
@@ -468,7 +468,7 @@ scope-values,q4p-sp-metric-ba-fda-natural,selective prediction: per-row record,"
 scope-values,q4p-sp-metric-ba-fda-natural,selective prediction: primary metric claims,"[{""args"": {""d0"": 0.7999999999999999, ""p1"": 0.95, ""p2"": 0.050000000000000044, ""zA"": 1.959963986120195}, ""b"": 0.8636363636 ... [287 characters]","[{""args"": {""d0"": 0.7999999999999999, ""p1"": 0.95, ""p2"": 0.050000000000000044, ""zA"": 1.959963986120195}, ""b"": 0.8636363636 ... [287 characters]",TRUE
 scope-values,q4p-sp-metric-ba-fda-natural,selective prediction: primary per-range claims,[],[],TRUE
 scope-values,q4p-sp-metric-ba-fda-natural,selective prediction: primary probabilities,"[{""fam"": ""ba"", ""kind"": ""primary-metric"", ""omitted"": 7.089640188281863e-08, ""power"": 0.9002744937555119, ""quad"": ""exact"", ""row"": 0}]","[{""fam"": ""ba"", ""kind"": ""primary-metric"", ""omitted"": 7.089640188281863e-08, ""power"": 0.9002744937555119, ""quad"": ""exact"", ""row"": 0}]",TRUE
-scope-values,q4q-sp-expected-auroc-fda-natural,version,93.360,93.360,TRUE
+scope-values,q4q-sp-expected-auroc-fda-natural,version,93.370,93.370,TRUE
 scope-values,q4q-sp-expected-auroc-fda-natural,published total,555,555,TRUE
 scope-values,q4q-sp-expected-auroc-fda-natural,status,ok,ok,TRUE
 scope-values,q4q-sp-expected-auroc-fda-natural,status reason codes,,,TRUE
@@ -484,97 +484,97 @@ scope-values,q4q-sp-expected-auroc-fda-natural,selective prediction: primary met
 scope-values,q4q-sp-expected-auroc-fda-natural,selective prediction: primary per-range claims,[],[],TRUE
 scope-values,q4q-sp-expected-auroc-fda-natural,selective prediction: primary probabilities,[],[],TRUE
 scope-values,q4q-sp-expected-auroc-fda-natural,selective prediction: whole-number rule,"{""E"": 382.2085110062333, ""ch"": 0, ""infl"": 1.1578947368421055, ""rows"": [{""c"": 0.8, ""row"": 0, ""s"": 1}, {""c"": 0.8, ""row"": 1, ""s"": 1}]}","{""E"": 382.2085110062333, ""ch"": 0, ""infl"": 1.1578947368421055, ""rows"": [{""c"": 0.8, ""row"": 0, ""s"": 1}, {""c"": 0.8, ""row"": 1, ""s"": 1}]}",TRUE
-scope-values,q5a-lb-wilson,version,93.360,93.360,TRUE
+scope-values,q5a-lb-wilson,version,93.370,93.370,TRUE
 scope-values,q5a-lb-wilson,published total,379.7894736842106,379.7894736842106,TRUE
 scope-values,q5a-lb-wilson,status,ok,ok,TRUE
 scope-values,q5a-lb-wilson,status reason codes,,,TRUE
 scope-values,q5a-lb-wilson,Total Cohort card,380,380,TRUE
 scope-values,q5a-lb-wilson,step and page errors,,,TRUE
-scope-values,q5a-lb-wilson,methods paragraph (white space collapsed; without the planning-interval clause),"To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the referenc ... [3972 characters]","To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the referenc ... [3972 characters]",TRUE
+scope-values,q5a-lb-wilson,methods paragraph (white space collapsed; without the planning-interval clause),"To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the referenc ... [4151 characters]","To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the referenc ... [4151 characters]",TRUE
 scope-values,q5a-lb-wilson,Active formula (white space collapsed),"n_TP = max(30, min{ n : P(L(X, n) ≥ p_min = 0.9 | Se = 0.95) ≥ 0.80 }) [Wilson score lower limit = one-sided score test  ... [1077 characters]","n_TP = max(30, min{ n : P(L(X, n) ≥ p_min = 0.9 | Se = 0.95) ≥ 0.80 }) [Wilson score lower limit = one-sided score test  ... [1077 characters]",TRUE
 scope-values,q5a-lb-wilson,lower-limit design,"{""allocation"": 164, ""alpha"": 0.050000000000000044, ""bindingRow"": ""all-classes"", ""n"": 164, ""nNeg"": 164, ""nTotal"": 328, ""n ... [1061 characters]","{""allocation"": 164, ""alpha"": 0.050000000000000044, ""bindingRow"": ""all-classes"", ""n"": 164, ""nNeg"": 164, ""nTotal"": 328, ""n ... [1061 characters]",TRUE
-scope-values,q5b-lb-exact,version,93.360,93.360,TRUE
+scope-values,q5b-lb-exact,version,93.370,93.370,TRUE
 scope-values,q5b-lb-exact,published total,414.52631578947376,414.52631578947376,TRUE
 scope-values,q5b-lb-exact,status,ok,ok,TRUE
 scope-values,q5b-lb-exact,status reason codes,,,TRUE
 scope-values,q5b-lb-exact,Total Cohort card,416,416,TRUE
 scope-values,q5b-lb-exact,step and page errors,,,TRUE
-scope-values,q5b-lb-exact,methods paragraph (white space collapsed; without the planning-interval clause),"To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the referenc ... [3951 characters]","To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the referenc ... [3951 characters]",TRUE
+scope-values,q5b-lb-exact,methods paragraph (white space collapsed; without the planning-interval clause),"To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the referenc ... [4130 characters]","To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the referenc ... [4130 characters]",TRUE
 scope-values,q5b-lb-exact,Active formula (white space collapsed),"n_TP = max(30, min{ n : P(L(X, n) ≥ p_min = 0.9 | Se = 0.95) ≥ 0.80 }) [exact Clopper-Pearson lower limit = exact one-si ... [1225 characters]","n_TP = max(30, min{ n : P(L(X, n) ≥ p_min = 0.9 | Se = 0.95) ≥ 0.80 }) [exact Clopper-Pearson lower limit = exact one-si ... [1225 characters]",TRUE
 scope-values,q5b-lb-exact,lower-limit design,"{""allocation"": 179, ""alpha"": 0.050000000000000044, ""bindingRow"": ""all-classes"", ""n"": 179, ""nNeg"": 179, ""nTotal"": 358, ""n ... [1068 characters]","{""allocation"": 179, ""alpha"": 0.050000000000000044, ""bindingRow"": ""all-classes"", ""n"": 179, ""nNeg"": 179, ""nTotal"": 358, ""n ... [1068 characters]",TRUE
-scope-values,q5c-lb-exact-0.85-power90,version,93.360,93.360,TRUE
+scope-values,q5c-lb-exact-0.85-power90,version,93.370,93.370,TRUE
 scope-values,q5c-lb-exact-0.85-power90,published total,421.47368421052636,421.47368421052636,TRUE
 scope-values,q5c-lb-exact-0.85-power90,status,ok,ok,TRUE
 scope-values,q5c-lb-exact-0.85-power90,status reason codes,,,TRUE
 scope-values,q5c-lb-exact-0.85-power90,Total Cohort card,422,422,TRUE
 scope-values,q5c-lb-exact-0.85-power90,step and page errors,,,TRUE
-scope-values,q5c-lb-exact-0.85-power90,methods paragraph (white space collapsed; without the planning-interval clause),"To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the referenc ... [3952 characters]","To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the referenc ... [3952 characters]",TRUE
+scope-values,q5c-lb-exact-0.85-power90,methods paragraph (white space collapsed; without the planning-interval clause),"To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the referenc ... [4131 characters]","To validate the artificial intelligence (AI) classifier, an autonomous single-label classification, against the referenc ... [4131 characters]",TRUE
 scope-values,q5c-lb-exact-0.85-power90,Active formula (white space collapsed),"n_TP = max(30, min{ n : P(L(X, n) ≥ p_min = 0.85 | Se = 0.92) ≥ 0.90 }) [exact Clopper-Pearson lower limit = exact one-s ... [1096 characters]","n_TP = max(30, min{ n : P(L(X, n) ≥ p_min = 0.85 | Se = 0.92) ≥ 0.90 }) [exact Clopper-Pearson lower limit = exact one-s ... [1096 characters]",TRUE
 scope-values,q5c-lb-exact-0.85-power90,lower-limit design,"{""allocation"": 182, ""alpha"": 0.050000000000000044, ""bindingRow"": ""all-classes"", ""n"": 182, ""nNeg"": 182, ""nTotal"": 364, ""n ... [1063 characters]","{""allocation"": 182, ""alpha"": 0.050000000000000044, ""bindingRow"": ""all-classes"", ""n"": 182, ""nNeg"": 182, ""nTotal"": 364, ""n ... [1063 characters]",TRUE
-scope-values,q6a-mcnemar-default,version,93.360,93.360,TRUE
+scope-values,q6a-mcnemar-default,version,93.370,93.370,TRUE
 scope-values,q6a-mcnemar-default,published total,2437,2437,TRUE
 scope-values,q6a-mcnemar-default,status,ok,ok,TRUE
 scope-values,q6a-mcnemar-default,status reason codes,,,TRUE
 scope-values,q6a-mcnemar-default,Total Cohort card,"2,437","2,437",TRUE
 scope-values,q6a-mcnemar-default,step and page errors,,,TRUE
-scope-values,q6a-mcnemar-default,methods paragraph (white space collapsed; without the planning-interval clause),To evaluate whether adding the artificial intelligence (AI) risk-stratification model improves time-to-event risk strati ... [1441 characters],To evaluate whether adding the artificial intelligence (AI) risk-stratification model improves time-to-event risk strati ... [1441 characters],TRUE
-scope-values,q6a-mcnemar-default,Active formula (white space collapsed),McNemar 1947 paired test; sample size from the normal approximation of its conditional binomial test (two-sided):N_patie ... [1112 characters],McNemar 1947 paired test; sample size from the normal approximation of its conditional binomial test (two-sided):N_patie ... [1112 characters],TRUE
-scope-values,q6a-mcnemar-default,prognostic reader design,"{""C_aided"": 0.2, ""C_unaided"": 0, ""D_discordant_expected"": 463, ""D_events"": 463, ""N_patients"": 2437, ""N_patients_evaluabl ... [829 characters]","{""C_aided"": 0.2, ""C_unaided"": 0, ""D_discordant_expected"": 463, ""D_events"": 463, ""N_patients"": 2437, ""N_patients_evaluabl ... [829 characters]",TRUE
-scope-values,q6b-mcnemar-pdisc0.10-d0.25-power80,version,93.360,93.360,TRUE
+scope-values,q6a-mcnemar-default,methods paragraph (white space collapsed; without the planning-interval clause),To evaluate whether adding the artificial intelligence (AI) risk-stratification model improves time-to-event risk strati ... [1587 characters],To evaluate whether adding the artificial intelligence (AI) risk-stratification model improves time-to-event risk strati ... [1587 characters],TRUE
+scope-values,q6a-mcnemar-default,Active formula (white space collapsed),McNemar 1947 paired test; sample size from the normal approximation of its conditional binomial test (two-sided):N_patie ... [1175 characters],McNemar 1947 paired test; sample size from the normal approximation of its conditional binomial test (two-sided):N_patie ... [1175 characters],TRUE
+scope-values,q6a-mcnemar-default,prognostic reader design,"{""C_aided"": 0.2, ""C_unaided"": 0, ""D_discordant_expected"": 463, ""D_events"": 463, ""N_patients"": 2437, ""N_patients_evaluabl ... [817 characters]","{""C_aided"": 0.2, ""C_unaided"": 0, ""D_discordant_expected"": 463, ""D_events"": 463, ""N_patients"": 2437, ""N_patients_evaluabl ... [817 characters]",TRUE
+scope-values,q6b-mcnemar-pdisc0.10-d0.25-power80,version,93.370,93.370,TRUE
 scope-values,q6b-mcnemar-pdisc0.10-d0.25-power80,published total,1297,1297,TRUE
 scope-values,q6b-mcnemar-pdisc0.10-d0.25-power80,status,ok,ok,TRUE
 scope-values,q6b-mcnemar-pdisc0.10-d0.25-power80,status reason codes,,,TRUE
 scope-values,q6b-mcnemar-pdisc0.10-d0.25-power80,Total Cohort card,"1,297","1,297",TRUE
 scope-values,q6b-mcnemar-pdisc0.10-d0.25-power80,step and page errors,,,TRUE
-scope-values,q6b-mcnemar-pdisc0.10-d0.25-power80,methods paragraph (white space collapsed; without the planning-interval clause),To evaluate whether adding the artificial intelligence (AI) risk-stratification model improves time-to-event risk strati ... [1442 characters],To evaluate whether adding the artificial intelligence (AI) risk-stratification model improves time-to-event risk strati ... [1442 characters],TRUE
-scope-values,q6b-mcnemar-pdisc0.10-d0.25-power80,Active formula (white space collapsed),McNemar 1947 paired test; sample size from the normal approximation of its conditional binomial test (two-sided):N_patie ... [1110 characters],McNemar 1947 paired test; sample size from the normal approximation of its conditional binomial test (two-sided):N_patie ... [1110 characters],TRUE
-scope-values,q6b-mcnemar-pdisc0.10-d0.25-power80,prognostic reader design,"{""C_aided"": 0.1, ""C_unaided"": 0, ""D_discordant_expected"": 124, ""D_events"": 124, ""N_patients"": 1297, ""N_patients_evaluabl ... [846 characters]","{""C_aided"": 0.1, ""C_unaided"": 0, ""D_discordant_expected"": 124, ""D_events"": 124, ""N_patients"": 1297, ""N_patients_evaluabl ... [846 characters]",TRUE
-scope-values,q6c-mcnemar-pdisc0.30-d0.30,version,93.360,93.360,TRUE
+scope-values,q6b-mcnemar-pdisc0.10-d0.25-power80,methods paragraph (white space collapsed; without the planning-interval clause),To evaluate whether adding the artificial intelligence (AI) risk-stratification model improves time-to-event risk strati ... [1588 characters],To evaluate whether adding the artificial intelligence (AI) risk-stratification model improves time-to-event risk strati ... [1588 characters],TRUE
+scope-values,q6b-mcnemar-pdisc0.10-d0.25-power80,Active formula (white space collapsed),McNemar 1947 paired test; sample size from the normal approximation of its conditional binomial test (two-sided):N_patie ... [1173 characters],McNemar 1947 paired test; sample size from the normal approximation of its conditional binomial test (two-sided):N_patie ... [1173 characters],TRUE
+scope-values,q6b-mcnemar-pdisc0.10-d0.25-power80,prognostic reader design,"{""C_aided"": 0.1, ""C_unaided"": 0, ""D_discordant_expected"": 124, ""D_events"": 124, ""N_patients"": 1297, ""N_patients_evaluabl ... [834 characters]","{""C_aided"": 0.1, ""C_unaided"": 0, ""D_discordant_expected"": 124, ""D_events"": 124, ""N_patients"": 1297, ""N_patients_evaluabl ... [834 characters]",TRUE
+scope-values,q6c-mcnemar-pdisc0.30-d0.30,version,93.370,93.370,TRUE
 scope-values,q6c-mcnemar-pdisc0.30-d0.30,published total,396,396,TRUE
 scope-values,q6c-mcnemar-pdisc0.30-d0.30,status,ok,ok,TRUE
 scope-values,q6c-mcnemar-pdisc0.30-d0.30,status reason codes,,,TRUE
 scope-values,q6c-mcnemar-pdisc0.30-d0.30,Total Cohort card,396,396,TRUE
 scope-values,q6c-mcnemar-pdisc0.30-d0.30,step and page errors,,,TRUE
-scope-values,q6c-mcnemar-pdisc0.30-d0.30,methods paragraph (white space collapsed; without the planning-interval clause),To evaluate whether adding the artificial intelligence (AI) risk-stratification model improves time-to-event risk strati ... [1436 characters],To evaluate whether adding the artificial intelligence (AI) risk-stratification model improves time-to-event risk strati ... [1436 characters],TRUE
-scope-values,q6c-mcnemar-pdisc0.30-d0.30,Active formula (white space collapsed),McNemar 1947 paired test; sample size from the normal approximation of its conditional binomial test (two-sided):N_patie ... [1097 characters],McNemar 1947 paired test; sample size from the normal approximation of its conditional binomial test (two-sided):N_patie ... [1097 characters],TRUE
-scope-values,q6c-mcnemar-pdisc0.30-d0.30,prognostic reader design,"{""C_aided"": 0.3, ""C_unaided"": 0, ""D_discordant_expected"": 113, ""D_events"": 113, ""N_patients"": 396, ""N_patients_evaluable ... [825 characters]","{""C_aided"": 0.3, ""C_unaided"": 0, ""D_discordant_expected"": 113, ""D_events"": 113, ""N_patients"": 396, ""N_patients_evaluable ... [825 characters]",TRUE
-scope-values,q6d-hybrid-mcnemar-fda,version,93.360,93.360,TRUE
+scope-values,q6c-mcnemar-pdisc0.30-d0.30,methods paragraph (white space collapsed; without the planning-interval clause),To evaluate whether adding the artificial intelligence (AI) risk-stratification model improves time-to-event risk strati ... [1582 characters],To evaluate whether adding the artificial intelligence (AI) risk-stratification model improves time-to-event risk strati ... [1582 characters],TRUE
+scope-values,q6c-mcnemar-pdisc0.30-d0.30,Active formula (white space collapsed),McNemar 1947 paired test; sample size from the normal approximation of its conditional binomial test (two-sided):N_patie ... [1160 characters],McNemar 1947 paired test; sample size from the normal approximation of its conditional binomial test (two-sided):N_patie ... [1160 characters],TRUE
+scope-values,q6c-mcnemar-pdisc0.30-d0.30,prognostic reader design,"{""C_aided"": 0.3, ""C_unaided"": 0, ""D_discordant_expected"": 113, ""D_events"": 113, ""N_patients"": 396, ""N_patients_evaluable ... [813 characters]","{""C_aided"": 0.3, ""C_unaided"": 0, ""D_discordant_expected"": 113, ""D_events"": 113, ""N_patients"": 396, ""N_patients_evaluable ... [813 characters]",TRUE
+scope-values,q6d-hybrid-mcnemar-fda,version,93.370,93.370,TRUE
 scope-values,q6d-hybrid-mcnemar-fda,published total,16557,16557,TRUE
 scope-values,q6d-hybrid-mcnemar-fda,status,ok,ok,TRUE
 scope-values,q6d-hybrid-mcnemar-fda,status reason codes,,,TRUE
 scope-values,q6d-hybrid-mcnemar-fda,Total Cohort card,"16,557","16,557",TRUE
 scope-values,q6d-hybrid-mcnemar-fda,step and page errors,,,TRUE
-scope-values,q6d-hybrid-mcnemar-fda,methods paragraph (white space collapsed; without the planning-interval clause),To size a hybrid deferral workflow in which the artificial intelligence (AI) risk-stratification model handles a fractio ... [8417 characters],To size a hybrid deferral workflow in which the artificial intelligence (AI) risk-stratification model handles a fractio ... [8417 characters],TRUE
-scope-values,q6d-hybrid-mcnemar-fda,Active formula (white space collapsed),"Prognostic + Hybrid mode, management-decision endpoint (enriched study sampling; natural workflow routing):Autonomous ar ... [1627 characters]","Prognostic + Hybrid mode, management-decision endpoint (enriched study sampling; natural workflow routing):Autonomous ar ... [1627 characters]",TRUE
+scope-values,q6d-hybrid-mcnemar-fda,methods paragraph (white space collapsed; without the planning-interval clause),To size a hybrid deferral workflow in which the artificial intelligence (AI) risk-stratification model handles a fractio ... [8563 characters],To size a hybrid deferral workflow in which the artificial intelligence (AI) risk-stratification model handles a fractio ... [8563 characters],TRUE
+scope-values,q6d-hybrid-mcnemar-fda,Active formula (white space collapsed),"Prognostic + Hybrid mode, management-decision endpoint (enriched study sampling; natural workflow routing):Autonomous ar ... [1696 characters]","Prognostic + Hybrid mode, management-decision endpoint (enriched study sampling; natural workflow routing):Autonomous ar ... [1696 characters]",TRUE
 scope-values,q6d-hybrid-mcnemar-fda,Hybrid management decision: reader claim,"{""D_discordant_expected"": 548, ""N_auto_part"": 16557, ""N_cohort_reader"": 5760, ""N_eval"": 2736, ""N_reader"": 2880, ""Qbar"":  ... [292 characters]","{""D_discordant_expected"": 548, ""N_auto_part"": 16557, ""N_cohort_reader"": 5760, ""N_eval"": 2736, ""N_reader"": 2880, ""Qbar"":  ... [292 characters]",TRUE
-scope-values,q6e-hybrid-mcnemar-cap,version,93.360,93.360,TRUE
+scope-values,q6e-hybrid-mcnemar-cap,version,93.370,93.370,TRUE
 scope-values,q6e-hybrid-mcnemar-cap,published total,10011,10011,TRUE
 scope-values,q6e-hybrid-mcnemar-cap,status,ok,ok,TRUE
 scope-values,q6e-hybrid-mcnemar-cap,status reason codes,,,TRUE
 scope-values,q6e-hybrid-mcnemar-cap,Total Cohort card,"10,011","10,011",TRUE
 scope-values,q6e-hybrid-mcnemar-cap,step and page errors,,,TRUE
-scope-values,q6e-hybrid-mcnemar-cap,methods paragraph (white space collapsed; without the planning-interval clause),To size a hybrid deferral workflow in which the artificial intelligence (AI) risk-stratification model handles a fractio ... [7174 characters],To size a hybrid deferral workflow in which the artificial intelligence (AI) risk-stratification model handles a fractio ... [7174 characters],TRUE
-scope-values,q6e-hybrid-mcnemar-cap,Active formula (white space collapsed),"Prognostic + Hybrid mode, management-decision endpoint (enriched study sampling; natural workflow routing):Autonomous ar ... [1626 characters]","Prognostic + Hybrid mode, management-decision endpoint (enriched study sampling; natural workflow routing):Autonomous ar ... [1626 characters]",TRUE
+scope-values,q6e-hybrid-mcnemar-cap,methods paragraph (white space collapsed; without the planning-interval clause),To size a hybrid deferral workflow in which the artificial intelligence (AI) risk-stratification model handles a fractio ... [7320 characters],To size a hybrid deferral workflow in which the artificial intelligence (AI) risk-stratification model handles a fractio ... [7320 characters],TRUE
+scope-values,q6e-hybrid-mcnemar-cap,Active formula (white space collapsed),"Prognostic + Hybrid mode, management-decision endpoint (enriched study sampling; natural workflow routing):Autonomous ar ... [1695 characters]","Prognostic + Hybrid mode, management-decision endpoint (enriched study sampling; natural workflow routing):Autonomous ar ... [1695 characters]",TRUE
 scope-values,q6e-hybrid-mcnemar-cap,Hybrid management decision: reader claim,"{""D_discordant_expected"": 420, ""N_auto_part"": 10011, ""N_cohort_reader"": 4422, ""N_eval"": 2100, ""N_reader"": 2211, ""Qbar"":  ... [292 characters]","{""D_discordant_expected"": 420, ""N_auto_part"": 10011, ""N_cohort_reader"": 4422, ""N_eval"": 2100, ""N_reader"": 2211, ""Qbar"":  ... [292 characters]",TRUE
-scope-values,q6f-hybrid-mcnemar-fda-holm-stored,version,93.360,93.360,TRUE
+scope-values,q6f-hybrid-mcnemar-fda-holm-stored,version,93.370,93.370,TRUE
 scope-values,q6f-hybrid-mcnemar-fda-holm-stored,published total,16557,16557,TRUE
 scope-values,q6f-hybrid-mcnemar-fda-holm-stored,status,ok,ok,TRUE
 scope-values,q6f-hybrid-mcnemar-fda-holm-stored,status reason codes,,,TRUE
 scope-values,q6f-hybrid-mcnemar-fda-holm-stored,Total Cohort card,"16,557","16,557",TRUE
 scope-values,q6f-hybrid-mcnemar-fda-holm-stored,step and page errors,,,TRUE
-scope-values,q6f-hybrid-mcnemar-fda-holm-stored,methods paragraph (white space collapsed; without the planning-interval clause),To size a hybrid deferral workflow in which the artificial intelligence (AI) risk-stratification model handles a fractio ... [8417 characters],To size a hybrid deferral workflow in which the artificial intelligence (AI) risk-stratification model handles a fractio ... [8417 characters],TRUE
-scope-values,q6f-hybrid-mcnemar-fda-holm-stored,Active formula (white space collapsed),"Prognostic + Hybrid mode, management-decision endpoint (enriched study sampling; natural workflow routing):Autonomous ar ... [1627 characters]","Prognostic + Hybrid mode, management-decision endpoint (enriched study sampling; natural workflow routing):Autonomous ar ... [1627 characters]",TRUE
+scope-values,q6f-hybrid-mcnemar-fda-holm-stored,methods paragraph (white space collapsed; without the planning-interval clause),To size a hybrid deferral workflow in which the artificial intelligence (AI) risk-stratification model handles a fractio ... [8563 characters],To size a hybrid deferral workflow in which the artificial intelligence (AI) risk-stratification model handles a fractio ... [8563 characters],TRUE
+scope-values,q6f-hybrid-mcnemar-fda-holm-stored,Active formula (white space collapsed),"Prognostic + Hybrid mode, management-decision endpoint (enriched study sampling; natural workflow routing):Autonomous ar ... [1696 characters]","Prognostic + Hybrid mode, management-decision endpoint (enriched study sampling; natural workflow routing):Autonomous ar ... [1696 characters]",TRUE
 scope-values,q6f-hybrid-mcnemar-fda-holm-stored,Hybrid management decision: reader claim,"{""D_discordant_expected"": 548, ""N_auto_part"": 16557, ""N_cohort_reader"": 5760, ""N_eval"": 2736, ""N_reader"": 2880, ""Qbar"":  ... [292 characters]","{""D_discordant_expected"": 548, ""N_auto_part"": 16557, ""N_cohort_reader"": 5760, ""N_eval"": 2736, ""N_reader"": 2880, ""Qbar"":  ... [292 characters]",TRUE
-scope-values,q6g-hybrid-mcnemar-cap-holm-stored,version,93.360,93.360,TRUE
+scope-values,q6g-hybrid-mcnemar-cap-holm-stored,version,93.370,93.370,TRUE
 scope-values,q6g-hybrid-mcnemar-cap-holm-stored,published total,10011,10011,TRUE
 scope-values,q6g-hybrid-mcnemar-cap-holm-stored,status,ok,ok,TRUE
 scope-values,q6g-hybrid-mcnemar-cap-holm-stored,status reason codes,,,TRUE
 scope-values,q6g-hybrid-mcnemar-cap-holm-stored,Total Cohort card,"10,011","10,011",TRUE
 scope-values,q6g-hybrid-mcnemar-cap-holm-stored,step and page errors,,,TRUE
-scope-values,q6g-hybrid-mcnemar-cap-holm-stored,methods paragraph (white space collapsed; without the planning-interval clause),To size a hybrid deferral workflow in which the artificial intelligence (AI) risk-stratification model handles a fractio ... [7174 characters],To size a hybrid deferral workflow in which the artificial intelligence (AI) risk-stratification model handles a fractio ... [7174 characters],TRUE
-scope-values,q6g-hybrid-mcnemar-cap-holm-stored,Active formula (white space collapsed),"Prognostic + Hybrid mode, management-decision endpoint (enriched study sampling; natural workflow routing):Autonomous ar ... [1626 characters]","Prognostic + Hybrid mode, management-decision endpoint (enriched study sampling; natural workflow routing):Autonomous ar ... [1626 characters]",TRUE
+scope-values,q6g-hybrid-mcnemar-cap-holm-stored,methods paragraph (white space collapsed; without the planning-interval clause),To size a hybrid deferral workflow in which the artificial intelligence (AI) risk-stratification model handles a fractio ... [7320 characters],To size a hybrid deferral workflow in which the artificial intelligence (AI) risk-stratification model handles a fractio ... [7320 characters],TRUE
+scope-values,q6g-hybrid-mcnemar-cap-holm-stored,Active formula (white space collapsed),"Prognostic + Hybrid mode, management-decision endpoint (enriched study sampling; natural workflow routing):Autonomous ar ... [1695 characters]","Prognostic + Hybrid mode, management-decision endpoint (enriched study sampling; natural workflow routing):Autonomous ar ... [1695 characters]",TRUE
 scope-values,q6g-hybrid-mcnemar-cap-holm-stored,Hybrid management decision: reader claim,"{""D_discordant_expected"": 420, ""N_auto_part"": 10011, ""N_cohort_reader"": 4422, ""N_eval"": 2100, ""N_reader"": 2211, ""Qbar"":  ... [292 characters]","{""D_discordant_expected"": 420, ""N_auto_part"": 10011, ""N_cohort_reader"": 4422, ""N_eval"": 2100, ""N_reader"": 2211, ""Qbar"":  ... [292 characters]",TRUE
-scope-values,q7a-idi-one-stratum,version,93.360,93.360,TRUE
+scope-values,q7a-idi-one-stratum,version,93.370,93.370,TRUE
 scope-values,q7a-idi-one-stratum,published total,1134,1134,TRUE
 scope-values,q7a-idi-one-stratum,status,ok,ok,TRUE
 scope-values,q7a-idi-one-stratum,status reason codes,,,TRUE
@@ -583,7 +583,7 @@ scope-values,q7a-idi-one-stratum,step and page errors,,,TRUE
 scope-values,q7a-idi-one-stratum,methods paragraph (white space collapsed; without the planning-interval clause),To evaluate whether adding the artificial intelligence (AI) risk-stratification model improves time-to-event risk strati ... [1387 characters],To evaluate whether adding the artificial intelligence (AI) risk-stratification model improves time-to-event risk strati ... [1387 characters],TRUE
 scope-values,q7a-idi-one-stratum,Active formula (white space collapsed),"V = SDΔp,ev² / q + SDΔp,nev² / m (per patient; q = πT(1 − c) = 0.183 × 0.900 = 0.1650 events and m = (1 − πT)(1 − c) = 0 ... [889 characters]","V = SDΔp,ev² / q + SDΔp,nev² / m (per patient; q = πT(1 − c) = 0.183 × 0.900 = 0.1650 events and m = (1 − πT)(1 − c) = 0 ... [889 characters]",TRUE
 scope-values,q7a-idi-one-stratum,prognostic reader design,"{""C_aided"": 0.02, ""C_unaided"": 0, ""D_events"": 178, ""N_patients"": 1134, ""N_patients_evaluable"": 1077, ""alpha_test"": 0.05, ... [753 characters]","{""C_aided"": 0.02, ""C_unaided"": 0, ""D_events"": 178, ""N_patients"": 1134, ""N_patients_evaluable"": 1077, ""alpha_test"": 0.05, ... [753 characters]",TRUE
-scope-values,q7b-idi-one-stratum-d0.03-power80,version,93.360,93.360,TRUE
+scope-values,q7b-idi-one-stratum-d0.03-power80,version,93.370,93.370,TRUE
 scope-values,q7b-idi-one-stratum-d0.03-power80,published total,377,377,TRUE
 scope-values,q7b-idi-one-stratum-d0.03-power80,status,ok,ok,TRUE
 scope-values,q7b-idi-one-stratum-d0.03-power80,status reason codes,,,TRUE
@@ -592,7 +592,7 @@ scope-values,q7b-idi-one-stratum-d0.03-power80,step and page errors,,,TRUE
 scope-values,q7b-idi-one-stratum-d0.03-power80,methods paragraph (white space collapsed; without the planning-interval clause),To evaluate whether adding the artificial intelligence (AI) risk-stratification model improves time-to-event risk strati ... [1381 characters],To evaluate whether adding the artificial intelligence (AI) risk-stratification model improves time-to-event risk strati ... [1381 characters],TRUE
 scope-values,q7b-idi-one-stratum-d0.03-power80,Active formula (white space collapsed),"V = SDΔp,ev² / q + SDΔp,nev² / m (per patient; q = πT(1 − c) = 0.183 × 0.900 = 0.1650 events and m = (1 − πT)(1 − c) = 0 ... [875 characters]","V = SDΔp,ev² / q + SDΔp,nev² / m (per patient; q = πT(1 − c) = 0.183 × 0.900 = 0.1650 events and m = (1 − πT)(1 − c) = 0 ... [875 characters]",TRUE
 scope-values,q7b-idi-one-stratum-d0.03-power80,prognostic reader design,"{""C_aided"": 0.03, ""C_unaided"": 0, ""D_events"": 60, ""N_patients"": 377, ""N_patients_evaluable"": 358, ""alpha_test"": 0.05, ""c ... [750 characters]","{""C_aided"": 0.03, ""C_unaided"": 0, ""D_events"": 60, ""N_patients"": 377, ""N_patients_evaluable"": 358, ""alpha_test"": 0.05, ""c ... [750 characters]",TRUE
-scope-values,q7c-nri-one-stratum,version,93.360,93.360,TRUE
+scope-values,q7c-nri-one-stratum,version,93.370,93.370,TRUE
 scope-values,q7c-nri-one-stratum,published total,1973,1973,TRUE
 scope-values,q7c-nri-one-stratum,status,ok,ok,TRUE
 scope-values,q7c-nri-one-stratum,status reason codes,,,TRUE
@@ -601,7 +601,7 @@ scope-values,q7c-nri-one-stratum,step and page errors,,,TRUE
 scope-values,q7c-nri-one-stratum,methods paragraph (white space collapsed; without the planning-interval clause),To evaluate whether adding the artificial intelligence (AI) risk-stratification model improves time-to-event risk strati ... [1455 characters],To evaluate whether adding the artificial intelligence (AI) risk-stratification model improves time-to-event risk strati ... [1455 characters],TRUE
 scope-values,q7c-nri-one-stratum,Active formula (white space collapsed),V0 = rev / q + rnev / m (per patient; q = πT(1 − c) = 0.183 × 0.900 = 0.1650 events and m = (1 − πT)(1 − c) = 0.7350 non ... [1102 characters],V0 = rev / q + rnev / m (per patient; q = πT(1 − c) = 0.183 × 0.900 = 0.1650 events and m = (1 − πT)(1 − c) = 0.7350 non ... [1102 characters],TRUE
 scope-values,q7c-nri-one-stratum,prognostic reader design,"{""C_aided"": 0.1, ""C_unaided"": 0, ""D_events"": 310, ""N_patients"": 1973, ""N_patients_evaluable"": 1874, ""alpha_test"": 0.05,  ... [803 characters]","{""C_aided"": 0.1, ""C_unaided"": 0, ""D_events"": 310, ""N_patients"": 1973, ""N_patients_evaluable"": 1874, ""alpha_test"": 0.05,  ... [803 characters]",TRUE
-scope-values,q7d-nri-one-stratum-d0.15-power80,version,93.360,93.360,TRUE
+scope-values,q7d-nri-one-stratum-d0.15-power80,version,93.370,93.370,TRUE
 scope-values,q7d-nri-one-stratum-d0.15-power80,published total,654,654,TRUE
 scope-values,q7d-nri-one-stratum-d0.15-power80,status,ok,ok,TRUE
 scope-values,q7d-nri-one-stratum-d0.15-power80,status reason codes,,,TRUE
@@ -610,7 +610,7 @@ scope-values,q7d-nri-one-stratum-d0.15-power80,step and page errors,,,TRUE
 scope-values,q7d-nri-one-stratum-d0.15-power80,methods paragraph (white space collapsed; without the planning-interval clause),To evaluate whether adding the artificial intelligence (AI) risk-stratification model improves time-to-event risk strati ... [1452 characters],To evaluate whether adding the artificial intelligence (AI) risk-stratification model improves time-to-event risk strati ... [1452 characters],TRUE
 scope-values,q7d-nri-one-stratum-d0.15-power80,Active formula (white space collapsed),V0 = rev / q + rnev / m (per patient; q = πT(1 − c) = 0.183 × 0.900 = 0.1650 events and m = (1 − πT)(1 − c) = 0.7350 non ... [1092 characters],V0 = rev / q + rnev / m (per patient; q = πT(1 − c) = 0.183 × 0.900 = 0.1650 events and m = (1 − πT)(1 − c) = 0.7350 non ... [1092 characters],TRUE
 scope-values,q7d-nri-one-stratum-d0.15-power80,prognostic reader design,"{""C_aided"": 0.15, ""C_unaided"": 0, ""D_events"": 103, ""N_patients"": 654, ""N_patients_evaluable"": 621, ""alpha_test"": 0.05, "" ... [804 characters]","{""C_aided"": 0.15, ""C_unaided"": 0, ""D_events"": 103, ""N_patients"": 654, ""N_patients_evaluable"": 621, ""alpha_test"": 0.05, "" ... [804 characters]",TRUE
-scope-values,q8a-three-class-fda,version,93.360,93.360,TRUE
+scope-values,q8a-three-class-fda,version,93.370,93.370,TRUE
 scope-values,q8a-three-class-fda,published total,1365.1578947368423,1365.1578947368423,TRUE
 scope-values,q8a-three-class-fda,status,ok,ok,TRUE
 scope-values,q8a-three-class-fda,status reason codes,,,TRUE
@@ -649,7 +649,7 @@ hybrid-identities,cap-gold cont-correlation page defaults,reader_power_method,ex
 hybrid-identities,cap-gold cont-correlation page defaults,sim,none/none,none/none,TRUE
 hybrid-identities,cap-gold cont-correlation page defaults,reasons,,,TRUE
 hybrid-identities,cap-gold cont-correlation page defaults,page_errors,,,TRUE
-hybrid-identities,cap-gold cont-correlation page defaults,version,93.360,93.360,TRUE
+hybrid-identities,cap-gold cont-correlation page defaults,version,93.370,93.370,TRUE
 hybrid-identities,cap-gold cont-correlation page defaults,q0_total_identical,true,true,TRUE
 hybrid-identities,cap-gold cont-correlation page defaults,q1_total_identical,true,true,TRUE
 hybrid-identities,cap-gold cont-correlation page defaults,q0_total_rounded_up,true,true,TRUE
@@ -693,7 +693,7 @@ hybrid-identities,cap-gold cont-segmented page defaults,reader_power_method,exac
 hybrid-identities,cap-gold cont-segmented page defaults,sim,none/none,none/none,TRUE
 hybrid-identities,cap-gold cont-segmented page defaults,reasons,,,TRUE
 hybrid-identities,cap-gold cont-segmented page defaults,page_errors,,,TRUE
-hybrid-identities,cap-gold cont-segmented page defaults,version,93.360,93.360,TRUE
+hybrid-identities,cap-gold cont-segmented page defaults,version,93.370,93.370,TRUE
 hybrid-identities,cap-gold cont-segmented page defaults,q0_total_identical,true,true,TRUE
 hybrid-identities,cap-gold cont-segmented page defaults,q1_total_identical,true,true,TRUE
 hybrid-identities,cap-gold cont-segmented page defaults,q0_total_rounded_up,true,true,TRUE
@@ -737,7 +737,7 @@ hybrid-identities,cap-gold cont-segmented unequal shares,reader_power_method,exa
 hybrid-identities,cap-gold cont-segmented unequal shares,sim,none/none,none/none,TRUE
 hybrid-identities,cap-gold cont-segmented unequal shares,reasons,,,TRUE
 hybrid-identities,cap-gold cont-segmented unequal shares,page_errors,,,TRUE
-hybrid-identities,cap-gold cont-segmented unequal shares,version,93.360,93.360,TRUE
+hybrid-identities,cap-gold cont-segmented unequal shares,version,93.370,93.370,TRUE
 hybrid-identities,cap-gold cont-segmented unequal shares,q0_total_identical,true,true,TRUE
 hybrid-identities,cap-gold cont-segmented unequal shares,q1_total_identical,true,true,TRUE
 hybrid-identities,cap-gold cont-segmented unequal shares,q0_total_rounded_up,true,true,TRUE
@@ -781,7 +781,7 @@ hybrid-identities,cap-gold multi page defaults,reader_power_method,exact/exact,e
 hybrid-identities,cap-gold multi page defaults,sim,none/none,none/none,TRUE
 hybrid-identities,cap-gold multi page defaults,reasons,,,TRUE
 hybrid-identities,cap-gold multi page defaults,page_errors,,,TRUE
-hybrid-identities,cap-gold multi page defaults,version,93.360,93.360,TRUE
+hybrid-identities,cap-gold multi page defaults,version,93.370,93.370,TRUE
 hybrid-identities,cap-gold multi page defaults,q0_total_identical,true,true,TRUE
 hybrid-identities,cap-gold multi page defaults,q1_total_identical,true,true,TRUE
 hybrid-identities,cap-gold multi page defaults,q0_total_rounded_up,true,true,TRUE
@@ -825,7 +825,7 @@ hybrid-identities,cap-gold multi unequal shares,reader_power_method,exact/exact,
 hybrid-identities,cap-gold multi unequal shares,sim,none/none,none/none,TRUE
 hybrid-identities,cap-gold multi unequal shares,reasons,,,TRUE
 hybrid-identities,cap-gold multi unequal shares,page_errors,,,TRUE
-hybrid-identities,cap-gold multi unequal shares,version,93.360,93.360,TRUE
+hybrid-identities,cap-gold multi unequal shares,version,93.370,93.370,TRUE
 hybrid-identities,cap-gold multi unequal shares,q0_total_identical,true,true,TRUE
 hybrid-identities,cap-gold multi unequal shares,q1_total_identical,true,true,TRUE
 hybrid-identities,cap-gold multi unequal shares,q0_total_rounded_up,true,true,TRUE
@@ -866,10 +866,10 @@ hybrid-identities,cap-gold ordinal page defaults,sampling_used,enriched/enriched
 hybrid-identities,cap-gold ordinal page defaults,style_used,cap-gold/cap-gold/cap-gold/cap-gold,cap-gold/cap-gold/cap-gold/cap-gold,TRUE
 hybrid-identities,cap-gold ordinal page defaults,correction_used,bonferroni/bonferroni/bonferroni/bonferroni,bonferroni/bonferroni/bonferroni/bonferroni,TRUE
 hybrid-identities,cap-gold ordinal page defaults,reader_power_method,exact/exact,exact/exact,TRUE
-hybrid-identities,cap-gold ordinal page defaults,sim,skip/skip,skip/skip,TRUE
+hybrid-identities,cap-gold ordinal page defaults,sim,ok/ok,ok/ok,TRUE
 hybrid-identities,cap-gold ordinal page defaults,reasons,,,TRUE
 hybrid-identities,cap-gold ordinal page defaults,page_errors,,,TRUE
-hybrid-identities,cap-gold ordinal page defaults,version,93.360,93.360,TRUE
+hybrid-identities,cap-gold ordinal page defaults,version,93.370,93.370,TRUE
 hybrid-identities,cap-gold ordinal page defaults,q0_total_identical,true,true,TRUE
 hybrid-identities,cap-gold ordinal page defaults,q1_total_identical,true,true,TRUE
 hybrid-identities,cap-gold ordinal page defaults,q0_total_rounded_up,true,true,TRUE
@@ -910,10 +910,10 @@ hybrid-identities,cap-gold ordinal unequal shares,sampling_used,enriched/enriche
 hybrid-identities,cap-gold ordinal unequal shares,style_used,cap-gold/cap-gold/cap-gold/cap-gold,cap-gold/cap-gold/cap-gold/cap-gold,TRUE
 hybrid-identities,cap-gold ordinal unequal shares,correction_used,bonferroni/bonferroni/bonferroni/bonferroni,bonferroni/bonferroni/bonferroni/bonferroni,TRUE
 hybrid-identities,cap-gold ordinal unequal shares,reader_power_method,exact/exact,exact/exact,TRUE
-hybrid-identities,cap-gold ordinal unequal shares,sim,skip/skip,skip/skip,TRUE
+hybrid-identities,cap-gold ordinal unequal shares,sim,ok/ok,ok/ok,TRUE
 hybrid-identities,cap-gold ordinal unequal shares,reasons,,,TRUE
 hybrid-identities,cap-gold ordinal unequal shares,page_errors,,,TRUE
-hybrid-identities,cap-gold ordinal unequal shares,version,93.360,93.360,TRUE
+hybrid-identities,cap-gold ordinal unequal shares,version,93.370,93.370,TRUE
 hybrid-identities,cap-gold ordinal unequal shares,q0_total_identical,true,true,TRUE
 hybrid-identities,cap-gold ordinal unequal shares,q1_total_identical,true,true,TRUE
 hybrid-identities,cap-gold ordinal unequal shares,q0_total_rounded_up,true,true,TRUE
@@ -957,7 +957,7 @@ hybrid-identities,cap-gold prognostic-time-to-event page defaults,reader_power_m
 hybrid-identities,cap-gold prognostic-time-to-event page defaults,sim,none/none,none/none,TRUE
 hybrid-identities,cap-gold prognostic-time-to-event page defaults,reasons,,,TRUE
 hybrid-identities,cap-gold prognostic-time-to-event page defaults,page_errors,,,TRUE
-hybrid-identities,cap-gold prognostic-time-to-event page defaults,version,93.360,93.360,TRUE
+hybrid-identities,cap-gold prognostic-time-to-event page defaults,version,93.370,93.370,TRUE
 hybrid-identities,cap-gold prognostic-time-to-event page defaults,q0_total_identical,true,true,TRUE
 hybrid-identities,cap-gold prognostic-time-to-event page defaults,q1_total_identical,true,true,TRUE
 hybrid-identities,cap-gold prognostic-time-to-event page defaults,q0_total_rounded_up,true,true,TRUE
@@ -1001,7 +1001,7 @@ hybrid-identities,cap-gold prognostic-time-to-event unequal shares,reader_power_
 hybrid-identities,cap-gold prognostic-time-to-event unequal shares,sim,none/none,none/none,TRUE
 hybrid-identities,cap-gold prognostic-time-to-event unequal shares,reasons,,,TRUE
 hybrid-identities,cap-gold prognostic-time-to-event unequal shares,page_errors,,,TRUE
-hybrid-identities,cap-gold prognostic-time-to-event unequal shares,version,93.360,93.360,TRUE
+hybrid-identities,cap-gold prognostic-time-to-event unequal shares,version,93.370,93.370,TRUE
 hybrid-identities,cap-gold prognostic-time-to-event unequal shares,q0_total_identical,true,true,TRUE
 hybrid-identities,cap-gold prognostic-time-to-event unequal shares,q1_total_identical,true,true,TRUE
 hybrid-identities,cap-gold prognostic-time-to-event unequal shares,q0_total_rounded_up,true,true,TRUE
@@ -1045,7 +1045,7 @@ hybrid-identities,cap-gold single page defaults,reader_power_method,exact/exact,
 hybrid-identities,cap-gold single page defaults,sim,none/none,none/none,TRUE
 hybrid-identities,cap-gold single page defaults,reasons,,,TRUE
 hybrid-identities,cap-gold single page defaults,page_errors,,,TRUE
-hybrid-identities,cap-gold single page defaults,version,93.360,93.360,TRUE
+hybrid-identities,cap-gold single page defaults,version,93.370,93.370,TRUE
 hybrid-identities,cap-gold single page defaults,q0_total_identical,true,true,TRUE
 hybrid-identities,cap-gold single page defaults,q1_total_identical,true,true,TRUE
 hybrid-identities,cap-gold single page defaults,q0_total_rounded_up,true,true,TRUE
@@ -1089,7 +1089,7 @@ hybrid-identities,"cap-gold single pre-assigned arms, page defaults",reader_powe
 hybrid-identities,"cap-gold single pre-assigned arms, page defaults",sim,none/none,none/none,TRUE
 hybrid-identities,"cap-gold single pre-assigned arms, page defaults",reasons,,,TRUE
 hybrid-identities,"cap-gold single pre-assigned arms, page defaults",page_errors,,,TRUE
-hybrid-identities,"cap-gold single pre-assigned arms, page defaults",version,93.360,93.360,TRUE
+hybrid-identities,"cap-gold single pre-assigned arms, page defaults",version,93.370,93.370,TRUE
 hybrid-identities,"cap-gold single pre-assigned arms, page defaults",q0_total_identical,true,true,TRUE
 hybrid-identities,"cap-gold single pre-assigned arms, page defaults",q1_total_identical,true,true,TRUE
 hybrid-identities,"cap-gold single pre-assigned arms, page defaults",q0_total_rounded_up,true,true,TRUE
@@ -1133,7 +1133,7 @@ hybrid-identities,"cap-gold single pre-assigned arms, unequal shares",reader_pow
 hybrid-identities,"cap-gold single pre-assigned arms, unequal shares",sim,none/none,none/none,TRUE
 hybrid-identities,"cap-gold single pre-assigned arms, unequal shares",reasons,,,TRUE
 hybrid-identities,"cap-gold single pre-assigned arms, unequal shares",page_errors,,,TRUE
-hybrid-identities,"cap-gold single pre-assigned arms, unequal shares",version,93.360,93.360,TRUE
+hybrid-identities,"cap-gold single pre-assigned arms, unequal shares",version,93.370,93.370,TRUE
 hybrid-identities,"cap-gold single pre-assigned arms, unequal shares",q0_total_identical,true,true,TRUE
 hybrid-identities,"cap-gold single pre-assigned arms, unequal shares",q1_total_identical,true,true,TRUE
 hybrid-identities,"cap-gold single pre-assigned arms, unequal shares",q0_total_rounded_up,true,true,TRUE
@@ -1177,7 +1177,7 @@ hybrid-identities,cap-gold single unequal shares,reader_power_method,exact/exact
 hybrid-identities,cap-gold single unequal shares,sim,none/none,none/none,TRUE
 hybrid-identities,cap-gold single unequal shares,reasons,,,TRUE
 hybrid-identities,cap-gold single unequal shares,page_errors,,,TRUE
-hybrid-identities,cap-gold single unequal shares,version,93.360,93.360,TRUE
+hybrid-identities,cap-gold single unequal shares,version,93.370,93.370,TRUE
 hybrid-identities,cap-gold single unequal shares,q0_total_identical,true,true,TRUE
 hybrid-identities,cap-gold single unequal shares,q1_total_identical,true,true,TRUE
 hybrid-identities,cap-gold single unequal shares,q0_total_rounded_up,true,true,TRUE
@@ -1221,7 +1221,7 @@ hybrid-identities,fda cont-correlation page defaults,reader_power_method,exact/e
 hybrid-identities,fda cont-correlation page defaults,sim,none/none,none/none,TRUE
 hybrid-identities,fda cont-correlation page defaults,reasons,,,TRUE
 hybrid-identities,fda cont-correlation page defaults,page_errors,,,TRUE
-hybrid-identities,fda cont-correlation page defaults,version,93.360,93.360,TRUE
+hybrid-identities,fda cont-correlation page defaults,version,93.370,93.370,TRUE
 hybrid-identities,fda cont-correlation page defaults,q0_total_identical,true,true,TRUE
 hybrid-identities,fda cont-correlation page defaults,q1_total_identical,true,true,TRUE
 hybrid-identities,fda cont-correlation page defaults,q0_total_rounded_up,true,true,TRUE
@@ -1265,7 +1265,7 @@ hybrid-identities,fda cont-segmented page defaults,reader_power_method,exact/exa
 hybrid-identities,fda cont-segmented page defaults,sim,none/none,none/none,TRUE
 hybrid-identities,fda cont-segmented page defaults,reasons,,,TRUE
 hybrid-identities,fda cont-segmented page defaults,page_errors,,,TRUE
-hybrid-identities,fda cont-segmented page defaults,version,93.360,93.360,TRUE
+hybrid-identities,fda cont-segmented page defaults,version,93.370,93.370,TRUE
 hybrid-identities,fda cont-segmented page defaults,q0_total_identical,true,true,TRUE
 hybrid-identities,fda cont-segmented page defaults,q1_total_identical,true,true,TRUE
 hybrid-identities,fda cont-segmented page defaults,q0_total_rounded_up,true,true,TRUE
@@ -1309,7 +1309,7 @@ hybrid-identities,fda cont-segmented unequal shares,reader_power_method,exact/ex
 hybrid-identities,fda cont-segmented unequal shares,sim,none/none,none/none,TRUE
 hybrid-identities,fda cont-segmented unequal shares,reasons,,,TRUE
 hybrid-identities,fda cont-segmented unequal shares,page_errors,,,TRUE
-hybrid-identities,fda cont-segmented unequal shares,version,93.360,93.360,TRUE
+hybrid-identities,fda cont-segmented unequal shares,version,93.370,93.370,TRUE
 hybrid-identities,fda cont-segmented unequal shares,q0_total_identical,true,true,TRUE
 hybrid-identities,fda cont-segmented unequal shares,q1_total_identical,true,true,TRUE
 hybrid-identities,fda cont-segmented unequal shares,q0_total_rounded_up,true,true,TRUE
@@ -1353,7 +1353,7 @@ hybrid-identities,fda multi page defaults,reader_power_method,exact/exact,exact/
 hybrid-identities,fda multi page defaults,sim,none/none,none/none,TRUE
 hybrid-identities,fda multi page defaults,reasons,,,TRUE
 hybrid-identities,fda multi page defaults,page_errors,,,TRUE
-hybrid-identities,fda multi page defaults,version,93.360,93.360,TRUE
+hybrid-identities,fda multi page defaults,version,93.370,93.370,TRUE
 hybrid-identities,fda multi page defaults,q0_total_identical,true,true,TRUE
 hybrid-identities,fda multi page defaults,q1_total_identical,true,true,TRUE
 hybrid-identities,fda multi page defaults,q0_total_rounded_up,true,true,TRUE
@@ -1397,7 +1397,7 @@ hybrid-identities,fda multi unequal shares,reader_power_method,exact/exact,exact
 hybrid-identities,fda multi unequal shares,sim,none/none,none/none,TRUE
 hybrid-identities,fda multi unequal shares,reasons,,,TRUE
 hybrid-identities,fda multi unequal shares,page_errors,,,TRUE
-hybrid-identities,fda multi unequal shares,version,93.360,93.360,TRUE
+hybrid-identities,fda multi unequal shares,version,93.370,93.370,TRUE
 hybrid-identities,fda multi unequal shares,q0_total_identical,true,true,TRUE
 hybrid-identities,fda multi unequal shares,q1_total_identical,true,true,TRUE
 hybrid-identities,fda multi unequal shares,q0_total_rounded_up,true,true,TRUE
@@ -1438,10 +1438,10 @@ hybrid-identities,fda ordinal page defaults,sampling_used,enriched/enriched/enri
 hybrid-identities,fda ordinal page defaults,style_used,fda/fda/fda/fda,fda/fda/fda/fda,TRUE
 hybrid-identities,fda ordinal page defaults,correction_used,bonferroni/bonferroni/bonferroni/bonferroni,bonferroni/bonferroni/bonferroni/bonferroni,TRUE
 hybrid-identities,fda ordinal page defaults,reader_power_method,exact/exact,exact/exact,TRUE
-hybrid-identities,fda ordinal page defaults,sim,skip/skip,skip/skip,TRUE
+hybrid-identities,fda ordinal page defaults,sim,ok/ok,ok/ok,TRUE
 hybrid-identities,fda ordinal page defaults,reasons,,,TRUE
 hybrid-identities,fda ordinal page defaults,page_errors,,,TRUE
-hybrid-identities,fda ordinal page defaults,version,93.360,93.360,TRUE
+hybrid-identities,fda ordinal page defaults,version,93.370,93.370,TRUE
 hybrid-identities,fda ordinal page defaults,q0_total_identical,true,true,TRUE
 hybrid-identities,fda ordinal page defaults,q1_total_identical,true,true,TRUE
 hybrid-identities,fda ordinal page defaults,q0_total_rounded_up,true,true,TRUE
@@ -1482,10 +1482,10 @@ hybrid-identities,fda ordinal unequal shares,sampling_used,enriched/enriched/enr
 hybrid-identities,fda ordinal unequal shares,style_used,fda/fda/fda/fda,fda/fda/fda/fda,TRUE
 hybrid-identities,fda ordinal unequal shares,correction_used,bonferroni/bonferroni/bonferroni/bonferroni,bonferroni/bonferroni/bonferroni/bonferroni,TRUE
 hybrid-identities,fda ordinal unequal shares,reader_power_method,exact/exact,exact/exact,TRUE
-hybrid-identities,fda ordinal unequal shares,sim,skip/skip,skip/skip,TRUE
+hybrid-identities,fda ordinal unequal shares,sim,ok/ok,ok/ok,TRUE
 hybrid-identities,fda ordinal unequal shares,reasons,,,TRUE
 hybrid-identities,fda ordinal unequal shares,page_errors,,,TRUE
-hybrid-identities,fda ordinal unequal shares,version,93.360,93.360,TRUE
+hybrid-identities,fda ordinal unequal shares,version,93.370,93.370,TRUE
 hybrid-identities,fda ordinal unequal shares,q0_total_identical,true,true,TRUE
 hybrid-identities,fda ordinal unequal shares,q1_total_identical,true,true,TRUE
 hybrid-identities,fda ordinal unequal shares,q0_total_rounded_up,true,true,TRUE
@@ -1529,7 +1529,7 @@ hybrid-identities,fda prognostic-time-to-event page defaults,reader_power_method
 hybrid-identities,fda prognostic-time-to-event page defaults,sim,none/none,none/none,TRUE
 hybrid-identities,fda prognostic-time-to-event page defaults,reasons,,,TRUE
 hybrid-identities,fda prognostic-time-to-event page defaults,page_errors,,,TRUE
-hybrid-identities,fda prognostic-time-to-event page defaults,version,93.360,93.360,TRUE
+hybrid-identities,fda prognostic-time-to-event page defaults,version,93.370,93.370,TRUE
 hybrid-identities,fda prognostic-time-to-event page defaults,q0_total_identical,true,true,TRUE
 hybrid-identities,fda prognostic-time-to-event page defaults,q1_total_identical,true,true,TRUE
 hybrid-identities,fda prognostic-time-to-event page defaults,q0_total_rounded_up,true,true,TRUE
@@ -1573,7 +1573,7 @@ hybrid-identities,fda prognostic-time-to-event unequal shares,reader_power_metho
 hybrid-identities,fda prognostic-time-to-event unequal shares,sim,none/none,none/none,TRUE
 hybrid-identities,fda prognostic-time-to-event unequal shares,reasons,,,TRUE
 hybrid-identities,fda prognostic-time-to-event unequal shares,page_errors,,,TRUE
-hybrid-identities,fda prognostic-time-to-event unequal shares,version,93.360,93.360,TRUE
+hybrid-identities,fda prognostic-time-to-event unequal shares,version,93.370,93.370,TRUE
 hybrid-identities,fda prognostic-time-to-event unequal shares,q0_total_identical,true,true,TRUE
 hybrid-identities,fda prognostic-time-to-event unequal shares,q1_total_identical,true,true,TRUE
 hybrid-identities,fda prognostic-time-to-event unequal shares,q0_total_rounded_up,true,true,TRUE
@@ -1617,7 +1617,7 @@ hybrid-identities,fda single page defaults,reader_power_method,exact/exact,exact
 hybrid-identities,fda single page defaults,sim,none/none,none/none,TRUE
 hybrid-identities,fda single page defaults,reasons,,,TRUE
 hybrid-identities,fda single page defaults,page_errors,,,TRUE
-hybrid-identities,fda single page defaults,version,93.360,93.360,TRUE
+hybrid-identities,fda single page defaults,version,93.370,93.370,TRUE
 hybrid-identities,fda single page defaults,q0_total_identical,true,true,TRUE
 hybrid-identities,fda single page defaults,q1_total_identical,true,true,TRUE
 hybrid-identities,fda single page defaults,q0_total_rounded_up,true,true,TRUE
@@ -1661,7 +1661,7 @@ hybrid-identities,"fda single pre-assigned arms, page defaults",reader_power_met
 hybrid-identities,"fda single pre-assigned arms, page defaults",sim,none/none,none/none,TRUE
 hybrid-identities,"fda single pre-assigned arms, page defaults",reasons,,,TRUE
 hybrid-identities,"fda single pre-assigned arms, page defaults",page_errors,,,TRUE
-hybrid-identities,"fda single pre-assigned arms, page defaults",version,93.360,93.360,TRUE
+hybrid-identities,"fda single pre-assigned arms, page defaults",version,93.370,93.370,TRUE
 hybrid-identities,"fda single pre-assigned arms, page defaults",q0_total_identical,true,true,TRUE
 hybrid-identities,"fda single pre-assigned arms, page defaults",q1_total_identical,true,true,TRUE
 hybrid-identities,"fda single pre-assigned arms, page defaults",q0_total_rounded_up,true,true,TRUE
@@ -1705,7 +1705,7 @@ hybrid-identities,"fda single pre-assigned arms, unequal shares",reader_power_me
 hybrid-identities,"fda single pre-assigned arms, unequal shares",sim,none/none,none/none,TRUE
 hybrid-identities,"fda single pre-assigned arms, unequal shares",reasons,,,TRUE
 hybrid-identities,"fda single pre-assigned arms, unequal shares",page_errors,,,TRUE
-hybrid-identities,"fda single pre-assigned arms, unequal shares",version,93.360,93.360,TRUE
+hybrid-identities,"fda single pre-assigned arms, unequal shares",version,93.370,93.370,TRUE
 hybrid-identities,"fda single pre-assigned arms, unequal shares",q0_total_identical,true,true,TRUE
 hybrid-identities,"fda single pre-assigned arms, unequal shares",q1_total_identical,true,true,TRUE
 hybrid-identities,"fda single pre-assigned arms, unequal shares",q0_total_rounded_up,true,true,TRUE
@@ -1749,7 +1749,7 @@ hybrid-identities,fda single unequal shares,reader_power_method,exact/exact,exac
 hybrid-identities,fda single unequal shares,sim,none/none,none/none,TRUE
 hybrid-identities,fda single unequal shares,reasons,,,TRUE
 hybrid-identities,fda single unequal shares,page_errors,,,TRUE
-hybrid-identities,fda single unequal shares,version,93.360,93.360,TRUE
+hybrid-identities,fda single unequal shares,version,93.370,93.370,TRUE
 hybrid-identities,fda single unequal shares,q0_total_identical,true,true,TRUE
 hybrid-identities,fda single unequal shares,q1_total_identical,true,true,TRUE
 hybrid-identities,fda single unequal shares,q0_total_rounded_up,true,true,TRUE
@@ -1782,7 +1782,7 @@ hybrid-prognostic-corrections,"cap-gold, Assistive, as the page opens",reader_cl
 hybrid-prognostic-corrections,"cap-gold, Assistive, as the page opens",autonomous_part,,,TRUE
 hybrid-prognostic-corrections,"cap-gold, Assistive, as the page opens",strata,3,3,TRUE
 hybrid-prognostic-corrections,"cap-gold, Assistive, as the page opens",Q,0 0 0,0 0 0,TRUE
-hybrid-prognostic-corrections,"cap-gold, Assistive, as the page opens",version,93.360,93.360,TRUE
+hybrid-prognostic-corrections,"cap-gold, Assistive, as the page opens",version,93.370,93.370,TRUE
 hybrid-prognostic-corrections,"cap-gold, Assistive, as the page opens",page_errors,,,TRUE
 hybrid-prognostic-corrections,"cap-gold, Assistive, holm",style_requested,cap-gold,cap-gold,TRUE
 hybrid-prognostic-corrections,"cap-gold, Assistive, holm",design,Assistive,Assistive,TRUE
@@ -1803,7 +1803,7 @@ hybrid-prognostic-corrections,"cap-gold, Assistive, holm",reader_claim_N,,,TRUE
 hybrid-prognostic-corrections,"cap-gold, Assistive, holm",autonomous_part,,,TRUE
 hybrid-prognostic-corrections,"cap-gold, Assistive, holm",strata,3,3,TRUE
 hybrid-prognostic-corrections,"cap-gold, Assistive, holm",Q,0 0 0,0 0 0,TRUE
-hybrid-prognostic-corrections,"cap-gold, Assistive, holm",version,93.360,93.360,TRUE
+hybrid-prognostic-corrections,"cap-gold, Assistive, holm",version,93.370,93.370,TRUE
 hybrid-prognostic-corrections,"cap-gold, Assistive, holm",page_errors,,,TRUE
 hybrid-prognostic-corrections,"cap-gold, Autonomous, as the page opens",style_requested,cap-gold,cap-gold,TRUE
 hybrid-prognostic-corrections,"cap-gold, Autonomous, as the page opens",design,Autonomous,Autonomous,TRUE
@@ -1824,7 +1824,7 @@ hybrid-prognostic-corrections,"cap-gold, Autonomous, as the page opens",reader_c
 hybrid-prognostic-corrections,"cap-gold, Autonomous, as the page opens",autonomous_part,,,TRUE
 hybrid-prognostic-corrections,"cap-gold, Autonomous, as the page opens",strata,3,3,TRUE
 hybrid-prognostic-corrections,"cap-gold, Autonomous, as the page opens",Q,0 0 0,0 0 0,TRUE
-hybrid-prognostic-corrections,"cap-gold, Autonomous, as the page opens",version,93.360,93.360,TRUE
+hybrid-prognostic-corrections,"cap-gold, Autonomous, as the page opens",version,93.370,93.370,TRUE
 hybrid-prognostic-corrections,"cap-gold, Autonomous, as the page opens",page_errors,,,TRUE
 hybrid-prognostic-corrections,"cap-gold, Autonomous, holm",style_requested,cap-gold,cap-gold,TRUE
 hybrid-prognostic-corrections,"cap-gold, Autonomous, holm",design,Autonomous,Autonomous,TRUE
@@ -1845,7 +1845,7 @@ hybrid-prognostic-corrections,"cap-gold, Autonomous, holm",reader_claim_N,,,TRUE
 hybrid-prognostic-corrections,"cap-gold, Autonomous, holm",autonomous_part,,,TRUE
 hybrid-prognostic-corrections,"cap-gold, Autonomous, holm",strata,3,3,TRUE
 hybrid-prognostic-corrections,"cap-gold, Autonomous, holm",Q,0 0 0,0 0 0,TRUE
-hybrid-prognostic-corrections,"cap-gold, Autonomous, holm",version,93.360,93.360,TRUE
+hybrid-prognostic-corrections,"cap-gold, Autonomous, holm",version,93.370,93.370,TRUE
 hybrid-prognostic-corrections,"cap-gold, Autonomous, holm",page_errors,,,TRUE
 hybrid-prognostic-corrections,"cap-gold, Hybrid Q = 0, as the page opens",style_requested,cap-gold,cap-gold,TRUE
 hybrid-prognostic-corrections,"cap-gold, Hybrid Q = 0, as the page opens",design,Hybrid Q = 0,Hybrid Q = 0,TRUE
@@ -1866,7 +1866,7 @@ hybrid-prognostic-corrections,"cap-gold, Hybrid Q = 0, as the page opens",reader
 hybrid-prognostic-corrections,"cap-gold, Hybrid Q = 0, as the page opens",autonomous_part,,,TRUE
 hybrid-prognostic-corrections,"cap-gold, Hybrid Q = 0, as the page opens",strata,3,3,TRUE
 hybrid-prognostic-corrections,"cap-gold, Hybrid Q = 0, as the page opens",Q,0 0 0,0 0 0,TRUE
-hybrid-prognostic-corrections,"cap-gold, Hybrid Q = 0, as the page opens",version,93.360,93.360,TRUE
+hybrid-prognostic-corrections,"cap-gold, Hybrid Q = 0, as the page opens",version,93.370,93.370,TRUE
 hybrid-prognostic-corrections,"cap-gold, Hybrid Q = 0, as the page opens",page_errors,,,TRUE
 hybrid-prognostic-corrections,"cap-gold, Hybrid Q = 0, holm",style_requested,cap-gold,cap-gold,TRUE
 hybrid-prognostic-corrections,"cap-gold, Hybrid Q = 0, holm",design,Hybrid Q = 0,Hybrid Q = 0,TRUE
@@ -1887,7 +1887,7 @@ hybrid-prognostic-corrections,"cap-gold, Hybrid Q = 0, holm",reader_claim_N,,,TR
 hybrid-prognostic-corrections,"cap-gold, Hybrid Q = 0, holm",autonomous_part,,,TRUE
 hybrid-prognostic-corrections,"cap-gold, Hybrid Q = 0, holm",strata,3,3,TRUE
 hybrid-prognostic-corrections,"cap-gold, Hybrid Q = 0, holm",Q,0 0 0,0 0 0,TRUE
-hybrid-prognostic-corrections,"cap-gold, Hybrid Q = 0, holm",version,93.360,93.360,TRUE
+hybrid-prognostic-corrections,"cap-gold, Hybrid Q = 0, holm",version,93.370,93.370,TRUE
 hybrid-prognostic-corrections,"cap-gold, Hybrid Q = 0, holm",page_errors,,,TRUE
 hybrid-prognostic-corrections,"cap-gold, Hybrid Q = 1, as the page opens",style_requested,cap-gold,cap-gold,TRUE
 hybrid-prognostic-corrections,"cap-gold, Hybrid Q = 1, as the page opens",design,Hybrid Q = 1,Hybrid Q = 1,TRUE
@@ -1908,7 +1908,7 @@ hybrid-prognostic-corrections,"cap-gold, Hybrid Q = 1, as the page opens",reader
 hybrid-prognostic-corrections,"cap-gold, Hybrid Q = 1, as the page opens",autonomous_part,,,TRUE
 hybrid-prognostic-corrections,"cap-gold, Hybrid Q = 1, as the page opens",strata,3,3,TRUE
 hybrid-prognostic-corrections,"cap-gold, Hybrid Q = 1, as the page opens",Q,1 1 1,1 1 1,TRUE
-hybrid-prognostic-corrections,"cap-gold, Hybrid Q = 1, as the page opens",version,93.360,93.360,TRUE
+hybrid-prognostic-corrections,"cap-gold, Hybrid Q = 1, as the page opens",version,93.370,93.370,TRUE
 hybrid-prognostic-corrections,"cap-gold, Hybrid Q = 1, as the page opens",page_errors,,,TRUE
 hybrid-prognostic-corrections,"cap-gold, Hybrid Q = 1, holm",style_requested,cap-gold,cap-gold,TRUE
 hybrid-prognostic-corrections,"cap-gold, Hybrid Q = 1, holm",design,Hybrid Q = 1,Hybrid Q = 1,TRUE
@@ -1929,7 +1929,7 @@ hybrid-prognostic-corrections,"cap-gold, Hybrid Q = 1, holm",reader_claim_N,,,TR
 hybrid-prognostic-corrections,"cap-gold, Hybrid Q = 1, holm",autonomous_part,,,TRUE
 hybrid-prognostic-corrections,"cap-gold, Hybrid Q = 1, holm",strata,3,3,TRUE
 hybrid-prognostic-corrections,"cap-gold, Hybrid Q = 1, holm",Q,1 1 1,1 1 1,TRUE
-hybrid-prognostic-corrections,"cap-gold, Hybrid Q = 1, holm",version,93.360,93.360,TRUE
+hybrid-prognostic-corrections,"cap-gold, Hybrid Q = 1, holm",version,93.370,93.370,TRUE
 hybrid-prognostic-corrections,"cap-gold, Hybrid Q = 1, holm",page_errors,,,TRUE
 hybrid-prognostic-corrections,"cap-gold, Hybrid management decision, as the page opens",style_requested,cap-gold,cap-gold,TRUE
 hybrid-prognostic-corrections,"cap-gold, Hybrid management decision, as the page opens",design,Hybrid management decision,Hybrid management decision,TRUE
@@ -1950,7 +1950,7 @@ hybrid-prognostic-corrections,"cap-gold, Hybrid management decision, as the page
 hybrid-prognostic-corrections,"cap-gold, Hybrid management decision, as the page opens",autonomous_part,10011,10011,TRUE
 hybrid-prognostic-corrections,"cap-gold, Hybrid management decision, as the page opens",strata,3,3,TRUE
 hybrid-prognostic-corrections,"cap-gold, Hybrid management decision, as the page opens",Q,0.5 0.5 0.5,0.5 0.5 0.5,TRUE
-hybrid-prognostic-corrections,"cap-gold, Hybrid management decision, as the page opens",version,93.360,93.360,TRUE
+hybrid-prognostic-corrections,"cap-gold, Hybrid management decision, as the page opens",version,93.370,93.370,TRUE
 hybrid-prognostic-corrections,"cap-gold, Hybrid management decision, as the page opens",page_errors,,,TRUE
 hybrid-prognostic-corrections,"cap-gold, Hybrid management decision, holm",style_requested,cap-gold,cap-gold,TRUE
 hybrid-prognostic-corrections,"cap-gold, Hybrid management decision, holm",design,Hybrid management decision,Hybrid management decision,TRUE
@@ -1971,7 +1971,7 @@ hybrid-prognostic-corrections,"cap-gold, Hybrid management decision, holm",reade
 hybrid-prognostic-corrections,"cap-gold, Hybrid management decision, holm",autonomous_part,10011,10011,TRUE
 hybrid-prognostic-corrections,"cap-gold, Hybrid management decision, holm",strata,3,3,TRUE
 hybrid-prognostic-corrections,"cap-gold, Hybrid management decision, holm",Q,0.5 0.5 0.5,0.5 0.5 0.5,TRUE
-hybrid-prognostic-corrections,"cap-gold, Hybrid management decision, holm",version,93.360,93.360,TRUE
+hybrid-prognostic-corrections,"cap-gold, Hybrid management decision, holm",version,93.370,93.370,TRUE
 hybrid-prognostic-corrections,"cap-gold, Hybrid management decision, holm",page_errors,,,TRUE
 hybrid-prognostic-corrections,"fda, Assistive, as the page opens",style_requested,fda,fda,TRUE
 hybrid-prognostic-corrections,"fda, Assistive, as the page opens",design,Assistive,Assistive,TRUE
@@ -1992,7 +1992,7 @@ hybrid-prognostic-corrections,"fda, Assistive, as the page opens",reader_claim_N
 hybrid-prognostic-corrections,"fda, Assistive, as the page opens",autonomous_part,,,TRUE
 hybrid-prognostic-corrections,"fda, Assistive, as the page opens",strata,3,3,TRUE
 hybrid-prognostic-corrections,"fda, Assistive, as the page opens",Q,0 0 0,0 0 0,TRUE
-hybrid-prognostic-corrections,"fda, Assistive, as the page opens",version,93.360,93.360,TRUE
+hybrid-prognostic-corrections,"fda, Assistive, as the page opens",version,93.370,93.370,TRUE
 hybrid-prognostic-corrections,"fda, Assistive, as the page opens",page_errors,,,TRUE
 hybrid-prognostic-corrections,"fda, Assistive, holm",style_requested,fda,fda,TRUE
 hybrid-prognostic-corrections,"fda, Assistive, holm",design,Assistive,Assistive,TRUE
@@ -2013,7 +2013,7 @@ hybrid-prognostic-corrections,"fda, Assistive, holm",reader_claim_N,,,TRUE
 hybrid-prognostic-corrections,"fda, Assistive, holm",autonomous_part,,,TRUE
 hybrid-prognostic-corrections,"fda, Assistive, holm",strata,3,3,TRUE
 hybrid-prognostic-corrections,"fda, Assistive, holm",Q,0 0 0,0 0 0,TRUE
-hybrid-prognostic-corrections,"fda, Assistive, holm",version,93.360,93.360,TRUE
+hybrid-prognostic-corrections,"fda, Assistive, holm",version,93.370,93.370,TRUE
 hybrid-prognostic-corrections,"fda, Assistive, holm",page_errors,,,TRUE
 hybrid-prognostic-corrections,"fda, Autonomous, as the page opens",style_requested,fda,fda,TRUE
 hybrid-prognostic-corrections,"fda, Autonomous, as the page opens",design,Autonomous,Autonomous,TRUE
@@ -2034,7 +2034,7 @@ hybrid-prognostic-corrections,"fda, Autonomous, as the page opens",reader_claim_
 hybrid-prognostic-corrections,"fda, Autonomous, as the page opens",autonomous_part,,,TRUE
 hybrid-prognostic-corrections,"fda, Autonomous, as the page opens",strata,3,3,TRUE
 hybrid-prognostic-corrections,"fda, Autonomous, as the page opens",Q,0 0 0,0 0 0,TRUE
-hybrid-prognostic-corrections,"fda, Autonomous, as the page opens",version,93.360,93.360,TRUE
+hybrid-prognostic-corrections,"fda, Autonomous, as the page opens",version,93.370,93.370,TRUE
 hybrid-prognostic-corrections,"fda, Autonomous, as the page opens",page_errors,,,TRUE
 hybrid-prognostic-corrections,"fda, Autonomous, holm",style_requested,fda,fda,TRUE
 hybrid-prognostic-corrections,"fda, Autonomous, holm",design,Autonomous,Autonomous,TRUE
@@ -2055,7 +2055,7 @@ hybrid-prognostic-corrections,"fda, Autonomous, holm",reader_claim_N,,,TRUE
 hybrid-prognostic-corrections,"fda, Autonomous, holm",autonomous_part,,,TRUE
 hybrid-prognostic-corrections,"fda, Autonomous, holm",strata,3,3,TRUE
 hybrid-prognostic-corrections,"fda, Autonomous, holm",Q,0 0 0,0 0 0,TRUE
-hybrid-prognostic-corrections,"fda, Autonomous, holm",version,93.360,93.360,TRUE
+hybrid-prognostic-corrections,"fda, Autonomous, holm",version,93.370,93.370,TRUE
 hybrid-prognostic-corrections,"fda, Autonomous, holm",page_errors,,,TRUE
 hybrid-prognostic-corrections,"fda, Hybrid Q = 0, as the page opens",style_requested,fda,fda,TRUE
 hybrid-prognostic-corrections,"fda, Hybrid Q = 0, as the page opens",design,Hybrid Q = 0,Hybrid Q = 0,TRUE
@@ -2076,7 +2076,7 @@ hybrid-prognostic-corrections,"fda, Hybrid Q = 0, as the page opens",reader_clai
 hybrid-prognostic-corrections,"fda, Hybrid Q = 0, as the page opens",autonomous_part,,,TRUE
 hybrid-prognostic-corrections,"fda, Hybrid Q = 0, as the page opens",strata,3,3,TRUE
 hybrid-prognostic-corrections,"fda, Hybrid Q = 0, as the page opens",Q,0 0 0,0 0 0,TRUE
-hybrid-prognostic-corrections,"fda, Hybrid Q = 0, as the page opens",version,93.360,93.360,TRUE
+hybrid-prognostic-corrections,"fda, Hybrid Q = 0, as the page opens",version,93.370,93.370,TRUE
 hybrid-prognostic-corrections,"fda, Hybrid Q = 0, as the page opens",page_errors,,,TRUE
 hybrid-prognostic-corrections,"fda, Hybrid Q = 0, holm",style_requested,fda,fda,TRUE
 hybrid-prognostic-corrections,"fda, Hybrid Q = 0, holm",design,Hybrid Q = 0,Hybrid Q = 0,TRUE
@@ -2097,7 +2097,7 @@ hybrid-prognostic-corrections,"fda, Hybrid Q = 0, holm",reader_claim_N,,,TRUE
 hybrid-prognostic-corrections,"fda, Hybrid Q = 0, holm",autonomous_part,,,TRUE
 hybrid-prognostic-corrections,"fda, Hybrid Q = 0, holm",strata,3,3,TRUE
 hybrid-prognostic-corrections,"fda, Hybrid Q = 0, holm",Q,0 0 0,0 0 0,TRUE
-hybrid-prognostic-corrections,"fda, Hybrid Q = 0, holm",version,93.360,93.360,TRUE
+hybrid-prognostic-corrections,"fda, Hybrid Q = 0, holm",version,93.370,93.370,TRUE
 hybrid-prognostic-corrections,"fda, Hybrid Q = 0, holm",page_errors,,,TRUE
 hybrid-prognostic-corrections,"fda, Hybrid Q = 1, as the page opens",style_requested,fda,fda,TRUE
 hybrid-prognostic-corrections,"fda, Hybrid Q = 1, as the page opens",design,Hybrid Q = 1,Hybrid Q = 1,TRUE
@@ -2118,7 +2118,7 @@ hybrid-prognostic-corrections,"fda, Hybrid Q = 1, as the page opens",reader_clai
 hybrid-prognostic-corrections,"fda, Hybrid Q = 1, as the page opens",autonomous_part,,,TRUE
 hybrid-prognostic-corrections,"fda, Hybrid Q = 1, as the page opens",strata,3,3,TRUE
 hybrid-prognostic-corrections,"fda, Hybrid Q = 1, as the page opens",Q,1 1 1,1 1 1,TRUE
-hybrid-prognostic-corrections,"fda, Hybrid Q = 1, as the page opens",version,93.360,93.360,TRUE
+hybrid-prognostic-corrections,"fda, Hybrid Q = 1, as the page opens",version,93.370,93.370,TRUE
 hybrid-prognostic-corrections,"fda, Hybrid Q = 1, as the page opens",page_errors,,,TRUE
 hybrid-prognostic-corrections,"fda, Hybrid Q = 1, holm",style_requested,fda,fda,TRUE
 hybrid-prognostic-corrections,"fda, Hybrid Q = 1, holm",design,Hybrid Q = 1,Hybrid Q = 1,TRUE
@@ -2139,7 +2139,7 @@ hybrid-prognostic-corrections,"fda, Hybrid Q = 1, holm",reader_claim_N,,,TRUE
 hybrid-prognostic-corrections,"fda, Hybrid Q = 1, holm",autonomous_part,,,TRUE
 hybrid-prognostic-corrections,"fda, Hybrid Q = 1, holm",strata,3,3,TRUE
 hybrid-prognostic-corrections,"fda, Hybrid Q = 1, holm",Q,1 1 1,1 1 1,TRUE
-hybrid-prognostic-corrections,"fda, Hybrid Q = 1, holm",version,93.360,93.360,TRUE
+hybrid-prognostic-corrections,"fda, Hybrid Q = 1, holm",version,93.370,93.370,TRUE
 hybrid-prognostic-corrections,"fda, Hybrid Q = 1, holm",page_errors,,,TRUE
 hybrid-prognostic-corrections,"fda, Hybrid management decision, as the page opens",style_requested,fda,fda,TRUE
 hybrid-prognostic-corrections,"fda, Hybrid management decision, as the page opens",design,Hybrid management decision,Hybrid management decision,TRUE
@@ -2160,7 +2160,7 @@ hybrid-prognostic-corrections,"fda, Hybrid management decision, as the page open
 hybrid-prognostic-corrections,"fda, Hybrid management decision, as the page opens",autonomous_part,16557,16557,TRUE
 hybrid-prognostic-corrections,"fda, Hybrid management decision, as the page opens",strata,3,3,TRUE
 hybrid-prognostic-corrections,"fda, Hybrid management decision, as the page opens",Q,0.5 0.5 0.5,0.5 0.5 0.5,TRUE
-hybrid-prognostic-corrections,"fda, Hybrid management decision, as the page opens",version,93.360,93.360,TRUE
+hybrid-prognostic-corrections,"fda, Hybrid management decision, as the page opens",version,93.370,93.370,TRUE
 hybrid-prognostic-corrections,"fda, Hybrid management decision, as the page opens",page_errors,,,TRUE
 hybrid-prognostic-corrections,"fda, Hybrid management decision, holm",style_requested,fda,fda,TRUE
 hybrid-prognostic-corrections,"fda, Hybrid management decision, holm",design,Hybrid management decision,Hybrid management decision,TRUE
@@ -2181,5 +2181,5 @@ hybrid-prognostic-corrections,"fda, Hybrid management decision, holm",reader_cla
 hybrid-prognostic-corrections,"fda, Hybrid management decision, holm",autonomous_part,16557,16557,TRUE
 hybrid-prognostic-corrections,"fda, Hybrid management decision, holm",strata,3,3,TRUE
 hybrid-prognostic-corrections,"fda, Hybrid management decision, holm",Q,0.5 0.5 0.5,0.5 0.5 0.5,TRUE
-hybrid-prognostic-corrections,"fda, Hybrid management decision, holm",version,93.360,93.360,TRUE
+hybrid-prognostic-corrections,"fda, Hybrid management decision, holm",version,93.370,93.370,TRUE
 hybrid-prognostic-corrections,"fda, Hybrid management decision, holm",page_errors,,,TRUE

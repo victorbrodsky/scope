@@ -1,4 +1,4 @@
-# Study (q): independent simulation and exact checks of the remaining pathways of SCOPE 93.36.
+# Study (q): independent simulation and exact checks of the remaining pathways of SCOPE 93.37.
 # Protocol: protocol.md (written before this script was run). Nothing here calls SCOPE's code: the counts SCOPE plans, the rule of each
 # claim and the values SCOPE states are read from results/scope-values.json and results/scope-functions.json; every test, interval and
 # probability is implemented in R.
@@ -56,7 +56,13 @@ if (1 %in% FAM) {
 }
 
 ## ---- 2. Continuous binned: exact limits of agreement (FDA) and the mean-bias t interval (CAP) -------------------------------------
-loa_k <- function(n, zg, a1) qt(1 - a1, n - 1, ncp = zg * sqrt(n)) / sqrt(n)
+# The exact tolerance factor k = t'_{1 - a1}(n - 1, z_g sqrt(n)) / sqrt(n). R's qt(ncp =) switches to an approximation above a noncentrality
+# of 37.62 (?pt: 'for ncp > 37.62 ... an approximation'), which put k about 0.0015 too high at n near 380 (size 0.0120 at a level of 0.0125):
+# above that noncentrality the quantile is the root of the noncentral t distribution function written as one integral over the chi-square
+# (P(T <= t) = int Phi(t sqrt(x / nu) - delta) dchisq(x, nu) dx), exact to the integration tolerance (#694).
+pnt_exact <- function(t, nu, delta) integrate(function(x) pnorm(t * sqrt(x / nu) - delta) * dchisq(x, nu), qchisq(1e-15, nu), qchisq(1 - 1e-15, nu), rel.tol = 1e-13, subdivisions = 5000L)$value
+qnt_exact <- function(p, nu, delta) if (delta <= 37.62) qt(p, nu, ncp = delta) else uniroot(function(t) pnt_exact(t, nu, delta) - p, c(delta, delta + 12), tol = 1e-12)$root
+loa_k <- function(n, zg, a1) qnt_exact(1 - a1, n - 1, zg * sqrt(n)) / sqrt(n)
 loa_exact <- function(n, D, mu, sig, zg, a1) { k <- loa_k(n, zg, a1); nu <- n - 1
   f <- function(q) { s <- sig * sqrt(q / nu); pmax(0, pnorm((D - mu - k * s) / (sig / sqrt(n))) - pnorm((-D - mu + k * s) / (sig / sqrt(n)))) * dchisq(q, nu) }
   qhi <- nu * (D / (k * sig))^2; integrate(f, 0, min(qhi, qchisq(1 - 1e-13, nu)), rel.tol = 1e-10, subdivisions = 2000L)$value }

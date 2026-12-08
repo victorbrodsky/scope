@@ -1,5 +1,7 @@
 # Study d2: the AUPRC plans under other score shapes: summary
 
+> **Release 93.37 (2026-12-06).** In this package the page readings of the study were taken again on SCOPE 93.37 (readable build SHA-256 `bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38`, minified `ecfaefb3a80b98924ca07af2a45f889fa9a5b1690c3e139b0777dbc533515b65`, the release candidate; the release differs from it only by #695 and #696 (page side, Assistive designs: a record status and a leftover note), which change no value this study reads) with its registered scripts and design files, unchanged; the result files that hold those readings are the 93.37 ones. Every planned count equals the reading this summary reports (the frozen 93.36 release); the methods differ only in the version they print. The simulations, which take their counts from those readings, were not run again: their inputs are unchanged. The comparison of every file with its 93.36 reading: `../../logs/reproduction-93.37.md`.
+
 Protocol: `protocol.md`. Results: `results/cells.csv`; code checks `results/code-checks.csv`; SCOPE values `results/scope-values.json`.
 
 - Planned test (testing route): type I error at most 0.0226 (N1, shape bl0.5; limit 0.0312); 67 of 67 criterion cells within the criterion.

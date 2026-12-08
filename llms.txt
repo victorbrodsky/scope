@@ -18,6 +18,7 @@ Every result shows its Active formula, its Semantic formula with current values,
 ## For AI assistants: the MCP server
 
 - Endpoint: https://samplesize.org/scope/mcp (Model Context Protocol, Streamable HTTP, no sign-in). Every tool is read-only and stateless: a plan travels as `state` (a share link or its payload) and each result returns the new `state`, `shareUrl` and the links to each section. Every number comes from the calculator page; do not compute sample sizes yourself.
+- Versions: the server computes every plan with its own version (`scope_about` gives it). A plan made with another version is opened and computed with it, and the result says so (`planVersionNotice`); a `versionNotice` says when the server is behind, ahead of or modified from the published version, or cannot confirm it is current. A saved calculator file names its version in `SCOPE_VERSION` (and the JSON-LD `softwareVersion`): compare it with https://samplesize.org/scope/version.json, tell the person, offer the current version, and name the version with every number you report from that file. Earlier versions kept on the site: https://samplesize.org/legacy/scope/.
 - `scope_about`: version, addresses and the workflow in brief.
 - `scope_list_study_designs`: the Study-design groups and options with explainers and the current choice.
 - `scope_get_inputs`: the inputs a design shows, with ids, symbols, defaults, ranges, explainers and glossary text.
@@ -31,9 +32,34 @@ Every result shows its Active formula, its Semantic formula with current values,
 - `scope_open_plan`: open a share link or a JSON plan: design, inputs, results, and whether it opened exactly.
 - `scope_release_notes`: release-notes entries (by count, version or kind NEW, FIX, IMPROVED).
 - `scope_manual`: manual sections matching a query, with links.
+- Skill: the server also delivers the SCOPE skill (`skill://scope-sample-size-planning/SKILL.md`, the workflow and its references) through the MCP Skills extension (`skills/list`, `skills/get`, `resources/read`), so an assistant that loads skills from servers gets it with the connector.
 - `scope_show_calculator`: the live calculator at a section in the chat (MCP Apps view), or its link where the host has no views.
 - [Connection guide](https://github.com/victorbrodsky/scope/blob/main/integrations/README.md): Claude, ChatGPT, Gemini, Grok and other MCP clients, the plugins and the skill.
 - [Privacy policy](https://samplesize.org/scope/privacy.html) and [terms of use](https://samplesize.org/scope/terms.html) of the MCP server.
+
+## Add SCOPE to an AI assistant
+
+Links a person can use to add the SCOPE connector, and optionally its skill, to an assistant. Each opens the assistant's own form, filled in where the assistant allows it; the person reviews and confirms it. Adding a connector is always the person's own step: an assistant cannot add one for them, but it can give them the link below.
+
+- Claude: [Add the connector](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=SCOPE&connectorUrl=https%3A%2F%2Fsamplesize.org%2Fscope%2Fmcp); [or download the plugin](https://samplesize.org/scope/scope-sample-size-plugin.zip); [and upload it](https://claude.ai/customize/plugins). The connector form opens filled in: select Add. It brings SCOPE's skill too where Claude loads skills from connectors (beta; Pro, Max and Ultra plans). Or upload the plugin, which brings the connector and the skill together: Add, Upload plugin.
+- Microsoft 365 Copilot (Cowork): [Download the plugin](https://samplesize.org/scope/scope-sample-size-plugin.zip). In Cowork: Customize, Plugins, Upload plugin (work accounts with a Microsoft 365 Copilot license; your administrator may need to allow it).
+- ChatGPT: open [chatgpt.com/plugins](https://chatgpt.com/plugins) and paste the address `https://samplesize.org/scope/mcp/chatgpt`. Select +, Add custom MCP server, paste the address, No authentication (plans that allow custom servers).
+- Gemini: open [gemini.google.com/apps](https://gemini.google.com/apps) and paste the address `https://samplesize.org/scope/mcp`. Settings, Connected apps, Add a custom app, paste the address (where Google offers custom apps).
+- Grok: open [grok.com/connectors](https://grok.com/connectors) and paste the address `https://samplesize.org/scope/mcp`. New Connector, Custom, paste the address.
+- Perplexity: open [www.perplexity.ai/plugins](https://www.perplexity.ai/plugins) and paste the address `https://samplesize.org/scope/mcp`. Add custom, Add MCP connector, paste the address, authentication None.
+- Le Chat (Mistral): open [chat.mistral.ai/connectors](https://chat.mistral.ai/connectors) and paste the address `https://samplesize.org/scope/mcp`. Add Connector, Custom MCP Connector, paste the address, No authentication.
+- GitHub Copilot (VS Code): [Install in VS Code](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522scope%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fsamplesize.org%252Fscope%252Fmcp%2522%257D). VS Code opens the server page: select Install.
+- Grok Build (formerly Cursor): [Add to Grok Build](cursor://anysphere.cursor-deeplink/mcp/install?name=scope&config=eyJ1cmwiOiJodHRwczovL3NhbXBsZXNpemUub3JnL3Njb3BlL21jcCJ9). The app opens the server page: select Install.
+- The skill alone (any assistant that loads Agent Skills): [Download the skill](https://samplesize.org/scope/scope-sample-size-planning.zip). Claude: Customize, Skills, Upload a skill. Copilot Cowork: Skills, Upload skill. It needs the connector to compute anything.
+- VS Code Insiders: [Install in VS Code Insiders](vscode-insiders:mcp/install?%7B%22name%22%3A%22scope%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fsamplesize.org%2Fscope%2Fmcp%22%7D)
+- LM Studio: [Add to LM Studio](lmstudio://add_mcp?name=scope&config=eyJ1cmwiOiJodHRwczovL3NhbXBsZXNpemUub3JnL3Njb3BlL21jcCJ9)
+- Goose: [Add to Goose](goose://extension?url=https%3A%2F%2Fsamplesize.org%2Fscope%2Fmcp&type=streamable_http&id=scope&name=SCOPE&description=Sample-size%20planning%20for%20pathology%20AI%20studies)
+- Kiro: [Add to Kiro](https://kiro.dev/launch/mcp/add?name=scope&config=%7B%22url%22%3A%22https%3A%2F%2Fsamplesize.org%2Fscope%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D)
+- Claude Code: run `claude mcp add --transport http --scope user scope https://samplesize.org/scope/mcp`. The server's skill comes with it (Claude Code 2.1.331 or later): /scope:scope-sample-size-planning.
+- Codex: run `codex mcp add scope --url https://samplesize.org/scope/mcp`
+- Gemini CLI: run `gemini mcp add --transport http --scope user scope https://samplesize.org/scope/mcp`
+- Any other MCP client: the address `https://samplesize.org/scope/mcp`. Streamable HTTP, no sign-in.
+- A link that opens the calculator with these links shown, to give to a person: https://samplesize.org/scope/?add-skill
 
 ## License
 

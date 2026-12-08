@@ -1,6 +1,6 @@
 # Training and fine-tuning pathways of SCOPE 93.36: documentation, independent check and sensitivity
 
-Build under test: SCOPE 93.36, the released build (tag `v93.360`, commit `2138b365`, `SCOPE_VERSION` "93.360"). Every value is read from the readable build `pathology-ai-sample-size-calculator.html`, loaded from disk with `?liveci=0`; all 24 training pathways are read again on the minified build of the release, `index.html`. Both files are those of `freeze/manifest-v93.360.tsv` (run `freeze/verify_freeze.sh` first). `results/builds-read.json` lists the SHA-256 of every file a script loaded. Nothing outside this folder is written, except the three table fragments named below.
+Build under test: SCOPE 93.36, the released build (tag `v93.370`, commit `2138b365`, `SCOPE_VERSION` "93.370"). Every value is read from the readable build `pathology-ai-sample-size-calculator.html`, loaded from disk with `?liveci=0`; all 24 training pathways are read again on the minified build of the release, `index.html`. Both files are those of `freeze/manifest-v93.370.tsv` (run `freeze/verify_freeze.sh` first). `results/builds-read.json` lists the SHA-256 of every file a script loaded. Nothing outside this folder is written, except the three table fragments named below.
 
 ## What is here
 
@@ -52,7 +52,7 @@ python3 $D/make_summary.py                 # summary.md
 python3 $D/make_sup_tables.py              # tables/sup-training.md, sup-training-sensitivity.md, sup-phase-contrasts.md
 ```
 
-To read the builds from another folder than the repository root (for example `freeze/calculator-93.36/`), set `SCOPE_BUILD_DIR` to that folder.
+To read the builds from another folder than the repository root (for example `freeze/calculator-93.37/`), set `SCOPE_BUILD_DIR` to that folder.
 
 Run time on a heavily loaded machine: 40 minutes to one hour in total (`run_all.sh` took 39 and 55 minutes in two full runs; a page load took 15 to 30 seconds; the independent recomputation takes about 1 second and the simulation of aim 5 about 10 seconds). The page reads alone (`run_page_reads.sh`) took 36 minutes.
 

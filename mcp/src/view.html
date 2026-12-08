@@ -165,10 +165,12 @@
     for (var j in ed) if (Object.prototype.hasOwnProperty.call(ed, j)) eds.push(j + '=' + ed[j]);
     var h = s.headline || {};
     var t = 'The person\u0027s SCOPE calculator (shown in the chat) now has: Study design ' + (parts.join(', ') || 'default') + '; edited inputs ' + (eds.join(', ') || 'none') + '.';
+    if (s.preset && s.preset.name) t += ' Preset last loaded: ' + s.preset.name + '.';
     if (s.budget) t += ' Available sample budget ' + s.budget + '.';
     if (s.available && s.available.length) t += ' Available counts per row ' + s.available.join(', ') + '.';
     t += ' Total cohort ' + (h.total || 'not shown') + (h.interval ? ' (' + h.interval + ')' : '') + ', status ' + (h.status || 'unknown') + '.';
-    t += ' To use these numbers, call scope_calculate with this design and these inputs (the page is the source of every number).';
+    if (s.state) t += ' The plan itself (preset, inputs, tables and dials) is state="' + s.state + '": pass it as state to any SCOPE tool (scope_calculate, scope_explain, scope_show_calculator...) to get exactly these numbers (the page is the source of every number).';
+    else t += ' To use these numbers, call scope_calculate with this design and these inputs; they may not hold everything a preset set, so compare the Total with the page\u0027s (the page is the source of every number).';
     return t;
   }
 
@@ -183,7 +185,7 @@
     if (text === lastContext) return;
     lastContext = text;
     var params = { content: [{ type: 'text', text: text }] };
-    if (caps.structuredContent) params.structuredContent = { scope: { design: s.design, edited: s.edited, budget: s.budget, available: s.available, headline: s.headline, scopeVersion: s.scopeVersion } };
+    if (caps.structuredContent) params.structuredContent = { scope: { design: s.design, preset: s.preset || null, edited: s.edited, budget: s.budget, available: s.available, headline: s.headline, scopeVersion: s.scopeVersion, state: s.state || null, shareUrl: s.shareUrl || null } };
     request('ui/update-model-context', params).catch(function () { /* the host may decline */ });
   }
 

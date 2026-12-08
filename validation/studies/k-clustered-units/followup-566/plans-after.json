@@ -1,7 +1,6 @@
 {
  "build": "pathology-ai-sample-size-calculator.html",
- "sha256": "1de34967613baa46b929cbe4227f8fb008a40d593a714745b5bbd08919077f1e",
- "note": "the sixth-build calculator scripts with #566 (A2 and its follow-up, with the exact check at equal yields), then #672 (calculator); not the frozen build: run.sh reads the frozen build",
+ "sha256": "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38",
  "plans": [
   {
    "id": "imp-cv0-0.02",
@@ -30,7 +29,7 @@
    "ls": null,
    "total": "1,138",
    "parts": "46",
-   "version": "93.360"
+   "version": "93.370"
   },
   {
    "id": "imp-cv0-0.1",
@@ -59,7 +58,7 @@
    "ls": null,
    "total": "2,612",
    "parts": "105",
-   "version": "93.360"
+   "version": "93.370"
   },
   {
    "id": "imp-cv0-0.4",
@@ -88,7 +87,7 @@
    "ls": null,
    "total": "8,142",
    "parts": "326",
-   "version": "93.360"
+   "version": "93.370"
   },
   {
    "id": "imp-cv0.5-0.02",
@@ -117,7 +116,7 @@
    "ls": null,
    "total": "1,234",
    "parts": "50",
-   "version": "93.360"
+   "version": "93.370"
   },
   {
    "id": "imp-cv0.5-0.1",
@@ -146,7 +145,7 @@
    "ls": null,
    "total": "3,092",
    "parts": "124",
-   "version": "93.360"
+   "version": "93.370"
   },
   {
    "id": "imp-cv0.5-0.4",
@@ -175,7 +174,7 @@
    "ls": null,
    "total": "10,062",
    "parts": "403",
-   "version": "93.360"
+   "version": "93.370"
   },
   {
    "id": "ba-cv0-0.02",
@@ -204,7 +203,7 @@
    "ls": null,
    "total": "342",
    "parts": "14",
-   "version": "93.360"
+   "version": "93.370"
   },
   {
    "id": "ba-cv0-0.1",
@@ -233,7 +232,7 @@
    "ls": null,
    "total": "783",
    "parts": "32",
-   "version": "93.360"
+   "version": "93.370"
   },
   {
    "id": "ba-cv0-0.4",
@@ -262,7 +261,7 @@
    "ls": null,
    "total": "2,439",
    "parts": "98",
-   "version": "93.360"
+   "version": "93.370"
   },
   {
    "id": "ba-cv0.5-0.02",
@@ -291,7 +290,7 @@
    "ls": null,
    "total": "370",
    "parts": "15",
-   "version": "93.360"
+   "version": "93.370"
   },
   {
    "id": "ba-cv0.5-0.1",
@@ -320,7 +319,7 @@
    "ls": null,
    "total": "926",
    "parts": "38",
-   "version": "93.360"
+   "version": "93.370"
   },
   {
    "id": "ba-cv0.5-0.4",
@@ -349,7 +348,7 @@
    "ls": null,
    "total": "3,014",
    "parts": "121",
-   "version": "93.360"
+   "version": "93.370"
   },
   {
    "id": "mcc-cv0-0.02",
@@ -378,7 +377,7 @@
    "ls": null,
    "total": "354",
    "parts": "15",
-   "version": "93.360"
+   "version": "93.370"
   },
   {
    "id": "mcc-cv0-0.1",
@@ -407,7 +406,7 @@
    "ls": null,
    "total": "814",
    "parts": "33",
-   "version": "93.360"
+   "version": "93.370"
   },
   {
    "id": "mcc-cv0-0.4",
@@ -436,7 +435,7 @@
    "ls": null,
    "total": "2,534",
    "parts": "102",
-   "version": "93.360"
+   "version": "93.370"
   },
   {
    "id": "mcc-cv0.5-0.02",
@@ -465,7 +464,7 @@
    "ls": null,
    "total": "384",
    "parts": "16",
-   "version": "93.360"
+   "version": "93.370"
   },
   {
    "id": "mcc-cv0.5-0.1",
@@ -494,7 +493,7 @@
    "ls": null,
    "total": "962",
    "parts": "39",
-   "version": "93.360"
+   "version": "93.370"
   },
   {
    "id": "mcc-cv0.5-0.4",
@@ -523,7 +522,7 @@
    "ls": null,
    "total": "3,132",
    "parts": "126",
-   "version": "93.360"
+   "version": "93.370"
   },
   {
    "id": "f1-cv0-0.02",
@@ -552,7 +551,7 @@
    "ls": null,
    "total": "364",
    "parts": "15",
-   "version": "93.360"
+   "version": "93.370"
   },
   {
    "id": "f1-cv0-0.1",
@@ -581,7 +580,7 @@
    "ls": null,
    "total": "834",
    "parts": "34",
-   "version": "93.360"
+   "version": "93.370"
   },
   {
    "id": "f1-cv0-0.4",
@@ -610,7 +609,7 @@
    "ls": null,
    "total": "2,598",
    "parts": "104",
-   "version": "93.360"
+   "version": "93.370"
   },
   {
    "id": "f1-cv0.5-0.02",
@@ -639,7 +638,7 @@
    "ls": null,
    "total": "394",
    "parts": "16",
-   "version": "93.360"
+   "version": "93.370"
   },
   {
    "id": "f1-cv0.5-0.1",
@@ -668,7 +667,7 @@
    "ls": null,
    "total": "988",
    "parts": "40",
-   "version": "93.360"
+   "version": "93.370"
   },
   {
    "id": "f1-cv0.5-0.4",
@@ -697,7 +696,7 @@
    "ls": null,
    "total": "3,210",
    "parts": "129",
-   "version": "93.360"
+   "version": "93.370"
   },
   {
    "id": "hybq0-drift-cv0-0.02",
@@ -726,7 +725,7 @@
    "ls": null,
    "total": "600",
    "parts": "24",
-   "version": "93.360"
+   "version": "93.370"
   },
   {
    "id": "hybq0-drift-cv0-0.1",
@@ -755,7 +754,7 @@
    "ls": null,
    "total": "1,250",
    "parts": "50",
-   "version": "93.360"
+   "version": "93.370"
   },
   {
    "id": "hybq0-drift-cv0-0.4",
@@ -784,7 +783,7 @@
    "ls": null,
    "total": "4,000",
    "parts": "160",
-   "version": "93.360"
+   "version": "93.370"
   },
   {
    "id": "hybq0-drift-cv0.5-0.02",
@@ -816,7 +815,7 @@
    },
    "total": "650",
    "parts": "26",
-   "version": "93.360"
+   "version": "93.370"
   },
   {
    "id": "hybq0-drift-cv0.5-0.1",
@@ -848,7 +847,7 @@
    },
    "total": "1,490",
    "parts": "60",
-   "version": "93.360"
+   "version": "93.370"
   },
   {
    "id": "hybq0-drift-cv0.5-0.4",
@@ -880,7 +879,7 @@
    },
    "total": "4,950",
    "parts": "198",
-   "version": "93.360"
+   "version": "93.370"
   },
   {
    "id": "aut-drift-cv0-0.02",
@@ -909,7 +908,7 @@
    "ls": null,
    "total": "600",
    "parts": "24",
-   "version": "93.360"
+   "version": "93.370"
   },
   {
    "id": "aut-drift-cv0-0.1",
@@ -938,7 +937,7 @@
    "ls": null,
    "total": "1,250",
    "parts": "50",
-   "version": "93.360"
+   "version": "93.370"
   },
   {
    "id": "aut-drift-cv0-0.4",
@@ -967,7 +966,7 @@
    "ls": null,
    "total": "4,000",
    "parts": "160",
-   "version": "93.360"
+   "version": "93.370"
   },
   {
    "id": "aut-drift-cv0.5-0.02",
@@ -999,7 +998,7 @@
    },
    "total": "650",
    "parts": "26",
-   "version": "93.360"
+   "version": "93.370"
   },
   {
    "id": "aut-drift-cv0.5-0.1",
@@ -1031,7 +1030,7 @@
    },
    "total": "1,490",
    "parts": "60",
-   "version": "93.360"
+   "version": "93.370"
   },
   {
    "id": "aut-drift-cv0.5-0.4",
@@ -1063,7 +1062,7 @@
    },
    "total": "4,950",
    "parts": "198",
-   "version": "93.360"
+   "version": "93.370"
   }
  ]
 }

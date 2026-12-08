@@ -25,6 +25,7 @@
     } catch (e) { return ''; }
   })();
   const ASSET = (name) => SCRIPT_BASE + name;
+  const LOCAL = (function () { try { return location.protocol === 'file:'; } catch (e) { return false; } })();
 
   const DEFAULT_CONTENT = {
  "version": 1,
@@ -255,8 +256,8 @@
   },
   "references": {
    "title": "§09 · References",
-   "text": "Over 430 numbered references, each followed by a link to the source (PubMed, DOI or publisher).",
-   "narration": "Over four hundred thirty references, each linked to its source, back every method."
+   "text": "Over 450 numbered references, each followed by a link to the source (PubMed, DOI or publisher).",
+   "narration": "Over four hundred fifty references, each linked to its source, back every method."
   },
   "safety": {
    "title": "§10 · Safety notice",
@@ -331,11 +332,11 @@
  "audio": {
   "sources": [
    {
-    "src": "scope-tour.m4a?v=f47fbbfcfa",
+    "src": "scope-tour.m4a?v=92829c68cd",
     "type": "audio/mp4; codecs=\"mp4a.40.2\""
    },
    {
-    "src": "scope-tour.mp3?v=e34ac32861",
+    "src": "scope-tour.mp3?v=7188b5ba0e",
     "type": "audio/mpeg"
    }
   ],
@@ -483,62 +484,62 @@
    ],
    "references": [
     191.841,
-    197.316
+    197.493
    ],
    "safety": [
-    197.836,
-    203.848
+    198.013,
+    204.025
    ],
    "backTop": [
-    204.368,
-    210.283
+    204.545,
+    210.46
    ],
    "unitSave": [
-    210.803,
-    218.043
+    210.98,
+    218.22
    ],
    "releaseNotes": [
-    218.563,
-    223.861
+    218.74,
+    224.038
    ],
    "annotations": [
-    224.381,
-    229.147
+    224.558,
+    229.324
    ],
    "toc": [
-    229.667,
-    232.154
+    229.844,
+    232.331
    ],
    "readability": [
-    232.674,
-    240.138
+    232.851,
+    240.315
    ],
    "liveCi": [
-    240.658,
-    243.982
+    240.835,
+    244.159
    ],
    "tocSaveLoad": [
-    244.502,
-    248.362
+    244.679,
+    248.539
    ],
    "shareLink": [
-    248.882,
-    253.484
+    249.059,
+    253.662
    ],
    "manual": [
-    254.004,
-    259.031
+    254.182,
+    259.208
    ],
    "sharePreview": [
-    259.551,
-    262.962
+    259.728,
+    263.139
    ],
    "finish": [
-    263.482,
-    269.191
+    263.659,
+    269.369
    ]
   },
-  "totalSeconds": 269.59
+  "totalSeconds": 269.77
  }
 };
 
@@ -579,6 +580,7 @@
     u.width = u.right - u.left; u.height = u.bottom - u.top; return u;
   }
   function pad(r, p) { return { left: r.left - p, top: r.top - p, right: r.right + p, bottom: r.bottom + p, width: r.width + 2 * p, height: r.height + 2 * p }; }
+  function tipBeside() { const a = tipEl && $('.arrow', tipEl); return !!(a && !a.hidden && (a.classList.contains('left') || a.classList.contains('right'))); }
   function clipToViewport(r) {
     const W = vw(), H = vh();
     const c = { left: clamp(r.left, -4, W + 4), top: clamp(r.top, -4, H + 4), right: clamp(r.right, -4, W + 4), bottom: clamp(r.bottom, -4, H + 4) };
@@ -599,6 +601,7 @@
   let jsonOk = false;
   function loadContent() {
     if (contentPromise) return contentPromise;
+    if (LOCAL) return (contentPromise = Promise.resolve(CONTENT));
     contentPromise = fetch(ASSET('scope-tour.json'), { cache: 'no-cache' })
       .then(r => (r.ok ? r.json() : null))
       .then(j => { if (j && j.steps && typeof j.steps === 'object') { CONTENT = mergeContent(DEFAULT_CONTENT, j); jsonOk = true; } return CONTENT; })
@@ -651,7 +654,8 @@
       const tryAt = i => {
         if (i >= list.length) { self.available = false; return Promise.resolve(false); }
         const src = list[i].src;
-        return fetch(src, { cache: 'force-cache' }).then(r => {
+        return (LOCAL ? Promise.resolve({ ok: true, local: true }) : fetch(src, { cache: 'force-cache' })).then(r => {
+          if (r.local) return src;
           if (!r.ok) throw new Error('HTTP ' + r.status);
           if (lite) { try { r.body && r.body.cancel && r.body.cancel(); } catch (e) {} return src; }
           return r.blob().then(b => URL.createObjectURL(list[i].type ? new Blob([b], { type: String(list[i].type).split(';')[0].trim() }) : b));
@@ -680,6 +684,7 @@
     },
     preloadSegments() {
       if (this.segFetching) return this.segFetching;
+      if (LOCAL) { this.segErrored = true; this._combinedWarmed = true; return (this.segFetching = this.preload()); }
       const cfg = CONTENT.audio || {}, ids = Object.keys(cfg.clips || {});
       if (!ids.length || !cfg.clipDir) return (this.segFetching = Promise.resolve(false));
       const self = this; this.segBlobs = this.segBlobs || {};
@@ -1704,7 +1709,7 @@ button.ic[aria-pressed="false"]{color:var(--ink-3,#807D72)}
       const x = button('x', 'modal-close', T('close'), ICON.x); x.title = T('close');
       [x, h, intro, opts, row, note].concat(m.keys ? [keys] : []).forEach(n => modalEl.appendChild(n));
       layer.appendChild(backdropEl); layer.appendChild(modalEl);
-      requestAnimationFrame(() => { backdropEl.classList.add('show'); modalEl.classList.add('show'); });
+      { const b = backdropEl, md = modalEl; requestAnimationFrame(() => { if (b.isConnected) b.classList.add('show'); if (md.isConnected) md.classList.add('show'); }); }
       try { autoBtn.focus({ preventScroll: true }); } catch (e) { autoBtn.focus(); }
       armEvents();
       setTourFlag(true);
@@ -1946,7 +1951,7 @@ button.ic[aria-pressed="false"]{color:var(--ink-3,#807D72)}
       const band = H - ins.top - ins.bottom;
       const tw = Math.min(W - 16, 380);
       const th = (tipEl && tipEl.offsetHeight) || 220;
-      const sideRoom = Math.max(W - R.right, R.left) >= (W > H && H < 600 ? 250 : Math.min(tw, 340)) + 30;
+      const sideRoom = Math.max(W - R.right, R.left) >= (W > H && H < 600 ? (layer && layer.classList.contains('rm') ? 250 : 230) + 22 : Math.min(tw, 340) + 30);
       const fullyVisible = R.top >= ins.top && R.bottom <= H - ins.bottom;
       let desiredTop;
       const G = 14, M = 8;
@@ -2020,7 +2025,7 @@ button.ic[aria-pressed="false"]{color:var(--ink-3,#807D72)}
         return clipY(h, topLim, botLim);
       });
     }
-    if (run.peek && tipEl) {
+    if (run.peek && tipEl && !tipBeside()) {
       const th = tipEl.offsetHeight;
       holes = holes.map(h => run.peek === 'bottom' ? clipY(h, -Infinity, vh() - 8 - th - 14) : clipY(h, 8 + th + 14, Infinity));
     }
@@ -2031,7 +2036,7 @@ button.ic[aria-pressed="false"]{color:var(--ink-3,#807D72)}
     const shy = $('#stickyShyHeader');
     let top = shy && !shy.hidden && isShown(shy) ? shy.getBoundingClientRect().bottom + 2 : -Infinity;
     let bottom = vh() - Page.stickyBarHeight() - 2;
-    if (run && run.peek && tipEl) { const th = tipEl.offsetHeight; if (run.peek === 'bottom') bottom = Math.min(bottom, vh() - 8 - th - 14); else top = Math.max(top, 8 + th + 14); }
+    if (run && run.peek && tipEl && !tipBeside()) { const th = tipEl.offsetHeight; if (run.peek === 'bottom') bottom = Math.min(bottom, vh() - 8 - th - 14); else top = Math.max(top, 8 + th + 14); }
     return rs.map(r => clipY(r, top + 3, bottom - 3)).filter(r => r.height > 0);
   }
 

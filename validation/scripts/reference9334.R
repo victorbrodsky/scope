@@ -1,4 +1,4 @@
-# SCOPE 93.36 against independent software: eleven method families (results/concordance.csv). SCOPE's values are those of
+# SCOPE 93.37 against independent software: eleven method families (results/concordance.csv). SCOPE's values are those of
 # results/browser.json (scripts/browser9334.js, readable build; the compressed build is asserted identical there). Tolerances were fixed
 # before the comparison (logs/comparison-protocol.md). Also written: the Wilson operating characteristics and the simulation of the exact
 # binomial designs (fixed seed), the reconciliation with pmsampsize, the kappaSize paper examples, the balanced-accuracy enumeration check
@@ -6,7 +6,7 @@
 # Run from the repository root:  Rscript validation/scripts/reference9334.R
 library(jsonlite)
 d <- 'validation'; b <- fromJSON(file.path(d,'results/browser.json'),simplifyVector=FALSE)[[1]]
-stopifnot(identical(b$version, '93.360'))
+stopifnot(identical(b$version, '93.370'))
 rows <- list(); oc <- list(); mismatches <- list()
 add <- function(family,scenario,scope,reference,unit,tolerance) {
  rows[[length(rows)+1]] <<- data.frame(family,scenario,scope,reference,unit,delta=scope-reference,tolerance,pass=abs(scope-reference)<=tolerance)

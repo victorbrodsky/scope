@@ -1,4 +1,4 @@
-// Validation study (b): the reader-study plan as the page of the frozen build (SCOPE 93.36) gives it to a user.
+// Validation study (b): the reader-study plan as the page of the frozen build (SCOPE 93.37) gives it to a user.
 // For every plan of the input file the script sets the Study design and the inputs the way a user does (radio clicks, typed fields):
 //   Assistive (readers with against without AI), single-label output, performance metric AUROC, FDA-style (one-sided alpha 0.025, so the
 //   reader test is two-sided at 0.05), the target power, the number of readers, reader inference (random or fixed readers), the power of

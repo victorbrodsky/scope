@@ -1,0 +1,872 @@
+{
+  "version": "93.36",
+  "folder": "093.36",
+  "selection": "the files the site serves",
+  "released_utc": "2026-12-03",
+  "codename": "The submission version: Bonferroni by default everywhere, verification corrected like validation, the smallest exact reader count, whole-design selective prediction for balanced accuracy, MCC and F1, and one interval for weighted reference strata",
+  "source": {
+    "repository": "https://github.com/victorbrodsky/scope",
+    "tag": "v93.36",
+    "commit": "435dfceafb66fe8c9fc898e65400a48f486e9bcb"
+  },
+  "archived_utc": "2026-12-06T10:27:13Z",
+  "total_bytes": 26629832,
+  "files": [
+    {
+      "path": "CITATION.cff",
+      "source": "CITATION.cff",
+      "size": 1471,
+      "sha256": "43786af93272e9e2fb10eb56087c2f457e2d74483ca186356bc138fae688e19e",
+      "git_blob": "2a2ed1fc2cf78815f0a2ed539ec5cc55eb110811"
+    },
+    {
+      "path": "LICENSE",
+      "source": "LICENSE",
+      "size": 34523,
+      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+      "git_blob": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e"
+    },
+    {
+      "path": "LICENSE-docs",
+      "source": "LICENSE-docs",
+      "size": 20138,
+      "sha256": "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5",
+      "git_blob": "2d58298e6eda10e7204abb52722efbc840db2390"
+    },
+    {
+      "path": "NOTICE",
+      "source": "NOTICE",
+      "size": 3846,
+      "sha256": "80a0b549c018eca81e201ad27064be19c6da326932dac4a8ad133e2b63205e50",
+      "git_blob": "063f69c3655951e0f4098b53e638f78cb274f6ff"
+    },
+    {
+      "path": "TRADEMARKS.md",
+      "source": "TRADEMARKS.md",
+      "size": 12335,
+      "sha256": "b77b242aa64b284c65b5697a9b89fd46b93867335e7507bb98f95b9dd7b7629e",
+      "git_blob": "a5701aaff057f64e31b6d28f8fd0009150f396f5"
+    },
+    {
+      "path": "index.html",
+      "source": "index.html",
+      "size": 5401053,
+      "sha256": "21be6acb6befb14739bd5eabb42bf7043dfd3199db5275b3a8302b13e5f9dc74",
+      "git_blob": "fe7a0508de0c88f3163f61eae756e988511f6495"
+    },
+    {
+      "path": "llms.txt",
+      "source": "llms.txt",
+      "size": 5405,
+      "sha256": "19373c86593c25ae5ea1b84ba6246534d81f852fb89ddea13d2a3dfdc2dadf2f",
+      "git_blob": "8c9bc029219f1e8c7dc6ed701b9ac58639bc97d5"
+    },
+    {
+      "path": "manual/LICENSE.txt",
+      "source": "manual/LICENSE.txt",
+      "size": 20138,
+      "sha256": "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5",
+      "git_blob": "2d58298e6eda10e7204abb52722efbc840db2390"
+    },
+    {
+      "path": "manual/index.html",
+      "source": "manual/index.html",
+      "size": 307718,
+      "sha256": "5949b802aea0bac7636ee56bec86e5b91aec8e25571c63963c6e2666ce7e81d8",
+      "git_blob": "991347df4d0e13d695950f8bac503855eeeb2077"
+    },
+    {
+      "path": "pathology-ai-sample-size-calculator.html",
+      "source": "pathology-ai-sample-size-calculator.html",
+      "size": 6923671,
+      "sha256": "63c83342add4ba0886a8e0a469ca75107039f5043c2d69878cce7c92d9d07080",
+      "git_blob": "513435ded480be5a97f76d11285bc2ca3da58a6c"
+    },
+    {
+      "path": "privacy.html",
+      "source": "integrations/listing/privacy-policy.html",
+      "size": 7825,
+      "sha256": "ff955b823dc3700e04f16aac4446181b28032414c477713bf2478d7f06a7f971",
+      "git_blob": "09f0a28802dc20e4622e89c6aaab28e7d3df62b6"
+    },
+    {
+      "path": "scope-release-notes.json",
+      "source": "scope-release-notes.json",
+      "size": 5246953,
+      "sha256": "705ca533e355a6ec50c3e18776294956634c705c3a3cbe12def7818e120b9bd9",
+      "git_blob": "cd896ec79242e5b73be430f098e4952b615e9745"
+    },
+    {
+      "path": "terms.html",
+      "source": "integrations/listing/terms-of-use.html",
+      "size": 6775,
+      "sha256": "6aee3f154ac3a93ffca78e9f57f0fd347eb8b9c40814018d46d1a448ca1cef35",
+      "git_blob": "035c4f859d2a99280bb56edd6cbbde2d51ddff48"
+    },
+    {
+      "path": "tour/audio-segments/LICENSE.txt",
+      "source": "tour/audio-segments/LICENSE.txt",
+      "size": 20138,
+      "sha256": "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5",
+      "git_blob": "2d58298e6eda10e7204abb52722efbc840db2390"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/01-welcome.m4a",
+      "source": "tour/audio-segments/small/m4a/01-welcome.m4a",
+      "size": 66521,
+      "sha256": "347163b9101c9605332126bef2a18257bc317616f9bfef321ef7bfb01553686d",
+      "git_blob": "57c92693aa63f431b65b7b63b8e55e677cabc523"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/02-preset.m4a",
+      "source": "tour/audio-segments/small/m4a/02-preset.m4a",
+      "size": 67422,
+      "sha256": "68259f9594db340a334f7afe4a4eaa528df33a1be23b5f0ce3ee371ea66f83ab",
+      "git_blob": "4229cb8e0500303463d238614583be7b9bddf521"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/03-shyPreset.m4a",
+      "source": "tour/audio-segments/small/m4a/03-shyPreset.m4a",
+      "size": 33825,
+      "sha256": "3761422704b0cf11f27b42bab3e71b91e42de92c0d9b1eb9bdc964a68dda5ac7",
+      "git_blob": "22ff98672f29c1655ee7d4789b5d21842e2782b7"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/04-phase.m4a",
+      "source": "tour/audio-segments/small/m4a/04-phase.m4a",
+      "size": 52386,
+      "sha256": "ff7143154d4746dfec41540c7b0cf07111fa4588d3a67ca937c7cf44d34aadb0",
+      "git_blob": "496899faa30f91ae61af13928b02e6c45e3d37ab"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/05-mode.m4a",
+      "source": "tour/audio-segments/small/m4a/05-mode.m4a",
+      "size": 42860,
+      "sha256": "258975b6209fedf6941b15fd612874f7161d38ffba9f70f0ce98454a071dfa15",
+      "git_blob": "71747cbc302401368a1c02083ef5bebf0e8c57c4"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/06-timing.m4a",
+      "source": "tour/audio-segments/small/m4a/06-timing.m4a",
+      "size": 41376,
+      "sha256": "a7bdc5cacc1137290446351fb11398f2e61d7fa203802197922da42e99dfada5",
+      "git_blob": "6add7615c64dde54ced09f658e64263371527f65"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/07-style.m4a",
+      "source": "tour/audio-segments/small/m4a/07-style.m4a",
+      "size": 63749,
+      "sha256": "e2a61f5495eeddbd23a9ec557d1ee703d2c69adf1cc40424ac531df1e6921f5a",
+      "git_blob": "6fe7305d67c3005143ab424d08b2e2eea2921cd3"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/08-outcome.m4a",
+      "source": "tour/audio-segments/small/m4a/08-outcome.m4a",
+      "size": 50630,
+      "sha256": "23b882c04a7fc7072c2dde28d78a9cafdb7d3e362d11569983bc9c2f34e6d483",
+      "git_blob": "c70ea2e1d88cd82a86b36c96d2b5033b948a4f0e"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/09-sampling.m4a",
+      "source": "tour/audio-segments/small/m4a/09-sampling.m4a",
+      "size": 47958,
+      "sha256": "8b9a031cd4067cd5b564f0ac1ffeed5a8c806eeb884c4d0143054c961da73b59",
+      "git_blob": "4c886c9587785b786985b59eb9c2d2064dfe2707"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/10-perfMetric.m4a",
+      "source": "tour/audio-segments/small/m4a/10-perfMetric.m4a",
+      "size": 25216,
+      "sha256": "a0ca073e4a70355e24611d5132c5cc03ec8058912f8bef1130637a78a2763ed9",
+      "git_blob": "addab7900568ea6a5291b1457d2e6050834fb4e8"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/11-multTest.m4a",
+      "source": "tour/audio-segments/small/m4a/11-multTest.m4a",
+      "size": 40268,
+      "sha256": "5df50f2a2253f07eb64ffd1916013b7ee5d813fbb59d7ef442339033d71c6fec",
+      "git_blob": "8079dabf303ef624290b5a98d3282c8ebe4892c1"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/12-inputs.m4a",
+      "source": "tour/audio-segments/small/m4a/12-inputs.m4a",
+      "size": 36274,
+      "sha256": "c19185ab389991908de2ac7df1ffee6e93ae8831ea98ccbeef356d1536684606",
+      "git_blob": "0c6d03add9d5c95ac25d47bef4174ff708bd2130"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/13-power.m4a",
+      "source": "tour/audio-segments/small/m4a/13-power.m4a",
+      "size": 44999,
+      "sha256": "ac2445307ef819eaa083f280f1acc846bf17bf04b8ded07f647fb13a2d5dab5b",
+      "git_blob": "8eca1c7b23032b14d7900b5d29f86ae54bb56a42"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/14-margin.m4a",
+      "source": "tour/audio-segments/small/m4a/14-margin.m4a",
+      "size": 52092,
+      "sha256": "dfe27200c07421120109e9b12c9928a8fe92d7e96061721ef4a051ed8056b743",
+      "git_blob": "6ba3f3881b30250ba9a294d9fb352a833b04d69a"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/15-help.m4a",
+      "source": "tour/audio-segments/small/m4a/15-help.m4a",
+      "size": 27243,
+      "sha256": "5df6a4bca5cd0e84d116bfb4fd042016d18f114488f69a30570c720f7eac528b",
+      "git_blob": "7fdce92b696a0e5ae63c952988f399e9fb19c2ed"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/16-stepper.m4a",
+      "source": "tour/audio-segments/small/m4a/16-stepper.m4a",
+      "size": 63160,
+      "sha256": "2c8cddcefcb113204e253da4620aadf5c11ceb87c30f7a026703805c3da06e67",
+      "git_blob": "e8ff97eacaea2eb155a68268aabaaccbc4923b5b"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/17-table.m4a",
+      "source": "tour/audio-segments/small/m4a/17-table.m4a",
+      "size": 38238,
+      "sha256": "78143e3d82ccd689c8ea9f6d61d3fa06a3c8eb35d45d1455271d9dfa286387e8",
+      "git_blob": "cfccc444190af6d18af813909fa8ca4f64040847"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/18-coverage.m4a",
+      "source": "tour/audio-segments/small/m4a/18-coverage.m4a",
+      "size": 53264,
+      "sha256": "09e5cae1bf16de9674e856d40ca854b3b809f3ac3be446869997a36bd040400d",
+      "git_blob": "ea12dc76b59d3ce42ac9763ae617a62d97df2251"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/19-uiConfig.m4a",
+      "source": "tour/audio-segments/small/m4a/19-uiConfig.m4a",
+      "size": 49747,
+      "sha256": "a53bd60f2e8e0a9e6bd106e443c3b4454c5991cb2251a2fa2e3b365f455142e4",
+      "git_blob": "6b0265267e60662b334f76df8168406a37e2039c"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/20-stickyBar.m4a",
+      "source": "tour/audio-segments/small/m4a/20-stickyBar.m4a",
+      "size": 28370,
+      "sha256": "c841d15eb6b38201ce547ddcae2901d29e08d491161a3717260b1dfcd05c60ee",
+      "git_blob": "a4616d2cb4fb6c71d32e362fdacafa34034d5f78"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/21-perClassMin.m4a",
+      "source": "tour/audio-segments/small/m4a/21-perClassMin.m4a",
+      "size": 53436,
+      "sha256": "a92953d68d5c2af4afb10cd3b5d8a512a85f362e9cb4bd7384285204efeed514",
+      "git_blob": "721a2f3e3e28e2ee6f8ccf6419a4755b92fa2d81"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/22-totalCohort.m4a",
+      "source": "tour/audio-segments/small/m4a/22-totalCohort.m4a",
+      "size": 52265,
+      "sha256": "1df92e59557c67753b257186c005b7eab79e15f6e7b58be3bde2a90f2a7dcef4",
+      "git_blob": "194a9884bf7fb0243219c8c6c25d2bfd554c6e3f"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/23-opPoint.m4a",
+      "source": "tour/audio-segments/small/m4a/23-opPoint.m4a",
+      "size": 40913,
+      "sha256": "84bcb02f8aa75cb69870a2dc9f80637ddcb450deda417ce58f2cff79a0fc648c",
+      "git_blob": "bde228d2228c2a476a428746a5773874fd11adca"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/24-activeFormula.m4a",
+      "source": "tour/audio-segments/small/m4a/24-activeFormula.m4a",
+      "size": 31322,
+      "sha256": "8b74090036d4eb4d7dcb27a820d55c14df3fd819c7d70ab98c3a01f70ebdee42",
+      "git_blob": "90ae53cd06ce8282fad3edff156baa7807ee8247"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/25-semantic.m4a",
+      "source": "tour/audio-segments/small/m4a/25-semantic.m4a",
+      "size": 20864,
+      "sha256": "ab3407e7fe9e3e6e850375aba2f1e3da506fd63cdc1e026ab6476db502997c09",
+      "git_blob": "60d5903a05a56044b4435f257845a22a08b2e385"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/26-semanticValues.m4a",
+      "source": "tour/audio-segments/small/m4a/26-semanticValues.m4a",
+      "size": 17655,
+      "sha256": "4d9b5e790b352135dc507d0e0211b6f090fd16180b51120c050cc1570cc6711e",
+      "git_blob": "49ac534e1a5e990a5a2cee92677d774183bd1011"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/27-methodsFields.m4a",
+      "source": "tour/audio-segments/small/m4a/27-methodsFields.m4a",
+      "size": 25900,
+      "sha256": "f33d50a2cc250ca47b772a0e648d6de33a48eeaf0ff8fa692a7cedfae0035b3a",
+      "git_blob": "ec775ee5653da4dc6a54288867e442b6cf49e0bf"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/28-methodsOut.m4a",
+      "source": "tour/audio-segments/small/m4a/28-methodsOut.m4a",
+      "size": 26296,
+      "sha256": "e7b09a04f43ff7820739425422e1c05d250f98df3bf603142a6df017628870f6",
+      "git_blob": "00b9e0e61d75c5ae26785a57836664221461516b"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/29-limited.m4a",
+      "source": "tour/audio-segments/small/m4a/29-limited.m4a",
+      "size": 38557,
+      "sha256": "0da03c3192f5be42c04b4240e2cd592e207a0eb19f5a2016219993c6c8d16359",
+      "git_blob": "9f72ecaace186973fd115c3b2ca77f50bade0731"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/30-shortfall.m4a",
+      "source": "tour/audio-segments/small/m4a/30-shortfall.m4a",
+      "size": 52469,
+      "sha256": "d2f211d9cc9a77ad4ada3d43e0775278e908755a21f895db8889326f8a90be74",
+      "git_blob": "fecca97aaf951b4374aef1f91067932bd9a6a4e4"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/31-slider.m4a",
+      "source": "tour/audio-segments/small/m4a/31-slider.m4a",
+      "size": 30822,
+      "sha256": "45b1114bbe39a1c06b56e31941ffc8fd4ed59249da1ea3f8ab172a217c2b2bf3",
+      "git_blob": "135ec6dba66c5eba77fba3b06a99f51a2ac5b70e"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/32-sliderMove.m4a",
+      "source": "tour/audio-segments/small/m4a/32-sliderMove.m4a",
+      "size": 41772,
+      "sha256": "8366f5d6d227b3ee911e8272f47603c1a0609a805e0a83a2b687bde54da6070b",
+      "git_blob": "e5761fe5d1855822a72607235f13b3831655aa20"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/33-glossary.m4a",
+      "source": "tour/audio-segments/small/m4a/33-glossary.m4a",
+      "size": 32894,
+      "sha256": "059a993f003ae26d12b4aeca5001e42412ac042824f40bc1197e80d88a2ea60d",
+      "git_blob": "14680eafb6c88931c94620a2c82296a9c465ac2f"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/34-glossEntry.m4a",
+      "source": "tour/audio-segments/small/m4a/34-glossEntry.m4a",
+      "size": 55250,
+      "sha256": "60be831284913381f32866952e33918b8c845350e76318e0ea7fefe08bf9f284",
+      "git_blob": "88edc66a02123d8ae96af66c9ee2f7de3d32a58f"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/35-patients.m4a",
+      "source": "tour/audio-segments/small/m4a/35-patients.m4a",
+      "size": 31908,
+      "sha256": "54c39e694f45ed1554249e34959649125f9e8c48df8c4f641a3a3fe448d49000",
+      "git_blob": "6e631573fc5e14caf3e6c7e71cc877addf974f58"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/36-references.m4a",
+      "source": "tour/audio-segments/small/m4a/36-references.m4a",
+      "size": 46236,
+      "sha256": "36c6bbd13b89a44a140ff161e522edfe1bec8e52a400c99efa5e6ac761bf5409",
+      "git_blob": "5b57d50bf3930bb61891bccbf6fcc41a91d9a244"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/37-safety.m4a",
+      "source": "tour/audio-segments/small/m4a/37-safety.m4a",
+      "size": 50829,
+      "sha256": "69cb8d07a3e7850f38214cf508a541490aa712834e97558837d33580261a89d7",
+      "git_blob": "326ee4a85ac8805ba76e9e09b35dbf8c3222c8ce"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/38-backTop.m4a",
+      "source": "tour/audio-segments/small/m4a/38-backTop.m4a",
+      "size": 50452,
+      "sha256": "865b9917aa5fdbfab3946caea651ec981462e7524ebd2cbbf0fb42e91a59f5cc",
+      "git_blob": "bfeb946adb253012894973e4de64e470563abb3d"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/39-unitSave.m4a",
+      "source": "tour/audio-segments/small/m4a/39-unitSave.m4a",
+      "size": 61328,
+      "sha256": "c1666384a1a57d84feb6abe13fc183de6ee2c77deaac696dc6e4ffb99064113a",
+      "git_blob": "70026a2660618c935db6a697096cbc352fcd643c"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/40-releaseNotes.m4a",
+      "source": "tour/audio-segments/small/m4a/40-releaseNotes.m4a",
+      "size": 45148,
+      "sha256": "cbd1f165864e809bd0c69ac0a8bcc441b1348f79ed22764d8897e3e61c546fad",
+      "git_blob": "f8190ace0c4ea1f2bdf1815db67d86fdf8f87710"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/41-annotations.m4a",
+      "source": "tour/audio-segments/small/m4a/41-annotations.m4a",
+      "size": 40897,
+      "sha256": "895ac06ab7c11d587f4795d31dee4290a7984f6ea3b71a5a6eb79a6a50f7387e",
+      "git_blob": "7aed3e2ffb49f486627505d5bb30758e69155467"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/42-toc.m4a",
+      "source": "tour/audio-segments/small/m4a/42-toc.m4a",
+      "size": 21703,
+      "sha256": "8db8c68df3b08744f5d4d5ab7e845e7bc4e98f16e7e47b51dbe7cb84193e66d5",
+      "git_blob": "9a2fdd257cefdc1b2a69c08c9bea4ed8fb896113"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/43-readability.m4a",
+      "source": "tour/audio-segments/small/m4a/43-readability.m4a",
+      "size": 63180,
+      "sha256": "882940e30a46c25cc6dcff168b6a7baea9802f7ccdd7a80373e9baf118d21e11",
+      "git_blob": "3092473726e98c5ac9be2105a08d2f214d0088e9"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/44-liveCi.m4a",
+      "source": "tour/audio-segments/small/m4a/44-liveCi.m4a",
+      "size": 28605,
+      "sha256": "6910d40598ae67bbfe08e1ef0cb449edcfb2c43e3fe564f4d92ce9383143864d",
+      "git_blob": "b58c74bda8bf5a314bbd0745e511ea2d14ff28f9"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/45-tocSaveLoad.m4a",
+      "source": "tour/audio-segments/small/m4a/45-tocSaveLoad.m4a",
+      "size": 33064,
+      "sha256": "ff97edc9c4e700db318d8c74f265f49f8b234523d5f67d9bebec742037e579a0",
+      "git_blob": "5bc8d5529e5a8cc8e01848b05a2d97ee4e6b158e"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/46-shareLink.m4a",
+      "source": "tour/audio-segments/small/m4a/46-shareLink.m4a",
+      "size": 39194,
+      "sha256": "b6d544e402df26e933e3cad46694273207c5dc00331dbbf38f3393b31e52d6cc",
+      "git_blob": "d6b9fb3349cec1a38951c7cdc2490f68f689c518"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/47-manual.m4a",
+      "source": "tour/audio-segments/small/m4a/47-manual.m4a",
+      "size": 42954,
+      "sha256": "e8eb86e2378c805e32c290a8740b2e757fea3782bf92d64c70b461d2fd59ab07",
+      "git_blob": "0f1e7f31263c2611ef21f86f85278924d40159cd"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/48-sharePreview.m4a",
+      "source": "tour/audio-segments/small/m4a/48-sharePreview.m4a",
+      "size": 29156,
+      "sha256": "b5738c0c908b03c7df616e6131e930d820ef5331472b7e85141b3281e2c147ca",
+      "git_blob": "1e91c786fa7b0b57743afce21866e33694c41b7a"
+    },
+    {
+      "path": "tour/audio-segments/small/m4a/49-finish.m4a",
+      "source": "tour/audio-segments/small/m4a/49-finish.m4a",
+      "size": 48116,
+      "sha256": "478416df18ae923ab0b39c5e40d7883d63f40253b45cb722923ce6c87aa4480b",
+      "git_blob": "ab37aaf2b1ebad747d103095da79c1e939f65825"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/01-welcome.mp3",
+      "source": "tour/audio-segments/small/mp3/01-welcome.mp3",
+      "size": 63154,
+      "sha256": "9e6363c68b3629b4a5b36ae2acfc733eb9ccf906488394fdd7fceb0903d41d9c",
+      "git_blob": "95ed71113a6efbd73b05bba725bd5c7e053253d9"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/02-preset.mp3",
+      "source": "tour/audio-segments/small/mp3/02-preset.mp3",
+      "size": 64408,
+      "sha256": "b8a550d8e98c5baac882ab1af45232e8bed3d4c61e7c872a4b6275bf0fd36925",
+      "git_blob": "e460db13460a1922560cd285b1969ea6c21cc0c3"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/03-shyPreset.mp3",
+      "source": "tour/audio-segments/small/mp3/03-shyPreset.mp3",
+      "size": 32225,
+      "sha256": "ee2c97c5aea809370588a592b7ebaa32f3b8494ddb5a179f2fb1889717c90cb3",
+      "git_blob": "acb1e5b11d79fac4da76bef0e988599b43f6f9c7"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/04-phase.mp3",
+      "source": "tour/audio-segments/small/mp3/04-phase.mp3",
+      "size": 50198,
+      "sha256": "13e44a11ca971ed7402a059e74e7d244d67a255827d9efee2f605c23db61663f",
+      "git_blob": "905794679123964e93489f705adae7b1355ce4a0"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/05-mode.mp3",
+      "source": "tour/audio-segments/small/mp3/05-mode.mp3",
+      "size": 41003,
+      "sha256": "a4453d2d69c251ad6dd67e2c138cd93a30afe39033e9a385ce0036ac8afa867e",
+      "git_blob": "5645671d3f11ffad814295d2031611c32fc5c50e"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/06-timing.mp3",
+      "source": "tour/audio-segments/small/mp3/06-timing.mp3",
+      "size": 39749,
+      "sha256": "341333a6126b20dcbb53751d316201a5f77df72378dee3fb5053f2468aeb6533",
+      "git_blob": "4920e084bb65c354cc110e67e9b680f33956d833"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/07-style.mp3",
+      "source": "tour/audio-segments/small/mp3/07-style.mp3",
+      "size": 60438,
+      "sha256": "e613a69015018a9333f5227afba54d44dd12f028fe1ab19ab188f7afd33f371c",
+      "git_blob": "a5c57ca61195ca947b1eca1f0a6dde842f3630b2"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/08-outcome.mp3",
+      "source": "tour/audio-segments/small/mp3/08-outcome.mp3",
+      "size": 47690,
+      "sha256": "1aad0a752057ff1d5b15c4e96c9070a1403d6b5fb7d5627e58a22bd50dbf1386",
+      "git_blob": "3c72ec0015c9701ddee47c8d08b56f9f16bc14a8"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/09-sampling.mp3",
+      "source": "tour/audio-segments/small/mp3/09-sampling.mp3",
+      "size": 45600,
+      "sha256": "56482417d24835609f7c3eaf53602e8c9f4a5fe085df97be92940ada661e500b",
+      "git_blob": "77113a6b5e7672b21933ddab91d89ff9118e5255"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/10-perfMetric.mp3",
+      "source": "tour/audio-segments/small/mp3/10-perfMetric.mp3",
+      "size": 23866,
+      "sha256": "ad1e3f2ba2af274bebd1c4c06b4d518456807c7f5292071bd76fe3174c6a8f18",
+      "git_blob": "005d9adfeacdd9caa4668d6816e3d75dc7d6cf0c"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/11-multTest.mp3",
+      "source": "tour/audio-segments/small/mp3/11-multTest.mp3",
+      "size": 38704,
+      "sha256": "f657b779019bb921e7aa6a9c2c26b2089dd09ffc2ac34f2ab59d33bbb722b0d6",
+      "git_blob": "71fa593fe1409263d1ff9eecc242256244b5597a"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/12-inputs.mp3",
+      "source": "tour/audio-segments/small/mp3/12-inputs.mp3",
+      "size": 34524,
+      "sha256": "7a3511570c487fc83f336b29505bc37b78dff7e7233e5b6e8c7235a08c14a345",
+      "git_blob": "9580c0aefb2c5b1fb50e4b6a9b3a286d85223ca2"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/13-power.mp3",
+      "source": "tour/audio-segments/small/mp3/13-power.mp3",
+      "size": 42674,
+      "sha256": "9cc58769390ae24cef444bb2adc3b9984784f7bccd617c3c9e217aacce297286",
+      "git_blob": "8fc2bb7675494cbfbb33747cf0831c0e5f2bc72c"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/14-margin.mp3",
+      "source": "tour/audio-segments/small/mp3/14-margin.mp3",
+      "size": 49780,
+      "sha256": "565a139e1396350b158a27bdcf86bca184f434c05fe6f0272abffb073e489152",
+      "git_blob": "f5c02fb9ac5e3a839249d7393289d2017d9a8995"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/15-help.mp3",
+      "source": "tour/audio-segments/small/mp3/15-help.mp3",
+      "size": 25956,
+      "sha256": "5096d003a585b471fbf990edb63817f526670272505b2d8c773c08a73bd02482",
+      "git_blob": "5efb82236dda87c80a5ccfe002ed7e0fc661e3db"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/16-stepper.mp3",
+      "source": "tour/audio-segments/small/mp3/16-stepper.mp3",
+      "size": 60229,
+      "sha256": "40d97d6babe19383cd24c8e05abf6484d82a5c0b7cff6cf099bb89b833e6126e",
+      "git_blob": "29348e5c33aedcee78375d53a4fe5c8bd7727a0a"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/17-table.mp3",
+      "source": "tour/audio-segments/small/mp3/17-table.mp3",
+      "size": 36405,
+      "sha256": "f52618040d6ebbabd3733286cf519a4360ab0696b71092f7c43cec37356ce39d",
+      "git_blob": "c252495a39ca41f4ea4a3c1e2440a08d4daef776"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/18-coverage.mp3",
+      "source": "tour/audio-segments/small/mp3/18-coverage.mp3",
+      "size": 51034,
+      "sha256": "c3c90ae11fc22682a13b0078063227732930e3945b3989162385cdf550a2819e",
+      "git_blob": "ea523bc5aedb5a090ab4b29702d918a1a170c872"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/19-uiConfig.mp3",
+      "source": "tour/audio-segments/small/mp3/19-uiConfig.mp3",
+      "size": 47481,
+      "sha256": "578bcb235839df1d3cd75d77b65ea945877f018c6741317006a65bf6cd752639",
+      "git_blob": "c418ebcae71d38b41e0a0fb74a6c8be5785113e2"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/20-stickyBar.mp3",
+      "source": "tour/audio-segments/small/mp3/20-stickyBar.mp3",
+      "size": 27001,
+      "sha256": "4406bbaab1467822336b5bce90ae4cec6846d699051d6e99e49309d422a852d1",
+      "git_blob": "5eadfb119db5d594266eee52efbf59640089b73d"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/21-perClassMin.mp3",
+      "source": "tour/audio-segments/small/mp3/21-perClassMin.mp3",
+      "size": 50825,
+      "sha256": "98b503371cbab094989cba15240f35b2a6b8c0e035c0e3f9f6dd117181964577",
+      "git_blob": "b49314192e02bbb0225a69dd4988f1f7fe403eea"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/22-totalCohort.mp3",
+      "source": "tour/audio-segments/small/mp3/22-totalCohort.mp3",
+      "size": 49780,
+      "sha256": "0a53146182353f1e07c7909ca7e2713bb3cb3f053a57459a28ef4151f815fb69",
+      "git_blob": "759953e23f5ad3677770511ca6e95b2272e867b7"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/23-opPoint.mp3",
+      "source": "tour/audio-segments/small/mp3/23-opPoint.mp3",
+      "size": 39122,
+      "sha256": "ece7d73a8a225e0d90f53f894f80d81ebdc605bf50b41ba03f7290b559d24936",
+      "git_blob": "156b9a1a67905591b68c4d4d4187720abeb83787"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/24-activeFormula.mp3",
+      "source": "tour/audio-segments/small/mp3/24-activeFormula.mp3",
+      "size": 29927,
+      "sha256": "c0e72e7b1fbc72fa9926e992bfa3d9af88446ca62813506ba508c11af3bfd7fb",
+      "git_blob": "e2a2dde4d63a124b0a9e69f8191fc9d8d5ffc037"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/25-semantic.mp3",
+      "source": "tour/audio-segments/small/mp3/25-semantic.mp3",
+      "size": 19687,
+      "sha256": "9c600bbc78689b4b7bd1dfeeed5b31c34ad3012e8228f5c4efa86bd6a837bfbd",
+      "git_blob": "9e9a206f5afe2076ce4535c1ca682d666c81646d"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/26-semanticValues.mp3",
+      "source": "tour/audio-segments/small/mp3/26-semanticValues.mp3",
+      "size": 16552,
+      "sha256": "4ee516fb4442f006b6285151b19e915c418395789cb724a7a6478e9d14d3e9a4",
+      "git_blob": "b0170a1ae9afc7f9a439f753a2cb85118d8a69ed"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/27-methodsFields.mp3",
+      "source": "tour/audio-segments/small/mp3/27-methodsFields.mp3",
+      "size": 24493,
+      "sha256": "ad9ad2f59789d6d91a1ba9d043827697dffffaa7c9eeab05beab4758aea6728a",
+      "git_blob": "eb5019463ba009d94c1f1505601094b2b1e28aa5"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/28-methodsOut.mp3",
+      "source": "tour/audio-segments/small/mp3/28-methodsOut.mp3",
+      "size": 25120,
+      "sha256": "c0f6424045a3558063da453baf687f84fb5f85d2da2fe8b15f4361c7389ea8b2",
+      "git_blob": "ea66b611843027bf0edb246f8f4a205cb4e8048c"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/29-limited.mp3",
+      "source": "tour/audio-segments/small/mp3/29-limited.mp3",
+      "size": 36405,
+      "sha256": "aad56ea880b17adc457e90351a573b4356f547de6849f913af73c00c71e31ea3",
+      "git_blob": "f9d4668bb7014f05e297d47203e388be0186300b"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/30-shortfall.mp3",
+      "source": "tour/audio-segments/small/mp3/30-shortfall.mp3",
+      "size": 49989,
+      "sha256": "a986f75439cf1602dab7831d9b4ea09432e73984ddf1681935f4fdbe3d22cfaf",
+      "git_blob": "1f8dd6fc30ba25496be2b49f0808e9d078a7ece1"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/31-slider.mp3",
+      "source": "tour/audio-segments/small/mp3/31-slider.mp3",
+      "size": 29091,
+      "sha256": "3edb495b9c09e3a97cc3db385768dab4e6578bf542c6509de21190f2948fbf37",
+      "git_blob": "20d69572e957faaba077a0e55ad2c7468348c71f"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/32-sliderMove.mp3",
+      "source": "tour/audio-segments/small/mp3/32-sliderMove.mp3",
+      "size": 39749,
+      "sha256": "f050c4c91716e7cc82f7263bbf7c39eb42b2daeae2026a7de4eccab878977606",
+      "git_blob": "efe7f7f80b5e198f7026272f26ee01b000db51a7"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/33-glossary.mp3",
+      "source": "tour/audio-segments/small/mp3/33-glossary.mp3",
+      "size": 31389,
+      "sha256": "a67378568e82cb602b3bf1ff6a356872d06d856acbed25d4431d0ae0d9bb246c",
+      "git_blob": "db42c7d5f7b9d06dd12f7f5409acf91a4cd79760"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/34-glossEntry.mp3",
+      "source": "tour/audio-segments/small/mp3/34-glossEntry.mp3",
+      "size": 52914,
+      "sha256": "71877cfec3ea72e267e72758f5c135fa34587e1bede5d980406dba382b530ace",
+      "git_blob": "23f603bdd8f814d7f728b6c2a6d0c8d3d150d9e8"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/35-patients.mp3",
+      "source": "tour/audio-segments/small/mp3/35-patients.mp3",
+      "size": 30345,
+      "sha256": "c60fb32ce4ade5b17fe6052f599d7f00320fa099071bfa52065f63664efce945",
+      "git_blob": "825e1a5d9c25203af7d9ee2269c7fd2fea21d5f8"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/36-references.mp3",
+      "source": "tour/audio-segments/small/mp3/36-references.mp3",
+      "size": 44346,
+      "sha256": "556251021e38527a7b1a491f9a1f140a36281e1307c15e3a716ed278e92f13cc",
+      "git_blob": "27322e5e447c822901705db6f75e466499733410"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/37-safety.mp3",
+      "source": "tour/audio-segments/small/mp3/37-safety.mp3",
+      "size": 48735,
+      "sha256": "23f4e322723e4c741bf7b7e480f8b3ba3526738eae5a1325134538684a44890b",
+      "git_blob": "e7435fc4ccf0df804677c2d6937fe42bcb51c66e"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/38-backTop.mp3",
+      "source": "tour/audio-segments/small/mp3/38-backTop.mp3",
+      "size": 47899,
+      "sha256": "1596968a5940bb150285b864009d403f43c433fd681562a75dcf27f934a7c921",
+      "git_blob": "51707b05c82e38898b5719c326baa7ecded4faa2"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/39-unitSave.mp3",
+      "source": "tour/audio-segments/small/mp3/39-unitSave.mp3",
+      "size": 58557,
+      "sha256": "35d8a393ed995753ef9543b609804f55d4862acbe5829485dfde0dae98cbb948",
+      "git_blob": "1aa5154f718663a0669824a4c1d7fae67acd4366"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/40-releaseNotes.mp3",
+      "source": "tour/audio-segments/small/mp3/40-releaseNotes.mp3",
+      "size": 42883,
+      "sha256": "dba6afb5978d84fa87d02bf4a037ea37a6d73e839c4545b23d8f8c6006f92162",
+      "git_blob": "388016ea4a796ffd65e5a5cf5fe01055c318b436"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/41-annotations.mp3",
+      "source": "tour/audio-segments/small/mp3/41-annotations.mp3",
+      "size": 38704,
+      "sha256": "2c36d4b1690e2d0a0d1cd62b50e4b5c725ad2ad92a3664dfb67a0464b836a9e5",
+      "git_blob": "0eb11e8a1b0e95064817c5b066e0e3e9327a85b4"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/42-toc.mp3",
+      "source": "tour/audio-segments/small/mp3/42-toc.mp3",
+      "size": 20523,
+      "sha256": "45668b06e14c32d75f0b26c2fdb396ae116c70cd445af10a4ef7ab1303faa333",
+      "git_blob": "89b19a5602bfe6dfe54a13cd234b0392d5892081"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/43-readability.mp3",
+      "source": "tour/audio-segments/small/mp3/43-readability.mp3",
+      "size": 60229,
+      "sha256": "2bec4aa4946c9d4010503bdb15e551031dbe07e96752d3bd0b6362ea2874d54a",
+      "git_blob": "89b0b8f21bbd4b096848bce3fbd9b3711f193ae0"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/44-liveCi.mp3",
+      "source": "tour/audio-segments/small/mp3/44-liveCi.mp3",
+      "size": 27210,
+      "sha256": "690d2652f3fafdb01a98870296c82edcfbf800a23912a7976fba0af5a12f96b4",
+      "git_blob": "1551c4e6165bd6655f78930e78d40d0891e84a48"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/45-tocSaveLoad.mp3",
+      "source": "tour/audio-segments/small/mp3/45-tocSaveLoad.mp3",
+      "size": 31389,
+      "sha256": "8fb8231faf7ad4533713d2878920cba12c75086866c84943135eb42ab7a1c692",
+      "git_blob": "4108730b109fdf9ff00ec4fd9cf129ed597afedb"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/46-shareLink.mp3",
+      "source": "tour/audio-segments/small/mp3/46-shareLink.mp3",
+      "size": 37450,
+      "sha256": "fd5189a8ef42f54d0857d8583ba6f5480c2739cbe3047ad3a854ff832e87bf94",
+      "git_blob": "5d155c51b2d0a79f3622ab1383244efa6cc8e90c"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/47-manual.mp3",
+      "source": "tour/audio-segments/small/mp3/47-manual.mp3",
+      "size": 40794,
+      "sha256": "00885045a8b839dd8506d5bf27deffe5fc2be2ff5cf280a0fd118f18bef579fe",
+      "git_blob": "5e175717cc00908872957cf87a145701ff904376"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/48-sharePreview.mp3",
+      "source": "tour/audio-segments/small/mp3/48-sharePreview.mp3",
+      "size": 27837,
+      "sha256": "3bbbc3fd3c0cce0ccc16d5fa602fd2ef2003f3fc2f9a16db173b453aee7b7bb5",
+      "git_blob": "209cbfa24f29174aa21410edcc686b01500f6a93"
+    },
+    {
+      "path": "tour/audio-segments/small/mp3/49-finish.mp3",
+      "source": "tour/audio-segments/small/mp3/49-finish.mp3",
+      "size": 46227,
+      "sha256": "adfc4c7252a34b983f6f0ca89cd869919c0ab921a7840ae152fe866b6f847ba0",
+      "git_blob": "d243a6c723bb97a5c8544a16a16ad1017dc90b21"
+    },
+    {
+      "path": "tour/scope-tour-narration.json",
+      "source": "tour/scope-tour-narration.json",
+      "size": 24341,
+      "sha256": "093d123b4ce25bc167afee585499713ed42b80d7c5c8b03c15a12d86a22ae0aa",
+      "git_blob": "6d25e4c7e92d9fec4ae3d2186c14a9288233e697"
+    },
+    {
+      "path": "tour/scope-tour-script.md",
+      "source": "tour/scope-tour-script.md",
+      "size": 20066,
+      "sha256": "6381a5da01bdb820efe6bab6cf18ab693f47779c088dc838825361d743ed56fd",
+      "git_blob": "0ce9dcab6af37488567212cd5a5e0f803e352de5"
+    },
+    {
+      "path": "tour/scope-tour.js",
+      "source": "tour/scope-tour.js",
+      "size": 84841,
+      "sha256": "580138dc6e81e8e729ec3880c8cf785553dcd07c1ed4a68c84559108b56722cf",
+      "git_blob": "fe5566a51331cc6584663ea5b02ac20d52bfcdd4"
+    },
+    {
+      "path": "tour/scope-tour.json",
+      "source": "tour/scope-tour.json",
+      "size": 25669,
+      "sha256": "c706ccbc530d3a3ae35a7c758be05a9a105d8697adc843e6d2a1a8d764e8a41e",
+      "git_blob": "de503f0dc40f55f94c3e576170ebac5d38720751"
+    },
+    {
+      "path": "tour/scope-tour.m4a",
+      "source": "tour/scope-tour.m4a",
+      "size": 2126093,
+      "sha256": "f47fbbfcfafd26592e053a13e5e820afa3b908befa4e9ac8076ff278638fc513",
+      "git_blob": "8a5894a9b2e1fca8dab866c30152995dd1c5609f"
+    },
+    {
+      "path": "tour/scope-tour.mp3",
+      "source": "tour/scope-tour.mp3",
+      "size": 2157340,
+      "sha256": "e34ac328610fdc4f81ae6f7441a5504dcb606e1cadb456a4869e70dff8a861b5",
+      "git_blob": "69111fcee5e7eed3f86ecf7812f1ff91b562d989"
+    },
+    {
+      "path": "tour/scope-tour.src.js",
+      "source": "tour/scope-tour.src.js",
+      "size": 120420,
+      "sha256": "09789bd9d7a84906f7fa1d3499b445917395a6710a4ca32874dd0105b54870d0",
+      "git_blob": "1702efa49cee3512266d30a2ccb4918e53e88caf"
+    }
+  ],
+  "compared_with_live_site": {
+    "site": "https://samplesize.org/scope/",
+    "identical": 119,
+    "differs": [],
+    "not_served": []
+  },
+  "compared_with_zenodo": {
+    "checked": true,
+    "source": "a local copy (MD5 5588f2cdb15bbc5cabd742d135e078b9); Zenodo could not be reached to confirm it (Zenodo answered 504 for the versions of record 24771970)",
+    "zip_md5": "5588f2cdb15bbc5cabd742d135e078b9",
+    "identical": [
+      "CITATION.cff",
+      "index.html",
+      "manual/index.html",
+      "tour/scope-tour.js",
+      "tour/scope-tour.json"
+    ],
+    "differs": [
+      "pathology-ai-sample-size-calculator.html",
+      "scope-release-notes.json"
+    ],
+    "not_in_record": 112
+  }
+}

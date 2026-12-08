@@ -1,4 +1,4 @@
-// Validation study (d), step 1: read SCOPE's own plan for every design of the protocol from the frozen build (SCOPE 93.36).
+// Validation study (d), step 1: read SCOPE's own plan for every design of the protocol from the frozen build (SCOPE 93.37).
 // For each design: set the Study-design radios and the inputs through the page, calculate, and record the evaluable counts, the
 // power / size / coverage SCOPE states, critical values, and the methods paragraph that defines the planned analysis.
 // Run from the repository root:  node validation/studies/d-metric-tests/scope_values.js
@@ -96,7 +96,7 @@ async function runDesign(browser, build, d) {
     for (const b of builds) res.builds[b] = { sha256: crypto.createHash('sha256').update(fs.readFileSync(path.resolve(FILE[b]))).digest('hex'), bytes: fs.statSync(path.resolve(FILE[b])).size };
     for (const d of D) {
       const r = {};
-      for (const b of builds) { r[b] = await runDesign(browser, FILE[b], d); assert.equal(r[b].version, '93.360'); assert.deepEqual(r[b].pageErrors, []); }
+      for (const b of builds) { r[b] = await runDesign(browser, FILE[b], d); assert.equal(r[b].version, '93.370'); assert.deepEqual(r[b].pageErrors, []); }
       // compared: every stored value except the page errors (asserted empty above) and `ms`, the elapsed time of the page's own simulation
       const strip = (o) => { const c = JSON.parse(JSON.stringify(o, (k, v) => (k === 'ms' ? undefined : v))); delete c.pageErrors; return c; };
       const same = JSON.stringify(strip(r[builds[0]])) === JSON.stringify(strip(r[builds[1]]));

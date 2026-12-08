@@ -1,6 +1,6 @@
 # SCOPE privacy policy
 
-Last updated: November 28, 2026
+Last updated: December 6, 2026
 
 This policy covers the SCOPE MCP server at https://samplesize.org/scope/mcp, which lets AI assistants (such as Claude, ChatGPT, Gemini and Grok) use the
 SCOPE sample-size calculator, and the SCOPE plugins, extension and skill that connect to it. The calculator page at
@@ -54,7 +54,12 @@ We do not sell, rent or share the values you send, and we do not use them to bui
 
 The calculator at https://samplesize.org/scope/ is a static web page. Its calculations run in your browser, and it submits no inputs on its own.
 When it is online it may load optional fonts from Google Fonts (Google then receives your IP address and browser details) and its own
-manual and release-notes files. A share link carries the plan's inputs in its address: when you open it, those inputs are sent to the
+manual and release-notes files. The page at https://samplesize.org/scope/ and its GitHub Pages mirror also read
+https://samplesize.org/scope/version.json, a small file that names the current version. A copy of the page opened anywhere else (a
+saved file, another site) first asks whether to check for a newer version and reads that file only if you agree; an earlier version
+kept in the legacy archive does not read it. The request carries no input and no cookie, nothing is stored in your browser, and it
+appears in the hosting provider's request logs like any page request. The MCP server reads the same file (once at start and every six
+hours) to tell an assistant whether its calculator is the published version. A share link carries the plan's inputs in its address: when you open it, those inputs are sent to the
 host of the page as part of the address and can appear in its request logs and in your browser history. Anyone with a share link can
 read its inputs, so keep identifiers out of plans you share.
 
@@ -80,4 +85,4 @@ We will post any change to this policy on this page and update the date at the t
 
 ## Contact
 
-Questions about this policy: {{CONTACT_EMAIL}}. Support: https://github.com/victorbrodsky/scope/issues.
+Questions about this policy: victorbrodsky@gmail.com. Support: https://github.com/victorbrodsky/scope/issues.

@@ -1,31 +1,31 @@
 Readable build and minified build, validation study (c)
 
-readable build: pathology-ai-sample-size-calculator.html, 9,605,559 bytes, SHA-256 af45e6a915097546f9d5e6563dee278c0a62e1528b221b284e992824460b7278, read 2026-12-03T02:58:04.761Z to 2026-12-03T03:12:46.612Z
-minified build: index.html, 5,401,053 bytes, SHA-256 21be6acb6befb14739bd5eabb42bf7043dfd3199db5275b3a8302b13e5f9dc74, read 2026-12-03T03:12:47.218Z to 2026-12-03T03:31:00.735Z
+readable build: pathology-ai-sample-size-calculator.html, 9,645,333 bytes, SHA-256 bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38, read 2026-12-06T16:41:28.829Z to 2026-12-06T16:49:52.452Z
+minified build: index.html, 5,431,086 bytes, SHA-256 ecfaefb3a80b98924ca07af2a45f889fa9a5b1690c3e139b0777dbc533515b65, read 2026-12-06T16:49:53.055Z to 2026-12-06T16:58:00.540Z
 (both files of the frozen release, tag v93.360; the minified build was made from the readable build with html-minifier-terser 7.2.0: --collapse-whitespace --remove-comments --minify-js true --minify-css true)
 
-F01: n 67, critical value 2.040924 (order statistic 97,660), power 0.81965, type I error 0.0236, looks 2; planner clock 956 ms / 5212 ms: identical values and texts in both builds
-F02: n 111, critical value 1.962997 (order statistic 97,645), power 0.9116, type I error 0.02315, looks 1; planner clock 1042 ms / 5954 ms: identical values and texts in both builds
-F03: n 103, critical value 1.838835 (order statistic 97,645), power 0.91035, type I error 0.02255, looks 1; planner clock 1510 ms / 4676 ms: identical values and texts in both builds
-F04: n 116, critical value 1.826533 (order statistic 97,645), power 0.8194, type I error 0.0239, looks 2; planner clock 2209 ms / 9674 ms: identical values and texts in both builds
-F05: n 171, critical value 1.947542 (order statistic 97,645), power 0.8092, type I error 0.0197, looks 1; planner clock 3274 ms / 8228 ms: identical values and texts in both builds
-F06: n 95, critical value 1.990472 (order statistic 97,645), power 0.8066, type I error 0.022725, looks 1; planner clock 3671 ms / 7310 ms: identical values and texts in both builds
-F07: n 82, critical value 1.995979 (order statistic 97,645), power 0.90635, type I error 0.0238, looks 1; planner clock 3774 ms / 5635 ms: identical values and texts in both builds
-F08: n 115, critical value 1.860662 (order statistic 97,645), power 0.90795, type I error 0.0246, looks 1; planner clock 4959 ms / 6041 ms: identical values and texts in both builds
-F09: n 66, critical value 1.822769 (order statistic 97,645), power 0.81895, type I error 0.024425, looks 1; planner clock 3744 ms / 3893 ms: identical values and texts in both builds
-F10: n 258, critical value 1.951901 (order statistic 97,645), power 0.9065, type I error 0.020575, looks 1; planner clock 8102 ms / 12489 ms: identical values and texts in both builds
-F11: n 78, critical value 2.011973 (order statistic 97,645), power 0.90815, type I error 0.024025, looks 1; planner clock 3476 ms / 4890 ms: identical values and texts in both builds
-F12: n 99, critical value 1.953208 (order statistic 97,645), power 0.8114, type I error 0.024725, looks 1; planner clock 4644 ms / 4267 ms: identical values and texts in both builds
-F13: n 37, critical value 1.838538 (order statistic 97,645), power 0.8143, type I error 0.023525, looks 1; planner clock 2805 ms / 3058 ms: identical values and texts in both builds
-F14: n 149, critical value 1.876106 (order statistic 97,645), power 0.91125, type I error 0.023, looks 1; planner clock 7769 ms / 7059 ms: identical values and texts in both builds
-F15: n 155, critical value 1.977278 (order statistic 97,645), power 0.8185, type I error 0.0205, looks 1; planner clock 7763 ms / 7909 ms: identical values and texts in both builds
-F16: n 162, critical value 2.019919 (order statistic 97,645), power 0.91365, type I error 0.0244, looks 1; planner clock 6626 ms / 6071 ms: identical values and texts in both builds
-C01: n 102, critical value 2.032820 (order statistic 97,660), power 0.81055, type I error 0.02375, looks 2; planner clock 7254 ms / 6793 ms: identical values and texts in both builds
-C02: n 130, critical value 1.988957 (order statistic 97,645), power 0.8136, type I error 0.023525, looks 1; planner clock 5676 ms / 5319 ms: identical values and texts in both builds
-C03: n 233, critical value 1.913032 (order statistic 97,645), power 0.91265, type I error 0.022775, looks 1; planner clock 11646 ms / 11306 ms: identical values and texts in both builds
-C04: n 191, critical value 1.852200 (order statistic 97,660), power 0.8147, type I error 0.024525, looks 2; planner clock 9627 ms / 12740 ms: identical values and texts in both builds
-E01: n 79, critical value 1.978101 (order statistic 97,660), power 0.814, type I error 0.02275, looks 2; planner clock 8650 ms / 7157 ms: identical values and texts in both builds
-E02: n 274, critical value 1.935096 (order statistic 97,645), power 0.915, type I error 0.022825, looks 2; planner clock 18726 ms / 20676 ms: identical values and texts in both builds
+F01: n 67, critical value 2.040924 (order statistic 97,660), power 0.81965, type I error 0.0236, looks 2; planner clock 1866 ms / 1168 ms: identical values and texts in both builds
+F02: n 111, critical value 1.962997 (order statistic 97,645), power 0.9116, type I error 0.02315, looks 1; planner clock 1309 ms / 1138 ms: identical values and texts in both builds
+F03: n 103, critical value 1.838835 (order statistic 97,645), power 0.91035, type I error 0.02255, looks 1; planner clock 891 ms / 1028 ms: identical values and texts in both builds
+F04: n 116, critical value 1.826533 (order statistic 97,645), power 0.8194, type I error 0.0239, looks 2; planner clock 2590 ms / 2100 ms: identical values and texts in both builds
+F05: n 171, critical value 1.947542 (order statistic 97,645), power 0.8092, type I error 0.0197, looks 1; planner clock 1452 ms / 1844 ms: identical values and texts in both builds
+F06: n 95, critical value 1.990472 (order statistic 97,645), power 0.8066, type I error 0.022725, looks 1; planner clock 1809 ms / 1747 ms: identical values and texts in both builds
+F07: n 82, critical value 1.995979 (order statistic 97,645), power 0.90635, type I error 0.0238, looks 1; planner clock 1270 ms / 1532 ms: identical values and texts in both builds
+F08: n 115, critical value 1.860662 (order statistic 97,645), power 0.90795, type I error 0.0246, looks 1; planner clock 1551 ms / 1423 ms: identical values and texts in both builds
+F09: n 66, critical value 1.822769 (order statistic 97,645), power 0.81895, type I error 0.024425, looks 1; planner clock 962 ms / 1140 ms: identical values and texts in both builds
+F10: n 258, critical value 1.951901 (order statistic 97,645), power 0.9065, type I error 0.020575, looks 1; planner clock 2138 ms / 2645 ms: identical values and texts in both builds
+F11: n 78, critical value 2.011973 (order statistic 97,645), power 0.90815, type I error 0.024025, looks 1; planner clock 1874 ms / 1044 ms: identical values and texts in both builds
+F12: n 99, critical value 1.953208 (order statistic 97,645), power 0.8114, type I error 0.024725, looks 1; planner clock 1074 ms / 2093 ms: identical values and texts in both builds
+F13: n 37, critical value 1.838538 (order statistic 97,645), power 0.8143, type I error 0.023525, looks 1; planner clock 1093 ms / 822 ms: identical values and texts in both builds
+F14: n 149, critical value 1.876106 (order statistic 97,645), power 0.91125, type I error 0.023, looks 1; planner clock 1575 ms / 2711 ms: identical values and texts in both builds
+F15: n 155, critical value 1.977278 (order statistic 97,645), power 0.8185, type I error 0.0205, looks 1; planner clock 2182 ms / 2233 ms: identical values and texts in both builds
+F16: n 162, critical value 2.019919 (order statistic 97,645), power 0.91365, type I error 0.0244, looks 1; planner clock 1340 ms / 1568 ms: identical values and texts in both builds
+C01: n 102, critical value 2.032820 (order statistic 97,660), power 0.81055, type I error 0.02375, looks 2; planner clock 1713 ms / 2065 ms: identical values and texts in both builds
+C02: n 130, critical value 1.988957 (order statistic 97,645), power 0.8136, type I error 0.023525, looks 1; planner clock 1538 ms / 1423 ms: identical values and texts in both builds
+C03: n 233, critical value 1.913032 (order statistic 97,645), power 0.91265, type I error 0.022775, looks 1; planner clock 2905 ms / 3178 ms: identical values and texts in both builds
+C04: n 191, critical value 1.852200 (order statistic 97,660), power 0.8147, type I error 0.024525, looks 2; planner clock 4205 ms / 3058 ms: identical values and texts in both builds
+E01: n 79, critical value 1.978101 (order statistic 97,660), power 0.814, type I error 0.02275, looks 2; planner clock 2158 ms / 1789 ms: identical values and texts in both builds
+E02: n 274, critical value 1.935096 (order statistic 97,645), power 0.915, type I error 0.022825, looks 2; planner clock 5083 ms / 4692 ms: identical values and texts in both builds
 
 designs: 22 read from the readable build, 22 from the minified build
 compared per design: 27 values of the simulation record, the planning specification, 9 values of the published result, and the methods paragraph, the Active formula and the simulation row (texts compared character by character)

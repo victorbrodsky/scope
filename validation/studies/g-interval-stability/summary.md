@@ -1,6 +1,6 @@
 # Validation study (g): stability and status accounting of the planning interval. Summary
 
-Software under test: SCOPE 93.36 (`SCOPE_VERSION` "93.360", tag `v93.360`). Files measured: compressed build `index.html`, SHA-256 `21be6acb6befb14739bd5eabb42bf7043dfd3199db5275b3a8302b13e5f9dc74`; readable build `pathology-ai-sample-size-calculator.html`, SHA-256 `af45e6a915097546f9d5e6563dee278c0a62e1528b221b284e992824460b7278` (`results/builds.json`; the values of `freeze/manifest-v93.360.tsv`). Protocol: `protocol.md` (design fixed on 2026-11-22; amendments of 2026-11-25, 2026-11-26 (two) and 2026-11-27, each written before the runs it governs; registered (tag `prereg-93.36-r6`, `logs/preregistration-93.36-r6.md`) before this run, under the dated deviation of the protocol for the sixth build of 93.36 (#654), which repeated every stage of the protocol in full on the files measured, starting 2026-12-03T03:20:15Z; run record `results/run-record.json`, with the start and end times in UTC; the record of the run on the fifth build is kept as `results/run-record-final.json`). Every number below is read from the result files of this run by `scripts/make_summary.py`; Tables A to E are those of `results/table.md`.
+Software under test: SCOPE 93.36 (`SCOPE_VERSION` "93.360", tag `v93.360`). Files measured: compressed build `index.html`, SHA-256 `ecfaefb3a80b98924ca07af2a45f889fa9a5b1690c3e139b0777dbc533515b65`; readable build `pathology-ai-sample-size-calculator.html`, SHA-256 `bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38` (`results/builds.json`; the values of `freeze/manifest-v93.360.tsv`). Protocol: `protocol.md` (design fixed on 2026-11-22; amendments of 2026-11-25, 2026-11-26 (two) and 2026-11-27, each written before the runs it governs; registered (tag `prereg-93.36-r6`, `logs/preregistration-93.36-r6.md`) before this run, under the dated deviation of the protocol for the sixth build of 93.36 (#654), which repeated every stage of the protocol in full on the files measured, starting 2026-12-03T03:20:15Z; run record `results/run-record.json`, with the start and end times in UTC; the record of the run on the fifth build is kept as `results/run-record-final.json`). Every number below is read from the result files of this run by `scripts/make_summary.py`; Tables A to E are those of `results/table.md`.
 
 ## What was run
 
@@ -14,7 +14,7 @@ Software under test: SCOPE 93.36 (`SCOPE_VERSION` "93.360", tag `v93.360`). File
 
 - **Page against the repeated loop.** In 19 of 19 designs the page's own 500-draw run published exactly the endpoints, the status and the four counts of draws 1 to 500 of the page's sequence.
 - **Readable against compressed build.** 7 of 7 designs gave the same Total and the same 500 draws, value by value and state by state (default page (Se/Sp, CAP-style, imperfect reference); continuous binned agreement (Ki-67 breast preset); Hybrid workflow; Assistive reader study; objects in a part, within-part correlation 0.10; objects in a part, within-part correlation 0.40; objects in a part, within-part correlation 0.40, two parts per patient (part-level design effect 1.5)).
-- **Background worker against the page, 500 draws.** In 7 of 7 designs the worker published exactly the endpoints, the status, the counts and the printed text of the page's own run (default page (Se/Sp, CAP-style, imperfect reference); continuous binned agreement (Ki-67 breast preset); Hybrid workflow; Assistive reader study; objects in a part, within-part correlation 0.10; objects in a part, within-part correlation 0.40; objects in a part, within-part correlation 0.40, two parts per patient (part-level design effect 1.5)). The automatic run finished inside the default time limit of 180 s in 7 of 7 designs (default page (Se/Sp, CAP-style, imperfect reference) after 9 s; continuous binned agreement (Ki-67 breast preset) after 44 s; Hybrid workflow after 158 s; Assistive reader study after 107 s; objects in a part, within-part correlation 0.10 after 54 s; objects in a part, within-part correlation 0.40 after 59 s; objects in a part, within-part correlation 0.40, two parts per patient (part-level design effect 1.5) after 67 s).
+- **Background worker against the page, 500 draws.** In 7 of 7 designs the worker published exactly the endpoints, the status, the counts and the printed text of the page's own run (default page (Se/Sp, CAP-style, imperfect reference); continuous binned agreement (Ki-67 breast preset); Hybrid workflow; Assistive reader study; objects in a part, within-part correlation 0.10; objects in a part, within-part correlation 0.40; objects in a part, within-part correlation 0.40, two parts per patient (part-level design effect 1.5)). The automatic run finished inside the default time limit of 180 s in 7 of 7 designs (default page (Se/Sp, CAP-style, imperfect reference) after 9 s; continuous binned agreement (Ki-67 breast preset) after 23 s; Hybrid workflow after 83 s; Assistive reader study after 51 s; objects in a part, within-part correlation 0.10 after 28 s; objects in a part, within-part correlation 0.40 after 29 s; objects in a part, within-part correlation 0.40, two parts per patient (part-level design effect 1.5) after 31 s).
 - **Background worker with the draws field at 5,000.** In 2 of 2 designs the worker published exactly the endpoints, the status and the counts of draws 1 to 5,000 of the page's sequence (default page (Se/Sp, CAP-style, imperfect reference); continuous binned agreement (Ki-67 breast preset)).
 - **A sequence continued on a fresh page.** In all 19 designs of stage 2, both sequences repeated their first 20 draws exactly before they were continued (the script stops otherwise).
 
@@ -172,27 +172,27 @@ The Total is the design at the entered inputs; the interval is the central 95% o
 
 | Design | Planning inputs drawn | The page's own 500-draw run (s) | 5,000 draws of the Total alone (s) | Basis |
 |---|---:|---:|---:|---|
-| Se/Sp, CAP-style, imperfect reference (default page) | 5 | 7 | 19 | measured over 5,000 draws |
-| Se/Sp, FDA-style | 3 | 7 | 22 | measured over 5,000 draws |
-| MCC, FDA-style | 3 | 114 | 72 | measured over 5,000 draws |
-| AUROC, CAP-style, gold reference | 2 | 7 | 23 | measured over 5,000 draws |
-| Multi-label Se/Sp (page defaults) | 5 | 6 | 23 | measured over 5,000 draws |
-| Ordinal weighted kappa (Gleason preset) | 2 | 20 | 21 | measured over 5,000 draws |
-| Continuous binned agreement (Ki-67 breast preset) | 3 | 27 | 63 | measured over 5,000 draws |
-| Continuous, Pearson correlation | 2 | 15 | 16 | measured over 5,000 draws |
-| Continuous, calibration and R² | 3 | 5 | 28 | measured over 5,000 draws |
-| Prognostic validation (prostate preset) | 7 | 71 | 61 | measured over 5,000 draws |
-| Assistive reader study, Se/Sp, six readers | 9 | 87 | 67 | measured over 5,000 draws |
-| Hybrid workflow, Se/Sp (default Hybrid page) | 11 | 128 | 72 | measured over 5,000 draws |
-| Fine-tuning of a pathology foundation model | 4 | 6 | 17 | measured over 5,000 draws |
-| Prognostic training set (page defaults, training on whole-slide images) | 6 | 12 | 34 | measured over 5,000 draws |
-| Periodic check, ordinal (ER preset) | 2 | 40 | 25 | measured over 5,000 draws |
-| Periodic check, Se/Sp (prostate detection preset) | 3 | 13 | 29 | measured over 5,000 draws |
-| Objects inside a part: FDA-style Se/Sp, 25 per part, within-part correlation 0.10 | 3 | 58 | 45 | measured over 5,000 draws |
-| Objects inside a part: FDA-style Se/Sp, 25 per part, within-part correlation 0.40 | 3 | 53 | 35 | measured over 5,000 draws |
-| Objects inside a part: as the row above, two parts per patient, part-level design effect 1.5 | 4 | 48 | 36 | measured over 5,000 draws |
+| Se/Sp, CAP-style, imperfect reference (default page) | 5 | 3 | 16 | measured over 5,000 draws |
+| Se/Sp, FDA-style | 3 | 3 | 18 | measured over 5,000 draws |
+| MCC, FDA-style | 3 | 63 | 64 | measured over 5,000 draws |
+| AUROC, CAP-style, gold reference | 2 | 2 | 18 | measured over 5,000 draws |
+| Multi-label Se/Sp (page defaults) | 5 | 2 | 16 | measured over 5,000 draws |
+| Ordinal weighted kappa (Gleason preset) | 2 | 8 | 18 | measured over 5,000 draws |
+| Continuous binned agreement (Ki-67 breast preset) | 3 | 13 | 58 | measured over 5,000 draws |
+| Continuous, Pearson correlation | 2 | 9 | 18 | measured over 5,000 draws |
+| Continuous, calibration and R² | 3 | 2 | 17 | measured over 5,000 draws |
+| Prognostic validation (prostate preset) | 7 | 36 | 51 | measured over 5,000 draws |
+| Assistive reader study, Se/Sp, six readers | 9 | 52 | 61 | measured over 5,000 draws |
+| Hybrid workflow, Se/Sp (default Hybrid page) | 11 | 65 | 71 | measured over 5,000 draws |
+| Fine-tuning of a pathology foundation model | 4 | 2 | 15 | measured over 5,000 draws |
+| Prognostic training set (page defaults, training on whole-slide images) | 6 | 4 | 22 | measured over 5,000 draws |
+| Periodic check, ordinal (ER preset) | 2 | 18 | 20 | measured over 5,000 draws |
+| Periodic check, Se/Sp (prostate detection preset) | 3 | 3 | 22 | measured over 5,000 draws |
+| Objects inside a part: FDA-style Se/Sp, 25 per part, within-part correlation 0.10 | 3 | 19 | 26 | measured over 5,000 draws |
+| Objects inside a part: FDA-style Se/Sp, 25 per part, within-part correlation 0.40 | 3 | 23 | 27 | measured over 5,000 draws |
+| Objects inside a part: as the row above, two parts per patient, part-level design effect 1.5 | 4 | 28 | 26 | measured over 5,000 draws |
 
-The page's own 500-draw run took a median of 20 s (maximum 128 s) on the shared machine.
+The page's own 500-draw run took a median of 9 s (maximum 65 s) on the shared machine.
 
 ## Limitations
 

@@ -1,4 +1,5 @@
-// Builds the MCP server: the 14 tools and the MCP Apps view resource (ui://scope/calculator.html). The same server is offered at two
+// Builds the MCP server: the 14 tools, the MCP Apps view resource (ui://scope/calculator.html) and, when the skills folder is found,
+// SCOPE's Agent Skill (the MCP Skills extension: skill:// resources, skills/list, skills/get; #688). The same server is offered at two
 // endpoints whose view metadata is formatted for the host: <base>mcp (Claude and every other client) and <base>mcp/chatgpt (ChatGPT),
 // for example /scope/mcp and /scope/mcp/chatgpt.
 import fs from 'node:fs';
@@ -7,6 +8,7 @@ import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { createTools, wrapHandler, SERVER_INSTRUCTIONS, VIEW_URI } from './tools.mjs';
+import { loadSkills, attachSkills, skillsInstructions } from './skills.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 export const SERVER_VERSION = JSON.parse(fs.readFileSync(path.join(HERE, '..', 'package.json'), 'utf8')).version;
@@ -36,10 +38,21 @@ export function viewResourceMeta(cfg, flavor = 'claude') {
   return { ui: { csp, domain: claudeWidgetDomain(cfg.claudeMcpUrl), permissions: {}, prefersBorder: true } };
 }
 
+let skillsCache = null;
+/** The skills of cfg.skillsDir, read once per process (a change needs a new build, so approved digests stay true). */
+export function serverSkills(cfg, log) {
+  if (!skillsCache || skillsCache.dir !== cfg.skillsDir) {
+    skillsCache = { dir: cfg.skillsDir, skills: loadSkills(cfg.skillsDir) };
+    if (log) log.info('skills', { count: skillsCache.skills.length, files: skillsCache.skills.reduce((a, s) => a + s.files.length, 0) });
+  }
+  return skillsCache.skills;
+}
+
 export function createMcpServer({ cfg, engine, catalog, log, flavor = 'claude' }) {
+  const skills = serverSkills(cfg, log);
   const server = new McpServer(
     { name: 'scope', title: 'S.C.O.P.E. sample-size calculator', version: SERVER_VERSION },
-    { instructions: SERVER_INSTRUCTIONS },
+    { instructions: [SERVER_INSTRUCTIONS, skillsInstructions(skills)].filter(Boolean).join('\n') },
   );
   for (const t of createTools({ cfg, engine, catalog, log })) server.registerTool(t.name, t.config, wrapHandler(t.name, t.handler, log));
   if (viewHtml == null) viewHtml = fs.readFileSync(path.join(HERE, 'view.html'), 'utf8');
@@ -50,5 +63,6 @@ export function createMcpServer({ cfg, engine, catalog, log, flavor = 'claude' }
     mimeType: VIEW_MIME,
     _meta: meta,
   }, async () => ({ contents: [{ uri: VIEW_URI, mimeType: VIEW_MIME, text: viewHtml, _meta: meta }] }));
+  attachSkills(server, skills);   // #688: the skill's files as skill:// resources, skills/list, skills/get, the extension capability
   return server;
 }

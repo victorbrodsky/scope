@@ -13,7 +13,7 @@ src <- readLines(file.path(DIR, "scripts", "sim_imperfect_reference.R"))
 a <- grep("^## -+ analysis \\(independent implementation\\)", src); b <- grep("^## -+ data-generating mechanism", src); c2 <- grep("^mcse <- function", src)
 eval(parse(text = src[a:(c2)]))                          # the analysis, the data-generating mechanism and mcse()
 sv <- fromJSON(file.path(RES, "scope-values.json"), simplifyVector = FALSE)$designs
-stopifnot(all(vapply(sv, function(g) identical(g$version, "93.360"), logical(1))))
+stopifnot(all(vapply(sv, function(g) identical(g$version, "93.370"), logical(1))))
 pop_prevs <- function(g) { p <- g$design$popPrevs; K <- g$inputs$N; if (is.null(p)) rep(1 / K, K) else { p <- unlist(p); p / sum(p) } }
 NBIG <- 1000000L; CHUNK <- 250000L; SEED <- 20261122L; i_seed <- 300L
 cells <- list(list("F9", 1L, "Sp"), list("F9", 5L, "Sp"), list("F9", 1L, "Se"), list("F9", 5L, "Se"), list("F6", 1L, "Sp"), list("F6", 5L, "Sp"))

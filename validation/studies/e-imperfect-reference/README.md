@@ -10,7 +10,7 @@ From the root of the repository: `bash validation/studies/e-imperfect-reference/
 
 The scripts that read SCOPE drive the two calculator files of the repository root in Chromium with Playwright (`npm install --prefix validation`, then `npx --prefix validation playwright install chromium`; or set `NODE_PATH` to a folder that holds playwright) or cut SCOPE's own functions from the readable build; the R scripts load their packages at the top, and the versions of the original run are in the `R-session*.txt` files. A script that first checks that the calculator files are the frozen release (`freeze/verify_freeze.sh`, listed below where a script does) needs the archive's `frozen-build/` folder, which keeps the layout of the development repository: check the files with the archive's `release.sha256` instead.
 
-Some scripts read or name files that this repository does not hold: `freeze/manifest-v93.360.tsv` (`scripts/make_summary_md.py`). The archive holds the paper package as a whole; the tools of the development test suite are not published.
+Some scripts read or name files that this repository does not hold: `freeze/manifest-v93.370.tsv` (`scripts/make_summary_md.py`). The archive holds the paper package as a whole; the tools of the development test suite are not published.
 
 ## Files
 

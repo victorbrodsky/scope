@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Legacy archive · S.C.O.P.E.</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Earlier versions of S.C.O.P.E., the sample-size calculator for AI in pathology, each kept exactly as it was released so that its numbers can be reproduced.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://samplesize.org/legacy/scope/">
+<meta property="og:title" content="S.C.O.P.E. legacy archive: earlier versions">
+<meta property="og:description" content="Earlier versions of S.C.O.P.E., each kept exactly as it was released. For a new study, use the current version.">
+<meta property="og:image" content="https://samplesize.org/scope/og/legacy-archive.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="S.C.O.P.E.: the calculator's card in orange with the words earlier versions across it.">
+<meta property="og:site_name" content="S.C.O.P.E.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://samplesize.org/scope/og/legacy-archive.png">
+<link rel="icon" href="https://samplesize.org/legacy/scope/icons/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/svg+xml" href="https://samplesize.org/legacy/scope/icons/favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="https://samplesize.org/legacy/scope/icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&amp;family=Manrope:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap">
+<style>
+  :root { --lg-orange: #C2410C; --lg-orange-dark: #9A3412; --bg: #F5F1E8; --surface: #FFFFFF; --ink: #1C1B17; --ink-2: #4A4339;
+          --accent: #6B1E2A; --border: #D4C9B3; --link: #6B3A1C; color-scheme: light;
+          --sans: 'Manrope', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+          --serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif; --mono: 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace; }
+  .lg-bar { background: var(--lg-orange); color: #fff; font: 500 14px/1.4 var(--sans); display: flex; align-items: center; gap: 6px 14px;
+            padding: 7px 8px 7px 16px; box-shadow: 0 1px 0 rgba(0,0,0,.18); position: relative; z-index: 2; }
+  .lg-bar[hidden] { display: none; }
+  .lg-msg { flex: 1 1 auto; min-width: 0; }
+  .lg-msg strong { font-weight: 700; letter-spacing: .01em; }
+  .lg-bar a { color: #fff; text-decoration: underline; text-underline-offset: 2px; text-decoration-thickness: 1px; }
+  .lg-actions { display: flex; flex-wrap: nowrap; gap: 6px; flex: 0 0 auto; justify-content: flex-end; }
+  .lg-btn { display: inline-flex; align-items: center; min-height: 32px; padding: 4px 11px; border-radius: 6px; border: 1px solid rgba(255,255,255,.85);
+            background: transparent; color: #fff !important; font: 600 13px/1.2 var(--sans); text-decoration: none !important; cursor: pointer; white-space: nowrap; }
+  .lg-btn:hover { background: var(--lg-orange-dark); }
+  .lg-btn.lg-primary { background: #fff; color: var(--lg-orange-dark) !important; border-color: #fff; }
+  .lg-btn.lg-primary:hover { background: #FFF1E8; }
+  .lg-close { flex: 0 0 auto; width: 34px; height: 34px; border-radius: 6px; border: 1px solid transparent; background: transparent; color: #fff;
+              font: 400 24px/1 var(--sans); cursor: pointer; display: inline-flex; align-items: center; justify-content: center; padding: 0 0 2px; }
+  .lg-close:hover { background: var(--lg-orange-dark); border-color: rgba(255,255,255,.5); }
+  .lg-bar :focus-visible { outline: 2px solid #fff; outline-offset: 2px; box-shadow: 0 0 0 4px var(--ink); }
+  .lg-short { display: none; }
+  @media (max-width: 1100px) { .lg-xwide { display: none !important; } }
+  @media (max-width: 960px) { .lg-mid { display: none; } }
+  @media (max-width: 760px) {
+    .lg-bar { padding: 5px 4px 5px 12px; gap: 4px 8px; font-size: 13px; }
+    .lg-long, .lg-wide { display: none !important; }
+    .lg-short { display: inline; }
+    .lg-btn { min-height: 30px; padding: 3px 9px; font-size: 12.5px; }
+  }
+  @media (hover: none) and (pointer: coarse) { .lg-btn, .lg-close { min-height: 40px; } .lg-close { width: 40px; } }
+  dialog { max-width: min(34rem, calc(100vw - 32px)); border: 1px solid var(--border); border-top: 5px solid var(--lg-orange); border-radius: 8px;
+           padding: 22px 24px 18px; background: var(--surface); color: var(--ink); font: 400 15px/1.55 var(--sans); box-shadow: 0 14px 44px rgba(28,21,20,.32); }
+  dialog::backdrop { background: rgba(28,21,20,.45); }
+  dialog h2 { margin: 0 0 8px; font: 600 24px/1.2 var(--serif); color: var(--accent); }
+  dialog p { margin: 0 0 10px; }
+  .lg-row { display: flex; gap: 10px; justify-content: flex-end; margin-top: 16px; flex-wrap: wrap; }
+  .lg-dbtn { font: 600 14px/1.2 var(--sans); padding: 9px 14px; min-height: 40px; border-radius: 6px; border: 1px solid #A89A7E; background: #F5F1E8;
+             color: var(--ink); text-decoration: none; cursor: pointer; display: inline-flex; align-items: center; }
+  .lg-dbtn:hover { background: #EDE6D6; }
+  .lg-dbtn.lg-go { background: var(--lg-orange); border-color: var(--lg-orange); color: #fff; }
+  .lg-dbtn.lg-go:hover { background: var(--lg-orange-dark); }
+  dialog :focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 400 16px/1.6 var(--sans); }
+  .lg-bar { padding-left: max(16px, calc((100vw - 880px) / 2 + 20px)); padding-right: max(10px, calc((100vw - 880px) / 2 + 20px)); min-height: 48px; }
+  main { max-width: 880px; margin: 0 auto; padding: 30px 20px 56px; }
+  .mast h1 { margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 14px; font-weight: 500; }
+  .brand { font: italic 600 clamp(40px, 7.5vw, 56px)/1 var(--serif); color: var(--accent); letter-spacing: .01em; }
+  .sub { font: italic 500 clamp(22px, 3.6vw, 28px)/1.15 var(--serif); color: var(--ink-2); }
+  .eyebrow { margin: 14px 0 0; font: 500 12px/1.5 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+  .lede { margin: 12px 0 0; font: italic 500 20px/1.5 var(--serif); color: var(--ink-2); max-width: 46em; }
+  .lede strong { font-style: normal; font-weight: 600; color: var(--ink); }
+  a { color: var(--link); text-underline-offset: 2px; }
+  .versions { list-style: none; margin: 30px 0 0; padding: 0; display: grid; gap: 16px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-left: 5px solid var(--lg-orange); border-radius: 8px; padding: 18px 20px 16px;
+          box-shadow: 0 1px 2px rgba(28,21,20,.05); }
+  .card-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; }
+  .ver { font: 600 34px/1.05 var(--serif); color: var(--ink); text-decoration: none; }
+  .ver:hover { color: var(--accent); text-decoration: underline; }
+  .date { font: 500 12px/1.5 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-2); }
+  .tag { font: 600 11px/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: #fff; background: var(--lg-orange); border-radius: 4px; padding: 4px 6px; }
+  .desc { margin: 6px 0 0; color: var(--ink-2); font-size: 15px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; padding: 0; list-style: none; }
+  .actions a { display: inline-flex; align-items: center; min-height: 36px; padding: 6px 12px; border: 1px solid #A89A7E; border-radius: 6px; background: #FBF8F1;
+               color: var(--ink); text-decoration: none; font: 600 14px/1.2 var(--sans); }
+  .actions a:hover { background: #EDE6D6; }
+  .actions a.open { background: var(--lg-orange); border-color: var(--lg-orange); color: #fff; }
+  .actions a.open:hover { background: var(--lg-orange-dark); }
+  .actions a:focus-visible, .ver:focus-visible, footer a:focus-visible, .lede a:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  .ext::after { content: " \2197"; font-size: .85em; }
+  .empty { margin-top: 24px; color: var(--ink-2); }
+  footer { margin-top: 34px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 14px; color: var(--ink-2); }
+  footer p { margin: 0 0 8px; }
+  @media (max-width: 760px) { .lg-bar { padding: 6px 10px 6px 16px; } .lg-bar .lg-long { display: none !important; } }
+  @media (max-width: 560px) { main { padding: 22px 16px 44px; } .card { padding: 16px 14px 14px; } .actions a { flex: 1 1 auto; justify-content: center; } }
+  @media (hover: none) and (pointer: coarse) { .actions a { min-height: 44px; } }
+  @media print { .lg-bar { display: none; } }
+</style>
+</head>
+<body>
+<header class="lg-bar" role="region" aria-label="Legacy archive">
+  <div class="lg-msg"><strong>Legacy archive</strong><span class="lg-long">: earlier versions of S.C.O.P.E., kept unchanged</span></div>
+  <nav class="lg-actions" aria-label="Current version"><a class="lg-btn lg-primary" href="https://samplesize.org/scope/"><span aria-hidden="true">&larr;&nbsp;</span>Back to the current version</a></nav>
+</header>
+<main>
+  <div class="mast">
+    <h1><span class="brand">S.C.O.P.E.</span> <span class="sub">Legacy archive</span></h1>
+    <p class="eyebrow">Earlier versions, each kept exactly as released</p>
+    <p class="lede">Each version below is a byte-for-byte copy of its release, so that a plan made with it, and the numbers of a
+    publication that cites it, can be reproduced. Earlier versions keep the issues fixed since. <strong>For a new study, use
+    <a href="https://samplesize.org/scope/">the current version</a>.</strong></p>
+  </div>
+  <ul class="versions" aria-label="Earlier versions, newest first">
+    <li class="card" id="v093.36">
+      <div class="card-head"><a class="ver" href="./093.36/" aria-label="S.C.O.P.E. 93.36">93.36</a><span class="date">Released 2026-12-03</span><span class="tag">Earlier version</span></div>
+      <p class="desc">S.C.O.P.E. 93.36, kept as released (119 files).</p>
+      <ul class="actions">
+        <li><a class="open" href="./093.36/">Open S.C.O.P.E. 93.36</a></li>
+        <li><a href="./093.36/manual/">Its manual</a></li>
+        <li><a href="./093.36/#release-notes">Its release notes</a></li>
+        <li><a href="./093.36.json">Files and checksums</a></li>
+        <li><a class="ext" href="https://github.com/victorbrodsky/scope/tree/v93.36">Source code (tag v93.36)</a></li>
+      </ul>
+    </li>
+  </ul>
+  <footer>
+    <p>Each copy is the version's release in the public repository, <a class="ext" href="https://github.com/victorbrodsky/scope">github.com/victorbrodsky/scope</a>;
+    its list of files gives every file's SHA-256. The licenses are those in each version's own files.</p>
+    <p>To use a copy on your own computer, download its folder from the repository. Its guided tour runs when the folder is served,
+    for example with <code>python3 -m http.server</code> in it and then http://localhost:8000/; versions before 93.37 do not load the tour
+    in a page opened directly as a file.</p>
+    <p><a href="https://samplesize.org/scope/">Back to the current version of S.C.O.P.E.</a></p>
+  </footer>
+</main>
+</body>
+</html>

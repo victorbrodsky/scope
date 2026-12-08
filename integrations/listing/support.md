@@ -3,7 +3,7 @@
 ## Get help
 
 - Questions, bugs and requests: https://github.com/victorbrodsky/scope/issues
-- Email: {{CONTACT_EMAIL}}
+- Email: victorbrodsky@gmail.com
 - Connection guide for every assistant: https://github.com/victorbrodsky/scope/blob/main/integrations/README.md
 - The calculator: https://samplesize.org/scope/; its manual: https://samplesize.org/scope/manual/
 
@@ -16,7 +16,7 @@ When you report a problem, include:
 
 ## Check the service
 
-- Health: the address of the MCP endpoint with `/mcp` replaced by `/healthz` (for https://samplesize.org/scope/mcp, the same host followed by `/healthz`)
+- Health: the address of the MCP endpoint with `/mcp` replaced by `/healthz` (for https://samplesize.org/scope/mcp, https://samplesize.org/scope/healthz)
   answers with a short JSON status.
 - The MCP endpoint itself answers POST requests only. Opening https://samplesize.org/scope/mcp in a browser shows "Method not allowed", which is expected.
 

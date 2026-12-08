@@ -4,7 +4,7 @@ A single-page calculator that plans the sample size of pathology artificial-inte
 sets, validation and local verification (FDA-style hypothesis tests and CAP-style precision targets, with an error-free or an
 imperfect reference standard), reader studies of AI assistance, hybrid workflows, prognostic time-to-event models, and periodic or
 continuous performance monitoring. Every result shows its formula with the current values, a 95% planning interval with the method
-that produced it, and a draft sample-size justification with its references. This is SCOPE 93.36 (release 446).
+that produced it, and a draft sample-size justification with its references. This is SCOPE 93.37 (release 447).
 
 ## Use it
 
@@ -13,9 +13,15 @@ that produced it, and a draft sample-size justification with its references. Thi
   this repository at https://victorbrodsky.github.io/scope/ (a mirror); cite and share https://samplesize.org/scope/.
 - **Source code:** this repository, https://github.com/victorbrodsky/scope.
 - **User manual:** https://samplesize.org/scope/manual/ (`manual/index.html`).
-- **Guided tour:** the "Show me!" button on the page, or https://samplesize.org/scope/?tour (`tour/`).
+- **Guided tour:** the "Show me!" button on the page, or https://samplesize.org/scope/?tour (`tour/`). It also runs in this folder opened on your own
+  computer (`index.html` opened as a file, with `tour/` beside it), from version 93.37 on; to run the tour of an earlier version
+  kept in `legacy/`, serve its folder (`python3 -m http.server`, then http://localhost:8000/), because its loader skips local files.
 - **Release notes:** `scope-release-notes.json`, one entry per version, also shown on the page. Sample sizes can change between
   versions: cite the version you used.
+- **Earlier versions:** every release is a tag of this repository (`v93.36`, `v93.37`, ...). The files of 93.36, the first public
+  release, are also here, byte for byte as the site served them, in [`legacy/scope/093.36/`](legacy/scope/093.36/) (each file's
+  SHA-256 in [`legacy/scope/093.36.json`](legacy/scope/093.36.json)). The site keeps earlier versions, each marked as such, at
+  https://samplesize.org/legacy/scope/ ([`legacy/scope/index.html`](legacy/scope/index.html)).
 - **Saving and sharing a plan:** the page's share link (the calculator address with `?input=...`) and its JSON Download both reopen
   a plan exactly.
 
@@ -37,7 +43,7 @@ that introduced the methods, and the simulation and pathway studies (`validation
 what each part checks, how to re-run it and where each published value comes from.
 
 The frozen release, the validation protocols as registered (with their SHA-256 values and the registration tag), the worked examples
-and the full validation package are archived at https://doi.org/10.5281/zenodo.24771971.
+and the full validation package are archived at https://doi.org/10.5281/zenodo.24771970.
 
 ## How to cite
 

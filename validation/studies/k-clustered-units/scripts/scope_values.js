@@ -1,4 +1,4 @@
-// Validation study (k), step 1: SCOPE's plans for a claim on units inside a part, read from the two SCOPE 93.36 builds (readable and minified) in Chromium.
+// Validation study (k), step 1: SCOPE's plans for a claim on units inside a part, read from the two SCOPE 93.37 builds (readable and minified) in Chromium.
 // One page per build; Autonomous, single-label, two classes, FDA-style, sensitivity / specificity, enriched sampling, validation, initial timing;
 // one-sided alpha 0.025, power 0.80; no dropout, no calibration reservation, DEFF 1, one part per patient, error-free reference;
 // Diagnostic unit = object; 25 units per part.
@@ -64,7 +64,7 @@ const T = 240000, sha = f => crypto.createHash('sha256').update(fs.readFileSync(
           if (Date.now() - t0 > T) throw new Error('design not settled: ' + JSON.stringify({ claim, rule, cv, rho, mix, status: r.status, card: r.card, nTotal: r.nTotal, unit: r.unit }));
           if (!settled(r) && (Date.now() - t0) % 60000 < 1300) await p.evaluate(() => { window.calculate(); });
         }
-        assert.equal(r.version, '93.360'); assert.equal(r.mode, 'autonomous'); assert.equal(r.outcome, 'single'); assert.equal(r.style, 'fda'); assert.equal(r.sampling, 'enriched'); assert.equal(r.classes, 2);
+        assert.equal(r.version, '93.370'); assert.equal(r.mode, 'autonomous'); assert.equal(r.outcome, 'single'); assert.equal(r.style, 'fda'); assert.equal(r.sampling, 'enriched'); assert.equal(r.classes, 2);
         assert.equal(r.dropRate, 0); assert.equal(r.pCalib, 0); assert.equal(r.DEFF_part, 1); assert.equal(r.power, 0.8); assert.equal(r.alpha, 0.025);
         assert.ok(!(r.epsSe > 0) && !(r.epsSp > 0)); assert.ok(r.unit.cls && r.unit.cls.on && r.unit.cls.K === 2);
         const u = r.unit, n0 = r.sens.n, ex = u.exact || {};
@@ -99,13 +99,13 @@ const T = 240000, sha = f => crypto.createHash('sha256').update(fs.readFileSync(
     all[0].methods.forEach((m, i) => { const a = m.text, b = all[1].methods[i].text; if (a !== b) { let k = 0; while (k < a.length && a[k] === b[k]) k++;
       throw new Error('methods text differs between the builds (design ' + i + ') at character ' + k + ':\n  readable: ' + JSON.stringify(a.slice(Math.max(0, k - 80), k + 120)) + '\n  minified: ' + JSON.stringify(b.slice(Math.max(0, k - 80), k + 120))); } });
     const A = all[0]; assert.equal(A.mixDefault, 0.25);
-    fs.writeFileSync(path.join(dir, 'results/scope-values.json'), JSON.stringify({ scopeVersion: '93.360', read: new Date().toISOString().slice(0, 10),
+    fs.writeFileSync(path.join(dir, 'results/scope-values.json'), JSON.stringify({ scopeVersion: '93.370', read: new Date().toISOString().slice(0, 10),
       builds: builds.map((b, i) => ({ file: path.basename(b), kind: i ? 'minified' : 'readable', sha256: shas[i] })), parity: 'identical', classClusteringDefault: A.mixDefault,
       rows: A.oneClass.map(r => { const o = Object.assign({}, r); delete o.methods; return o; }), mixed: A.mixed.map(r => { const o = Object.assign({}, r); delete o.methods; return o; }), singleClaim: A.singleClaim, methods: A.methods }, null, 1));
     const line = r => [r.claim, r.p0, r.p1, r.rule, r.m_u, r.cv_u, r.rho_u, r.rho_mix, r.n0, r.crit0, r.Du, r.dSe[0], r.dSp[0], r.D, r.exactCheck, r.unitsPerClassModel, r.partsOneClass, r.nPerClass, r.nTotalUnits, r.totalCard, r.partsTotalPage, r.Dmodel, (r.nLargeSample == null ? '' : r.nLargeSample)].join(',');
     const csv = ['claim,p0,p1,rule,m_u,cv_u,rho_u,rho_mix,n0,crit0,Du,D_sensitivity,D_specificity,D_applied,exact_check,units_per_class_model,parts_one_class,units_per_class_page,total_units,total_card,parts_total_page,D_model,n_large_sample'].concat(A.oneClass.map(line), A.mixed.map(line));
     fs.writeFileSync(path.join(dir, 'results/scope-values.csv'), csv.join('\n') + '\n');
-    const mt = ['SCOPE 93.36 (runtime 93.360), readable build (sha256 ' + shas[0] + '); the minified build (sha256 ' + shas[1] + ') gave the same text.',
+    const mt = ['SCOPE 93.37 (runtime 93.360), readable build (sha256 ' + shas[0] + '); the minified build (sha256 ' + shas[1] + ') gave the same text.',
       'FDA-style, Autonomous, single-label, two classes, enriched sampling, sensitivity = specificity = 0.95 against 0.90, one-sided alpha 0.025, power 0.80,',
       'Diagnostic unit = object, 25 units per part, rho_u 0.40, no dropout, no calibration reservation.', ''];
     for (const m of A.methods) mt.push('=== rule: ' + m.rule + '; Class clustering within parts (rho_mix) = ' + m.rho_mix + ' ===', 'Total cohort: ' + m.card.total + ' (' + m.card.totalLabel + ')', 'Parts card: ' + m.card.parts + ' (' + m.card.partsUnit + '; ' + m.card.partsSub + ')', '', 'Methods paragraph:', m.text, '');
