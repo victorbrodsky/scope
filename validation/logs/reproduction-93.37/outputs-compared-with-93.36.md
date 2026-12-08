@@ -1,17 +1,17 @@
 # Generated outputs of the paper package: 93.37 against 93.36
 
-145 files: 28 differs, 94 identical, 2 only-old, 4 pixels-identical, 10 same-text, 7 version-only.
+144 files: 33 differs, 94 identical, 1 only-old, 9 same-text, 7 version-only.
 
-Classes: identical (same bytes); same-text (same text, images and pages; other bytes differ, such as dates or compression); pixels-identical (images with the same pixels); version-only (identical once the version, release number and archive DOI are replaced by placeholders); differs (listed below with the differing lines, version tokens replaced).
+Classes: identical (same bytes); same-text (same text, images, drawings and pages; other bytes differ, such as dates or compression); pixels-identical (images with the same pixels in every channel); version-only (identical once the version, release number and archive DOI are replaced by placeholders); differs (listed below with the differing lines, version tokens replaced).
 
 | File | Class | Changed lines | Notes |
 |:--|:--|--:|:--|
 | `manuscript/out/manuscript.assembled.md` | differs | 2 |  |
 | `manuscript/out/manuscript.citation-map.csv` | version-only | 1 |  |
-| `manuscript/out/manuscript.docx` | differs | 2 | images: 5 -> 5, 4 changed |
-| `manuscript/out/manuscript.html` | differs | 2 | embedded images: 5 -> 5, 4 changed |
+| `manuscript/out/manuscript.docx` | differs | 2 | images: 5 -> 5, 2 differ in pixels |
+| `manuscript/out/manuscript.html` | differs | 2 | embedded images: 5 -> 5, 2 differ in pixels |
 | `manuscript/out/manuscript.md` | differs | 2 |  |
-| `manuscript/out/manuscript.pdf` | differs | 2 | images: 5 -> 5, 4 changed |
+| `manuscript/out/manuscript.pdf` | differs | 2 | images: 5 -> 5, 2 differ in pixels |
 | `manuscript/out/manuscript.tex` | differs | 2 |  |
 | `supplement/out/supp-numbering-used.json` | identical |  |  |
 | `supplement/out/supplement.assembled.md` | differs | 6 |  |
@@ -22,23 +22,23 @@ Classes: identical (same bytes); same-text (same text, images and pages; other b
 | `supplement/out/supplement.pdf` | differs | 20 |  |
 | `supplement/out/supplement.tex` | differs | 12 |  |
 | `cover-letter/out/cover-letter.assembled.md` | differs | 1 |  |
-| `cover-letter/out/cover-letter.docx` | differs | 0 | images: 1 -> 0, 1 changed |
-| `cover-letter/out/cover-letter.html` | differs | 0 | embedded images: 1 -> 0, 1 changed |
+| `cover-letter/out/cover-letter.docx` | differs | 0 | images: 1 -> 0 |
+| `cover-letter/out/cover-letter.html` | differs | 0 | embedded images: 1 -> 0 |
 | `cover-letter/out/cover-letter.md` | differs | 1 |  |
-| `cover-letter/out/cover-letter.pdf` | differs | 0 | images: 1 -> 0, 1 changed |
+| `cover-letter/out/cover-letter.pdf` | differs | 0 | images: 1 -> 0 |
 | `cover-letter/out/cover-letter.tex` | differs | 16 |  |
 | `cover-letter/out/supp-numbering-used.json` | identical |  |  |
 | `manuscript/out-figures-in-text/manuscript.assembled.md` | differs | 2 |  |
 | `manuscript/out-figures-in-text/manuscript.citation-map.csv` | only-old |  |  |
-| `manuscript/out-figures-in-text/manuscript.docx` | differs | 2 | images: 5 -> 5, 4 changed |
-| `manuscript/out-figures-in-text/manuscript.html` | differs | 2 | embedded images: 5 -> 5, 4 changed |
+| `manuscript/out-figures-in-text/manuscript.docx` | differs | 2 | images: 5 -> 5, 2 differ in pixels |
+| `manuscript/out-figures-in-text/manuscript.html` | differs | 2 | embedded images: 5 -> 5, 2 differ in pixels |
 | `manuscript/out-figures-in-text/manuscript.md` | differs | 2 |  |
-| `manuscript/out-figures-in-text/manuscript.pdf` | differs | 2 | images: 5 -> 5, 4 changed |
+| `manuscript/out-figures-in-text/manuscript.pdf` | differs | 2 | images: 5 -> 5, 2 differ in pixels |
 | `manuscript/out-figures-in-text/manuscript.tex` | differs | 2 |  |
-| `figures/main/figure-1.pdf` | differs | 0 | images: 2 -> 2, 2 changed |
-| `figures/main/figure-1.png` | pixels-identical |  |  |
+| `figures/main/figure-1.pdf` | differs | 0 | images: 2 -> 2, 1 differ in pixels |
+| `figures/main/figure-1.png` | differs |  | 330648 of 21793728 pixels differ (box (249, 3231, 4345, 4785)) |
 | `figures/main/figure-1.svg` | differs | 2 |  |
-| `figures/main/figure-1.tiff` | pixels-identical |  |  |
+| `figures/main/figure-1.tiff` | differs |  | 330648 of 21793728 pixels differ (box (249, 3231, 4345, 4785)) |
 | `figures/main/figure-2.pdf` | same-text |  |  |
 | `figures/main/figure-2.png` | identical |  |  |
 | `figures/main/figure-2.svg` | identical |  |  |
@@ -47,10 +47,10 @@ Classes: identical (same bytes); same-text (same text, images and pages; other b
 | `figures/main/figure-3.png` | identical |  |  |
 | `figures/main/figure-3.svg` | identical |  |  |
 | `figures/main/figure-3.tiff` | identical |  |  |
-| `figures/main/figure-4.pdf` | same-text |  |  |
-| `figures/main/figure-4.png` | pixels-identical |  |  |
+| `figures/main/figure-4.pdf` | differs | 0 | vector drawings: 1463 -> 1463, 6 differ |
+| `figures/main/figure-4.png` | differs |  | 1750 of 13145352 pixels differ (box (2216, 933, 3781, 976)) |
 | `figures/main/figure-4.svg` | differs | 12 |  |
-| `figures/main/figure-4.tiff` | pixels-identical |  |  |
+| `figures/main/figure-4.tiff` | differs |  | 4274 of 36509880 pixels differ (box (3693, 1555, 6301, 1625)) |
 | `figures/main/figure-5.pdf` | same-text |  |  |
 | `figures/main/figure-5.png` | identical |  |  |
 | `figures/main/figure-5.svg` | identical |  |  |
@@ -152,4 +152,4 @@ Classes: identical (same bytes); same-text (same text, images and pages; other b
 | `logs/number-trace-93.37.md` | version-only | 1 |  |
 
 
-The differing lines are not reproduced here: they quote the manuscript under review. In the documents they are the release named, the archive DOI and the number of test scripts (manuscript), the same and three rows of the table of the remaining pathways (supplement: study q, design q2b, 381 -> 377 cases per bin, with its exact power and type I error), and the archive DOI and the signature image, a private input (cover letter). Every figure has the same pixels as in the paper as submitted.
+The differing lines are not reproduced here: they quote the manuscript under review. In the documents they are the release named, the archive DOI and the number of test scripts (manuscript), the same and three rows of the table of the remaining pathways (supplement: study q, design q2b, 381 -> 377 cases per bin, with its exact power and type I error), and the archive DOI and the signature image, a private input (cover letter). Two figures differ in their pixels but not in their content: Figure 1, whose panel C is the screen capture of the Results taken again on 93.37 (about a pixel lower), and Figure 4, where the three points of study q move by less than a pixel. Every other figure has the same pixels as in the paper as submitted. An earlier version of this record called every figure identical: its comparison of images could not see a difference of colour.
