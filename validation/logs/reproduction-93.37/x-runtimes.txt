@@ -1,0 +1,69 @@
+measure                                    n    median       max       sum
+design wall time, s (from start times) 93.36 n=53 median   155.5 max   724.2 sum   13254
+design wall time, s (from start times) 93.37 n=53 median    79.5 max   176.4 sum    4303
+planning interval (page), s            93.36 n=56 median     9.4 max   134.7 sum    1839
+planning interval (page), s            93.37 n=56 median     2.4 max    31.0 sum     390
+interval reopened by Upload, s         93.36 n=56 median     8.6 max   137.5 sum    1843
+interval reopened by Upload, s         93.37 n=56 median     2.3 max    30.0 sum     365
+interval reopened by share link, s     93.36 n=56 median    10.2 max   131.7 sum    1779
+interval reopened by share link, s     93.37 n=56 median     2.5 max    29.7 sum     384
+settle wait after steps, s             93.36 n=56 median    14.6 max   138.2 sum    2058
+settle wait after steps, s             93.37 n=56 median     6.5 max    34.5 sum     591
+
+per design: planning interval s (93.36 -> 93.37), wall s (93.36 -> 93.37)
+01 cap-gold                                             PI    3.4 ->    0.6   wall    90 ->    45
+01 cap-imperfect-default                                PI    3.6 ->    0.8   wall   154 ->    73
+01 fda                                                  PI    4.6 ->    0.9   wall    87 ->    45
+02 continuous-cap-default                               PI    5.0 ->    1.0   wall   128 ->    47
+02 continuous-fda                                       PI    5.7 ->    1.5   wall   108 ->    50
+02 fine-tuning-foundation-model                         PI    3.5 ->    0.6   wall    88 ->    44
+02 fine-tuning-imagenet                                 PI    3.2 ->    0.7   wall    81 ->    44
+02 periodic-cap-default                                 PI    9.8 ->    1.6   wall   119 ->    51
+02 periodic-fda-detect                                  PI   11.0 ->    2.7   wall   240 ->    90
+02 training-from-scratch-cnn                            PI    3.7 ->    0.9   wall    84 ->    44
+02 training-from-scratch-whole-slide                    PI    2.9 ->    0.7   wall    78 ->    45
+02 validation-cap-default                               PI    3.9 ->    1.1   wall    98 ->    45
+02 validation-fda                                       PI    7.0 ->    0.9   wall   102 ->    45
+02 verification-ivd-cap-default                         PI    4.5 ->    0.8   wall   204 ->    46
+02 verification-ivd-fda                                 PI    5.5 ->    1.1   wall   112 ->    48
+02 verification-samd-cap-default                        PI    3.5 ->    0.8   wall    92 ->    46
+02 verification-samd-fda                                PI    5.0 ->    1.0   wall   105 ->    49
+03 10-readers-exact-default                             PI   63.2 ->   12.0   wall   428 ->   115
+03 10-readers-hillis-approximation                      PI   50.4 ->   10.6   wall   410 ->   112
+03 3-readers-fixed                                      PI   45.7 ->   12.8   wall     - ->     -
+03 4-readers-exact-default                              PI  100.1 ->   21.0   wall   665 ->   171
+03 4-readers-hillis-approximation                       PI   68.9 ->   12.8   wall   473 ->   124
+03 5-readers-exact-default                              PI   77.1 ->   16.5   wall   517 ->   120
+03 5-readers-hillis-approximation                       PI   59.6 ->    9.4   wall   416 ->   104
+03 6-readers-exact-default                              PI   73.6 ->   13.6   wall   433 ->   115
+03 6-readers-hillis-approximation                       PI   50.9 ->   12.5   wall   390 ->   104
+04 assistive-reference                                  PI  100.0 ->   23.9   wall   467 ->   123
+04 autonomous-reference                                 PI    4.2 ->    1.1   wall    99 ->    45
+04 hybrid-q-0                                           PI    9.0 ->    1.6   wall   151 ->    51
+04 hybrid-q-0.5-default                                 PI  134.7 ->   26.5   wall   724 ->   176
+04 hybrid-q-1                                           PI  132.7 ->   26.4   wall   603 ->   162
+05 development-riley-2020-example-2                     PI    8.5 ->    1.5   wall   145 ->    61
+05 development-riley-2020-example-2-deff-1              PI    7.5 ->    1.5   wall   156 ->    59
+05 validation-cap-default                               PI   19.1 ->    4.1   wall   278 ->    92
+05 validation-cap-full-composite                        PI   46.8 ->    9.1   wall   283 ->    80
+05 validation-fda                                       PI  118.2 ->   31.0   wall   698 ->   166
+05 validation-fda-full-composite                        PI   47.9 ->    8.8   wall   272 ->    79
+06 calibration-default                                  PI    4.3 ->    0.9   wall   110 ->    68
+06 calibration-hudda-r2-0.90                            PI    2.3 ->    0.9   wall    64 ->    49
+06 pearson-default                                      PI    9.1 ->    2.0   wall    90 ->    47
+06 reader-signed-error-cap-gold                         PI   23.9 ->    9.6   wall   153 ->    76
+06 reader-signed-error-fda                              PI   26.9 ->    9.0   wall   161 ->    84
+07 gleason-cap-gold                                     PI    7.6 ->    2.8   wall   101 ->    61
+07 gleason-fda                                          PI    6.5 ->    2.1   wall   137 ->    83
+07 ki67-cap-gold                                        PI    1.9 ->    0.9   wall    65 ->    45
+07 ki67-fda                                             PI   11.4 ->    4.1   wall   132 ->    81
+08 rho-0.10-default-class-clustering                    PI   67.1 ->    9.5   wall   462 ->   112
+08 rho-0.10-default-class-clustering-default-allowances PI   62.5 ->   10.4   wall   352 ->    88
+08 rho-0.10-one-class-per-part                          PI   66.5 ->   10.3   wall   365 ->    92
+08 rho-0.40-default-class-clustering                    PI   68.3 ->   16.7   wall   376 ->   113
+08 rho-0.40-one-class-per-part                          PI   58.1 ->    9.8   wall   317 ->   105
+08 rho-1.00-default-class-clustering                    PI   55.5 ->   10.4   wall   314 ->    93
+08 rho-1.00-one-class-per-part                          PI   52.8 ->   13.2   wall   315 ->   100
+09 kappa0-0.34                                          PI    3.4 ->    1.2   wall     - ->     -
+09 kappa0-0.39                                          PI    4.4 ->    1.2   wall   162 ->    87
+10 budget-200                                           PI    2.2 ->    0.6   wall     - ->     -

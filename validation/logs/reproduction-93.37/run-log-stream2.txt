@@ -1,0 +1,25 @@
+2026-12-06 12:44:55 moved results/draws/*.json (19 files, stored 93.36 r6 copy) to g936-draws/
+2026-12-06 12:44:58 START g-pilot | load 22.86 34.04 52.54 | cmd: nice -n 10 node development-notes/publication-93.36/validation/g-interval-stability/scripts/interval_stability.js pilot
+2026-12-06 12:49:52 END   g-pilot | exit 0 | 294 s | load 37.00 35.23 47.55
+2026-12-06 12:49:52 START g-run500 | load 37.00 35.23 47.55 | cmd: nice -n 10 node development-notes/publication-93.36/validation/g-interval-stability/scripts/interval_stability.js run500
+2026-12-06 13:05:18 END   g-run500 | exit 0 | 926 s | load 81.70 61.10 54.39
+2026-12-06 13:05:19 START g-parity500 | load 81.70 61.10 54.39 | cmd: nice -n 10 node development-notes/publication-93.36/validation/g-interval-stability/scripts/interval_stability.js parity default-cap-imperfect binned-ki67 hybrid assistive-reader units-in-part units-in-part-040 units-in-part-040-parts
+2026-12-06 13:12:45 END   g-parity500 | exit 0 | 446 s | load 80.16 64.34 57.63
+2026-12-06 13:12:45 extend order: units-in-part units-in-part-040 units-in-part-040-parts cap-auroc corr-pearson training-foundation corr-calibration multi-label fda-sesp default-cap-imperfect ordinal-gleason periodic-er periodic-prostate01 prognostic-training assistive-reader fda-mcc binned-ki67 prognostic-prostate hybrid
+2026-12-06 13:12:45 START g-extend | load 80.16 64.34 57.63 | cmd: nice -n 10 node development-notes/publication-93.36/validation/g-interval-stability/scripts/interval_stability.js extend units-in-part units-in-part-040 units-in-part-040-parts cap-auroc corr-pearson training-foundation corr-calibration multi-label fda-sesp default-cap-imperfect ordinal-gleason periodic-er periodic-prostate01 prognostic-training assistive-reader fda-mcc binned-ki67 prognostic-prostate hybrid
+2026-12-06 13:35:44 END   g-extend | exit 0 | 1379 s | load 36.80 38.03 43.81
+2026-12-06 13:35:44 START g-parity5000 | load 41.86 39.06 44.14 | cmd: nice -n 10 node development-notes/publication-93.36/validation/g-interval-stability/scripts/interval_stability.js parity worker5000 default-cap-imperfect binned-ki67
+2026-12-06 13:38:07 END   g-parity5000 | exit 0 | 143 s | load 41.94 40.97 44.18
+2026-12-06 13:38:07 START g-unresolved | load 41.94 40.97 44.18 | cmd: nice -n 10 node development-notes/publication-93.36/validation/g-interval-stability/scripts/unresolved_branch_check.js
+2026-12-06 13:38:24 END   g-unresolved | exit 0 | 17 s | load 37.77 40.10 43.81
+2026-12-06 13:38:24 START g-analyze | load 37.77 40.10 43.81 | cmd: nice -n 10 node development-notes/publication-93.36/validation/g-interval-stability/scripts/analyze.js
+2026-12-06 13:38:25 END   g-analyze | exit 0 | 1 s | load 37.63 40.04 43.77
+2026-12-06 13:38:25 START g-make_summary | load 37.63 40.04 43.77 | cmd: nice -n 10 python3 development-notes/publication-93.36/validation/g-interval-stability/scripts/make_summary.py
+2026-12-06 13:38:25 END   g-make_summary | exit 0 | 0 s | load 37.63 40.04 43.77
+2026-12-06 13:38:25 START g-make_sup_table | load 37.63 40.04 43.77 | cmd: nice -n 10 python3 development-notes/publication-93.36/validation/g-interval-stability/scripts/make_sup_table.py
+2026-12-06 13:38:25 END   g-make_sup_table | exit 0 | 0 s | load 37.63 40.04 43.77
+2026-12-06 13:38:25 CHAIN DONE
+2026-12-06 13:38:33 START compare_repro (stream2g) | load 35.42 39.54 43.57
+2026-12-06 13:38:35 END   compare_repro | exit 1 | 2 s | load 34.90 39.36 43.48
+2026-12-06 13:39:08 NOTE comparisons run without the step wrapper (each under 10 s, exit 0): stream2-stage1cmp.py (13:06, after stage 1: 19/19 identical), stream2-cmp.py wt2 g936-draws stream2-cmp-draws.json (13:36, after stage 2: 19/19 identical, parity 0 differences)
+2026-12-06 13:39:08 RESULT study g on 93.37: every draw (190,000), state, card quantity, Total, page interval and printed text identical to 93.36; compare_repro 'DIFFERS' entries are provenance its IGNORE list misses (buildSha256, builds.json /files/*, headline page_run_500_seconds, parity secondsAfterSetup, Table D run times and SHA/worker-seconds in summary.md). No single-design re-run or A/B needed.

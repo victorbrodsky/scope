@@ -1,0 +1,8 @@
+2026-12-06 13:54:30 START [x-run_all] cwd=<scratch>/wt2 load=2.52 6.79 18.84 cmd: bash development-notes/publication-93.36/examples/run_all.sh
+2026-12-06 14:29:20 END   [x-run_all] rc=0 load=1.86 3.72 7.48
+2026-12-06 14:29:42 START [x-capture_interface-trial] cwd=<scratch>/wt2 load=1.73 3.57 7.34 cmd: node <scratch>/sx/capture_interface_trial.js
+2026-12-06 14:30:01 END   [x-capture_interface-trial] rc=0 load=11.40 5.46 7.92
+2026-12-06 14:30:06 START [x-check_run] cwd=<scratch>/wt2 load=11.93 5.67 7.98 cmd: node development-notes/publication-93.36/examples/check_run.js
+2026-12-06 14:30:06 END   [x-check_run] rc=0 load=11.93 5.67 7.98
+2026-12-06 14:32:18 START [x-compare_repro] cwd=<scratch>/wt2 load=134.64 58.85 29.10 cmd: python3 ../compare_repro.py --exclude-from ../version-literal-files.txt --report ../report-stream2x.md --json ../report-stream2x.json
+2026-12-06 14:32:40 END   [x-compare_repro] rc=1 load=141.63 65.42 32.14

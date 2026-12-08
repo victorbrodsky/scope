@@ -113,7 +113,7 @@ dev_days = re.findall(r'^## Deviation of (\d{4}-\d{2}-\d{2})', proto, re.M)
 if DEVRUN:
     w('**DEVELOPMENT RUN: NOT RESULTS.** Written from `%s/` (fewer simulated studies and other seeds than the registered run); a test of the code only.' % RES)
     w('')
-w('SCOPE 93.37 (runtime 93.360, tag `v93.370`, the frozen release), Autonomous mode, Ordinal output, validation. Protocol: `protocol.md` (ADEMP, written before the first run;')
+w('SCOPE 93.37 (runtime 93.370, tag `v93.370`, the frozen release), Autonomous mode, Ordinal output, validation. Protocol: `protocol.md` (ADEMP, written before the first run;')
 # a later registration round that registers this protocol again with its deviation (preregister_studies.py ROUNDS; logs/preregistration-93.36-<round>.md)
 later_reg = []
 for _p in sorted(glob.glob(os.path.join(os.path.dirname(os.path.dirname(STUDY)), 'logs', 'preregistration-93.36-*.md'))):

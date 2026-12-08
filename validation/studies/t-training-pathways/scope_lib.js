@@ -1,4 +1,4 @@
-// Shared Playwright helpers for the training-pathway study (SCOPE 93.37, runtime 93.360).
+// Shared Playwright helpers for the training-pathway study (SCOPE 93.37, runtime 93.370).
 // One browser page at a time; every wait is a poll on the page's own state, never a fixed sleep for a result.
 // The build is read from the repository root, or from the folder named in the environment variable SCOPE_BUILD_DIR (a copy of the
 // build taken for the run). Every script records the SHA-256 of the file it loaded (results/builds-read.json).

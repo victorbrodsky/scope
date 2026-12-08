@@ -1,0 +1,36 @@
+2026-12-06 09:45:23 chain start in <scratch>/wt3 (HEAD f94b1078)
+2026-12-06 09:45:23 START e-min: nice -n 10 node development-notes/publication-93.36/validation/e-imperfect-reference/scripts/scope_values.js index.html
+2026-12-06 09:56:10 END   e-min rc=0 647 s (load  17.90 19.02 19.60 )
+2026-12-06 09:56:10 START e-src: nice -n 10 node development-notes/publication-93.36/validation/e-imperfect-reference/scripts/scope_values.js pathology-ai-sample-size-calculator.html
+2026-12-06 10:07:04 END   e-src rc=0 654 s (load  30.98 24.88 21.04 )
+2026-12-06 10:07:04 START d2: D2_OUT=development-notes/publication-93.36/validation/d2-auprc-robustness/results nice -n 10 node development-notes/publication-93.36/validation/d2-auprc-robustness/scripts/d2_values.js
+2026-12-06 10:17:48 END   d2 rc=0 644 s (load  26.10 26.86 24.01 )
+2026-12-06 10:17:48 START d3: D3_OUT=development-notes/publication-93.36/validation/d3-auroc-robustness/results nice -n 10 node development-notes/publication-93.36/validation/d3-auroc-robustness/scripts/d3_values.js
+2026-12-06 10:23:30 END   d3 rc=0 342 s (load  19.05 23.98 23.68 )
+2026-12-06 10:23:30 START d-values: nice -n 10 node development-notes/publication-93.36/validation/d-metric-tests/scope_values.js
+2026-12-06 10:40:49 END   d-values rc=0 1039 s (load  21.82 27.59 27.10 )
+2026-12-06 10:40:49 START d-apint: nice -n 10 node development-notes/publication-93.36/validation/d-metric-tests/scope_ap_interval.js
+2026-12-06 10:40:57 END   d-apint rc=0 8 s (load  25.25 28.10 27.28 )
+2026-12-06 10:40:57 START d-verify: cd development-notes/publication-93.36/validation/d-metric-tests && nice -n 10 Rscript verify_implementations.R
+2026-12-06 10:41:28 END   d-verify rc=0 31 s (load  27.99 28.62 27.50 )
+2026-12-06 10:41:28 START c-src: nice -n 10 node development-notes/publication-93.36/validation/c-weighted-kappa/scripts/scope_values.js pathology-ai-sample-size-calculator.html development-notes/publication-93.36/validation/c-weighted-kappa/results/scope-values.json readable build
+2026-12-06 10:49:52 END   c-src rc=0 504 s (load  20.56 28.85 28.74 )
+2026-12-06 10:49:52 START c-min: nice -n 10 node development-notes/publication-93.36/validation/c-weighted-kappa/scripts/scope_values.js index.html development-notes/publication-93.36/validation/c-weighted-kappa/results/scope-values-minified-build.json minified build
+2026-12-06 10:58:00 END   c-min rc=0 488 s (load  35.44 29.80 28.90 )
+2026-12-06 10:58:00 START c-enr-src: SAMPLING=enriched nice -n 10 node development-notes/publication-93.36/validation/c-weighted-kappa/scripts/scope_values.js pathology-ai-sample-size-calculator.html development-notes/publication-93.36/validation/c-weighted-kappa/results/scope-values-enriched.json 'readable build, enriched sampling'
+2026-12-06 11:00:09 END   c-enr-src rc=0 129 s (load  40.42 31.93 29.81 )
+2026-12-06 11:00:09 START c-enr-min: SAMPLING=enriched nice -n 10 node development-notes/publication-93.36/validation/c-weighted-kappa/scripts/scope_values.js index.html development-notes/publication-93.36/validation/c-weighted-kappa/results/scope-values-enriched-minified-build.json 'minified build, enriched sampling'
+2026-12-06 11:02:15 END   c-enr-min rc=0 126 s (load  35.64 32.37 30.21 )
+2026-12-06 11:02:15 START c-compare-builds: python3 development-notes/publication-93.36/validation/c-weighted-kappa/scripts/compare_builds.py
+2026-12-06 11:02:15 END   c-compare-builds rc=0 0 s (load  35.64 32.37 30.21 )
+2026-12-06 11:02:15 START c-floors: nice -n 10 node development-notes/publication-93.36/validation/c-weighted-kappa/scripts/default_floors.js <worktree>/pathology-ai-sample-size-calculator.html > development-notes/publication-93.36/validation/c-weighted-kappa/results/default-floors.json
+2026-12-06 11:02:36 END   c-floors rc=0 21 s (load  32.88 31.88 30.08 )
+2026-12-06 11:02:36 START c2-drift: nice -n 10 node development-notes/publication-93.36/validation/c2-kappa-robustness/scripts/drift_values.js pathology-ai-sample-size-calculator.html development-notes/publication-93.36/validation/c2-kappa-robustness/results/drift-values.json
+2026-12-06 11:15:08 END   c2-drift rc=0 752 s (load  36.81 31.75 30.73 )
+2026-12-06 11:15:08 chain done
+2026-12-06 11:15:23 START ab-e-min (A/B on frozen 93.36, <scratch>/ab3-9336): nice -n 10 node development-notes/publication-93.36/validation/e-imperfect-reference/scripts/scope_values.js index.html
+2026-12-06 11:27:04 END   ab-e-min rc=0 701 s (load  36.15 31.35 29.30 )
+2026-12-06 11:27:04 START ab-e-src (A/B on frozen 93.36, <scratch>/ab3-9336): nice -n 10 node development-notes/publication-93.36/validation/e-imperfect-reference/scripts/scope_values.js pathology-ai-sample-size-calculator.html
+2026-12-06 11:39:24 END   ab-e-src rc=0 740 s (load  46.79 34.57 30.25 )
+2026-12-06 11:39:25 ab done
+2026-12-06 11:40:42 comparison: report-stream3.md / report-stream3.json written; residual differences after provenance: 0 (c, c2, d, d2, d3); e only G2 joint-success sentence, present on frozen 93.36 too (A/B), so a fifth-build vs 93.36 difference, not 93.37

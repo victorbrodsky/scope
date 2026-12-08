@@ -1,0 +1,42 @@
+# stream 4 log (b, k, q, t, L1, L3, L2 page part) started 2026-12-06 09:44:09
+L3 browser653.js rc=0 6s
+L1 browser9334.js rc=0 22s
+L1 browser9334b.js rc=0 33s
+L1 browser9334c.js rc=0 34s
+L1 estimator.js rc=0 8s
+A/B frozen 93.36: L1 browser9334.js rc=0 22s
+k scope_values.js (both builds) rc=0 383s
+k followup-566/read_plans.js readable rc=0 654s
+RESULT L3: scope653.json (hand-off-93-36-materials/653/comparisons/results/) identical to stored (frozen 93.36 store).
+RESULT L1: browser9334.json, browser9334c.json, browser-estimator.json identical; browser.json differs from the fifth-build store (54 leaves: scoreSpreadMin/Max inputs, power card wording, route labels, '(fully-crossed; exact)'); A/B browser9334.js on frozen 93.36 (ab936): 93.37 vs frozen 93.36 = only 'version 93.370' in methods and the #689 CLSI EP12-A2 of 2008 / 2023 wording in the floor notes. No number moved.
+RESULT k: scope-values.csv identical; scope-values.json and methods-text.txt differ only in 'version 93.370' (methods), SHA lines, read date; followup-566/plans-after.json: 36 plans identical, only the hand-added 'note' key missing.
+b page-min rc=0 303s
+b page-src rc=0 307s
+b predict-cells-min rc=0 5s
+b predict-cells-src rc=0 6s
+b predict-solve-min rc=0 8s
+RESULT b: scope-function-level-{cells-min,cells-src,solve-min}.json identical (132+132+27 rows; inputs fed from the stored rows); scope-page-plans-{min,src}.json: all 28 plans' numbers identical (planned counts, checks, status); text differs only in 'version 93.370' and the Active formula 'N_reads_total = N (fully-crossed; exact)' -> '(fully-crossed)', which the frozen 93.36 already prints (L1 A/B modeExample identical), i.e. a sixth-build change vs the fifth-build store.
+q values-src rc=0 607s
+q values-min rc=0 601s
+q functions rc=0 20s
+q hybid-src rc=0 3058s
+q hybid-min rc=0 1048s
+q hybprog-src rc=0 319s
+q hybprog-min rc=0 293s
+q compare_builds.py rc=0 0s
+RESULT q (93.37 vs fifth-build store): scope-functions.json, hybrid-prognostic-corrections{,-minified}.csv identical; 93.37 readable = minified (compare_builds: 2184 values, 0 differences). scope-values{,-minified}.json: numeric differences in q2b (binned LoA FDA sigma 4 power 0.80: per-bin 381 -> 377, Total 884 -> 874), q10g/q10h (reader-bias drift achievedPower etc. ~1e-12), q4k (_v9335_sp power ~1e-12), metricRowModel.apCap new key (q4j/l/m/n/p/q), q2c methods delta-method interval 94-1,871 -> 94-1,861; methods text (joint success sentences, McNemar wording, version). hybrid-identities{,-minified}.csv: totals/intervals identical; ordinal rows 8,9,21,22 sim 'skip/skip' -> 'ok/ok'. A/B on frozen 93.36 queued.
+t check_stored_inputs.py HEAD: grid 416 rows x 58 columns identical; cards 16 designs identical (rc=0)
+t run_page_reads.sh rc=0 2923s
+RESULT t (93.37 vs fifth-build store): grid-scope*.csv (416 rows) identical but for buildSha256; sensitivity.csv, figure-data.csv identical; planning-interval-defaults.json SHA only; defaults-{readable,minified}.json only 'version 93.370'; inputs-shown.json only #689 CLSI wording (16 explainers); prognostic-training-cards.json: 16 'before' card texts gain a '?' after 'TRAINING EVENTS TARGET (EPV FLOOR)' (A/B queued); phase-contrasts.json: version, #689 CLSI wording, joint-success sentences, '(fully-crossed; exact)' suffix (A/B queued).
+A/B frozen 93.36: q scope_values.js readable rc=0 738s
+A/B q: scope_values.js on frozen 93.36 vs 93.37: 0 numeric differences; only version strings and the planning-interval clause caught pending ('computing...') on one side (q6d, q3-hybrid, q1?); so q2b 884->874, q10g/h, q4k, apCap, q2c 1,871->1,861 are sixth-build changes (frozen 93.36 has them).
+A/B frozen 93.36: q hybrid_identities.js readable ordinal rows rc=0 552s
+A/B q: hybrid_identities.js ordinal rows on frozen 93.36: every column (totals, cards, intervals) identical to 93.37 and sim 'ok/ok' on both; the 'skip/skip' of the store is a fifth-build state.
+A/B frozen 93.36: t run_prog_cards.js rc=0 350s
+A/B t: run_prog_cards.js on frozen 93.36 = 93.37 (only buildSha256); the '?' after the events-target label is already on frozen 93.36 (sixth build).
+A/B frozen 93.36: t run_contrasts.js rc=0 462s
+L2 v9332_binned_nested_sim.js B=200 rc=0 43s
+A/B t: run_contrasts.js on frozen 93.36 vs 93.37: only version and the #689 'CLSI EP12-A2 of 2008' / 2023-edition wording (IVD-verification methods+notes, records 2,7,42,47; SaMD-verification note 'comparator is the reference method (CLSI EP12-A2 of 2008)', records 6,46). Joint-success sentences and '(fully-crossed)' already on frozen 93.36.
+RESULT L2 (B=200): v9332-binned-nested-context.json identical; v9332-binned-nested-sim.json N, n, planned, plannedSize and every other page-read field identical for the 4 plans (sim columns differ by B as expected).
+FINAL compare_repro (wt4, 39 files + L3): 11 identical, 28 DIFFERS, 3 logs not compared; report-stream4.md / report-stream4.json. Every DIFFERS explained: (1) provenance keys the differ does not ignore (buildSha256, read_at, read, the hand-added 'note', studies_per_value, sim/mcse at B=200); (2) 'version 93.370' in methods; (3) #689 CLSI EP12-A2 of 2008 / 2023 wording; (4) fifth-build -> sixth-build changes, each shown present on frozen 93.36 by A/B (L1 browser9334.js, q scope_values.js + hybrid ordinal rows, t run_prog_cards.js + run_contrasts.js; b formula suffix via the L1 A/B). No 93.37 value shift found.
+finished 2026-12-06 13:24:39

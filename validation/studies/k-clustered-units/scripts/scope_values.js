@@ -105,7 +105,7 @@ const T = 240000, sha = f => crypto.createHash('sha256').update(fs.readFileSync(
     const line = r => [r.claim, r.p0, r.p1, r.rule, r.m_u, r.cv_u, r.rho_u, r.rho_mix, r.n0, r.crit0, r.Du, r.dSe[0], r.dSp[0], r.D, r.exactCheck, r.unitsPerClassModel, r.partsOneClass, r.nPerClass, r.nTotalUnits, r.totalCard, r.partsTotalPage, r.Dmodel, (r.nLargeSample == null ? '' : r.nLargeSample)].join(',');
     const csv = ['claim,p0,p1,rule,m_u,cv_u,rho_u,rho_mix,n0,crit0,Du,D_sensitivity,D_specificity,D_applied,exact_check,units_per_class_model,parts_one_class,units_per_class_page,total_units,total_card,parts_total_page,D_model,n_large_sample'].concat(A.oneClass.map(line), A.mixed.map(line));
     fs.writeFileSync(path.join(dir, 'results/scope-values.csv'), csv.join('\n') + '\n');
-    const mt = ['SCOPE 93.37 (runtime 93.360), readable build (sha256 ' + shas[0] + '); the minified build (sha256 ' + shas[1] + ') gave the same text.',
+    const mt = ['SCOPE 93.37 (runtime 93.370), readable build (sha256 ' + shas[0] + '); the minified build (sha256 ' + shas[1] + ') gave the same text.',
       'FDA-style, Autonomous, single-label, two classes, enriched sampling, sensitivity = specificity = 0.95 against 0.90, one-sided alpha 0.025, power 0.80,',
       'Diagnostic unit = object, 25 units per part, rho_u 0.40, no dropout, no calibration reservation.', ''];
     for (const m of A.methods) mt.push('=== rule: ' + m.rule + '; Class clustering within parts (rho_mix) = ' + m.rho_mix + ' ===', 'Total cohort: ' + m.card.total + ' (' + m.card.totalLabel + ')', 'Parts card: ' + m.card.parts + ' (' + m.card.partsUnit + '; ' + m.card.partsSub + ')', '', 'Methods paragraph:', m.text, '');

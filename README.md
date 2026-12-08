@@ -24,13 +24,17 @@ that produced it, and a draft sample-size justification with its references. Thi
   https://samplesize.org/legacy/scope/ ([`legacy/scope/index.html`](legacy/scope/index.html)).
 - **Saving and sharing a plan:** the page's share link (the calculator address with `?input=...`) and its JSON Download both reopen
   a plan exactly.
+- **Which version you have:** the page at https://samplesize.org/scope/ is always the current release. A copy opened anywhere else (a saved file,
+  another site) asks before it checks that address for a newer version, and then says whether one exists; the check reads one small
+  file and sends nothing about you or your plan (`?nvc` in the address turns it off). An earlier version kept on the site says so.
 
 ## For AI assistants
 
 - [`llms.txt`](llms.txt): a description of SCOPE for AI assistants (also at https://samplesize.org/scope/llms.txt).
 - [`mcp/`](mcp/): the Model Context Protocol (MCP) server through which an AI assistant uses the calculator itself; every number it
-  reports comes from the page. Its README explains how to run it; the address of the hosted server is in `llms.txt` and in
-  `integrations/README.md`.
+  reports comes from the page. The hosted server is https://samplesize.org/scope/mcp (no sign-in); the page's "Add to my AI assistant" control lists
+  the ways to add it to Claude, ChatGPT, Gemini, Grok, Copilot and other assistants, and the server's README explains how to run it
+  yourself. A plan made with another version, or a saved copy of the page given to an assistant, is reported as such.
 - [`integrations/`](integrations/): the Agent Skill, the Claude and ChatGPT plugins and the Gemini extension that connect an
   assistant to the server, with the connection guide ([`integrations/README.md`](integrations/README.md)), the privacy policy and
   the terms of use.
@@ -40,7 +44,17 @@ that produced it, and a draft sample-size justification with its references. Thi
 [`validation/`](validation/) holds the scripts and data of SCOPE's validation: the comparisons of SCOPE's values with other software
 (R packages, the iMRMC program of the US Food and Drug Administration, pROC) and with values published in the papers and manuals
 that introduced the methods, and the simulation and pathway studies (`validation/studies/`), each with its results. Its README says
-what each part checks, how to re-run it and where each published value comes from.
+what each part checks, how to re-run it and where each published value comes from. On the page, every method is cited beside the
+formula it supports.
+
+The studies were registered and run on release 93.36, the release described in a manuscript submitted for peer review.
+Release 93.37 changes no number the calculator computes: every value of the validation was measured again on 93.37 with the
+registered scripts and equals the value that the frozen 93.36 release gives.
+[`validation/logs/reproduction-93.37.md`](validation/logs/reproduction-93.37.md) records each run and its result. It also names
+the few values of the 93.36 package that had been read on an intermediate build of 93.36, before its final fixes,
+and that were measured again: one design of the submitted supplement (study q, design q2b: 381 cases per bin there, 377 in the
+frozen release, the smallest count whose exact power reaches 0.80, as an independent exact computation confirms) and 50 of the
+8,988 rows of the pathway census (FDA-style periodic AUROC checks). No census statistic reported in the manuscript changes.
 
 The frozen release, the validation protocols as registered (with their SHA-256 values and the registration tag), the worked examples
 and the full validation package are archived at https://doi.org/10.5281/zenodo.24771970.

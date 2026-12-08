@@ -2093,20 +2093,20 @@ header .version { font-family: var(--mono); font-size: 10px; color: var(--good);
 .eyebrow-print-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
 .eyebrow-print-tooltip {
   position: absolute;
-  bottom: calc(100% + 8px); left: 50%; transform: translateX(-50%);
+  bottom: calc(100% + 8px); left: 50%; transform: translateX(calc(-50% + var(--eyebrow-tip-dx, 0px)));
   background: var(--tooltip-bg); color: var(--tooltip-emphasis);
   border: 1px solid var(--icon-text);
   border-radius: 4px;
   padding: 6px 10px;
   font-family: var(--sans); font-size: 12px; font-weight: 400; letter-spacing: 0;
   text-transform: none;
-  white-space: nowrap;
+  white-space: normal; width: max-content; max-width: min(24rem, calc(100vw - 16px)); text-align: center; box-sizing: border-box;
   box-shadow: 0 4px 12px rgba(var(--shadow-rgb),  0.25);
   opacity: 0; pointer-events: none;
   transition: opacity 0.15s ease;
   z-index: 9999;
 }
-.eyebrow-print-btn:hover .eyebrow-print-tooltip,
+@media (hover: hover) { .eyebrow-print-btn:hover .eyebrow-print-tooltip { opacity: 1; } }
 .eyebrow-print-btn:focus-visible .eyebrow-print-tooltip { opacity: 1; }
 @media print { .eyebrow-print-btn, .eyebrow-print-tooltip { display: none !important; } }
 .eyebrow-ai-btn { padding-block: 5px; margin-block: -5px; }
@@ -11370,7 +11370,7 @@ if (typeof window !== 'undefined' && typeof window.getComputedStyle !== 'functio
 }
 
 const SCOPE_VERSION = "93.370";
-const SCOPE_GENERATED_AT_UTC = "2026-12-06T10:16:34Z";
+const SCOPE_GENERATED_AT_UTC = "2026-12-08T06:51:22Z";
 const SCOPE_RELEASE_NUMBER = 447;
 if (typeof window !== 'undefined') window.SCOPE_RELEASE_NUMBER = SCOPE_RELEASE_NUMBER;
 if (typeof window !== 'undefined') window.SCOPE_VERSION = SCOPE_VERSION;
@@ -73598,6 +73598,18 @@ if __name__ == '__main__':
   });
   if (tokens().some(isParam)) setOpen(true, true);
   window._v9337_addToAi = { open: function () { setOpen(true); }, close: function () { setOpen(false); } };
+})();
+(function _v9337_eyebrowTips() {
+  function place(btn) {
+    var t = btn && btn.querySelector('.eyebrow-print-tooltip'); if (!t) return;
+    t.style.setProperty('--eyebrow-tip-dx', '0px');
+    var r = t.getBoundingClientRect(), vw = document.documentElement.clientWidth || window.innerWidth, m = 8, dx = 0;
+    if (r.width && r.left < m) dx = m - r.left; else if (r.width && r.right > vw - m) dx = (vw - m) - r.right;
+    if (dx) t.style.setProperty('--eyebrow-tip-dx', Math.round(dx) + 'px');
+  }
+  function on(e) { var b = e.target && e.target.closest && e.target.closest('.eyebrow-print-btn'); if (b) place(b); }
+  document.addEventListener('pointerover', on, true); document.addEventListener('focusin', on, true);
+  window._v9337_eyebrowTips = { place: place };
 })();
 </script>
 </body>

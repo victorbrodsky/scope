@@ -1,6 +1,7 @@
 # Validation: SCOPE compared with other software, with published values and with simulation
 
-This folder holds the scripts and the data of the validation of SCOPE 93.37 that the paper reports, in two parts:
+This folder holds the scripts and the data of the validation that the paper reports, in two parts (the release each result was produced on
+is named below and in each result file):
 
 - **The comparisons** (`scripts/`, `results/`, `reference-inputs/`): SCOPE's values compared with other tools (R packages, base R
   code written from the definition of each method, the iMRMC program of the US Food and Drug Administration, pROC) and with the
@@ -9,7 +10,7 @@ This folder holds the scripts and the data of the validation of SCOPE 93.37 that
   against the power, type I error and coverage they deliver, and every pathway of the Study design section. Each study folder has its
   own README.
 
-It holds numbers, citations, and our own code and text only. The results were produced on the frozen release of SCOPE 93.37: study c, study c2, study d, study d2, study d3, study g, study k, study p, the worked examples, the comparisons L3 (registration round r6, readable build SHA-256 `af45e6a915097546f9d5e6563dee278c0a62e1528b221b284e992824460b7278`; the release of this repository); study b, study e, study q, study t, the comparisons L1, the comparisons L2 (registration round final, readable build SHA-256 `862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341`). A study of an earlier round was not run again because the later build moves none of the numbers it reports; page texts that a study captured only for the record (the Results and methods paragraphs stored by the comparisons L1) show the wording of the build it read. Each result file and run record names the SHA-256 of the build it read.
+It holds numbers, citations, and our own code and text only. The studies were run under their registration on the frozen release of SCOPE 93.36: study c, study c2, study d, study d2, study d3, study g, study k, study p, the worked examples, the comparisons L3 (registration round r6, SCOPE 93.36, readable build SHA-256 `af45e6a915097546f9d5e6563dee278c0a62e1528b221b284e992824460b7278`); study b, study e, study q, study t, the comparisons L1, the comparisons L2 (registration round final, SCOPE 93.36, readable build SHA-256 `862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341`). A study of an earlier round was not run again because the later build moves none of the numbers it reports; page texts that a study captured only for the record (the Results and methods paragraphs stored by the comparisons L1) show the wording of the build it read. Release 93.37, the release of this repository, measured every value again with the same scripts, and no number moved: `logs/reproduction-93.37.md` lists every run and its result, and `logs/reproduction-93.37/` holds the comparisons; the result files of the comparisons (`results/`) and the census rows read on 93.37 hold that reading. Each result file and run record names the release and the SHA-256 of the build it read.
 The calculator files of this repository differ from the build of the latest round only in their site and repository addresses and in
 the comments removed from the readable source, so a re-run reads the same values; the scripts check the version, not the file's SHA-256.
 
