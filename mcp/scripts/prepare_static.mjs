@@ -10,7 +10,7 @@
 // and when present llms.txt, CITATION.cff, LICENSE, LICENSE-docs, NOTICE, TRADEMARKS.md, integrations/listing/privacy-policy.html -> privacy.html,
 // integrations/listing/terms-of-use.html -> terms.html (a missing optional file is reported); from --assets, the share images
 // scope-homepage-og.png and manual/scope-manual-og.png and icons/ (the favicons, the touch icons and the web app manifest;
-// development-notes/site-assets/make_site_assets.py makes them).
+// a script of the development repository makes them; the public repository holds neither them nor it).
 // Then it checks (scripts/site_refs.mjs) that every address the staged pages name on their own site (the share image, the icons, the
 // manifest, the canonical address) is a staged file of the declared type and size, and stops with an error if one is not: a file the
 // site does not serve breaks link previews without any other sign. A new file that a page names goes on the lists above.

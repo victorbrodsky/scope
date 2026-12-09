@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Deploys the SCOPE MCP server to Google Cloud Run and the calculator to Firebase Hosting on your own domain:
 #   https://<domain><base>/       the calculator (and privacy.html, terms.html, llms.txt, the share image scope-homepage-og.png and icons/;
-#                                 /llms.txt, /favicon.ico, /apple-touch-icon.png and /apple-touch-icon-precomposed.png at the site root too)
+#                                 /llms.txt, /favicon.ico, /apple-touch-icon.png and /apple-touch-icon-precomposed.png at the site root too;
+#                                 /robots.txt and /sitemap.xml at the site root, written at each deployment by scripts/site_index.mjs, #722)
 #   https://<domain><base>/mcp          the MCP endpoint for Claude and every other client (Firebase Hosting rewrites it to Cloud Run)
 #   https://<domain><base>/mcp/chatgpt  the same server with the view metadata ChatGPT expects (for example /scope/mcp/chatgpt)
 #   https://<domain>/ and https://<domain><base>   forwarded to https://<domain><base>/; for a domain without a subdomain (such as
@@ -294,7 +295,7 @@ else
 fi
 # the icons that browsers and apps ask for by name at the domain root (icons/ is served at the base path, by prepare_static)
 for f in favicon.ico apple-touch-icon.png; do
-  if [ -f "$REPO_ROOT/icons/$f" ]; then run cp "$REPO_ROOT/icons/$f" "$PUB/$f"; else note "warning: icons/$f is missing (development-notes/site-assets/make_site_assets.py makes it)"; fi
+  if [ -f "$REPO_ROOT/icons/$f" ]; then run cp "$REPO_ROOT/icons/$f" "$PUB/$f"; else note "warning: icons/$f is missing (the site-assets script of the development repository makes it)"; fi
 done
 if [ -f "$REPO_ROOT/icons/apple-touch-icon.png" ]; then run cp "$REPO_ROOT/icons/apple-touch-icon.png" "$PUB/apple-touch-icon-precomposed.png"; fi
 # every address a staged page names on its own site must be a staged file (prepare_static checked the base path; this adds the root)
@@ -302,6 +303,10 @@ run node "$SERVER_DIR/scripts/site_refs.mjs" --staged "$SITE" --root "$PUB"
 # #691: the published legacy copies under /legacy/scope/: each version's exact files (checked against its manifest), which stay
 # bit-identical to their public release tag, its notice pages around them, the orange cards and icons, and the Legacy Archive page
 if [ "$WITH_LEGACY" -eq 1 ]; then run python3 "$HERE/release_versions.py" --root "$REPO_ROOT" stage --pub "$PUB" --site "https://$DOMAIN"; fi
+# #722: robots.txt and sitemap.xml at the site root, from the domain and the staged pages. The sitemap lists each page that names
+# itself as canonical (none on a mirror or a test on *.web.app). robots.txt disallows only <base>/mcp and <base>/healthz: /legacy/ stays
+# crawlable, because its noindex (the header rule below and its robots meta tag) is read only on a page a search engine may fetch.
+run node "$SERVER_DIR/scripts/site_index.mjs" --pub "$PUB" --site "https://$DOMAIN" --base "$BASE_PATH" --repo "$CALC_SRC"
 
 # ---- 5. Cloud Run -----------------------------------------------------------------------------------------------------------
 RUN_URL=""
@@ -456,6 +461,8 @@ if [ -n "$WWW" ]; then run curl -sSI --max-time 30 "https://$WWW$BASE_PATH/?chec
 SITE_CHECK=0
 if ! run node "$SERVER_DIR/scripts/site_refs.mjs" --live "$PUBLIC_BASE_URL" --root-icons --entry "https://$DOMAIN/" --entry "http://$DOMAIN/" \
   ${BASE_PATH:+--entry "https://$DOMAIN$BASE_PATH"} ${WWW:+--entry "https://$WWW/"}; then SITE_CHECK=1; fi
+# robots.txt and sitemap.xml as staged, each sitemap address an indexable page that names itself as canonical, /legacy/ noindex (#722)
+if ! run node "$SERVER_DIR/scripts/site_index.mjs" --live "https://$DOMAIN" --pub "$PUB"; then SITE_CHECK=1; fi
 # the legacy copies, file by file against their manifests, the notice pages, the cards, the archive page, and in three browsers
 if [ "$WITH_LEGACY" -eq 1 ]; then
   if ! run python3 "$HERE/release_versions.py" --root "$REPO_ROOT" verify --site "https://$DOMAIN" --browser; then SITE_CHECK=1; fi

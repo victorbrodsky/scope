@@ -27,8 +27,8 @@ changes the minified build), and the staging lists the files that differ, which 
 untracked or ignored file (a compiled Python cache, a local note) is never served (#692). `privacy.html` and `terms.html` come
 from `integrations/listing/privacy-policy.html` and `integrations/listing/terms-of-use.html`, and `llms.txt` from the root of that tree (a
 missing one is reported and not served); the share images (`scope-homepage-og.png`, `manual/scope-manual-og.png`) and `icons/` come from
-this repository, which alone holds them (the public one does not, #691 Q5; made by `development-notes/site-assets/make_site_assets.py`
-and the owner). A page that names a file of its own site (its `og:image`, `twitter:image`, JSON-LD
+the development repository, which alone holds them (the public repository does not, #691 Q5), with the script that draws them
+and the owner's own card (#714). A page that names a file of its own site (its `og:image`, `twitter:image`, JSON-LD
 image, icons, manifest or canonical address) needs that file on these lists: `prepare_static.mjs` stops with an error when a staged page
 names one it did not stage, or one whose type or size differs from what the page's tags declare (`scripts/site_refs.mjs --staged`). The
 share image of 93.36 was named at `https://samplesize.org/scope/scope-homepage-og.png` and was not on the list: link previews showed no
@@ -136,6 +136,23 @@ that redirects it to another domain checked and `<domain>` chosen, and the recor
 (`firebase.json` `redirects`), while `/llms.txt` stays at the root. Until then the site answers at `https://<project>.web.app/`. `PUBLIC_BASE_URL` must be the address people will use (the share links and the
 view's allowed frame origin derive from it); deploy with `--domain <project>.web.app` first if you want to test before the domain is
 connected, then deploy again with the domain.
+
+### Search engines (`robots.txt`, `sitemap.xml`)
+
+Each deployment writes `/robots.txt` and `/sitemap.xml` at the site root (`scripts/site_index.mjs`). Neither file is committed: both
+are written from the domain and the staged pages, so they cannot go stale. After the deployment the script checks the live copies.
+- **The sitemap** lists each page that names itself as canonical and is not `noindex`: for SCOPE, the calculator and the manual.
+  Each `lastmod` is the date of the page's last commit in the public tree.
+- **`robots.txt`** lets every page be crawled. It disallows only `<base>/mcp` and `<base>/healthz`, which are services, not pages,
+  and it names the sitemap.
+- **`/legacy/` is deliberately not disallowed.** Its pages answer `X-Robots-Tag: noindex` and carry a robots meta tag, which keeps
+  them out of search results only if a search engine may fetch them. A robots.txt block would let an old address that someone links
+  to be listed without its content.
+- **A mirror gets no sitemap.** On a test deployment on `*.web.app`, or any site whose pages name another site as canonical, the
+  sitemap is left out and `robots.txt` names none.
+
+In Google Search Console, add the domain as a **Domain** property (verified by one TXT record at the DNS host), then submit
+`https://<domain>/sitemap.xml` under Sitemaps. Bing Webmaster Tools can import the property from Search Console.
 
 ### Updating and removing
 

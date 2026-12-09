@@ -374,8 +374,8 @@ code { font-family: var(--mono); }
 .coral-text-11 { font-size: 11px; color: var(--coral); }
 .coral-text-13 { font-size: 13px; color: var(--coral); }
 
-label.print-glossary-opt { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; font-size: 0.92em; }
-label.print-glossary-opt input { width: auto; margin: 0; }
+label.print-glossary-opt, label.print-refs-opt { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; font-size: 0.92em; }
+label.print-glossary-opt input, label.print-refs-opt input { width: auto; margin: 0; }
 .flex-row-8 {
   display: flex;
   gap: 8px;
@@ -1816,6 +1816,9 @@ header .version { padding-left: 0; }
 header .release-notes { padding-left: 0; font-family: var(--mono); font-size: 10px; color: var(--ink-2); margin-top: 6px; letter-spacing: 0.04em; line-height: 1.65;  }
 header .release-notes strong { color: var(--accent); font-weight: 600; letter-spacing: 0.08em; }
 @media print { #releaseNotesBody[hidden] { display: block !important; } }
+@media print { #releaseNotesContent { display: none !important; } }
+.print-only { display: none; }
+@media print { .print-only { display: inline !important; } }
 
 .scope-version-header-line {
   font-family: var(--mono);
@@ -1866,7 +1869,6 @@ header .release-notes strong { color: var(--accent); font-weight: 600; letter-sp
   content-visibility: auto;
   contain-intrinsic-size: auto 640px;
 }
-@media print { .release-version-section { content-visibility: visible; } }
 .release-version-section:last-child { border-bottom: none; }
 
 .release-version-header {
@@ -7553,8 +7555,10 @@ section.safety-notice .disclaimer strong {
   .number-card, .op-point-tile, .shortage-card, .composition-row, .strata-row, tr, .cohort-explainer, .formula-box { break-inside: avoid; }
   .section-title, h2, h3 { break-after: avoid; }
   .param-title-text, .comp-prev-lbl, .samp-enriched-note, .cp-label-text { white-space: normal !important; overflow: visible !important; text-overflow: clip !important; }
-  body:not(.print-glossary) #section-07 .legend-item:not(.open) .legend-explain { display: none !important; }
-  .print-glossary-opt { display: none !important; }
+  body:not(.print-glossary) #legendBody, body:not(.print-refs) #refsBody { display: none !important; }
+  .print-glossary-opt, .print-refs-opt { display: none !important; }
+  .back-to-top-wrap, #mobileBottomSpacer { display: none !important; }
+  .container { padding-bottom: 0 !important; }
 }
 }
 
@@ -10857,7 +10861,7 @@ window.addEventListener('load', function() {
 <footer id="section-09" class="footnotes">
   <h2 class="section-heading-wrap"><button type="button" class="section-title collapsible" id="refsSectionToggle" aria-expanded="true" aria-controls="refsBody"><span class="section-num">§ 09</span>References</button></h2>
   <div class="collapsible-body" id="refsBody">
-  
+  <div class="flex-row-8"><label class="print-refs-opt"><input type="checkbox" class="print-refs-cb" name="printRefs"> Include the list of references when printing</label></div>
   <ol>
     <li>Buderer NMF. Statistical methodology I: incorporating the prevalence of disease into the sample size calculation for sensitivity and specificity. <em>Acad Emerg Med.</em> 1996;3(9):895–900. doi:10.1111/j.1553-2712.1996.tb03538.x. <a href="https://pubmed.ncbi.nlm.nih.gov/8870764/" target="_blank" rel="noopener">PubMed</a></li>
     <li>Lu MJ, Zhong WH, Liu YX, Miao HZ, Li YC, Ji MH. Sample size for assessing agreement between two methods of measurement by Bland–Altman method. <em>Int J Biostat.</em> 2016;12(2):20150039. doi:10.1515/ijb-2015-0039. <a href="https://pubmed.ncbi.nlm.nih.gov/27838682/" target="_blank" rel="noopener">PubMed</a></li>
@@ -11317,7 +11321,7 @@ window.addEventListener('load', function() {
   <h2 class="section-heading-wrap"><button type="button" class="section-title collapsible" id="safetyNoticeToggle" aria-expanded="true" aria-controls="safetyNoticeBody"><span class="section-num">§ 10</span><span id="safetyNoticeTitle">Safety notice</span></button></h2>
   <div class="collapsible-body" id="safetyNoticeBody">
     <p class="disclaimer">This calculator is provided <strong>as is, without warranty of any kind, express or implied,</strong> for planning the sample size of studies of diagnostic AI. <strong>It is not medical advice and is not intended for the diagnosis or care of any patient.</strong> Its results are planning estimates that depend on the inputs and assumptions you enter; they do not replace review by a qualified biostatistician, regulatory affairs professional or laboratory medical director. You are responsible for checking them independently before using them in a regulatory submission, IRB protocol, laboratory verification or clinical-deployment decision, and for agreeing the design with the relevant regulator (for example, through an FDA pre-submission). For a verification study, take the anticipated (claimed) performance from the device's authorization summary (510(k), De Novo or PMA) or instructions for use; for a validation, from the performance you anticipate; for training, from learning-curve pilots. "FDA-style" and "CAP-style" name statistical approaches and do not imply review or endorsement by the FDA or the College of American Pathologists. Product and company names are trademarks of their respective owners; their mention is for illustration only and is not an endorsement. To the extent permitted by law, the authors accept no liability for any decision, submission, deployment or clinical outcome based on this tool's output.</p>
-    <p class="disclaimer">Copyright &copy; 2026 <a href="https://www.linkedin.com/in/victorbrodsky" target="_blank" rel="noopener">Victor Brodsky, MD</a>. The source code is available at <a href="https://github.com/victorbrodsky/scope" target="_blank" rel="noopener">github.com/victorbrodsky/scope</a><span id="legacyArchiveFrag" style="display:none"> and previous versions can be viewed in the <a href="../legacy/scope/" target="_blank" rel="noopener">legacy archive</a></span>. The calculator's code is released under the <a href="https://github.com/victorbrodsky/scope/blob/main/LICENSE" target="_blank" rel="noopener">GNU Affero General Public License, version 3 (AGPL-3.0)</a>, with the <a href="https://github.com/victorbrodsky/scope/blob/main/NOTICE" target="_blank" rel="noopener">additional terms in NOTICE</a>, and its documentation under the <a href="https://github.com/victorbrodsky/scope/blob/main/LICENSE-docs" target="_blank" rel="noopener">Creative Commons Attribution-ShareAlike 4.0 International license (CC BY-SA 4.0)</a>. The S.C.O.P.E. and SCOPE names and the S.C.O.P.E. logos are trademarks of Victor Brodsky that these licenses do not cover: a modified version, or a copy hosted for the public without written permission, must use another name (see the <a href="https://github.com/victorbrodsky/scope/blob/main/TRADEMARKS.md" target="_blank" rel="noopener">trademark policy</a>). A software license grants reuse rights; it is not a regulatory clearance.</p>
+    <p class="disclaimer">Copyright &copy; 2026 <a href="https://www.linkedin.com/in/victorbrodsky" target="_blank" rel="noopener">Victor Brodsky, MD</a>. The source code is available at <a href="https://github.com/victorbrodsky/scope" target="_blank" rel="noopener">github.com/victorbrodsky/scope</a><span id="legacyArchiveFrag" style="display:none"> and previous versions can be viewed in the <a href="../legacy/scope/" target="_blank" rel="noopener">legacy archive</a></span>. The calculator's code is released under the <a href="https://github.com/victorbrodsky/scope/blob/main/LICENSE" target="_blank" rel="noopener">GNU Affero General Public License, version 3 (AGPL-3.0)</a>, with the <a href="https://github.com/victorbrodsky/scope/blob/main/NOTICE" target="_blank" rel="noopener">additional terms in NOTICE</a>, and its documentation under the <a href="https://github.com/victorbrodsky/scope/blob/main/LICENSE-docs" target="_blank" rel="noopener">Creative Commons Attribution-ShareAlike 4.0 International license (CC BY-SA 4.0)</a>. The S.C.O.P.E. and SCOPE names and the S.C.O.P.E. logos are trademarks of Victor Brodsky that these licenses do not cover: a modified version, or a copy hosted for the public without written permission, must use another name (see the <a href="https://github.com/victorbrodsky/scope/blob/main/TRADEMARKS.md" target="_blank" rel="noopener">trademark policy</a>). A software license grants reuse rights; it is not a regulatory clearance.<span class="print-only" id="printVersionNote"></span></p>
   </div>
 </section>
 
@@ -11370,11 +11374,12 @@ if (typeof window !== 'undefined' && typeof window.getComputedStyle !== 'functio
 }
 
 const SCOPE_VERSION = "93.370";
-const SCOPE_GENERATED_AT_UTC = "2026-12-08T06:51:22Z";
+const SCOPE_GENERATED_AT_UTC = "2026-12-09T21:37:37Z";
 const SCOPE_RELEASE_NUMBER = 447;
 if (typeof window !== 'undefined') window.SCOPE_RELEASE_NUMBER = SCOPE_RELEASE_NUMBER;
 if (typeof window !== 'undefined') window.SCOPE_VERSION = SCOPE_VERSION;
 if (typeof window !== 'undefined') window.SCOPE_GENERATED_AT_UTC = SCOPE_GENERATED_AT_UTC;
+function _v9337_displayVersion(v) { return String(v == null ? SCOPE_VERSION : v).trim().replace(/^(\d+\.\d\d)\d*$/, '$1'); }
 
 const TOLERANCES = Object.freeze({
   PREVALENCE: 0.005,
@@ -70196,7 +70201,7 @@ document.addEventListener('DOMContentLoaded', () => {
   function _renderScopeVersionHeader() {
     if (!scopeVersionHeader) return;
     const localTs = _formatScopeTimestamp(SCOPE_GENERATED_AT_UTC);
-    scopeVersionHeader.textContent = `S.C.O.P.E. Version ${SCOPE_VERSION} (${localTs})`;
+    scopeVersionHeader.textContent = `S.C.O.P.E. Version ${_v9337_displayVersion()} (${localTs})`;
   }
 
   function _updateMismatchWarning(jsonData) {
@@ -70751,8 +70756,8 @@ document.addEventListener('DOMContentLoaded', () => {
     afterTourMs: (_vcT && _vcT.afterTourMs != null) ? _vcT.afterTourMs : 2000 };
   const _vcState = { context: null, step: 'idle', attempts: 0, outcome: null, current: null, messages: [], deferred: false };
   window._v9337_vcState = _vcState;
-  const _vcMine = () => String(SCOPE_VERSION).replace(/^(\d+\.\d\d)\d*$/, '$1');
-  const _vcShow = (v) => String(v).replace(/^(\d+\.\d\d)\d*$/, '$1');
+  const _vcMine = () => _v9337_displayVersion();
+  const _vcShow = (v) => _v9337_displayVersion(v);
   function _v9337_vcContext() {
     let q; try { q = new URLSearchParams(location.search); } catch (e) { q = new URLSearchParams(''); }
     if (q.has('nvc') || q.has('no-version-check')) return 'bypass';
@@ -70971,8 +70976,7 @@ document.addEventListener('DOMContentLoaded', () => {
     _releaseNotesUnloadTimer = null;
     if (!releaseNotesBody || !releaseNotesBody.hasAttribute('hidden')) return;
     if (releaseNotesContent) releaseNotesContent.innerHTML = '';
-    const _hdr = document.getElementById('scopeVersionHeader');
-    if (_hdr) _hdr.textContent = '';
+    _renderScopeVersionHeader();
     const _mm = document.getElementById('scopeVersionMismatch');
     if (_mm) { _mm.textContent = ''; _mm.setAttribute('hidden', ''); }
   }
@@ -71057,6 +71061,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function _openAndScrollToReleaseNotes() {
     if (!releaseNotesToggle || !releaseNotesToggleContainer) return;
+    if (document.body.classList.contains('annotations-hidden')) {
+      try { setAnnotationsVisible(true); } catch (e) {  }
+      if (document.body.classList.contains('annotations-hidden')) return;
+    }
     if (releaseNotesToggleContainer.style.display === 'none') releaseNotesToggleContainer.style.display = '';
     if (releaseNotesToggle.getAttribute('aria-expanded') !== 'true') {
       try { _handleReleaseNotesToggle(); } catch (e) {  }
@@ -71149,9 +71157,7 @@ document.addEventListener('DOMContentLoaded', () => {
     dxUnitSelect.addEventListener('change', () => {
       updateDxUnitDefinition();
       if (document.body.classList.contains('annotations-hidden')) {
-        document.body.classList.remove('annotations-hidden');
-        const annotToggle = document.getElementById('annotationsToggle');
-        if (annotToggle) annotToggle.setAttribute('aria-pressed', 'true');
+        try { setAnnotationsVisible(true); } catch (_e) { document.body.classList.remove('annotations-hidden'); }
       }
       try { if (typeof updateVisibility === 'function') updateVisibility(); } catch (_e) {}
       try { if (typeof calculate === 'function') calculate(); } catch (_e) {}
@@ -72214,6 +72220,8 @@ document.addEventListener('DOMContentLoaded', () => {
   renderStrataTable();
 
   document.querySelectorAll('.print-glossary-cb').forEach(function (cb) { cb.addEventListener('change', function () { document.body.classList.toggle('print-glossary', cb.checked); }); });
+  document.querySelectorAll('.print-refs-cb').forEach(function (cb) { cb.addEventListener('change', function () { document.body.classList.toggle('print-refs', cb.checked); }); });
+  document.querySelectorAll('#printVersionNote').forEach(function (s) { s.textContent = ' These printed results were generated using version ' + _v9337_displayVersion() + ' of the SCOPE calculator.'; });
 
   const expandAllBtn = document.getElementById('legendExpandAll');
   const collapseAllBtn = document.getElementById('legendCollapseAll');

@@ -22,8 +22,8 @@ Run from the root of the development repository (not the public one). Subcommand
            into its manifest (for a copy archived while Zenodo could not be reached, or once the record is published).
   card     93.36 [--icons]
            the two orange share cards of the version, og/093.36.png and og/093.36-manual.png, with the diagonal ribbon
-           "EARLIER VERSION 93.36" (development-notes/site-assets/make_legacy_cards.py, with the venv that has imagequant, zopfli
-           and resvg-py; --icons also draws the orange icons of legacy/scope/icons/).
+           "EARLIER VERSION 93.36" (development-notes/site-assets/make_legacy_cards.py of the development repository, with the venv
+           that has imagequant, zopfli and resvg-py; --icons also draws the orange icons of legacy/scope/icons/).
   index    [--out legacy/scope/index.html] [--present DIR] [--check]
            writes the Legacy Archive page: every version listed in legacy/scope/published.txt (or, with --present, every one whose
            folder exists under DIR/legacy/scope/, for the public repository), newest first, with relative links to its folder.
