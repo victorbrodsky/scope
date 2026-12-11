@@ -11374,7 +11374,7 @@ if (typeof window !== 'undefined' && typeof window.getComputedStyle !== 'functio
 }
 
 const SCOPE_VERSION = "93.370";
-const SCOPE_GENERATED_AT_UTC = "2026-12-09T21:37:37Z";
+const SCOPE_GENERATED_AT_UTC = "2026-12-11T19:37:58Z";
 const SCOPE_RELEASE_NUMBER = 447;
 if (typeof window !== 'undefined') window.SCOPE_RELEASE_NUMBER = SCOPE_RELEASE_NUMBER;
 if (typeof window !== 'undefined') window.SCOPE_VERSION = SCOPE_VERSION;
@@ -70716,6 +70716,15 @@ document.addEventListener('DOMContentLoaded', () => {
     } catch (e) {  }
   }
 
+  const _VC_ALIAS_HOST = /^scope-sample-size\.(web\.app|firebaseapp\.com)$/;
+  function _v9337_siteHost(h) {
+    h = String(h == null ? '' : h).toLowerCase();
+    return h === 'samplesize.org' || h === 'www.samplesize.org' || _VC_ALIAS_HOST.test(h);
+  }
+  const _VC_ORIGIN = (() => {
+    try { return (/^https?:$/.test(location.protocol) && _VC_ALIAS_HOST.test(String(location.hostname || '').toLowerCase())) ? location.origin : 'https://samplesize.org'; }
+    catch (e) { return 'https://samplesize.org'; }
+  })();
   const LEGACY_ARCHIVE_PATH = '../legacy/scope/index.html';
   let _legacyHeadSupported = true;
   async function _probeLegacyArchive(p) {
@@ -70735,7 +70744,8 @@ document.addEventListener('DOMContentLoaded', () => {
   function _legacyArchiveHostOk() {
     try {
       const c = document.querySelector('link[rel="canonical"]');
-      return !!c && /^https?:$/.test(location.protocol) && location.host === new URL(c.href).host;
+      return !!c && /^https?:$/.test(location.protocol)
+        && (location.host === new URL(c.href).host || _VC_ALIAS_HOST.test(String(location.hostname || '').toLowerCase()));
     } catch (e) { return false; }
   }
   async function _initLegacyArchiveLink(p, force) {
@@ -70748,8 +70758,8 @@ document.addEventListener('DOMContentLoaded', () => {
     if (ok) frag.style.display = '';
     return ok;
   }
-  const VERSION_JSON_URL = 'https://samplesize.org/scope/version.json';
-  const _VC_SITE = 'https://samplesize.org/scope/';
+  const VERSION_JSON_URL = _VC_ORIGIN + '/scope/version.json';
+  const _VC_SITE = _VC_ORIGIN + '/scope/';
   const _vcT = (typeof window.__SCOPE_VC_TEST === 'object' && window.__SCOPE_VC_TEST) ? window.__SCOPE_VC_TEST : null;
   const _VC = { attempts: 3, gapMs: (_vcT && _vcT.gapMs) || 60000, timeoutMs: (_vcT && _vcT.timeoutMs) || 10000,
     consentDelayMs: (_vcT && _vcT.consentDelayMs != null) ? _vcT.consentDelayMs : 3000, maxBytes: 4096, url: (_vcT && _vcT.url) || VERSION_JSON_URL,
@@ -70764,7 +70774,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (q.get('embed') === 'mcp') return 'bypass';
     if (navigator.webdriver && !(_vcT && _vcT.force)) return 'bypass';
     const host = String(location.hostname || '').toLowerCase(), http = /^https?:$/.test(location.protocol), p = location.pathname || '';
-    if (http && (host === 'samplesize.org' || host === 'www.samplesize.org')) {
+    if (http && _v9337_siteHost(host)) {
       if (/^\/legacy\/scope(\/|$)/.test(p)) {
         let inNotice = false;
         try { inNotice = window.top !== window && /^\/legacy\/scope(\/|$)/.test(window.top.location.pathname); } catch (e) { inNotice = false; }
@@ -70828,7 +70838,7 @@ document.addEventListener('DOMContentLoaded', () => {
     document.querySelectorAll('link[rel~="icon"], link[rel="apple-touch-icon"]').forEach((l) => l.parentNode.removeChild(l));
     [['icon', 'image/svg+xml', 'favicon.svg', ''], ['icon', 'image/x-icon', 'favicon.ico', '16x16 32x32 48x48'], ['apple-touch-icon', '', 'apple-touch-icon.png', '180x180']].forEach(([rel, type, f, sizes]) => {
       const l = document.createElement('link'); l.rel = rel; if (type) l.type = type; if (sizes) l.setAttribute('sizes', sizes);
-      l.href = 'https://samplesize.org/legacy/scope/icons/' + f; document.head.appendChild(l);
+      l.href = _VC_ORIGIN + '/legacy/scope/icons/' + f; document.head.appendChild(l);
     });
     document.body.classList.add('scope-outdated');
   }
@@ -70844,7 +70854,7 @@ document.addEventListener('DOMContentLoaded', () => {
     return u.toString();
   }
   const _vcTxt = (s) => document.createTextNode(s);
-  const _vcLink = () => { const a = document.createElement('a'); a.href = _VC_SITE; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'https://samplesize.org/scope'; return a; };
+  const _vcLink = () => { const a = document.createElement('a'); a.href = _VC_SITE; a.target = '_blank'; a.rel = 'noopener'; a.textContent = _VC_SITE.replace(/\/$/, ''); return a; };
   const _vcPara = (...parts) => { const p = document.createElement('p'); parts.forEach((x) => p.appendChild(typeof x === 'string' ? _vcTxt(x) : x)); return p; };
   let _vcEscape = null;
   function _v9337_vcClose() {
@@ -70933,14 +70943,14 @@ document.addEventListener('DOMContentLoaded', () => {
     _vcState.step = 'checking';
     const r = await _v9337_vcAttempts(null, true);
     const mine = _vcMine();
-    if (r.kind === 'unreachable') { _vcState.outcome = 'unreachable'; _vcConsole('Unable to access the https://samplesize.org/scope/version.json to check what the latest version is.'); }
+    if (r.kind === 'unreachable') { _vcState.outcome = 'unreachable'; _vcConsole('Unable to access the ' + VERSION_JSON_URL + ' to check what the latest version is.'); }
     else {
       const c = _v9337_vcClassify(r.text); _vcState.outcome = c.kind; _vcState.current = c.cur || null;
-      if (c.kind === 'ahead') _vcConsole('Version of the software ' + mine + ' is greater than the ' + c.cur + ' version stated in https://samplesize.org/scope/version.json');
+      if (c.kind === 'ahead') _vcConsole('Version of the software ' + mine + ' is greater than the ' + c.cur + ' version stated in ' + VERSION_JSON_URL);
       else if (c.kind === 'behind') {
-        _vcConsole('Version of the software ' + mine + ' is smaller (earlier) than the ' + c.cur + ' version stated in https://samplesize.org/scope/version.json');
+        _vcConsole('Version of the software ' + mine + ' is smaller (earlier) than the ' + c.cur + ' version stated in ' + VERSION_JSON_URL);
         if (ctx === 'mirror' || ctx === 'legacy-bare') { await _v9337_vcWhenReady(); _vcState.step = 'dialog'; await _v9337_vcOfferNewer(c.cur); }
-      } else if (c.kind === 'invalid') _vcConsole('Unable to compare the content of https://samplesize.org/scope/version.json with the version of this page, ' + mine + '.');
+      } else if (c.kind === 'invalid') _vcConsole('Unable to compare the content of ' + VERSION_JSON_URL + ' with the version of this page, ' + mine + '.');
     }
     _vcState.step = 'done';
   }
@@ -71111,7 +71121,8 @@ document.addEventListener('DOMContentLoaded', () => {
     window._scope.probeManualFile = _probeManualFile;
     window._scope.initManualLinks = _initManualLinks;
     window._scope.initLegacyArchiveLink = (p, force) => _initLegacyArchiveLink(p, force);
-    window._scope.versionCheck = { state: _vcState, start: _v9337_vcStart, classify: _v9337_vcClassify, context: _v9337_vcContext };
+    window._scope.versionCheck = { state: _vcState, start: _v9337_vcStart, classify: _v9337_vcClassify, context: _v9337_vcContext,
+      siteHost: _v9337_siteHost, url: VERSION_JSON_URL, site: _VC_SITE };
     window._scope.handleReleaseNotesToggle = _handleReleaseNotesToggle;
     window._scope.initReleaseNotesLink = _initReleaseNotesLink;
     window._scope.openAndScrollReleaseNotes = _openAndScrollToReleaseNotes;

@@ -19,7 +19,7 @@ authors:
     orcid: "https://orcid.org/0009-0008-7554-4391"
 license: AGPL-3.0-only
 version: "93.37"
-date-released: "2026-12-09"
+date-released: 2026-12-11
 url: "https://samplesize.org/scope/"
 repository-code: "https://github.com/victorbrodsky/scope"
 doi: "10.5281/zenodo.24771970"

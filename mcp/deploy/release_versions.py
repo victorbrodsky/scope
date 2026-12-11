@@ -1034,7 +1034,9 @@ S = mcp/deploy/release_versions.py (the tool of #691, installed with the deploym
         --domain samplesize.org --base-path /scope --service scope-mcp        (add --hosting-only when the MCP server did not change)
     It stages (the calculator's files from the public tree; the site's own cards, the current ones at og/{NEWF}.png and
     og/{NEWF}-manual.png, the icons and /scope/version.json), checks before deploying (site_refs.mjs, the legacy manifests and the
-    archive page), deploys, and checks after: site_refs.mjs --live, and  python3 $S verify --site https://samplesize.org --browser
+    archive page), deploys, and checks after: site_refs.mjs --live, site_hosts.mjs (the calculator at the domain and at the hosting
+    site's own names scope-sample-size.web.app and .firebaseapp.com, with no version-check dialog, #727), and
+    python3 $S verify --site https://samplesize.org --browser
  5. After the deploy: Facebook's Sharing Debugger and LinkedIn's Post Inspector for https://samplesize.org/scope/, /scope/manual/
     and the legacy pages, if published; the Zenodo record's new version (#179, #688) when the release is archived there.
  6. Record what was archived and published: the release-log entry, the hand-off, and legacy/scope/published.txt in the commit.

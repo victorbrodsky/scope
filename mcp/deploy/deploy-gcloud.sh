@@ -463,6 +463,11 @@ if ! run node "$SERVER_DIR/scripts/site_refs.mjs" --live "$PUBLIC_BASE_URL" --ro
   ${BASE_PATH:+--entry "https://$DOMAIN$BASE_PATH"} ${WWW:+--entry "https://$WWW/"}; then SITE_CHECK=1; fi
 # robots.txt and sitemap.xml as staged, each sitemap address an indexable page that names itself as canonical, /legacy/ noindex (#722)
 if ! run node "$SERVER_DIR/scripts/site_index.mjs" --live "https://$DOMAIN" --pub "$PUB"; then SITE_CHECK=1; fi
+# the calculator at every name of the hosting site (the domain and Firebase's own <project>.web.app and <project>.firebaseapp.com),
+# opened as a visitor's browser opens it: where the page counts the domain as its own, it counts the other two as well, with no
+# "Check for a newer version?" dialog and its version file read from the same host (#727)
+if ! run node "$HERE/site_hosts.mjs" "$PUBLIC_BASE_URL" "https://$PROJECT.web.app$BASE_PATH/" "https://$PROJECT.firebaseapp.com$BASE_PATH/" \
+  $([ "$WITH_LEGACY" -eq 1 ] && echo --legacy); then SITE_CHECK=1; fi
 # the legacy copies, file by file against their manifests, the notice pages, the cards, the archive page, and in three browsers
 if [ "$WITH_LEGACY" -eq 1 ]; then
   if ! run python3 "$HERE/release_versions.py" --root "$REPO_ROOT" verify --site "https://$DOMAIN" --browser; then SITE_CHECK=1; fi

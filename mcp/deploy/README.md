@@ -64,6 +64,15 @@ with a warning over 600 KB for WhatsApp), the icons at the root, and the address
 `https://<domain><base>`, `https://www.<domain>/`) followed redirect by redirect to the page and its share image; the script exits with
 status 1 when one fails (run that command again once a new domain is connected).
 
+Firebase Hosting also serves the site at its own two names, `https://<project>.web.app` and `https://<project>.firebaseapp.com`:
+they cannot be switched off, and they still open where a network blocks a new domain. The calculator counts samplesize.org's two,
+`scope-sample-size.web.app` and `scope-sample-size.firebaseapp.com`, as its own site (#727): no "Check for a newer version?" dialog
+there, the version file read from the same host. After each deployment `node mcp/deploy/site_hosts.mjs <the domain's address> <the
+two names' addresses> [--legacy]` opens the calculator at all three in Chromium and in WebKit as an iPhone, as a visitor's browser
+does, and fails when the page counts the domain as its own but not one of the other names, shows the dialog, or reads the version
+file from another host. For a deployment under another domain the page is a copy elsewhere (its visitors are asked before any
+check): the script says so and does not fail.
+
 | Option | Default | Meaning |
 |:---|:---|:---|
 | `--billing instance\|request` | `instance` | Cloud Run billing mode: `instance` = `--no-cpu-throttling` (CPU for the whole life of an instance), `request` = `--cpu-throttling` |
