@@ -1,6 +1,6 @@
 # S.C.O.P.E. guided tour: order, tooltip text and narration
 
-49 stops. The narration is 270 s of audio; a full narrated run takes about 4 min 36 s, including scrolling. The tour loads the demo preset *autonomous-lab-ai-fda-clearance-prostate-01-validation* and restores the visitor's own settings when it ends.
+50 stops. The narration is 279 s of audio; a full narrated run takes about 4 min 50 s, including scrolling. The tour loads the demo preset *autonomous-lab-ai-fda-clearance-prostate-01-validation* and restores the visitor's own settings when it ends.
 
 Stops whose page element is hidden for the current design are skipped automatically. To edit the text, change `scope-tour.json`. Editing a `narration` line also means regenerating that clip and rebuilding the narration audio with the maintenance script of the development repository, which updates the times (see `scope-tour-narration.json`).
 
@@ -347,8 +347,15 @@ Stops whose page element is hidden for the current design are skipped automatica
 
 **Narration:** “And you can preview exactly what a shared link contains.”
 
-## 49. You're all set!  `finish`
-*Highlights:* "Where do I start?" callout with Show me!  ·  *Audio:* 263.66–269.37 s (5.7 s)
+## 49. Add to my AI assistant  `addToAi`
+*Highlights:* "Add to my AI assistant" button + its panel: title, introduction, the first group and its first entry, Claude (opened, then closed; on short screens only the parts that fit)  ·  *Audio:* 263.66–272.19 s (8.5 s)
+
+**Tooltip:** Use Claude, ChatGPT, Gemini, Copilot, or another AI assistant? **Add to my AI assistant** shows how to connect S.C.O.P.E. to it in a few steps. No sign-in needed, and every number your assistant reports comes from this calculator.
+
+**Narration:** “One more thing: add SCOPE to your AI assistant, like Claude or ChatGPT, so its numbers come straight from this calculator.”
+
+## 50. You're all set!  `finish`
+*Highlights:* "Where do I start?" callout with Show me!  ·  *Audio:* 272.71–278.42 s (5.7 s)
 
 **Tooltip:** Replay the tour any time with **Show me!**. Now pick a preset and explore. Every number updates as you go.
 

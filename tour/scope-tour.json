@@ -12,7 +12,7 @@
   "demoPreset": "autonomous-lab-ai-fda-clearance-prostate-01-validation",
   "modal": {
     "title": "Take the tour",
-    "intro": "A guided look at S.C.O.P.E., from picking a preset to reading, defending and sharing your results. It takes about four and a half minutes.",
+    "intro": "A guided look at S.C.O.P.E., from picking a preset to reading, defending and sharing your results. It takes just under five minutes.",
     "autoLabel": "Play the narrated tour",
     "autoHint": "Sit back. It moves along by itself, with voice narration.",
     "manualLabel": "Step through it myself",
@@ -303,6 +303,11 @@
       "text": "Lists exactly which values a shared link will carry, and copies that link too.",
       "narration": "And you can preview exactly what a shared link contains."
     },
+    "addToAi": {
+      "title": "Add to my AI assistant",
+      "text": "Use Claude, ChatGPT, Gemini, Copilot, or another AI assistant? **Add to my AI assistant** shows how to connect S.C.O.P.E. to it in a few steps. No sign-in needed, and every number your assistant reports comes from this calculator.",
+      "narration": "One more thing: add SCOPE to your AI assistant, like Claude or ChatGPT, so its numbers come straight from this calculator."
+    },
     "finish": {
       "title": "You're all set!",
       "text": "Replay the tour any time with **Show me!**. Now pick a preset and explore. Every number updates as you go.",
@@ -312,11 +317,11 @@
   "audio": {
     "sources": [
       {
-        "src": "scope-tour.m4a?v=92829c68cd",
+        "src": "scope-tour.m4a?v=b2cb734911",
         "type": "audio/mp4; codecs=\"mp4a.40.2\""
       },
       {
-        "src": "scope-tour.mp3?v=7188b5ba0e",
+        "src": "scope-tour.mp3?v=305d5443f7",
         "type": "audio/mpeg"
       }
     ],
@@ -514,9 +519,13 @@
         259.728,
         263.139
       ],
-      "finish": [
+      "addToAi": [
         263.659,
-        269.369
+        272.187
+      ],
+      "finish": [
+        272.707,
+        278.417
       ]
     },
     "clipDir": "audio-segments/small",
@@ -570,7 +579,8 @@
       "shareLink": "46-shareLink",
       "manual": "47-manual",
       "sharePreview": "48-sharePreview",
-      "finish": "49-finish"
+      "addToAi": "49-addToAi",
+      "finish": "50-finish"
     },
     "clipVersions": {
       "welcome": "c966ff564c",
@@ -621,8 +631,9 @@
       "shareLink": "fde43be7b7",
       "manual": "af931612a4",
       "sharePreview": "08bee66038",
+      "addToAi": "0e740b67fa",
       "finish": "7ec48f8dc6"
     },
-    "totalSeconds": 269.77
+    "totalSeconds": 278.82
   }
 }

@@ -78,6 +78,8 @@ Copyright © 2026 Victor Brodsky, MD.
   reserved under [`TRADEMARKS.md`](TRADEMARKS.md). The licenses above apply to copyright only: they grant no rights to the product
   name, its domain or its logos. A modified version, or a copy hosted for the public without written permission, must use another
   name.
+- **Fonts:** Cormorant Garamond, Manrope and JetBrains Mono, in `fonts/` and embedded in the calculator, are under the SIL Open
+  Font License 1.1 (`fonts/OFL.txt`), with their authors' copyright.
 - **Third-party material** keeps its own license. The values in `validation/` that come from published papers and manuals are
   cited there to their sources; the names of the compared programs belong to their owners.
 - **Every file:** [`REUSE.toml`](REUSE.toml) states the license of each file in machine-readable form

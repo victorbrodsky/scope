@@ -20,7 +20,7 @@
     "voice_direction": "Warm, welcoming, professional and quietly excited; a knowledgeable colleague showing a tool they are proud of. Medium pace, natural pauses, no hype.",
     "audio_tags": {
       "[warmly]": "Opening line only (stop 1).",
-      "[excited]": "Closing line only (stop 49).",
+      "[excited]": "Closing line only (stop 50).",
       "rule": "Use tags sparingly; everything else is untagged so the delivery stays even and professional."
     },
     "pauses": [
@@ -29,7 +29,7 @@
       "An ellipsis mid-line gives a longer, deliberate pause (\"instead of ninety… and watch\").",
       "The tour adds 0.12 s of silence before and 0.40 s after each clip, so do not pad lines with extra punctuation."
     ],
-    "length": "One or two short sentences per stop, about 8–20 words (3–8 s). The whole tour runs about 4.5 minutes; keep it under 5.",
+    "length": "One or two short sentences per stop, about 8–20 words (3–8 s). The whole tour runs just under 5 minutes; keep it under 5.",
     "wording": "Plain words a bright high-school student can follow. No version numbers, except when describing release notes."
   },
   "pronunciation": [
@@ -78,7 +78,7 @@
   ],
   "rebuild": {
     "script": "rebuild-audio.py (needs Python 3 and ffmpeg)",
-    "usage": "python3 rebuild-audio.py scope-tour-narration.json <folder with the 49 numbered clips> scope-tour.json <output folder> [--export-clips <folder>]",
+    "usage": "python3 rebuild-audio.py scope-tour-narration.json <folder with the 50 numbered clips> scope-tour.json <output folder> [--export-clips <folder>]",
     "what_it_does": [
       "Trims leading/trailing silence from each clip (silenceremove, RMS, -45 dB, keeps ~60–80 ms of breath).",
       "Joins the clips in order with 0.12 s of silence before and 0.40 s after each one, mono 44.1 kHz.",
@@ -718,15 +718,28 @@
     },
     {
       "n": 49,
+      "id": "addToAi",
+      "file": "49-addToAi.mp3",
+      "onScreenTitle": "Add to my AI assistant",
+      "text": "One more thing: add SCOPE to your AI assistant, like Claude or ChatGPT, so its numbers come straight from this calculator.",
+      "generatedSeconds": 8.64,
+      "trimmedSeconds": 8.528,
+      "segmentInTourAudio": [
+        263.659,
+        272.187
+      ]
+    },
+    {
+      "n": 50,
       "id": "finish",
-      "file": "49-finish.mp3",
+      "file": "50-finish.mp3",
       "onScreenTitle": "You're all set!",
       "text": "[excited] That's the tour! Replay it any time with Show me. Now pick a preset, and explore!",
       "generatedSeconds": 5.92,
       "trimmedSeconds": 5.71,
       "segmentInTourAudio": [
-        263.659,
-        269.369
+        272.707,
+        278.417
       ]
     }
   ],
@@ -754,6 +767,12 @@
       "clip": 36,
       "id": "references",
       "what": "Reference count updated: \"Over four hundred fifty references, each linked to its source, back every method.\" (was \"Over four hundred thirty references, …\"). Tooltip text changed from \"Over 430\" to \"Over 450\". Regenerated with the same voice and model; take A of two. Stops 37-49 moved 177-178 ms later."
+    },
+    {
+      "date": "2026-12-13",
+      "clip": 49,
+      "id": "addToAi",
+      "what": "New stop 49, \"Add to my AI assistant\" (the #addToAiBtn button at the top of the page and its panel, #729). Narration: \"One more thing: add SCOPE to your AI assistant, like Claude or ChatGPT, so its numbers come straight from this calculator.\" Generated with the same voice and model; take A of two. The closing stop is now 50 (file 50-finish.mp3, audio unchanged) and starts later by the length of the new clip plus its pauses."
     }
   ]
 }

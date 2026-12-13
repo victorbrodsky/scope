@@ -7,7 +7,7 @@
  "selectors": [
   "mode=assistive"
  ],
- "why": "the only pathways that the final fixes #695 and #696 can reach, read again on the final release build (with #699 to #727, none of which changes a number)",
+ "why": "the only pathways that the final fixes #695 and #696 can reach, read again on the final release build (with #699 to #733, none of which changes a number)",
  "selected": {
   "mode=assistive": 1616
  },
@@ -15,13 +15,13 @@
  "builds": {
   "minified": {
    "file": "index.html",
-   "sha256": "948b768ee9380043b61f47541f358963c9c55eb5d66f5e1330a6a965fd0d11fc",
-   "bytes": 5439251
+   "sha256": "b9794df5857b7accf195cf99833c87abe3a05047ab12cfecf8a798054144c981",
+   "bytes": 5778882
   },
   "readable": {
    "file": "pathology-ai-sample-size-calculator.html",
-   "sha256": "d3383042f5b35340bd3f0b49387e52ae316aaafafb92070289b83fa3712bb78f",
-   "bytes": 9667884
+   "sha256": "6dd3d72662e5ca3ee9ad74006cffd2edcdfc88e56cef5649742dedfd036aaffa",
+   "bytes": 10009882
   }
  },
  "readable_sample": 119,
@@ -32,10 +32,10 @@
  "outside_differences": [],
  "widened_groups": [],
  "checks_on_this_build": {},
- "started_utc": "2026-12-11T19:39:08Z",
+ "started_utc": "2026-12-13T18:14:37Z",
  "seconds": {
-  "walk_assistive": 884,
-  "walk_readable_assistive": 160
+  "walk_assistive": 758,
+  "walk_readable_assistive": 132
  },
  "load_average": null,
  "result": {

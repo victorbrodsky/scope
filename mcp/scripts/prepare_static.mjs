@@ -6,7 +6,7 @@
 // public files, whose readable sources carry no comments and whose release notes carry no build paths), or this repository.
 // --assets (default: --repo) is this repository, which alone holds the site's own share images and icons (#691 Q5: the public
 // repository does not); they are taken from there.
-// Copies: index.html, pathology-ai-sample-size-calculator.html, scope-release-notes.json, manual/, tour/ (without tour/audio-segments/generated),
+// Copies: index.html, pathology-ai-sample-size-calculator.html, scope-release-notes.json, manual/, tour/ (without tour/audio-segments/generated), fonts/ (#726),
 // and when present llms.txt, CITATION.cff, LICENSE, LICENSE-docs, NOTICE, TRADEMARKS.md, integrations/listing/privacy-policy.html -> privacy.html,
 // integrations/listing/terms-of-use.html -> terms.html (a missing optional file is reported); from --assets, the share images
 // scope-homepage-og.png and manual/scope-manual-og.png and icons/ (the favicons, the touch icons and the web app manifest;
@@ -55,7 +55,7 @@ export function prepareStatic({ repo, out, assets = null, patcher = null, log = 
     if (src.includes(path.join('tour', 'audio-segments', 'generated')) || path.basename(src).startsWith('.') || path.basename(src) === '__pycache__' || src.endsWith('.pyc')) return true;
     return !!set && rel !== '' && !fs.statSync(src).isDirectory() && !set.has(rel.split(path.sep).join('/'));
   };
-  for (const d of ['manual', 'tour']) if (fs.existsSync(path.join(repo, d))) fs.cpSync(path.join(repo, d), path.join(out, d), { recursive: true, filter: (s) => !skipIn(repo, trackedRepo)(s) });
+  for (const d of ['manual', 'tour', 'fonts']) if (fs.existsSync(path.join(repo, d))) fs.cpSync(path.join(repo, d), path.join(out, d), { recursive: true, filter: (s) => !skipIn(repo, trackedRepo)(s) });
   // the site's own files from this repository (--assets): the share images (og:image, twitter:image and the JSON-LD image of the
   // calculator; the manual's card) and the icons
   for (const d of SITE_ASSET_DIRS) if (fs.existsSync(path.join(assets, d))) fs.cpSync(path.join(assets, d), path.join(out, d), { recursive: true, filter: (s) => !skipIn(assets, trackedAssets)(s) });

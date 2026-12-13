@@ -407,17 +407,16 @@ def cmd_card(a):
 
 
 # ---- the pages ---------------------------------------------------------------------------------------------------------------------
-FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
-         '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600'
-         '&amp;family=Manrope:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap">')
+FONTS = ('<link rel="stylesheet" href="/scope/fonts/scope-fonts.css">'   # #726: the site's own fonts (SIL OFL 1.1)
+         '<link rel="stylesheet" href="/scope/fonts/scope-font-fallbacks.css">')   # and their size-matched fallbacks
 
 # the notice bar and the dialogs, shared by the notice pages and the archive page: the calculator's theme (cream, ink, burgundy, its
 # fonts) with the legacy orange of the cards
 BAR_CSS = r"""
   :root { --lg-orange: %%ORANGE%%; --lg-orange-dark: %%ORANGE_DARK%%; --bg: #F5F1E8; --surface: #FFFFFF; --ink: #1C1B17; --ink-2: #4A4339;
           --accent: #6B1E2A; --border: #D4C9B3; --link: #6B3A1C; color-scheme: light;
-          --sans: 'Manrope', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-          --serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif; --mono: 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace; }
+          --sans: 'Manrope', 'scope-fallback-arial', 'scope-fallback-roboto', Arial, Roboto, system-ui, sans-serif;
+          --serif: 'Cormorant Garamond', 'scope-fallback-garamond', 'scope-fallback-baskerville', 'scope-fallback-times', 'scope-fallback-notoserif', Garamond, Baskerville, 'Times New Roman', serif; --mono: 'JetBrains Mono', 'scope-fallback-menlo', 'scope-fallback-consolas', 'scope-fallback-droidmono', Menlo, 'DejaVu Sans Mono', Consolas, 'Droid Sans Mono', monospace; }
   .lg-bar { background: var(--lg-orange); color: #fff; font: 500 14px/1.4 var(--sans); display: flex; align-items: center; gap: 6px 14px;
             padding: 7px 8px 7px 16px; box-shadow: 0 1px 0 rgba(0,0,0,.18); position: relative; z-index: 2; }
   .lg-bar[hidden] { display: none; }

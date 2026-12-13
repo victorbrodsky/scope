@@ -53,8 +53,7 @@ We do not sell, rent or share the values you send, and we do not use them to bui
 ## The calculator page
 
 The calculator at https://samplesize.org/scope/ is a static web page. Its calculations run in your browser, and it submits no inputs on its own.
-When it is online it may load optional fonts from Google Fonts (Google then receives your IP address and browser details) and its own
-manual and release-notes files. The page at https://samplesize.org/scope/ and its GitHub Pages mirror also read
+Its fonts are part of the page, so it requests no fonts from other servers. When it is online it may load its own manual and release-notes files. The earlier versions kept in the legacy archive still load their fonts from Google Fonts (Google then receives your IP address and browser details), because they are kept exactly as they were published. The page at https://samplesize.org/scope/ and its GitHub Pages mirror also read
 https://samplesize.org/scope/version.json, a small file that names the current version (the same site also answers at its hosting
 provider's own addresses, https://scope-sample-size.web.app/scope/ and https://scope-sample-size.firebaseapp.com/scope/, and reads
 the file there). A copy of the page opened anywhere else (a

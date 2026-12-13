@@ -32,7 +32,7 @@
  "demoPreset": "autonomous-lab-ai-fda-clearance-prostate-01-validation",
  "modal": {
   "title": "Take the tour",
-  "intro": "A guided look at S.C.O.P.E., from picking a preset to reading, defending and sharing your results. It takes about four and a half minutes.",
+  "intro": "A guided look at S.C.O.P.E., from picking a preset to reading, defending and sharing your results. It takes just under five minutes.",
   "autoLabel": "Play the narrated tour",
   "autoHint": "Sit back. It moves along by itself, with voice narration.",
   "manualLabel": "Step through it myself",
@@ -323,6 +323,11 @@
    "text": "Lists exactly which values a shared link will carry, and copies that link too.",
    "narration": "And you can preview exactly what a shared link contains."
   },
+  "addToAi": {
+   "title": "Add to my AI assistant",
+   "text": "Use Claude, ChatGPT, Gemini, Copilot, or another AI assistant? **Add to my AI assistant** shows how to connect S.C.O.P.E. to it in a few steps. No sign-in needed, and every number your assistant reports comes from this calculator.",
+   "narration": "One more thing: add SCOPE to your AI assistant, like Claude or ChatGPT, so its numbers come straight from this calculator."
+  },
   "finish": {
    "title": "You're all set!",
    "text": "Replay the tour any time with **Show me!**. Now pick a preset and explore. Every number updates as you go.",
@@ -332,11 +337,11 @@
  "audio": {
   "sources": [
    {
-    "src": "scope-tour.m4a?v=92829c68cd",
+    "src": "scope-tour.m4a?v=b2cb734911",
     "type": "audio/mp4; codecs=\"mp4a.40.2\""
    },
    {
-    "src": "scope-tour.mp3?v=7188b5ba0e",
+    "src": "scope-tour.mp3?v=305d5443f7",
     "type": "audio/mpeg"
    }
   ],
@@ -534,12 +539,16 @@
     259.728,
     263.139
    ],
-   "finish": [
+   "addToAi": [
     263.659,
-    269.369
+    272.187
+   ],
+   "finish": [
+    272.707,
+    278.417
    ]
   },
-  "totalSeconds": 269.77
+  "totalSeconds": 278.82
  }
 };
 
@@ -824,10 +833,10 @@
   function hrefWithTour(on) {
     try {
       const u = new URL(location.href);
-      const sp = u.searchParams; sp.delete('tour');
-      let qs = sp.toString();
-      if (on) qs = qs ? qs + '&tour' : 'tour';
-      u.search = qs ? '?' + qs : '';
+      const name = s => { try { return decodeURIComponent(s.split('=')[0].replace(/\+/g, ' ')); } catch (e) { return s; } };
+      const parts = u.search.replace(/^\?/, '').split('&').filter(s => s && name(s) !== 'tour');
+      if (on) parts.push('tour');
+      u.search = parts.length ? '?' + parts.join('&') : '';
       if (/^#?tour$/.test(u.hash)) u.hash = '';
       return u.toString();
     } catch (e) { return location.href; }
@@ -847,6 +856,7 @@
       sections: ['#ciConfigSectionToggle', '#legendSectionToggle', '#patientFooterToggle', '#refsSectionToggle', '#safetyNoticeToggle']
         .map(s => [s, Page.expanded(s)]),
       sharePreview: !!($('#sharePreview') || {}).open,
+      aiPanel: ($('#addToAiBtn') || { getAttribute: () => 'false' }).getAttribute('aria-expanded') === 'true',
       releaseNotes: ($('#releaseNotesToggle') || { getAttribute: () => 'false' }).getAttribute('aria-expanded') === 'true',
       legendOpen: $$('#legendGrid .legend-item.open'),
       changedInputs: false
@@ -864,6 +874,7 @@
     try { Page.setAnnotations(s.annotations); } catch (e) {}
     try { s.sections.forEach(([sel, open]) => { if (Page.expanded(sel) !== open) { const b = $(sel); if (b) b.click(); } }); } catch (e) {}
     try { const d = $('#sharePreview'); if (d && d.open !== s.sharePreview) d.open = s.sharePreview; } catch (e) {}
+    try { const b = $('#addToAiBtn'); if (b && (b.getAttribute('aria-expanded') === 'true') !== s.aiPanel) b.click(); } catch (e) {}
     try {
       const t = $('#releaseNotesToggle');
       if (t && (t.getAttribute('aria-expanded') === 'true') !== s.releaseNotes) t.click();
@@ -897,6 +908,7 @@
   const tradeCore = () => { const b = tradeBlock(); if (!b) return null; const parts = ['.tradeoff-live-pair', 'input[type="range"]'].map(q => $(q, b)).filter(Boolean); return parts.length ? parts : b; };
   const tradeAim = () => (isPhone() ? tradeCore() : tradeTop());
   const tradeKeep = () => { const b = tradeBlock(); if (!b) return null; return $$('.live-cell-value', b).concat([$('input[type="range"]', b)]).filter(Boolean); };
+  const aiBtnParts = () => { const b = $('#addToAiBtn'); if (!b) return []; const v = [$('.eyebrow-print-label', b), $('svg', b), $('.eyebrow-ai-chev', b)].filter(x => x && isShown(x)); return v.length ? v : [b]; };
   const uiLegendItem = () => $$('#legendGrid .legend-item').find(d => /^\s*95%\s*UI/.test(($('.legend-toggle', d) || {}).textContent || '')) || $('#legendGrid .legend-item');
   const firstLegendRow = () => {
     const items = $$('#legendGrid .legend-item').slice(0, 12).filter(isShown);
@@ -1161,6 +1173,27 @@
       el: '#sharePreview',
       async enter(ctx) { const d = $('#sharePreview'); if (!d) return false; if (!d.open) { d.open = true; ctx.state.opened = true; await ctx.wait(250); } return true; },
       leave(ctx) { const d = $('#sharePreview'); if (d && ctx.state.opened) d.open = false; }
+    },
+    addToAi: {
+      el: () => {
+        const p = $('#addToAiPanel'); if (!p) return [];
+        const head = aiBtnParts();
+        const rest = [$('#addToAiTitle'), $('.ai-add-intro', p), $('.ai-add-group', p), $('.ai-add-list > li', p)].filter(x => x && isShown(x));
+        const room = vh() - Page.stickyBarHeight() - (tipEl ? tipEl.offsetHeight : 0) - 48;
+        let n = rest.length;
+        while (n > 1) { const u = unionRects(head.concat(rest.slice(0, n)).map(rectOf)); if (u && u.height <= room) break; n--; }
+        if (n === 3 && rest.length === 4) n = 2;
+        return head.concat(rest.slice(0, n));
+      },
+      pulse: () => aiBtnParts(), pulseUnion: true, padTop: 3,
+      when: () => { const b = $('#addToAiBtn'); return !!(b && $('#addToAiPanel') && isShown(b)); },
+      async enter(ctx) {
+        const b = $('#addToAiBtn'), p = $('#addToAiPanel');
+        if (!b || !p) return false;
+        if (p.hidden) { b.click(); ctx.state.opened = true; await ctx.wait(250); }
+        return true;
+      },
+      leave(ctx) { const b = $('#addToAiBtn'), p = $('#addToAiPanel'); if (ctx.state.opened && b && p && !p.hidden) b.click(); }
     },
     finish: {
       el: '#onboardingCallout',
@@ -2015,6 +2048,7 @@ button.ic[aria-pressed="false"]{color:var(--ink-3,#807D72)}
     let holes;
     if (d.separate) holes = els.concat(ex).map(rectOf).map(r => pad(r, 6));
     else { const u = unionRects(els.concat(ex).map(rectOf)); holes = u ? [pad(u, 6)] : []; }
+    if (!d.separate && holes.length && typeof d.padTop === 'number') { const h = holes[0]; h.top += 6 - d.padTop; h.height = h.bottom - h.top; }
     if (els.length && !els.every(isFixedEl)) {
       const shy = $('#stickyShyHeader');
       const topLim = shy && !shy.hidden && isShown(shy) ? shy.getBoundingClientRect().bottom + 2 : -Infinity;

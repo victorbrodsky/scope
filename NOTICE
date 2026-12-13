@@ -20,6 +20,8 @@ Not covered by these licenses:
 - the manuscript, supplement and cover letter of the paper under
   development-notes/publication-*/, with its figures, tables and
   equations: their rights are settled with the journal;
+- the fonts Cormorant Garamond, Manrope and JetBrains Mono in fonts/ (and embedded in the
+  calculator): SIL Open Font License 1.1, see fonts/OFL.txt;
 - third-party material, which keeps its own license.
 
 REUSE.toml states the license of every file in machine-readable form

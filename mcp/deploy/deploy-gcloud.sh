@@ -392,6 +392,15 @@ fi
 say "Deploying the calculator to Firebase Hosting"
 if [ "$DRY" -eq 1 ]; then printf '+ cd %q\n' "$STAGE/hosting"; run firebase deploy --only hosting --project "$PROJECT" --non-interactive;
 else (cd "$STAGE/hosting" && run firebase deploy --only hosting --project "$PROJECT" --non-interactive); fi
+# #728: the MCP server compares its calculator with the published version.json when it starts (mcp/src/version.mjs; again every six
+# hours), and the server deployed above started while Hosting still served the previous file, so it would report "modified" (a
+# re-release) or "ahead" (a new version) for hours. A new revision, started now that Hosting serves the new file, checks again. Its one
+# extra variable is unused and the next deployment's --set-env-vars drops it; step 9 checks that scope_about then says "current".
+if [ "$HOSTING_ONLY" -eq 0 ]; then
+  say "Restarting the MCP server now that Hosting serves the new version.json, so that its version check reads it (#728)"
+  run gcloud run services update "$SERVICE" --region "$REGION" --project "$PROJECT" --quiet \
+    --update-env-vars "SCOPE_SITE_DEPLOYED_AT=$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+fi
 
 # ---- 7. the custom domain -----------------------------------------------------------------------------------------------------
 case "$DOMAIN" in
@@ -472,10 +481,32 @@ if ! run node "$HERE/site_hosts.mjs" "$PUBLIC_BASE_URL" "https://$PROJECT.web.ap
 if [ "$WITH_LEGACY" -eq 1 ]; then
   if ! run python3 "$HERE/release_versions.py" --root "$REPO_ROOT" verify --site "https://$DOMAIN" --browser; then SITE_CHECK=1; fi
 fi
+# #728: the restarted server's version check must say "current" (its calculator is the published one). The first answer after a start
+# can still be "pending", so it is asked up to 12 times, 10 s apart, at the Cloud Run address.
+if [ "$HOSTING_ONLY" -eq 0 ]; then
+  ABOUT='{"jsonrpc":"2.0","id":2,"method":"tools/call","params":{"name":"scope_about","arguments":{}}}'
+  if [ "$DRY" -eq 1 ]; then
+    run curl -sS --max-time 60 -X POST "$RUN_URL$BASE_PATH/mcp" -H 'Content-Type: application/json' -H 'Accept: application/json, text/event-stream' -d "$ABOUT"
+    note "(dry run: the deployment asks up to 12 times, 10 s apart, until versionCheck.status is \"current\")"
+  else
+    VC=""
+    for TRY in 1 2 3 4 5 6 7 8 9 10 11 12; do
+      VC="$(curl -sS --max-time 60 -X POST "$RUN_URL$BASE_PATH/mcp" -H 'Content-Type: application/json' -H 'Accept: application/json, text/event-stream' -d "$ABOUT" 2>/dev/null \
+        | python3 -c 'import json,sys
+try: print((((json.load(sys.stdin).get("result") or {}).get("structuredContent") or {}).get("versionCheck") or {}).get("status", ""))
+except Exception: print("")' 2>/dev/null)" || VC=""   # set -e: an unreachable server is a failed try, not the end of the script
+      [ "$VC" = "current" ] && break
+      sleep 10
+    done
+    if [ "$VC" = "current" ]; then note "The MCP server's version check: current (scope_about, try $TRY)"
+    else note "THE MCP SERVER'S VERSION CHECK SAYS \"${VC:-no answer}\" after 12 tries, not \"current\" (#728): scope_about at $RUN_URL$BASE_PATH/mcp"; SITE_CHECK=1; fi
+  fi
+fi
 say "Done. MCP endpoints: https://$DOMAIN$BASE_PATH/mcp and https://$DOMAIN$BASE_PATH/mcp/chatgpt   Calculator: $PUBLIC_BASE_URL"
 note "Staged files: $STAGE (delete when no longer needed)"
 if [ "$SITE_CHECK" -ne 0 ]; then
-  note "THE SITE CHECK FAILED (above): a file that a page names is missing or wrong on the live site (before the domain is connected, run"
+  note "A CHECK FAILED (above): a file that a page names is missing or wrong on the live site, a host or a legacy copy failed its check, or"
+  note "  the MCP server's version check did not say current (#728). Before the domain is connected, run"
   note "  node $SERVER_DIR/scripts/site_refs.mjs --live $PUBLIC_BASE_URL --root-icons  again once it is)"
   exit 1
 fi
