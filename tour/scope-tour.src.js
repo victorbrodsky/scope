@@ -1177,7 +1177,8 @@
     addToAi: {
       el: () => {
         const p = $('#addToAiPanel'); if (!p) return [];
-        const head = aiBtnParts();
+        const btn = aiBtnParts(), eb = $('#addToAiBtn') && $('#addToAiBtn').parentElement;
+        const head = eb && eb.classList.contains('eyebrow') && isShown(eb) && btn[0] && rectOf(btn[0]).left > eb.getBoundingClientRect().left + 2 ? [eb].concat(btn) : btn;
         const rest = [$('#addToAiTitle'), $('.ai-add-intro', p), $('.ai-add-group', p), $('.ai-add-list > li', p)].filter(x => x && isShown(x));
         const room = vh() - Page.stickyBarHeight() - (tipEl ? tipEl.offsetHeight : 0) - 48;
         let n = rest.length;
