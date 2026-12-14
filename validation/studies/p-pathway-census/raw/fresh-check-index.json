@@ -10,7 +10,7 @@
   "walk_status": "ok",
   "fresh_status": "ok",
   "same": true,
-  "round": "r937"
+  "round": "r938"
  },
  {
   "signature": "verification-samd|hybrid|continuous|ewma|cap-gold|single|natural|ba|n/a|n/a",
@@ -23,7 +23,7 @@
   "walk_status": "ok",
   "fresh_status": "ok",
   "same": true,
-  "round": "r937"
+  "round": "r938"
  },
  {
   "signature": "fine-tuning-imagenet|n/a|n/a|n/a|n/a|cont-segmented|enriched|n/a|n/a|n/a",
@@ -36,7 +36,7 @@
   "walk_status": "ok",
   "fresh_status": "ok",
   "same": true,
-  "round": "r937"
+  "round": "r938"
  },
  {
   "signature": "validation|autonomous|continuous|cusum|cap-imperfect|ordinal|enriched|n/a|n/a|n/a",
@@ -49,7 +49,7 @@
   "walk_status": "ok",
   "fresh_status": "ok",
   "same": true,
-  "round": "r937"
+  "round": "r938"
  },
  {
   "signature": "verification-ivd|autonomous|continuous|cusum|cap-gold|cont-segmented|natural|n/a|n/a|bonferroni",
@@ -62,7 +62,7 @@
   "walk_status": "ok",
   "fresh_status": "ok",
   "same": true,
-  "round": "r937"
+  "round": "r938"
  },
  {
   "signature": "verification-ivd|autonomous|continuous|eprocess|fda|multi|enriched|sesp|n/a|bonferroni",
@@ -75,7 +75,7 @@
   "walk_status": "ok",
   "fresh_status": "ok",
   "same": true,
-  "round": "r937"
+  "round": "r938"
  },
  {
   "signature": "verification-ivd|hybrid|continuous|cusum|fda|cont-correlation|n/a|n/a|n/a|n/a",
@@ -88,7 +88,7 @@
   "walk_status": "ok",
   "fresh_status": "ok",
   "same": true,
-  "round": "r937"
+  "round": "r938"
  },
  {
   "signature": "verification-ivd|autonomous|continuous|eprocess|fda|single|natural|sesp|n/a|by-fdr",
@@ -101,7 +101,7 @@
   "walk_status": "ok",
   "fresh_status": "ok",
   "same": true,
-  "round": "r937"
+  "round": "r938"
  },
  {
   "signature": "verification-samd|hybrid|initial|n/a|cap-gold|prognostic-time-to-event|enriched|n/a|delta-nri|bonferroni",
@@ -114,7 +114,7 @@
   "walk_status": "ok",
   "fresh_status": "ok",
   "same": true,
-  "round": "r937"
+  "round": "r938"
  },
  {
   "signature": "verification-ivd|hybrid|initial|n/a|cap-gold|multi|enriched|auprc|n/a|n/a",
@@ -127,7 +127,7 @@
   "walk_status": "ok",
   "fresh_status": "ok",
   "same": true,
-  "round": "r937"
+  "round": "r938"
  },
  {
   "signature": "verification-ivd|assistive|initial|n/a|fda|single|enriched|auroc|n/a|n/a",
@@ -140,7 +140,7 @@
   "walk_status": "ok",
   "fresh_status": "ok",
   "same": true,
-  "round": "r937"
+  "round": "r938"
  },
  {
   "signature": "verification-samd|hybrid|periodic|n/a|fda|single|natural|ba|n/a|n/a",
@@ -153,7 +153,7 @@
   "walk_status": "ok",
   "fresh_status": "ok",
   "same": true,
-  "round": "r937"
+  "round": "r938"
  },
  {
   "signature": "verification-samd|hybrid|continuous|cusum|cap-gold|prognostic-time-to-event|enriched|n/a|delta-tdauc|bh-fdr",
@@ -166,7 +166,7 @@
   "walk_status": "ok",
   "fresh_status": "ok",
   "same": true,
-  "round": "r937"
+  "round": "r938"
  },
  {
   "signature": "validation|autonomous|periodic|n/a|fda|multi|enriched|auprc|n/a|bh-fdr",
@@ -179,7 +179,7 @@
   "walk_status": "ok",
   "fresh_status": "ok",
   "same": true,
-  "round": "r937"
+  "round": "r938"
  },
  {
   "signature": "verification-samd|hybrid|continuous|eprocess|cap-gold|multi|enriched|auroc|n/a|n/a",
@@ -192,7 +192,7 @@
   "walk_status": "ok",
   "fresh_status": "ok",
   "same": true,
-  "round": "r937"
+  "round": "r938"
  },
  {
   "signature": "verification-samd|assistive|continuous|cusum|cap-gold|prognostic-time-to-event|natural|n/a|delta-idi|bonferroni",
@@ -205,7 +205,7 @@
   "walk_status": "ok",
   "fresh_status": "ok",
   "same": true,
-  "round": "r937"
+  "round": "r938"
  },
  {
   "signature": "verification-ivd|autonomous|periodic|n/a|fda|multi|enriched|auroc|n/a|holm",
@@ -218,7 +218,7 @@
   "walk_status": "ok",
   "fresh_status": "ok",
   "same": true,
-  "round": "r937"
+  "round": "r938"
  },
  {
   "signature": "verification-samd|assistive|continuous|sprt|fda|prognostic-time-to-event|enriched|n/a|delta-c|holm",
@@ -231,7 +231,7 @@
   "walk_status": "ok",
   "fresh_status": "ok",
   "same": true,
-  "round": "r937"
+  "round": "r938"
  },
  {
   "signature": "verification-samd|autonomous|continuous|ewma|cap-imperfect|multi|natural|ba|n/a|bh-fdr",
@@ -244,7 +244,7 @@
   "walk_status": "ok",
   "fresh_status": "ok",
   "same": true,
-  "round": "r937"
+  "round": "r938"
  },
  {
   "signature": "verification-ivd|hybrid|continuous|sprt|fda|multi|enriched|f1|n/a|n/a",
@@ -257,7 +257,7 @@
   "walk_status": "ok",
   "fresh_status": "ok",
   "same": true,
-  "round": "r937"
+  "round": "r938"
  },
  {
   "signature": "verification-samd|assistive|periodic|n/a|cap-gold|multi|natural|auroc|n/a|n/a",
@@ -270,20 +270,7 @@
   "walk_status": "ok",
   "fresh_status": "ok",
   "same": true,
-  "round": "r937"
- },
- {
-  "signature": "verification-ivd|hybrid|continuous|ewma|cap-gold|multi|natural|auprc|n/a|n/a",
-  "reached": true,
-  "fresh_sig_same": true,
-  "walk_total": "1888",
-  "fresh_total": 1888,
-  "walk_card": "1,888",
-  "fresh_card": "1,888",
-  "walk_status": "ok",
-  "fresh_status": "ok",
-  "same": true,
-  "round": "r937"
+  "round": "r938"
  },
  {
   "signature": "verification-samd|autonomous|continuous|cusum|cap-imperfect|multi|natural|auroc|n/a|bonferroni",
@@ -296,20 +283,20 @@
   "walk_status": "ok",
   "fresh_status": "ok",
   "same": true,
-  "round": "r937"
+  "round": "r938"
  },
  {
-  "signature": "verification-samd|autonomous|continuous|sprt|fda|multi|enriched|auroc|n/a|holm",
+  "signature": "verification-ivd|hybrid|continuous|ewma|cap-gold|multi|natural|auprc|n/a|n/a",
   "reached": true,
   "fresh_sig_same": true,
-  "walk_total": "82.56255238528712",
-  "fresh_total": 82.56255238528712,
-  "walk_card": "84",
-  "fresh_card": "84",
+  "walk_total": "1888",
+  "fresh_total": 1888,
+  "walk_card": "1,888",
+  "fresh_card": "1,888",
   "walk_status": "ok",
   "fresh_status": "ok",
   "same": true,
-  "round": "r937"
+  "round": "r938"
  },
  {
   "signature": "verification-samd|assistive|initial|n/a|cap-gold|prognostic-time-to-event|natural|n/a|delta-nri|bonferroni",
@@ -322,20 +309,20 @@
   "walk_status": "ok",
   "fresh_status": "ok",
   "same": true,
-  "round": "r937"
+  "round": "r938"
  },
  {
-  "signature": "verification-ivd|autonomous|continuous|ewma|cap-imperfect|multi|enriched|mcc|n/a|holm",
+  "signature": "verification-samd|autonomous|continuous|sprt|fda|multi|enriched|auroc|n/a|holm",
   "reached": true,
   "fresh_sig_same": true,
-  "walk_total": "427.1855425672093",
-  "fresh_total": 427.1855425672093,
-  "walk_card": "428",
-  "fresh_card": "428",
+  "walk_total": "82.56255238528712",
+  "fresh_total": 82.56255238528712,
+  "walk_card": "84",
+  "fresh_card": "84",
   "walk_status": "ok",
   "fresh_status": "ok",
   "same": true,
-  "round": "r937"
+  "round": "r938"
  },
  {
   "signature": "validation|assistive|continuous|cusum|fda|prognostic-time-to-event|enriched|n/a|delta-nri|bh-fdr",
@@ -348,7 +335,20 @@
   "walk_status": "ok",
   "fresh_status": "ok",
   "same": true,
-  "round": "r937"
+  "round": "r938"
+ },
+ {
+  "signature": "verification-ivd|autonomous|continuous|ewma|cap-imperfect|multi|enriched|mcc|n/a|holm",
+  "reached": true,
+  "fresh_sig_same": true,
+  "walk_total": "427.1855425672093",
+  "fresh_total": 427.1855425672093,
+  "walk_card": "428",
+  "fresh_card": "428",
+  "walk_status": "ok",
+  "fresh_status": "ok",
+  "same": true,
+  "round": "r938"
  },
  {
   "signature": "validation|autonomous|periodic|n/a|fda|single|natural|ba|n/a|by-fdr",
@@ -361,7 +361,7 @@
   "walk_status": "ok",
   "fresh_status": "ok",
   "same": true,
-  "round": "r937"
+  "round": "r938"
  },
  {
   "signature": "verification-ivd|autonomous|continuous|sprt|cap-gold|single|natural|sesp|n/a|holm",
@@ -374,20 +374,7 @@
   "walk_status": "ok",
   "fresh_status": "ok",
   "same": true,
-  "round": "r937"
- },
- {
-  "signature": "verification-ivd|autonomous|continuous|sprt|fda|cont-correlation|n/a|n/a|n/a|n/a",
-  "reached": true,
-  "fresh_sig_same": true,
-  "walk_total": "42.10526315789473",
-  "fresh_total": 42.10526315789473,
-  "walk_card": "43",
-  "fresh_card": "43",
-  "walk_status": "ok",
-  "fresh_status": "ok",
-  "same": true,
-  "round": "r937"
+  "round": "r938"
  },
  {
   "signature": "validation|hybrid|initial|n/a|fda|prognostic-time-to-event|natural|n/a|delta-idi|bh-fdr",
@@ -400,7 +387,20 @@
   "walk_status": "ok",
   "fresh_status": "ok",
   "same": true,
-  "round": "r937"
+  "round": "r938"
+ },
+ {
+  "signature": "verification-ivd|autonomous|continuous|sprt|fda|cont-correlation|n/a|n/a|n/a|n/a",
+  "reached": true,
+  "fresh_sig_same": true,
+  "walk_total": "42.10526315789473",
+  "fresh_total": 42.10526315789473,
+  "walk_card": "43",
+  "fresh_card": "43",
+  "walk_status": "ok",
+  "fresh_status": "ok",
+  "same": true,
+  "round": "r938"
  },
  {
   "signature": "verification-samd|assistive|initial|n/a|cap-gold|prognostic-time-to-event|enriched|n/a|delta-idi|holm",
@@ -413,7 +413,7 @@
   "walk_status": "ok",
   "fresh_status": "ok",
   "same": true,
-  "round": "r937"
+  "round": "r938"
  },
  {
   "signature": "verification-samd|autonomous|continuous|ewma|fda|single|enriched|ba|n/a|bh-fdr",
@@ -426,7 +426,7 @@
   "walk_status": "ok",
   "fresh_status": "ok",
   "same": true,
-  "round": "r937"
+  "round": "r938"
  },
  {
   "signature": "verification-ivd|autonomous|continuous|cusum|cap-imperfect|single|natural|f1|n/a|bh-fdr",
@@ -439,7 +439,7 @@
   "walk_status": "ok",
   "fresh_status": "ok",
   "same": true,
-  "round": "r937"
+  "round": "r938"
  },
  {
   "signature": "verification-samd|hybrid|continuous|eprocess|cap-gold|prognostic-time-to-event|natural|n/a|delta-c|bonferroni",
@@ -452,7 +452,7 @@
   "walk_status": "ok",
   "fresh_status": "ok",
   "same": true,
-  "round": "r937"
+  "round": "r938"
  },
  {
   "signature": "verification-ivd|autonomous|continuous|eprocess|cap-gold|single|enriched|sesp|n/a|bh-fdr",
@@ -465,7 +465,7 @@
   "walk_status": "ok",
   "fresh_status": "ok",
   "same": true,
-  "round": "r937"
+  "round": "r938"
  },
  {
   "signature": "validation|assistive|continuous|sprt|cap-gold|multi|natural|sesp|n/a|n/a",
@@ -478,20 +478,7 @@
   "walk_status": "ok",
   "fresh_status": "ok",
   "same": true,
-  "round": "r937"
- },
- {
-  "signature": "validation|hybrid|continuous|ewma|cap-gold|single|enriched|auroc|n/a|n/a",
-  "reached": true,
-  "fresh_sig_same": true,
-  "walk_total": "1264",
-  "fresh_total": 1264,
-  "walk_card": "1,264",
-  "fresh_card": "1,264",
-  "walk_status": "ok",
-  "fresh_status": "ok",
-  "same": true,
-  "round": "r937"
+  "round": "r938"
  },
  {
   "signature": "verification-samd|autonomous|continuous|cusum|fda|single|natural|f1|n/a|by-fdr",
@@ -504,20 +491,20 @@
   "walk_status": "ok",
   "fresh_status": "ok",
   "same": true,
-  "round": "r937"
+  "round": "r938"
  },
  {
-  "signature": "verification-ivd|autonomous|periodic|n/a|fda|multi|natural|auroc|n/a|bh-fdr",
+  "signature": "validation|hybrid|continuous|ewma|cap-gold|single|enriched|auroc|n/a|n/a",
   "reached": true,
   "fresh_sig_same": true,
-  "walk_total": "360",
-  "fresh_total": 360,
-  "walk_card": "360",
-  "fresh_card": "360",
+  "walk_total": "1264",
+  "fresh_total": 1264,
+  "walk_card": "1,264",
+  "fresh_card": "1,264",
   "walk_status": "ok",
   "fresh_status": "ok",
   "same": true,
-  "round": "r937"
+  "round": "r938"
  },
  {
   "signature": "verification-samd|autonomous|periodic|n/a|fda|multi|natural|auprc|n/a|holm",
@@ -530,7 +517,20 @@
   "walk_status": "ok",
   "fresh_status": "ok",
   "same": true,
-  "round": "r937"
+  "round": "r938"
+ },
+ {
+  "signature": "verification-ivd|autonomous|periodic|n/a|fda|multi|natural|auroc|n/a|bh-fdr",
+  "reached": true,
+  "fresh_sig_same": true,
+  "walk_total": "360",
+  "fresh_total": 360,
+  "walk_card": "360",
+  "fresh_card": "360",
+  "walk_status": "ok",
+  "fresh_status": "ok",
+  "same": true,
+  "round": "r938"
  },
  {
   "signature": "verification-ivd|autonomous|continuous|cusum|cap-gold|multi|natural|ba|n/a|bonferroni",
@@ -543,20 +543,7 @@
   "walk_status": "ok",
   "fresh_status": "ok",
   "same": true,
-  "round": "r937"
- },
- {
-  "signature": "verification-samd|assistive|periodic|n/a|cap-gold|ordinal|natural|n/a|n/a|n/a",
-  "reached": true,
-  "fresh_sig_same": true,
-  "walk_total": "447",
-  "fresh_total": 447,
-  "walk_card": "447",
-  "fresh_card": "447",
-  "walk_status": "ok",
-  "fresh_status": "ok",
-  "same": true,
-  "round": "r937"
+  "round": "r938"
  },
  {
   "signature": "verification-samd|autonomous|periodic|n/a|cap-gold|multi|natural|mcc|n/a|bh-fdr",
@@ -569,7 +556,20 @@
   "walk_status": "ok",
   "fresh_status": "ok",
   "same": true,
-  "round": "r937"
+  "round": "r938"
+ },
+ {
+  "signature": "verification-samd|assistive|periodic|n/a|cap-gold|ordinal|natural|n/a|n/a|n/a",
+  "reached": true,
+  "fresh_sig_same": true,
+  "walk_total": "447",
+  "fresh_total": 447,
+  "walk_card": "447",
+  "fresh_card": "447",
+  "walk_status": "ok",
+  "fresh_status": "ok",
+  "same": true,
+  "round": "r938"
  },
  {
   "signature": "verification-samd|autonomous|continuous|ewma|cap-gold|single|enriched|auroc|n/a|holm",
@@ -582,6 +582,6 @@
   "walk_status": "ok",
   "fresh_status": "ok",
   "same": true,
-  "round": "r937"
+  "round": "r938"
  }
 ]

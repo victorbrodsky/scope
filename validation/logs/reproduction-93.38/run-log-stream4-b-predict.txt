@@ -1,0 +1,6 @@
+2026-12-14 09:29:07 START b-predict-cells-min | cmd: node development-notes/publication-93.38/validation/b-reader-study-simulation/scripts/b_scope_predict.js index.html <scratch>/b-in-cells-min.json development-notes/publication-93.38/validation/b-reader-study-simulation/results/scope-function-level-cells-min.json
+2026-12-14 09:29:15 END   b-predict-cells-min | exit 0 | 8 s
+2026-12-14 09:29:15 START b-predict-cells-src | cmd: node development-notes/publication-93.38/validation/b-reader-study-simulation/scripts/b_scope_predict.js pathology-ai-sample-size-calculator.html <scratch>/b-in-cells-src.json development-notes/publication-93.38/validation/b-reader-study-simulation/results/scope-function-level-cells-src.json
+2026-12-14 09:29:23 END   b-predict-cells-src | exit 0 | 9 s
+2026-12-14 09:29:24 START b-predict-solve-min | cmd: node development-notes/publication-93.38/validation/b-reader-study-simulation/scripts/b_scope_predict.js index.html <scratch>/b-in-solve-min.json development-notes/publication-93.38/validation/b-reader-study-simulation/results/scope-function-level-solve-min.json
+2026-12-14 09:29:41 END   b-predict-solve-min | exit 0 | 17 s

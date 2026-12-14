@@ -10,13 +10,19 @@ From the root of the repository, run the scripts of this folder in the order its
 
 The scripts that read SCOPE drive the two calculator files of the repository root in Chromium with Playwright (`npm install --prefix validation`, then `npx --prefix validation playwright install chromium`; or set `NODE_PATH` to a folder that holds playwright) or cut SCOPE's own functions from the readable build; the R scripts load their packages at the top, and the versions of the original run are in the `R-session*.txt` files. A script that first checks that the calculator files are the frozen release (`freeze/verify_freeze.sh`, listed below where a script does) needs the archive's `frozen-build/` folder, which keeps the layout of the development repository: check the files with the archive's `release.sha256` instead.
 
-Some scripts read or name files that this repository does not hold: `freeze/calculator-93.37/` (`scripts/b_design.R`); `freeze/calculator-93.37/pathology-ai-sample-size-calculator.html` (`scripts/b_write_summary.py`); `freeze/manifest-v93.370.tsv` (`scripts/b_design.R`, `scripts/b_write_summary.py`). The archive holds the paper package as a whole; the tools of the development test suite are not published.
+Some scripts read or name files that this repository does not hold: `freeze/calculator-93.38/` (`scripts/b_design.R`); `freeze/calculator-93.38/pathology-ai-sample-size-calculator.html` (`scripts/b_write_summary.py`); `freeze/manifest-v93.380.tsv` (`scripts/b_design.R`, `scripts/b_write_summary.py`). The archive holds the paper package as a whole; the tools of the development test suite are not published.
 
 ## Files
 
 | File | What it is |
 |---|---|
 | `R-session.txt` | the R session of the run |
+| `results-93.38/README.md` | result |
+| `results-93.38/scope-function-level-cells-min.json` | result |
+| `results-93.38/scope-function-level-cells-src.json` | result |
+| `results-93.38/scope-function-level-solve-min.json` | result |
+| `results-93.38/scope-page-plans-min.json` | result |
+| `results-93.38/scope-page-plans-src.json` | result |
 | `results/build-parity.csv` | result |
 | `results/build-sha256.txt` | result |
 | `results/calibration-components.csv` | result |

@@ -16,6 +16,8 @@ Some scripts read or name files that this repository does not hold: `freeze/veri
 
 | File | What it is |
 |---|---|
+| `results-93.38/README.md` | result |
+| `results-93.38/scope-values.json` | result |
 | `results/R-session.txt` | the R session of the run |
 | `results/cells.csv` | result |
 | `results/code-checks.csv` | result |

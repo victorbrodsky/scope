@@ -17,6 +17,13 @@ Some scripts read or name files that this repository does not hold: `freeze/veri
 | File | What it is |
 |---|---|
 | `R-session.txt` | the R session of the run |
+| `results-93.38/README.md` | result |
+| `results-93.38/build-comparison.txt` | result |
+| `results-93.38/default-floors.json` | result |
+| `results-93.38/scope-values-enriched-minified-build.json` | result |
+| `results-93.38/scope-values-enriched.json` | result |
+| `results-93.38/scope-values-minified-build.json` | result |
+| `results-93.38/scope-values.json` | result |
 | `results/build-comparison.txt` | result |
 | `results/cells.csv` | result |
 | `results/compare_builds.log` | result |

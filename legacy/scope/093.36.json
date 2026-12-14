@@ -854,7 +854,7 @@
   },
   "compared_with_zenodo": {
     "checked": true,
-    "source": "a local copy (MD5 5588f2cdb15bbc5cabd742d135e078b9); Zenodo could not be reached to confirm it (Zenodo answered 504 for the versions of record 24771970)",
+    "source": "a local copy whose MD5 equals the record's",
     "zip_md5": "5588f2cdb15bbc5cabd742d135e078b9",
     "identical": [
       "CITATION.cff",
@@ -867,6 +867,10 @@
       "pathology-ai-sample-size-calculator.html",
       "scope-release-notes.json"
     ],
-    "not_in_record": 112
+    "not_in_record": 112,
+    "record": "24771971",
+    "doi": "10.5281/zenodo.24771971",
+    "record_version": "93.36",
+    "file": "archive-93.36.zip"
   }
 }

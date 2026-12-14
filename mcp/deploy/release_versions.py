@@ -199,12 +199,19 @@ def select(tree_dir, full):
 def zenodo_record(version, which):
     """The Zenodo record of this version: which = 'auto' (search the versions of the concept record) or a record id."""
     if which == 'auto':
-        url = '%s/api/records?q=conceptrecid:%s&allversions=true&size=100&sort=newest' % (ZENODO, ZENODO_CONCEPT)
-        st, _, body = fetch(url, timeout=90, tries=4, headers={'Accept': 'application/json'})
-        if st != 200:
-            raise RuntimeError('Zenodo answered %d for the versions of record %s' % (st, ZENODO_CONCEPT))
-        hits = json.loads(body)['hits']['hits']
-        hit = next((h for h in hits if (h.get('metadata') or {}).get('version', '').strip() in (version, version + '0')), None)
+        # Zenodo answers 400 to an anonymous search of more than 25 records a page (the 93.36 entry lost its DOI so): read the
+        # versions 25 at a time, newest first, until the version is found or the pages end.
+        hit, page = None, 1
+        while hit is None and page <= 40:
+            url = '%s/api/records?q=conceptrecid:%s&allversions=true&size=25&page=%d&sort=newest' % (ZENODO, ZENODO_CONCEPT, page)
+            st, _, body = fetch(url, timeout=90, tries=4, headers={'Accept': 'application/json'})
+            if st != 200:
+                raise RuntimeError('Zenodo answered %d for the versions of record %s' % (st, ZENODO_CONCEPT))
+            hits = json.loads(body)['hits']['hits']
+            hit = next((h for h in hits if (h.get('metadata') or {}).get('version', '').strip() in (version, version + '0')), None)
+            if len(hits) < 25:
+                break
+            page += 1
         if not hit:
             return None
         which = str(hit['id'])

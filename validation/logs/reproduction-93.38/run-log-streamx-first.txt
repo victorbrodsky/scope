@@ -1,0 +1,4 @@
+2026-12-14 10:57:13 START x-run_all | load 67.33 57.27 83.25 | cmd: TRIAL=1 bash development-notes/publication-93.38/examples/run_all.sh
+2026-12-14 10:57:17 END   x-run_all | exit 1 | 4 s | load 68.26 57.63 83.22
+2026-12-14 10:57:17 START x-check_run | load 68.26 57.63 83.22 | cmd: node development-notes/publication-93.38/examples/check_run.js
+2026-12-14 10:57:17 END   x-check_run | exit 1 | 0 s | load 68.26 57.63 83.22

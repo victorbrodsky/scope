@@ -1,0 +1,22 @@
+"check","max_abs_difference","tolerance","pass"
+"Farrington-Manning score Z vs gsDesign::testBinomial (400 random tables)",4.29e-10,1e-06,TRUE
+"Price-Bonett interval vs statpsych::ci.lc.prop.bs (200 random tables)",1.11e-16,1e-09,TRUE
+"empirical AUROC vs pROC::auc (200 random samples)",1.11e-16,1e-12,TRUE
+"DeLong variance vs pROC::var(method = 'delong')",0,1e-12,TRUE
+"interpolated AUPRC vs PRROC::pr.curve auc.integral (300 random samples)",6.36e-15,1e-10,TRUE
+"AUPRC jackknife variance vs brute-force leave-one-out (200 random studies, fixed and random class counts)",1.11e-16,1e-12,TRUE
+"AUPRC estimate, jackknife variance and statistic vs SCOPE's R script auprc_test (120 random studies)",2.93e-13,1e-12,TRUE
+"AUPRC interval vs SCOPE's R script auprc_interval (120 random studies)",6.77e-15,1e-12,TRUE
+"delta-method variance, numerical vs analytic gradient (relative, 500 tables x 2 metrics x 2 designs)",7.69e-10,1e-06,TRUE
+"binormal separation mu for AUPRC 0.97 at prevalence 0.5 vs the value SCOPE prints",3.02e-05,5e-05,TRUE
+"influence-function variance V1 at AUPRC 0.97 vs SCOPE's value (relative)",1.46e-06,1e-04,TRUE
+"influence-function variance V0 at AUPRC 0.87 vs SCOPE's value (relative)",1.35e-06,1e-04,TRUE
+"V1 at AUPRC 0.97: n_pos x Var(logit estimate) at 2,000 positives, 8,000 studies, vs influence-function value (relative)",0.0182,0.06,TRUE
+"population AUPRC of the binormal, unequal-variance and logistic score models vs the planned value (7 models)",0.000134,0.002,TRUE
+"bootstrap AUPRC in closed form vs auprc_interp on the resampled scores (900 resamples)",1.89e-15,1e-12,TRUE
+"AUPRC variance from the interpolation table vs the direct computation (relative; 88 points up to 0.99985, prevalence 0.5 and 0.2)",2.24e-05,1e-04,TRUE
+"AUPRC logit interval, R vs SCOPE's glossary calculator: limits and half-width (14 inputs)",1.09e-06,2e-04,TRUE
+"AUPRC logit interval, R vs SCOPE's glossary calculator: variance per positive case (relative)",1.53e-05,0.002,TRUE
+"no interval at an estimate of 1 or at or below the prevalence: SCOPE's calculator returns none for the three test inputs",0,0,TRUE
+"AUROC planning equation with the variance of the named score test vs SCOPE's evaluable total (relative, 4 designs)",7.02e-10,1e-06,TRUE
+"Farrington-Manning rejection region: candidate tables only vs every table (30 random designs; tables that differ)",0,0,TRUE

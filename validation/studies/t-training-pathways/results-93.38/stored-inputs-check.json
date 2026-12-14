@@ -1,0 +1,45 @@
+{
+ "stored_reads": "git revision 402edfd7",
+ "grid": {
+  "rows": 416,
+  "columns_compared": 58,
+  "identical": true,
+  "differences": [],
+  "n_differences": 0,
+  "build_sha256_stored": [
+   "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
+  ],
+  "build_sha256_this_run": [
+   "565ca5ca312a613148488e9d9fdd9af6b16daa621c80900d42a08e572cc91c7c"
+  ]
+ },
+ "cards": {
+  "designs": 16,
+  "fields_compared": [
+   "phase",
+   "design",
+   "note",
+   "sampling",
+   "DEFF",
+   "EPV_min",
+   "K_predictors",
+   "w",
+   "pi",
+   "censUsed",
+   "patients",
+   "obsRaw",
+   "cBar",
+   "n_train_binding"
+  ],
+  "identical": true,
+  "differences": [],
+  "n_differences": 0,
+  "build_sha256_stored": [
+   "bf6aa0d2802947df3cb8fb171514a7ba781e2b2e8b69f713a1764f6f2ff7bb38"
+  ],
+  "build_sha256_this_run": [
+   "565ca5ca312a613148488e9d9fdd9af6b16daa621c80900d42a08e572cc91c7c"
+  ]
+ },
+ "identical": true
+}

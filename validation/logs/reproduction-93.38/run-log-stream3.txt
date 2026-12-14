@@ -1,0 +1,28 @@
+2026-12-14 08:27:11 START e-min | load 29.52 24.09 20.70 | cmd: nice -n 10 node development-notes/publication-93.38/validation/e-imperfect-reference/scripts/scope_values.js index.html
+2026-12-14 08:42:18 END   e-min | exit 0 | 907 s | load 38.51 49.62 42.19
+2026-12-14 08:42:18 START e-src | load 38.51 49.62 42.19 | cmd: nice -n 10 node development-notes/publication-93.38/validation/e-imperfect-reference/scripts/scope_values.js pathology-ai-sample-size-calculator.html
+2026-12-14 08:58:30 END   e-src | exit 0 | 972 s | load 78.69 70.61 59.47
+2026-12-14 08:58:30 START d2 | load 78.69 70.61 59.47 | cmd: D2_OUT=development-notes/publication-93.38/validation/d2-auprc-robustness/results nice -n 10 node development-notes/publication-93.38/validation/d2-auprc-robustness/scripts/d2_values.js
+2026-12-14 09:19:41 END   d2 | exit 0 | 1271 s | load 43.72 50.45 55.24
+2026-12-14 09:19:41 START d3 | load 43.72 50.45 55.24 | cmd: D3_OUT=development-notes/publication-93.38/validation/d3-auroc-robustness/results nice -n 10 node development-notes/publication-93.38/validation/d3-auroc-robustness/scripts/d3_values.js
+2026-12-14 09:29:32 END   d3 | exit 0 | 591 s | load 58.83 49.53 52.28
+2026-12-14 09:29:32 START d-values | load 58.83 49.53 52.28 | cmd: nice -n 10 node development-notes/publication-93.38/validation/d-metric-tests/scope_values.js
+2026-12-14 10:02:46 END   d-values | exit 0 | 1994 s | load 76.80 83.53 82.39
+2026-12-14 10:02:46 START d-apint | load 76.80 83.53 82.39 | cmd: nice -n 10 node development-notes/publication-93.38/validation/d-metric-tests/scope_ap_interval.js
+2026-12-14 10:02:59 END   d-apint | exit 0 | 13 s | load 92.58 86.82 83.58
+2026-12-14 10:02:59 START d-verify | load 92.58 86.82 83.58 | cmd: cd development-notes/publication-93.38/validation/d-metric-tests && nice -n 10 Rscript verify_implementations.R
+2026-12-14 10:03:35 END   d-verify | exit 0 | 36 s | load 105.95 89.95 84.80
+2026-12-14 10:03:35 START c-src | load 105.95 89.95 84.80 | cmd: nice -n 10 node development-notes/publication-93.38/validation/c-weighted-kappa/scripts/scope_values.js pathology-ai-sample-size-calculator.html development-notes/publication-93.38/validation/c-weighted-kappa/results/scope-values.json 'readable build'
+2026-12-14 10:17:57 END   c-src | exit 0 | 862 s | load 414.92 294.92 206.20
+2026-12-14 10:17:57 START c-min | load 414.92 294.92 206.20 | cmd: nice -n 10 node development-notes/publication-93.38/validation/c-weighted-kappa/scripts/scope_values.js index.html development-notes/publication-93.38/validation/c-weighted-kappa/results/scope-values-minified-build.json 'minified build'
+2026-12-14 10:31:28 END   c-min | exit 0 | 812 s | load 66.03 179.03 218.39
+2026-12-14 10:31:29 START c-enr-src | load 66.03 179.03 218.39 | cmd: SAMPLING=enriched nice -n 10 node development-notes/publication-93.38/validation/c-weighted-kappa/scripts/scope_values.js pathology-ai-sample-size-calculator.html development-notes/publication-93.38/validation/c-weighted-kappa/results/scope-values-enriched.json 'readable build, enriched sampling'
+2026-12-14 10:34:36 END   c-enr-src | exit 0 | 187 s | load 60.61 122.05 186.45
+2026-12-14 10:34:36 START c-enr-min | load 60.61 122.05 186.45 | cmd: SAMPLING=enriched nice -n 10 node development-notes/publication-93.38/validation/c-weighted-kappa/scripts/scope_values.js index.html development-notes/publication-93.38/validation/c-weighted-kappa/results/scope-values-enriched-minified-build.json 'minified build, enriched sampling'
+2026-12-14 10:37:40 END   c-enr-min | exit 0 | 184 s | load 53.61 90.53 160.54
+2026-12-14 10:37:40 START c-compare-builds | load 53.61 90.53 160.54 | cmd: python3 development-notes/publication-93.38/validation/c-weighted-kappa/scripts/compare_builds.py
+2026-12-14 10:37:40 END   c-compare-builds | exit 0 | 0 s | load 53.61 90.53 160.54
+2026-12-14 10:37:41 START c-floors | load 53.61 90.53 160.54 | cmd: nice -n 10 node development-notes/publication-93.38/validation/c-weighted-kappa/scripts/default_floors.js <worktree 3>/pathology-ai-sample-size-calculator.html > development-notes/publication-93.38/validation/c-weighted-kappa/results/default-floors.json
+2026-12-14 10:38:11 END   c-floors | exit 0 | 30 s | load 52.83 86.71 156.72
+2026-12-14 10:38:11 START c2-drift | load 52.83 86.71 156.72 | cmd: nice -n 10 node development-notes/publication-93.38/validation/c2-kappa-robustness/scripts/drift_values.js pathology-ai-sample-size-calculator.html development-notes/publication-93.38/validation/c2-kappa-robustness/results/drift-values.json
+2026-12-14 10:57:13 END   c2-drift | exit 0 | 1142 s | load 67.33 57.27 83.25

@@ -1,0 +1,18 @@
+2026-12-14 08:27:11 START walk-minified | load 29.52 24.09 20.70 | cmd: nice -n 10 node development-notes/publication-93.38/validation/p-pathway-census/walk.js --build <worktree 1>/index.html --targets p938/p-all.json --out p938/p938.jsonl --conc 2
+2026-12-14 11:19:18 END   walk-minified | exit 0 | 10327 s | load 15.65 25.63 44.06
+2026-12-14 11:19:18 START walk-readable | load 15.65 25.63 44.06 | cmd: nice -n 10 node development-notes/publication-93.38/validation/p-pathway-census/walk.js --build <worktree 1>/pathology-ai-sample-size-calculator.html --targets development-notes/publication-93.38/validation/p-pathway-census/raw/r6-signatures-readable.json --out p938/walk-readable-938.jsonl --valueSets p938/vs
+2026-12-14 11:31:24 END   walk-readable | exit 0 | 726 s | load 170.63 162.78 103.95
+2026-12-14 11:31:24 START fresh-check | load 170.63 162.78 103.95 | cmd: nice -n 10 node development-notes/publication-93.38/validation/p-pathway-census/fresh_check.js --build <worktree 1>/index.html --n 45
+2026-12-14 11:44:02 END   fresh-check | exit 0 | 758 s | load 459.98 417.65 288.86
+2026-12-14 11:44:02 START correction-note | load 459.98 417.65 288.86 | cmd: nice -n 10 node development-notes/publication-93.38/validation/p-pathway-census/correction_note_check.js --build <worktree 1>/index.html
+2026-12-14 11:46:57 END   correction-note | exit 0 | 175 s | load 282.75 367.61 293.11
+2026-12-14 11:46:57 START hidden-radio | load 282.75 367.61 293.11 | cmd: nice -n 10 node development-notes/publication-93.38/validation/p-pathway-census/hidden_radio_check.js --build <worktree 1>/index.html
+2026-12-14 12:05:06 END   hidden-radio | exit 0 | 1089 s | load 47.62 93.79 158.54
+2026-12-14 12:05:06 START design-texts | load 47.62 93.79 158.54 | cmd: nice -n 10 node development-notes/publication-93.38/validation/p-pathway-census/design_texts.js --build <worktree 1>/index.html
+2026-12-14 12:16:00 END   design-texts | exit 0 | 654 s | load 50.97 54.70 100.27
+2026-12-14 12:16:00 START reopen-check | load 50.97 54.70 100.27 | cmd: nice -n 10 node development-notes/publication-93.38/validation/p-pathway-census/reopen_check.js --build <worktree 1>/index.html --valueSets <worktree 1>/p938/vs
+2026-12-14 12:36:58 END   reopen-check | exit 0 | 1258 s | load 16.71 24.88 45.67
+2026-12-14 12:36:58 START apply-only | load 16.71 24.88 45.67 | cmd: nice -n 10 node test-suite/tools/param_sweep.js --html <worktree 1>/index.html --virtualDir <worktree 1>/p938/vs --applyOnly --out <worktree 1>/p938/ap
+2026-12-14 12:52:20 END   apply-only | exit 0 | 922 s | load 4.48 6.12 19.17
+2026-12-14 12:52:20 START summarize-apply | load 4.48 6.12 19.17 | cmd: nice -n 10 python3 development-notes/publication-93.38/validation/p-pathway-census/summarize_apply.py <worktree 1>/p938/vs <worktree 1>/p938/ap
+2026-12-14 12:52:21 END   summarize-apply | exit 0 | 1 s | load 4.48 6.12 19.17

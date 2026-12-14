@@ -55,8 +55,7 @@ We do not sell, rent or share the values you send, and we do not use them to bui
 The calculator at https://samplesize.org/scope/ is a static web page. Its calculations run in your browser, and it submits no inputs on its own.
 Its fonts are part of the page, so it requests no fonts from other servers. When it is online it may load its own manual and release-notes files. The earlier versions kept in the legacy archive still load their fonts from Google Fonts (Google then receives your IP address and browser details), because they are kept exactly as they were published. The page at https://samplesize.org/scope/ and its GitHub Pages mirror also read
 https://samplesize.org/scope/version.json, a small file that names the current version (the same site also answers at its hosting
-provider's own addresses, https://scope-sample-size.web.app/scope/ and https://scope-sample-size.firebaseapp.com/scope/, and reads
-the file there). A copy of the page opened anywhere else (a
+provider's own addresses, and reads the file there). A copy of the page opened anywhere else (a
 saved file, another site) first asks whether to check for a newer version and reads that file only if you agree; an earlier version
 kept in the legacy archive does not read it. The request carries no input and no cookie, nothing is stored in your browser, and it
 appears in the hosting provider's request logs like any page request. The MCP server reads the same file (once at start and every six

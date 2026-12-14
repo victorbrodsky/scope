@@ -10,7 +10,7 @@ From the root of the repository: `bash validation/studies/t-training-pathways/ru
 
 The scripts that read SCOPE drive the two calculator files of the repository root in Chromium with Playwright (`npm install --prefix validation`, then `npx --prefix validation playwright install chromium`; or set `NODE_PATH` to a folder that holds playwright) or cut SCOPE's own functions from the readable build; the R scripts load their packages at the top, and the versions of the original run are in the `R-session*.txt` files. A script that first checks that the calculator files are the frozen release (`freeze/verify_freeze.sh`, listed below where a script does) needs the archive's `frozen-build/` folder, which keeps the layout of the development repository: check the files with the archive's `release.sha256` instead.
 
-Some scripts read or name files that this repository does not hold: `freeze/manifest-v93.370.tsv` (`make_summary.py`); `freeze/verify_freeze.sh` (`run_all.sh`, `run_page_reads.sh`). The archive holds the paper package as a whole; the tools of the development test suite are not published.
+Some scripts read or name files that this repository does not hold: `freeze/manifest-v93.380.tsv` (`make_summary.py`); `freeze/verify_freeze.sh` (`run_all.sh`, `run_page_reads.sh`). The archive holds the paper package as a whole; the tools of the development test suite are not published.
 
 ## Files
 
@@ -26,6 +26,32 @@ Some scripts read or name files that this repository does not hold: `freeze/mani
 | `make_tables.py` | script |
 | `phase-contrasts.csv` | result |
 | `protocol.md` | the registered protocol, byte for byte |
+| `results-93.38/README.md` | result |
+| `results-93.38/builds-read.json` | result |
+| `results-93.38/contrasts.log` | result |
+| `results-93.38/defaults-minified.json` | result |
+| `results-93.38/defaults-minified.log` | result |
+| `results-93.38/defaults-readable.json` | result |
+| `results-93.38/defaults-readable.log` | result |
+| `results-93.38/figure-data.csv` | result |
+| `results-93.38/grid-scope-A.csv` | result |
+| `results-93.38/grid-scope-B.csv` | result |
+| `results-93.38/grid-scope-C.csv` | result |
+| `results-93.38/grid-scope-D.csv` | result |
+| `results-93.38/grid-scope-E.csv` | result |
+| `results-93.38/grid-scope-F.csv` | result |
+| `results-93.38/grid-scope-G.csv` | result |
+| `results-93.38/grid-scope.csv` | result |
+| `results-93.38/grid.log` | result |
+| `results-93.38/inputs-shown.json` | result |
+| `results-93.38/inputs.log` | result |
+| `results-93.38/phase-contrasts.json` | result |
+| `results-93.38/planning-interval-defaults.json` | result |
+| `results-93.38/prog-cards.log` | result |
+| `results-93.38/prognostic-training-cards.json` | result |
+| `results-93.38/sensitivity.csv` | result |
+| `results-93.38/sensitivity.log` | result |
+| `results-93.38/stored-inputs-check.json` | result |
 | `results/R-session.txt` | the R session of the run |
 | `results/builds-read.json` | result |
 | `results/comparison-with-previous-run.txt` | result |
