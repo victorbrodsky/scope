@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "calculator_name": "S.C.O.P.E. \u2014 Sample, Cadence, and Offset Parameter Estimator",
   "description": "Release notes for the S.C.O.P.E. pathology AI sample-size calculator. Releases are listed OLDEST-FIRST (release_number=1 at top, most recent at bottom) \u2014 the corresponding release-notes display code reverses the order to show newest-first. Each release entry contains a version identifier and a release_number (or an integer version field for legacy entries).",
-  "generated_at_utc": "2026-12-14T09:17:31Z",
+  "generated_at_utc": "2026-12-15T04:25:59Z",
   "current_version": "93.380",
   "release_count": 448,
-  "last_updated_utc": "2026-12-14T19:20:08Z",
+  "last_updated_utc": "2026-12-15T07:12:57Z",
   "latest_version": "93.380",
   "list_semantics": {
     "ordering_note": "Releases are sorted OLDEST-FIRST by effective_release_number: entries with an explicit release_number field are sorted by it; legacy entries (old Schema A) without a release_number are sorted by their integer `version` field (which historically equals release_number). Display code should reverse this order to show newest-first.",
@@ -19322,7 +19322,7 @@
     {
       "version": "93.380",
       "release_number": 448,
-      "released_at_utc": "2026-12-14T19:20:08Z",
+      "released_at_utc": "2026-12-15T07:12:57Z",
       "codename": "One count per card, clearer method citations, and 93.37 kept in the legacy archive",
       "summary": "Five tickets, none of which changes a sample size. The Results section no longer shows the same count on two or three cards: in an Autonomous prognostic design the top-row card \"Min total events\" is the one events card and carries the glossary link, the horizon and the line that names the binding criterion; \"O/E ratio precision\" no longer repeats \"n_OE ratio\"; a criterion that sets the events count no longer repeats it on its own card; and \"Annual surveillance cohort\" is shown only once a throughput is entered (#736). The audit sample per monitoring event of a Hybrid workflow under natural routing is counted row by row as the Assistive-arm card counts it, so at full coverage the two cards show one number (for example 838 and 838 where the audit card read 837; #736). User interface text, the methods paragraph and the manual were updated for clarity: each method is cited by its source publication and its equation or worked example, so every formula can be traced to the literature it implements (#737). The manual, the release notes and the privacy policy describe the site's addresses in general terms, so they stay accurate if the hosting changes (#734). Version 93.37 is kept byte for byte in the legacy archive at https://samplesize.org/legacy/scope/093.37/, and the archive page links 93.36, as it does 93.37, to its archive on Zenodo (#738).",
       "highlights": [
@@ -19331,9 +19331,11 @@
         "FIX - A binding criterion's count shown once (#736): when the O/E or the tdAUC non-inferiority criterion sets the minimum total events, its own card no longer repeats that count, as the calibration-slope, C-statistic and net-benefit cards already did (for example an Autonomous prognostic verification with an O/E precision of 0.10 showed 301 on three cards).",
         "FIX - Annual surveillance cohort (#736): without a throughput the card showed the monitoring interval in parts as \"parts per year\"; a count per year needs the throughput, so the card appears once one is entered, and the interval card says so.",
         "FIX - Audit sample per monitoring event (#736): under natural routing the audited cases at full coverage are the Assistive-arm cases, and the two cards rounded that share differently (838 and 837). The audit sample is now counted row by row as the arm card counts it, with each row's coverage; enriched routing and prognostic workflows keep the routed share of the whole per-event cohort.",
+        "FIX - Browser tab title: its numbers are now taken from the Results cards. They came from an earlier step of the calculation, so in a reader study or a Hybrid workflow the title could name a smaller cohort than the Total card (for example 193 where the card showed 550).",
         "IMPROVED - Clearer method citations (#737): user interface text, the methods paragraph and the manual were updated for clarity. Each method is cited by its source publication and its equation or worked example (for example, equation 5 of Riley et al. 2021 for the precision of the O/E ratio, and the goodness-of-fit forms of Altaye, Donner and Klar 2001 and Rotondi and Donner 2012 for multi-rater agreement), so every formula can be traced to the literature it implements.",
         "IMPROVED - Site addresses (#734): the manual, the release notes and the privacy policy describe the site's addresses in general terms, so they stay accurate if the hosting changes.",
-        "IMPROVED - 93.37 in the legacy archive: version 93.37 is kept byte for byte from its public release tag at https://samplesize.org/legacy/scope/093.37/, with its orange share cards."
+        "IMPROVED - 93.37 in the legacy archive: version 93.37 is kept byte for byte from its public release tag at https://samplesize.org/legacy/scope/093.37/, with its orange share cards.",
+        "IMPROVED - Release notes: new features now carry their own green NEW tag, alongside the FIX and IMPROVED tags, so what each release adds is easy to find."
       ],
       "glossary_added": [],
       "references_added": [],
@@ -19343,13 +19345,7 @@
         "The Legacy Archive page links 93.36 to its archive on Zenodo (10.5281/zenodo.24771971), as it does 93.37: the tool that writes the page searches the archive's versions 25 at a time, as Zenodo requires (#738).",
         "Tests: EA657 (new) locks one count per card, the annual cohort with and without a throughput and the audit sample; EA388 reads the audit sample against the Assistive-arm card; EA279, EA319, EA329, EA332, EA334, EA485, EA600, EA619 and T02 follow the new texts and cards."
       ],
-      "known_followups": [
-        "#471 (the paper): the submitted manuscript describes 93.36, kept at https://samplesize.org/legacy/scope/093.36/; the paper package regenerated on this release is development-notes/publication-93.38.",
-        "#179: the security and maintenance statement.",
-        "#697: mark the cadence and Limited-sample readouts of a simulated test as provisional while its simulation runs.",
-        "#707: the guided tour on short landscape screens.",
-        "#725: site analytics with a consent banner, prepared and waiting for decisions."
-      ],
+      "known_followups": [],
       "test_status": "One full run per build on the final builds (regression and comprehensive suites, stall watch): regression 607/626 and comprehensive 106/109 on the readable build, 609/626 and 107/109 on the minified build. Every failure was re-run alone: EA115 and T42-06 await the release tags; the others were time-outs or timing checks under load (the paper's measurements ran beside them) and pass alone (EA49, EA78, EA81, EA118, EA136, EA137, EA145, EA146, EA178, EA190, EA251, EA378, EA381, EA517, EA530, EA567, EA592, EA602, T14 and T67 on the readable build; EA49, EA71, EA73, EA78, EA79, EA81, EA82, EA100, EA136, EA251, EA292, EA517, EA567, EA592, EA650, EA654 and TE4 on the minified build). The tests the citation wording touches (EA80, EA183, EA298, EA485, EA88) pass 5/5 on the final readable build and in the minified full run; EA652 passes 8/8 on each build after #738. Kernel purity 21/21, 5/5, 10/10 on both builds. New test EA657 (one count per card, the annual cohort with and without a throughput, the audit sample); EA388 re-anchored (1,089 -> 1,090, 2,233 -> 2,234); EA279, EA319, EA329, EA332, EA334, EA485, EA600, EA619 and T02 follow the new texts and cards. The MCP server's tests: 57/57 (npm test in mcp/). Screenshots of every changed element in four views (phone portrait and landscape, tablet, desktop), Standard and Readability: 136 captures, all visible, no page error, no horizontal overflow. REUSE: 13,349 of 13,349 files licensed."
     }
   ],

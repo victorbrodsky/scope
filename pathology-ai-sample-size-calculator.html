@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-<title>S.C.O.P.E. | Sample, Cadence, and Offset Parameter Estimator</title>
+<title>S.C.O.P.E. (SCOPE): AI Sample-Size Calculator | Sample, Cadence, and Offset Parameter Estimator</title>
 
 <meta name="description" content="S.C.O.P.E. (Sample, Cadence, and Offset Parameter Estimator): a biostatistical sample size calculator for AI training, validation, verification, and ongoing performance monitoring. Single-label, multi-label, ordinal, continuous-binned, continuous-correlation, and prognostic (time-to-event/survival) outputs.">
 <meta name="keywords" content="pathology AI, sample size calculator, S.C.O.P.E., Sample Cadence Offset Parameter Estimator, whole slide imaging, WSI, FDA validation, CAP verification, CLSI EP12, CLSI EP15, Bland-Altman LoA, Lin CCC, Lu 2016, Cantor 1996, weighted kappa calculator, Clopper-Pearson, CUSUM, EWMA, non-inferiority margin, digital pathology, computational pathology, AI drift monitoring, ordinal agreement">
@@ -2058,7 +2058,8 @@ body.readability-mode .release-version-features-label { font-size: 15px !importa
   color: #ffffff; line-height: 1.3; margin-right: 6px; vertical-align: 1px; white-space: nowrap;
 }
 .release-entry-tag-fix, .release-entry-tag-bug          { background: #C2410C; }
-.release-entry-tag-feature                               { background: #0369A1; }
+.release-entry-tag-new                                   { background: #047857; }
+.release-entry-tag-improved                              { background: #0369A1; }
 .release-entry-tag-review                                { background: #7C3AED; }
 .release-entry-tag-clarity                               { background: #0F766E; }
 .release-entry-tag-perf                                  { background: #4D7C0F; }
@@ -10348,7 +10349,7 @@ window.addEventListener('load', function() {
       <strong style="color: #3F52A5">Assistive/Hybrid mode fallback</strong>
       The Mode selector card and all Assistive/Hybrid input parameters (ρ<sub>1</sub>/ρ<sub>2</sub>/ρ<sub>3</sub>, σ²<sub>TR</sub>/σ²<sub>ε</sub>, ΔAUC/ΔSe/ΔSp, C<sub>unaided</sub>/ΔC/ρ<sub>C</sub>, and the reader-case design radio) are wired above. If this banner is visible, the primary Assistive/Hybrid computation was unavailable for the current configuration and the Autonomous-formula baseline is being shown as a reference.
     </div>
-    <div class="output-eyebrow" id="contextLabel">Validation · FDA · Single-label · Enriched</div>
+    <div class="output-eyebrow" id="contextLabel">Validation · FDA-style · Single-label · Enriched</div>
     <div class="numbers">
       <div class="number-card" id="perClassMinCard"><div class="label" id="nPerClassLabel">Per-class minimum</div><div class="value" id="nPerClass">—</div><div class="unit" id="nPerClassUnit">parts of the rarest class</div><div class="sub" id="nPerClassSub"></div> <div class="ci-asymmetric" id="nPerClassCIValue"></div><button type="button" id="mccMCButton" class="mcc-mc-button fs-11" style="display:none">Compare with a K-class MCC simulation</button><button type="button" id="mccMCEmpiricalButton" class="mcc-mc-button fs-11" style="display:none">Compare with a K-class MCC simulation (5 runs, slower)</button><div class="sub fs-11" id="mccMCResult" style="display:none"></div> <div class="case-ratio-alloc-callout" id="caseRatioAllocationCallout" style="display:none"></div> <div class="mrmc-illustrative-callout" id="mrmcPilotIllustrativeCallout" style="display:none"></div></div>
       <div class="number-card highlighted" id="collectionTargetCard"><div class="label"><span id="nCollectionTargetLabel">Per-class collection target</span> <span class="help-icon" id="nCollectionTargetGloss" tabindex="0" data-gloss="min-events">?</span></div><div class="value" id="nCollectionTarget">—</div><div class="unit" id="nCollectionTargetUnit">parts to actually procure, per class</div><div class="sub" id="nCollectionTargetSub"></div> <div class="ci-asymmetric" id="perClassCollectionCIValue"></div></div>
@@ -11422,7 +11423,7 @@ if (typeof window !== 'undefined' && typeof window.getComputedStyle !== 'functio
 }
 
 const SCOPE_VERSION = "93.380";
-const SCOPE_GENERATED_AT_UTC = "2026-12-14T09:17:40Z";
+const SCOPE_GENERATED_AT_UTC = "2026-12-15T06:23:12Z";
 const SCOPE_RELEASE_NUMBER = 448;
 if (typeof window !== 'undefined') window.SCOPE_RELEASE_NUMBER = SCOPE_RELEASE_NUMBER;
 if (typeof window !== 'undefined') window.SCOPE_VERSION = SCOPE_VERSION;
@@ -32158,6 +32159,7 @@ function _flushShadowToDom() {
     }
   }
   window._SCOPE_lastFlushStats = stats;
+  if (typeof window._v9338_titleSoon === 'function') { try { window._v9338_titleSoon(); } catch (_e9338t) {} }
   if (stats.htmlWrites > 0 && typeof _v9323_labelStackedTables === 'function') _v9323_labelStackedTables();
   if (s && stats.htmlWrites > 0 && (s.semanticFormulaText || s.semanticFormulaWithValuesText || s.frequencySemanticText || s.frequencySemanticValuesText) && !window._v9319_tagPending) {
     window._v9319_tagPending = true;
@@ -33877,6 +33879,7 @@ function _drainRenderQueue() {
     }
   }
   window._SCOPE_lastRenderQueueStats = stats;
+  if (stats.tasksExecuted > 0 && typeof window._v9338_titleSoon === 'function') { try { window._v9338_titleSoon(); } catch (_e9338t) {} }
   return stats;
 }
 
@@ -34299,8 +34302,34 @@ function _drainRenderQueue() {
   window._v9182_renderTaskRegistry['setDocumentTitle'] = function(params) {
     try {
       if (!params || typeof params.value !== 'string') return;
+      if (params.designTitle && typeof window._v9338_titleSoon === 'function') { window._v9338_titleBase = params.value; window._v9338_titleSoon(); return; }
       if (typeof document !== 'undefined') document.title = (window._v9337_titlePrefix || '') + params.value;
     } catch (_e) {  }
+  };
+
+  window._v9338_syncTitle = function () {
+    try {
+      const base = window._v9338_titleBase;
+      if (typeof base !== 'string' || !base) return;
+      const shown = (id) => { const e = document.getElementById(id); if (!e) return false; const cs = getComputedStyle(e); return cs.display !== 'none' && cs.visibility !== 'hidden' && e.getBoundingClientRect().height > 0; };
+      const txt = (id) => { const e = document.getElementById(id); return e ? String(e.textContent || '').replace(/\s+/g, ' ').trim() : ''; };
+      const num = (id) => { const v = txt(id); return /^\d{1,3}(,\d{3})*$|^\d+$/.test(v) ? v : null; };
+      const unitOf = (label, kind) => { const m = new RegExp('^Per-(class|label|bin) ' + kind, 'i').exec(label); return m ? m[1].charAt(0).toUpperCase() + m[1].slice(1).toLowerCase() : null; };
+      const parts = [];
+      if (shown('perClassMinCard')) { const u = unitOf(txt('nPerClassLabel'), 'minimum'), v = num('nPerClass'); if (u && v) parts.push('Min/' + u + ': ' + v); }
+      const colLabel = txt('nCollectionTargetLabel');
+      if (shown('collectionTargetCard')) { const u = unitOf(colLabel, 'collection target'), v = num('nCollectionTarget'); if (u && v) parts.push('Collection/' + u + ': ' + v); }
+      let cohort = null;
+      if (shown('totalCohortCard')) cohort = num('nTotal');
+      else if (shown('collectionTargetCard') && /^Collection target/i.test(colLabel)) cohort = num('nCollectionTarget');
+      if (cohort) parts.push('Cohort: ' + cohort);
+      const t = (window._v9337_titlePrefix || '') + base + (parts.length ? ' | ' + parts.join(' | ') : '');
+      if (document.title !== t) document.title = t;
+    } catch (_e) {  }
+  };
+  window._v9338_titleSoon = function () {
+    if (window._v9338_titleTimer) return;
+    window._v9338_titleTimer = setTimeout(function () { window._v9338_titleTimer = null; window._v9338_syncTitle(); }, 0);
   };
 
   window._v9182_renderTaskRegistry['setChildBySelector'] = function(params) {
@@ -35214,6 +35243,7 @@ function calculate() {
   try { if (typeof window._v9298_afterCalculate === 'function') window._v9298_afterCalculate(); } catch (_e9298b) {  }
   try { if (typeof window._v9298_updateBudgetPlaceholder === 'function') window._v9298_updateBudgetPlaceholder(); } catch (_e9298p) {  }
   try { if (typeof window._v9323_refreshBottomLine === 'function') window._v9323_refreshBottomLine(); } catch (_e9323bl) {  }
+  try { if (typeof window._v9338_titleSoon === 'function') window._v9338_titleSoon(); } catch (_e9338t) {  }
   try { if (typeof _v9327_natAfterCalc === 'function') _v9327_natAfterCalc(inputs); } catch (_e9327n) {  }
   } finally {
     window._v9327_natDefer = false;
@@ -42326,7 +42356,7 @@ if (!_v9307_isMcEntry) window._SCOPE_v925_assistiveProgActive = false; (_publish
                   : (phase === 'verification-samd') ? 'Verification (SaMD)'
                   : (phase === 'verification-ivd') ? 'Verification (IVD)'
                   : 'Verification';
-  const styleName = style === 'fda' ? ((inputs && !isTraining(phase) && _v9312_driftSized(inputs)) ? ((_v9319_checkObjective(inputs) === 'reestablish') ? 'FDA non-inferiority re-test' : 'FDA drift check') : (inputs && inputs.mode === 'assistive' && !isTraining(phase)) ? (_v9335_rbOn(inputs) ? 'FDA reader study (two-sided difference)' : 'FDA reader study (superiority)') : 'FDA non-inferiority') : (style === 'cap-imperfect' ? 'CAP (imperfect ref)' : 'CAP (gold-std ref)');
+  const styleName = style === 'fda' ? ((inputs && !isTraining(phase) && _v9312_driftSized(inputs)) ? ((_v9319_checkObjective(inputs) === 'reestablish') ? 'FDA-style non-inferiority re-test' : 'FDA-style drift check') : (inputs && inputs.mode === 'assistive' && !isTraining(phase)) ? (_v9335_rbOn(inputs) ? 'FDA-style reader study (two-sided difference)' : 'FDA-style reader study (superiority)') : 'FDA-style non-inferiority') : (style === 'cap-imperfect' ? 'CAP-style (imperfect ref)' : 'CAP-style (gold-std ref)');
   const outName = outcome === 'single' ? 'Single-label'
                 : outcome === 'multi' ? 'Multi-label'
                 : outcome === 'prognostic-time-to-event' ? 'Prognostic (time-to-event)'
@@ -42346,16 +42376,8 @@ if (!_v9307_isMcEntry) window._SCOPE_v925_assistiveProgActive = false; (_publish
   const titleCtxParts = [phaseName];
   if (!ctxIsTrain) titleCtxParts.push(styleName);
   titleCtxParts.push(outName);
-  const numericReady = isFinite(result.nPerClass) && isFinite(result.nTotal);
-  const titlePrefix = 'S.C.O.P.E.: AI Sample-Size Calculator';
-  const titleTail = [titleCtxParts.join(' · ')];
-  if (numericReady) {
-    const targetVal = isTraining(phase) ? result.nPerClass : (result.nTotal / N);
-    titleTail.push(`Min/Class: ${Math.ceil(result.nPerClass).toLocaleString()}`);
-    titleTail.push(`Collection: ${Math.ceil(targetVal).toLocaleString()}`);
-    titleTail.push(`Cohort: ${Math.ceil(result.nTotal).toLocaleString()}`);
-  }
-  _scheduleRender({ taskType: 'setDocumentTitle', params: { value: titlePrefix + ': ' + titleTail.join(' | ') } });
+  const titlePrefix = 'S.C.O.P.E. (SCOPE): AI Sample-Size Calculator';
+  _scheduleRender({ taskType: 'setDocumentTitle', params: { value: titlePrefix + ': ' + titleCtxParts.join(' · '), designTitle: true } });
 
   if (isTraining(phase) && result && Array.isArray(result.notes)) {
     result.notes.push({type: 'normal', text: `<strong>Training scaling law context, beyond this minimum.</strong> This calculator returns the <em>biostatistical minimum</em> training cohort (the user-specified events floor + an empirical learning-curve inversion for prognostic tasks; the SCOPE illustrative learning curves for classification tasks, motivated by Cho 2015 and Campanella 2019). Modern deep-learning practice suggests that <strong>much larger training sets yield tangible downstream improvements</strong>, particularly when the model will be deployed at scale.
@@ -43892,7 +43914,7 @@ if (!_v9307_isMcEntry) window._SCOPE_v925_assistiveProgActive = false; (_publish
     }
     let body = '';
     const isFDA = lr.style === 'fda';
-    const styleLabel = isFDA ? 'FDA non-inferiority' : (lr.style === 'cap-imperfect' ? 'CAP (imperfect reference)' : 'CAP (gold-standard reference)');
+    const styleLabel = isFDA ? 'FDA-style non-inferiority' : (lr.style === 'cap-imperfect' ? 'CAP-style, imperfect reference' : 'CAP-style, gold-standard reference');
     const _pE9308 = (lr.sampling === 'enriched') ? 'p = 0.5 (balanced)' : 'p = the evaluation prevalence';
     const _lvP9309 = String(Number((100 * ((lr.reportedCiLevel > 0 && lr.reportedCiLevel < 1) ? lr.reportedCiLevel : 0.95)).toFixed(2)));
     if (pm === 'ba') {
@@ -70315,7 +70337,8 @@ document.addEventListener('DOMContentLoaded', () => {
   function _v9259_tagClassFor(label) {
     const u = String(label || '').toUpperCase().trim();
     if (u === 'FIX' || u === 'BUG' || u === 'BUGFIX') return 'fix';
-    if (u === 'FEATURE' || u === 'NEW FEATURE' || u === 'NEW' || u === 'IMPROVED' || u === 'IMPROVEMENT') return 'feature';
+    if (u === 'NEW' || u === 'NEW FEATURE' || u === 'FEATURE') return 'new';
+    if (u === 'IMPROVED' || u === 'IMPROVEMENT') return 'improved';
     if (u === 'REVIEW') return 'review';
     if (u === 'CLARITY' || u === 'DOCS' || u === 'WORDING') return 'clarity';
     if (u === 'PERF' || u === 'PERFORMANCE' || u === 'SPEED') return 'perf';
@@ -70328,7 +70351,8 @@ document.addEventListener('DOMContentLoaded', () => {
       return { tagLabel: t ? String(t).toUpperCase() : null, tagClass: t ? _v9259_tagClassFor(t) : null, rest: String(body) };
     }
     const s = String(entry == null ? '' : entry);
-    const m = s.match(/^\s*(NEW FEATURE|FEATURE|BUGFIX|BUG|FIX|REVIEW|CLARITY|PERFORMANCE|PERF|IMPROVEMENT|IMPROVED)\b\s*(\([^)]*\))?\s*(?:[-–—:]\s*)?/i);
+    const m = s.match(/^\s*(NEW FEATURE|FEATURE|BUGFIX|BUG|FIX|REVIEW|CLARITY|PERFORMANCE|PERF|IMPROVEMENT|IMPROVED)\b\s*(\([^)]*\))?\s*(?:[-–—:]\s*)?/i)
+      || s.match(/^\s*(NEW)\b\s*(\([^)]*\))?\s*(?:[-–—:]\s*)?/);
     if (!m) return { tagLabel: null, tagClass: null, rest: s };
     const label = m[1].toUpperCase();
     const ref = (m[2] || '').trim();

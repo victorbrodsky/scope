@@ -35,7 +35,7 @@ Classes: identical (same bytes); same-text (same text, images, drawings and page
 | `manuscript/out-figures-in-text/manuscript.pdf` | differs | 2 | images: 5 -> 5, 1 differ in pixels |
 | `manuscript/out-figures-in-text/manuscript.tex` | differs | 2 |  |
 | `figures/main/figure-1.pdf` | differs | 0 | images: 2 -> 2, 1 differ in pixels |
-| `figures/main/figure-1.png` | differs |  | 3241 of 21793728 pixels differ (box (646, 4031, 4235, 4579)) |
+| `figures/main/figure-1.png` | differs |  | 22554 of 21793728 pixels differ (box (646, 3565, 4235, 4579)) |
 | `figures/main/figure-1.svg` | differs | 2 |  |
 | `figures/main/figure-1.tiff` | only-new |  |  |
 | `figures/main/figure-2.pdf` | same-text |  |  |
@@ -151,4 +151,4 @@ Classes: identical (same bytes); same-text (same text, images, drawings and page
 | `logs/number-trace-93.38.md` | version-only | 1 |  |
 
 
-The differing lines are not reproduced here: they quote the manuscript under review. In the documents they are the release named, the archive DOI and the number of test scripts (manuscript), the same and three rows of the table of the remaining pathways (supplement: study q, design q2b, 381 -> 377 cases per bin, with its exact power and type I error), and the archive DOI and the signature image, a private input (cover letter). Two figures differ in their pixels but not in their content: Figure 1, whose panel C is the screen capture of the Results taken again on 93.37 (about a pixel lower), and Figure 4, where the three points of study q move by less than a pixel. Every other figure has the same pixels as in the paper as submitted. An earlier version of this record called every figure identical: its comparison of images could not see a difference of colour.
+The differing lines are not reproduced here: they quote the manuscript under review. In the manuscript they are the release named, the archive DOI and the number of test scripts; the supplement and the cover letter differ only in the release named and the archive DOI. One figure differs in its pixels: Figure 1, whose panel C, the screen capture of the Results, was taken again on the re-released 93.38 build (the wording of the line above the cards changed; the numbers did not). Every other figure has the same pixels as in the paper regenerated on 93.37. (An earlier version of this note, copied from the 93.37 package, described the comparison of 93.37 with 93.36.)
