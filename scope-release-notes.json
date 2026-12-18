@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "calculator_name": "S.C.O.P.E. \u2014 Sample, Cadence, and Offset Parameter Estimator",
   "description": "Release notes for the S.C.O.P.E. pathology AI sample-size calculator. Releases are listed OLDEST-FIRST (release_number=1 at top, most recent at bottom) \u2014 the corresponding release-notes display code reverses the order to show newest-first. Each release entry contains a version identifier and a release_number (or an integer version field for legacy entries).",
-  "generated_at_utc": "2026-12-15T04:25:59Z",
-  "current_version": "93.380",
-  "release_count": 448,
-  "last_updated_utc": "2026-12-15T07:12:57Z",
-  "latest_version": "93.380",
+  "generated_at_utc": "2026-12-17T12:17:50Z",
+  "current_version": "93.390",
+  "release_count": 449,
+  "last_updated_utc": "2026-12-17T23:58:31Z",
+  "latest_version": "93.390",
   "list_semantics": {
     "ordering_note": "Releases are sorted OLDEST-FIRST by effective_release_number: entries with an explicit release_number field are sorted by it; legacy entries (old Schema A) without a release_number are sorted by their integer `version` field (which historically equals release_number). Display code should reverse this order to show newest-first.",
     "transplant_history_2026_08_31": "83 entries transplanted verbatim from scope-release-notes-v91_96.json upload (2026-08-31 audit): 82 entries at rn=225-306 filling the previously-missing v91.15 through v91.96 gap, plus 1 entry at rn=222 (v91.12 audit-only release, was genuinely missing by content from current file \u2014 the off-by-1 int-version claim at current v91.13 idx=1 masked this).",
@@ -19347,7 +19347,29 @@
       ],
       "known_followups": [],
       "test_status": "One full run per build on the final builds (regression and comprehensive suites, stall watch): regression 607/626 and comprehensive 106/109 on the readable build, 609/626 and 107/109 on the minified build. Every failure was re-run alone: EA115 and T42-06 await the release tags; the others were time-outs or timing checks under load (the paper's measurements ran beside them) and pass alone (EA49, EA78, EA81, EA118, EA136, EA137, EA145, EA146, EA178, EA190, EA251, EA378, EA381, EA517, EA530, EA567, EA592, EA602, T14 and T67 on the readable build; EA49, EA71, EA73, EA78, EA79, EA81, EA82, EA100, EA136, EA251, EA292, EA517, EA567, EA592, EA650, EA654 and TE4 on the minified build). The tests the citation wording touches (EA80, EA183, EA298, EA485, EA88) pass 5/5 on the final readable build and in the minified full run; EA652 passes 8/8 on each build after #738. Kernel purity 21/21, 5/5, 10/10 on both builds. New test EA657 (one count per card, the annual cohort with and without a throughput, the audit sample); EA388 re-anchored (1,089 -> 1,090, 2,233 -> 2,234); EA279, EA319, EA329, EA332, EA334, EA485, EA600, EA619 and T02 follow the new texts and cards. The MCP server's tests: 57/57 (npm test in mcp/). Screenshots of every changed element in four views (phone portrait and landscape, tablet, desktop), Standard and Readability: 136 captures, all visible, no page error, no horizontal overflow. REUSE: 13,349 of 13,349 files licensed."
+    },
+    {
+      "version": "93.390",
+      "release_number": 449,
+      "released_at_utc": "2026-12-17T23:58:31Z",
+      "codename": "Numbers that do not depend on the browser's language, and unit words in the sticky bar",
+      "summary": "Five tickets, none of which changes a sample size. In a browser set to another language, part of the page printed its numbers in that language's format beside English-formatted ones, and the JSON Download and the automation interface read a printed interval such as 1,265 to 2,843 back as 1.265 to 2.843; every number is now printed in one format, and every saved number and interval is taken from the value the page displays rather than read back from its printed text (#747, #749). The Download now lists all 15 cards of the operating-point summary (#749). A reader study of a correlation-type outcome shows the Total tile in the sticky bar beside its Total card (#593), a plan on diagnostic units inside a part names its unit in the sticky bar and in the continuous-monitoring card (#594), and every formula heading says \"formula\" or \"formulas\" from the formulas its box shows (#750).",
+      "highlights": [
+        "FIX - Numbers in every browser language (#747): in a browser set to another language, most numbers on the page were printed in that language's format (German 1.775, French 1 775, Arabic-Indic digits) beside numbers printed in English, the tab title lost its numbers, and the JSON Download and the automation interface read the printed Total interval 1,265 to 2,843 as 1.265 to 2.843. Every number is now printed in one format, the same in every browser.",
+        "FIX - Saved values taken from the calculation (#749): the JSON Download, the automation interface used by AI assistants, the tab title, the Limited-sample budget and the intervals derived from a card's number now take each number and interval from the value the page displays, instead of reading it back from the printed text, so a browser's page translation or number format cannot change a saved value.",
+        "FIX - Operating-point summary in the Download (#749): the Download and the automation interface listed 10 of the 15 metric cards of the operating-point summary; balanced accuracy, PPV, NPV, F1 and MCC are now included, each with the value its card shows and its interval.",
+        "FIX - Sticky Total tile of a reader study of a correlation-type outcome (#593): an Assistive study of the difference in mean signed error or of a Pearson correlation, and the Hybrid correlation workflow, show their own Total card, but the sticky bar hid its Total tile; the tile is now shown with the card's label, value and interval (for example 142 cases in an Assistive study of the difference in mean signed error).",
+        "FIX - Units inside a part in the sticky bar and the monitoring card (#594): with a diagnostic unit inside a part (for example 25 objects per part), the sticky bar of a reader study or a Hybrid workflow says \"Positive objects\", \"Total objects\" and \"Autonomous-arm objects\", as its cards do, and the continuous-monitoring card counts its run lengths, window and charts in that unit (for example one false alarm per 9,142 objects).",
+        "FIX - Formula headings (#750): the heading above each formula box says \"formula\" or \"formulas\" from the formulas the box shows. The Active formula of a correlation, binned, balanced-accuracy or F1 design read \"Active formula\" above three or more equations, and the monitoring interval's one equation was headed \"Semantic formulas\"."
+      ],
+      "glossary_added": [],
+      "references_added": [],
+      "point_fixes": [
+        "Tests: EA659 (number format in four browser languages), EA660 (the sticky Total tile of a correlation-type reader study), EA661 (saved values after the page's words or number format change; the operating-point records), EA662 (unit words in the sticky bar and the monitoring card) and EA663 (formula headings) are new; EA493 follows the sticky labels of a unit plan."
+      ],
+      "known_followups": [],
+      "test_status": "One full run per build on the final builds (regression and comprehensive suites in parallel, stall watch, at load averages up to about 850 from other applications on the machine): regression 617/632 and comprehensive 107/109 on the readable build, 619/632 and 106/109 on the minified build. Every failure was re-run alone: EA115 and T42-06 await the release tags; EA214 and EA582 had become stale with #749 (one wrote an interval as text without its record, the other passed a text where the page now passes the interval's record) and now do what the page does, 8/8 and 11/11 on each build; on a real design (the Hybrid prognostic prostate preset, 138,146 - unbounded with 19/500 draws unattainable) the sticky copy moves its note to the marker exactly as on 93.38. The others were time-outs or timing checks under load and pass alone (EA118, EA136, EA137, EA145, EA146, EA173, EA178, EA190, EA197, EA200, EA251, EA82 and T67 on the readable build; EA136, EA137, EA145, EA146, EA190, EA200, EA233, EA251, EA517, EA82, T67 and T102 on the minified build). Kernel purity 21/21, 5/5, 10/10 on both builds. New tests EA659 (#747), EA660 (#593), EA661 (#749), EA662 (#594) and EA663 (#750); EA493 re-anchored. The MCP server's tests: 57/57 (npm test in mcp/). Screenshots of every changed element in four views (phone portrait and landscape, tablet, desktop), Standard and Readability: 96 captures, all visible, no page error, no horizontal overflow. REUSE: 15,442 of 15,442 files licensed."
     }
   ],
-  "latest_release_number": 448
+  "latest_release_number": 449
 }

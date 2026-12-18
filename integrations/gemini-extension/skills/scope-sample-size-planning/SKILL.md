@@ -4,8 +4,8 @@ description: Plans the sample size of pathology AI studies with the SCOPE calcul
 license: CC-BY-SA-4.0
 compatibility: Needs the SCOPE MCP server (remote, Streamable HTTP, no sign-in) at https://samplesize.org/scope/mcp, or any copy of it.
 metadata:
-  scope-version: "93.38"
-  scope-release: "448"
+  scope-version: "93.39"
+  scope-release: "449"
   calculator: "https://samplesize.org/scope/"
 ---
 

@@ -4,7 +4,7 @@ A single-page calculator that plans the sample size of pathology artificial-inte
 sets, validation and local verification (FDA-style hypothesis tests and CAP-style precision targets, with an error-free or an
 imperfect reference standard), reader studies of AI assistance, hybrid workflows, prognostic time-to-event models, and periodic or
 continuous performance monitoring. Every result shows its formula with the current values, a 95% planning interval with the method
-that produced it, and a draft sample-size justification with its references. This is SCOPE 93.38 (release 448).
+that produced it, and a draft sample-size justification with its references. This is SCOPE 93.39 (release 449).
 
 ## Use it
 
@@ -48,9 +48,9 @@ what each part checks, how to re-run it and where each published value comes fro
 formula it supports.
 
 The studies were registered and run on release 93.36, the release described in a manuscript submitted for peer review.
-Release 93.38 changes no number the calculator computes: every value of the validation was measured again on 93.38 with the
+Release 93.39 changes no number the calculator computes: every value of the validation was measured again on 93.39 with the
 registered scripts and equals the value that the frozen 93.36 release gives.
-[`validation/logs/reproduction-93.38.md`](validation/logs/reproduction-93.38.md) records each run and its result. It also names
+[`validation/logs/reproduction-93.39.md`](validation/logs/reproduction-93.39.md) records each run and its result. It also names
 the few values of the 93.36 package that had been read on an intermediate build of 93.36, before its final fixes,
 and that were measured again: one design of the submitted supplement (study q, design q2b: 381 cases per bin there, 377 in the
 frozen release, the smallest count whose exact power reaches 0.80, as an independent exact computation confirms) and 50 of the

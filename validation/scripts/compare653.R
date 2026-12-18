@@ -5,11 +5,11 @@
 suppressMessages({ library(jsonlite); library(pROC); library(mvtnorm) })
 D <- 'validation'
 S <- fromJSON(file.path(D, 'results/scope653.json'), simplifyVector = FALSE)[['pathology-ai-sample-size-calculator.html']]
-MF <- 'validation/freeze/manifest-v93.380.tsv'
+MF <- 'validation/freeze/manifest-v93.390.tsv'
 if (file.exists(MF)) {   # the development repository: the run is the frozen build
   M <- read.delim(MF, header = FALSE, comment.char = '#', colClasses = 'character')
-  stopifnot(identical(S$version, '93.380'), identical(S$sha256, M$V1[M$V3 == 'pathology-ai-sample-size-calculator.html']))
-} else stopifnot(identical(S$version, '93.380'))   # a public copy: its readable calculator is the stripped copy, which the export checks (#715)
+  stopifnot(identical(S$version, '93.390'), identical(S$sha256, M$V1[M$V3 == 'pathology-ai-sample-size-calculator.html']))
+} else stopifnot(identical(S$version, '93.390'))   # a public copy: its readable calculator is the stripped copy, which the export checks (#715)
 num <- function(x) if (is.null(x)) NA_real_ else if (is.character(x)) as.numeric(x) else x
 # ======================= Section 1: iMRMC =======================
 im <- read.csv(file.path(D, 'results/imrmc-designs.csv'))

@@ -23,6 +23,10 @@ The scripts that read SCOPE drive the two calculator files of the repository roo
 | `results-93.38/code-verification.csv` | result |
 | `results-93.38/scope-ap-interval.json` | result |
 | `results-93.38/scope-values.json` | result |
+| `results-93.39/README.md` | result |
+| `results-93.39/code-verification.csv` | result |
+| `results-93.39/scope-ap-interval.json` | result |
+| `results-93.39/scope-values.json` | result |
 | `results/auprc-cap-range.csv` | result |
 | `results/auroc-wald-check-proc.csv` | result |
 | `results/ba-enumeration.csv` | result |

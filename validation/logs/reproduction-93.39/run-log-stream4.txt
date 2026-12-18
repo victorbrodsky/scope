@@ -1,0 +1,42 @@
+2026-12-17 06:27:49 START L3-browser653 | load 14.60 7.64 6.70 | cmd: nice -n 10 node development-notes/publication-93.39/scripts/browser653.js
+2026-12-17 06:27:58 END   L3-browser653 | exit 0 | 9 s | load 19.02 8.86 7.15
+2026-12-17 06:27:58 START L1-browser9334 | load 19.02 8.86 7.15 | cmd: nice -n 10 node development-notes/publication-93.39/scripts/browser9334.js
+2026-12-17 06:28:25 END   L1-browser9334 | exit 0 | 27 s | load 23.49 10.62 7.82
+2026-12-17 06:28:25 START L1-browser9334b | load 23.49 10.62 7.82 | cmd: nice -n 10 node development-notes/publication-93.39/scripts/browser9334b.js
+2026-12-17 06:29:09 END   L1-browser9334b | exit 0 | 44 s | load 34.59 15.29 9.68
+2026-12-17 06:29:09 START L1-browser9334c | load 34.59 15.29 9.68 | cmd: nice -n 10 node development-notes/publication-93.39/scripts/browser9334c.js
+2026-12-17 06:29:49 END   L1-browser9334c | exit 0 | 40 s | load 39.61 18.90 11.26
+2026-12-17 06:29:49 START L1-estimator | load 39.61 18.90 11.26 | cmd: nice -n 10 node development-notes/publication-93.39/scripts/estimator.js
+2026-12-17 06:29:59 END   L1-estimator | exit 0 | 10 s | load 39.29 19.52 11.57
+2026-12-17 06:29:59 START k-values | load 39.29 19.52 11.57 | cmd: nice -n 10 node development-notes/publication-93.39/validation/k-clustered-units/scripts/scope_values.js pathology-ai-sample-size-calculator.html index.html
+2026-12-17 06:36:36 END   k-values | exit 0 | 397 s | load 62.38 46.21 27.16
+2026-12-17 06:36:36 START k-read-plans | load 62.38 46.21 27.16 | cmd: nice -n 10 node development-notes/publication-93.39/validation/k-clustered-units/followup-566/read_plans.js pathology-ai-sample-size-calculator.html development-notes/publication-93.39/validation/k-clustered-units/followup-566/plans-after.json
+2026-12-17 06:50:06 END   k-read-plans | exit 0 | 810 s | load 70.90 58.34 45.13
+2026-12-17 06:50:06 START b-page-min | load 70.90 58.34 45.13 | cmd: nice -n 10 node development-notes/publication-93.39/validation/b-reader-study-simulation/scripts/b_scope_page.js index.html development-notes/publication-93.39/validation/b-reader-study-simulation/results/page-plans-input.json development-notes/publication-93.39/validation/b-reader-study-simulation/results/scope-page-plans-min.json
+2026-12-17 06:55:41 END   b-page-min | exit 0 | 335 s | load 56.78 60.37 50.38
+2026-12-17 06:55:41 START b-page-src | load 56.78 60.37 50.38 | cmd: nice -n 10 node development-notes/publication-93.39/validation/b-reader-study-simulation/scripts/b_scope_page.js pathology-ai-sample-size-calculator.html development-notes/publication-93.39/validation/b-reader-study-simulation/results/page-plans-input.json development-notes/publication-93.39/validation/b-reader-study-simulation/results/scope-page-plans-src.json
+2026-12-17 07:01:32 END   b-page-src | exit 0 | 351 s | load 51.56 57.34 52.52
+2026-12-17 07:01:32 START b-predict-cells-min | load 51.56 57.34 52.52 | cmd: nice -n 10 node development-notes/publication-93.39/validation/b-reader-study-simulation/scripts/b_scope_predict.js index.html b-in-cells-min.json development-notes/publication-93.39/validation/b-reader-study-simulation/results/scope-function-level-cells-min.json
+2026-12-17 07:01:38 END   b-predict-cells-min | exit 0 | 6 s | load 54.88 57.93 52.75
+2026-12-17 07:01:38 START b-predict-cells-src | load 54.88 57.93 52.75 | cmd: nice -n 10 node development-notes/publication-93.39/validation/b-reader-study-simulation/scripts/b_scope_predict.js pathology-ai-sample-size-calculator.html b-in-cells-src.json development-notes/publication-93.39/validation/b-reader-study-simulation/results/scope-function-level-cells-src.json
+2026-12-17 07:01:44 END   b-predict-cells-src | exit 0 | 6 s | load 53.13 57.52 52.64
+2026-12-17 07:01:44 START b-predict-solve-min | load 53.13 57.52 52.64 | cmd: nice -n 10 node development-notes/publication-93.39/validation/b-reader-study-simulation/scripts/b_scope_predict.js index.html b-in-solve-min.json development-notes/publication-93.39/validation/b-reader-study-simulation/results/scope-function-level-solve-min.json
+2026-12-17 07:01:55 END   b-predict-solve-min | exit 0 | 11 s | load 57.11 58.20 52.93
+2026-12-17 07:01:55 START q-values-src | load 57.11 58.20 52.93 | cmd: nice -n 10 node development-notes/publication-93.39/validation/q-remaining-pathways/scope_values.js pathology-ai-sample-size-calculator.html
+2026-12-17 07:15:22 END   q-values-src | exit 0 | 807 s | load 60.47 61.22 58.92
+2026-12-17 07:15:22 START q-values-min | load 60.47 61.22 58.92 | cmd: nice -n 10 node development-notes/publication-93.39/validation/q-remaining-pathways/scope_values.js index.html - scope-values-minified.json
+2026-12-17 07:26:12 END   q-values-min | exit 0 | 650 s | load 32.06 43.57 50.71
+2026-12-17 07:26:12 START q-functions | load 32.06 43.57 50.71 | cmd: nice -n 10 node development-notes/publication-93.39/validation/q-remaining-pathways/scope_functions.js
+2026-12-17 07:26:33 END   q-functions | exit 0 | 21 s | load 30.10 42.44 50.14
+2026-12-17 07:26:33 START q-hybid-src | load 30.10 42.44 50.14 | cmd: nice -n 10 node development-notes/publication-93.39/validation/q-remaining-pathways/hybrid_identities.js pathology-ai-sample-size-calculator.html
+2026-12-17 08:31:14 END   q-hybid-src | exit 0 | 3881 s | load 231.59 152.90 116.71
+2026-12-17 08:31:14 START q-hybid-min | load 231.59 152.90 116.71 | cmd: nice -n 10 node development-notes/publication-93.39/validation/q-remaining-pathways/hybrid_identities.js index.html hybrid-identities-minified.csv
+2026-12-17 09:36:14 END   q-hybid-min | exit 0 | 3900 s | load 19.48 20.51 45.06
+2026-12-17 09:36:14 START q-hybprog-src | load 19.48 20.51 45.06 | cmd: nice -n 10 node development-notes/publication-93.39/validation/q-remaining-pathways/hybrid_prognostic_corrections.js pathology-ai-sample-size-calculator.html
+2026-12-17 09:40:02 END   q-hybprog-src | exit 0 | 228 s | load 16.76 19.61 38.87
+2026-12-17 09:40:02 START q-hybprog-min | load 16.76 19.61 38.87 | cmd: nice -n 10 node development-notes/publication-93.39/validation/q-remaining-pathways/hybrid_prognostic_corrections.js index.html hybrid-prognostic-corrections-minified.csv
+2026-12-17 09:43:27 END   q-hybprog-min | exit 0 | 205 s | load 6.92 13.74 32.27
+2026-12-17 09:43:27 START q-compare-builds | load 6.92 13.74 32.27 | cmd: python3 development-notes/publication-93.39/validation/q-remaining-pathways/compare_builds.py
+2026-12-17 09:43:27 END   q-compare-builds | exit 0 | 0 s | load 6.92 13.74 32.27
+2026-12-17 09:43:27 START L2-binned-nested | load 6.92 13.74 32.27 | cmd: B=200 nice -n 10 node development-notes/publication-93.39/scripts/v9332_binned_nested_sim.js
+2026-12-17 09:44:04 END   L2-binned-nested | exit 0 | 37 s | load 5.88 12.71 31.15

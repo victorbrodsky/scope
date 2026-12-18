@@ -31,6 +31,15 @@ The scripts that read SCOPE drive the two calculator files of the repository roo
 | `results-93.38/scope-functions.json` | result |
 | `results-93.38/scope-values-minified.json` | result |
 | `results-93.38/scope-values.json` | result |
+| `results-93.39/README.md` | result |
+| `results-93.39/build-comparison.csv` | result |
+| `results-93.39/hybrid-identities-minified.csv` | result |
+| `results-93.39/hybrid-identities.csv` | result |
+| `results-93.39/hybrid-prognostic-corrections-minified.csv` | result |
+| `results-93.39/hybrid-prognostic-corrections.csv` | result |
+| `results-93.39/scope-functions.json` | result |
+| `results-93.39/scope-values-minified.json` | result |
+| `results-93.39/scope-values.json` | result |
 | `results/R-session-part-1-2.txt` | the R session of the run |
 | `results/R-session-part-10.txt` | the R session of the run |
 | `results/R-session-part-3.txt` | the R session of the run |
