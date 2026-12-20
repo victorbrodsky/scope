@@ -17,6 +17,7 @@ the calculator is at https://samplesize.org/scope/ and its MCP endpoint at https
 | `https://example.com/scope/mcp/chatgpt` | the same server, with the view metadata ChatGPT expects | Cloud Run (Hosting rewrite of `/scope/mcp/**`) |
 | `https://example.com/scope/healthz`, `/.well-known/openai-apps-challenge` | health; the ChatGPT domain challenge (env `OPENAI_APPS_CHALLENGE`) | Cloud Run |
 | `https://example.com/healthz` | not the health check: Google's front end, in front of Firebase Hosting and Cloud Run alike, answers the exact path `/healthz` with its own 404 before the site's rules are read, so the health check lives at the base path; `/healthz/` (with the slash) is a 301 to it | Google's front end |
+| any other address the site does not serve (for example `https://example.com/scope/nope`) | the site's own page for a missing address, with status 404 (`404.html` at the hosting root, written at each deployment by `scripts/site_404.mjs` from `deploy/site/404.html`, #756): English, with links to the calculator and the manual and a visible 10-second countdown that opens the calculator, with a button that stops it; a page whose table carries the site's languages speaks the language that the address names (`<base>/<code>/...`) and links to that language's pages where they are published. Misses under `/scope/mcp/` are the server's (plain text) | Firebase Hosting |
 
 The calculator files are taken at deploy time (`scripts/prepare_static.mjs`) from **the public repository's tree of the release**
 (`--public DIR`: its clone at the release tag, such as `~/Agent/scope`, or the folder `make_public_repo.py build` wrote), so that the site
@@ -32,7 +33,7 @@ and the owner's own card (#714). A page that names a file of its own site (its `
 image, icons, manifest or canonical address) needs that file on these lists: `prepare_static.mjs` stops with an error when a staged page
 names one it did not stage, or one whose type or size differs from what the page's tags declare (`scripts/site_refs.mjs --staged`). The
 share image of 93.36 was named at `https://samplesize.org/scope/scope-homepage-og.png` and was not on the list: link previews showed no
-picture until it was added (2026-12-05). The calculator of 93.36 and later carries `window.SCOPE_API`; for an older
+picture until it was added (2026-12-05). The calculator and the manual link the site's icon files (`icons/`) only on the site: `prepare_static.mjs` writes their five links right after the inline icon of every page it stages that carries it (`src/site_icons.mjs`), so that a copy of the repository or of the archive never asks the site for them (#775); `version.json` names the SHA-256 of the release's files, which the MCP server's version check compares without those links, and `site_refs.mjs --require-icons` (staged and live) stops on a served page without them. The calculator of 93.36 and later carries `window.SCOPE_API`; for an older
 build, `prepare_static.mjs` patches the staged copy when it is given a page patcher (`--patcher`). No `X-Frame-Options` header and no `frame-ancestors` policy is set anywhere, so assistants can show the
 calculator in their chat. The catalog (glossary, references, manual, release notes) is built inside the image by the Dockerfile
 (`node scripts/build_catalog.mjs`), not by the staging step.
@@ -159,6 +160,12 @@ are written from the domain and the staged pages, so they cannot go stale. After
   to be listed without its content.
 - **A mirror gets no sitemap.** On a test deployment on `*.web.app`, or any site whose pages name another site as canonical, the
   sitemap is left out and `robots.txt` names none.
+- **A missing address answers 404** with the site's own page (`404.html`, #756), never with a redirect or a 200, so search engines drop it (a redirect of every
+  missing address to the calculator would be a "soft 404"). Its countdown to the calculator runs in a visitor's browser only (not for a
+  crawler, which does not render a 404 page anyway) and can be stopped. `site_index.mjs --live` checks three missing addresses. The page
+  carries no analytics; a snippet added later goes on its line `<!-- scope-404:analytics -->` (after the page's first script), reads
+  `window.__scope404` (`code` and `lang`: the page's language; `path`: the requested path, without query or fragment; `target`;
+  `hold(promise)`: the automatic opening waits for it, at most 1.5 s) and the events `scope404:ready`, `scope404:stay` and `scope404:open`.
 
 In Google Search Console, add the domain as a **Domain** property (verified by one TXT record at the DNS host), then submit
 `https://<domain>/sitemap.xml` under Sitemaps. Bing Webmaster Tools can import the property from Search Console.

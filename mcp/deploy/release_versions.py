@@ -102,6 +102,32 @@ def sha256(data):
     return hashlib.sha256(data).hexdigest()
 
 
+# #775 (scope-fix:site-icons): the deployment writes the links to the site's icon files right after the inline icon of the pages it serves
+# (mcp/src/site_icons.mjs, as #690 had written them into the pages); the release's files do not carry them
+SITE_ICON_TAGS = ['<link rel="icon" type="image/png" sizes="96x96" href="%sicons/favicon-96x96.png">',
+                  '<link rel="icon" type="image/svg+xml" href="%sicons/favicon.svg">',
+                  '<link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href="%sicons/favicon.ico">',
+                  '<link rel="apple-touch-icon" sizes="180x180" href="%sicons/apple-touch-icon.png">',
+                  '<link rel="manifest" href="%sicons/site.webmanifest">']
+INLINE_ICON = re.compile(rb'<link rel="icon" type="image/svg\+xml" href="data:image/svg\+xml;utf8,<svg [^"]*">')
+
+
+def without_site_icons(body, sites=(SITE + '/scope/',)):
+    """A served page without the five links that the deployment writes right after its inline icon (#775); any other body as it is."""
+    ends = [i for i in (body.find(b'</head>'), body.find(b'<body')) if i >= 0]
+    found = list(INLINE_ICON.finditer(body, 0, min(ends) if ends else len(body)))
+    if len(found) != 1:
+        return body
+    at = found[0].end()
+    for site in sites:
+        base = site if site.endswith('/') else site + '/'
+        for sep in ('\n', ''):
+            block = ''.join(sep + t % base for t in SITE_ICON_TAGS).encode('ascii')
+            if body.startswith(block, at):
+                return body[:at] + body[at + len(block):]
+    return body
+
+
 def git_blob(data):
     return hashlib.sha1(b'blob %d\0' % len(data) + data).hexdigest()
 
@@ -338,14 +364,17 @@ def cmd_archive(a):
             shutil.copyfile(os.path.join(t, f['source']), p)
         live = None
         if a.compare_live:
-            live = {'site': a.compare_live, 'identical': [], 'differs': [], 'missing': []}
+            live = {'site': a.compare_live, 'identical': [], 'icon_links': [], 'differs': [], 'missing': []}
             for f in files:
                 try:
                     st, _, body = fetch(a.compare_live.rstrip('/') + '/' + f['path'], tries=2)
                     if st != 200:
                         live['missing'].append(f['path'])
                     else:
-                        (live['identical'] if sha256(body) == f['sha256'] else live['differs']).append(f['path'])
+                        # #775 (scope-fix:site-icons): the site's page carries the links to its icons, which the release's file does not
+                        same = sha256(body) == f['sha256']
+                        apart = not same and sha256(without_site_icons(body, (a.compare_live, SITE + '/scope/'))) == f['sha256']
+                        (live['identical'] if same else live['icon_links'] if apart else live['differs']).append(f['path'])
                 except Exception:  # noqa: BLE001
                     live['missing'].append(f['path'])
         zen = check_zenodo(a, a.version, files, tmp)
@@ -359,6 +388,8 @@ def cmd_archive(a):
         if live:
             man['compared_with_live_site'] = {'site': live['site'], 'identical': len(live['identical']),
                                               'differs': live['differs'], 'not_served': live['missing']}
+            if live['icon_links']:   # #775
+                man['compared_with_live_site']['identical_apart_from_site_icon_links'] = live['icon_links']
         man['compared_with_zenodo'] = zen
         os.makedirs(os.path.dirname(man_p), exist_ok=True)
         with open(man_p, 'w', encoding='utf-8') as fh:
@@ -367,8 +398,8 @@ def cmd_archive(a):
         print('legacy/scope/%s: %d files, %.1f MB, bit-identical to %s at %s (commit %s; every git blob id checked)'
               % (folder, len(files), man['total_bytes'] / 1e6, a.public, ref, commit[:10]))
         if live:
-            print('compared with %s: %d identical, %d differ %s, %d not served there' % (live['site'], len(live['identical']), len(live['differs']),
-                                                                                        live['differs'][:6], len(live['missing'])))
+            print('compared with %s: %d identical, %d identical apart from the links to the site\'s icons (#775) %s, %d differ %s, %d not served there'
+                  % (live['site'], len(live['identical']), len(live['icon_links']), live['icon_links'], len(live['differs']), live['differs'][:6], len(live['missing'])))
         if zen.get('checked'):
             print('compared with Zenodo%s (%s): %d identical, %d differ %s, %d not in the record'
                   % ((' record %s, DOI %s' % (zen['record'], zen['doi'])) if zen.get('record') else '', zen['source'],

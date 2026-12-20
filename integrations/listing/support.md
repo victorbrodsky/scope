@@ -3,7 +3,6 @@
 ## Get help
 
 - Questions, bugs and requests: https://github.com/victorbrodsky/scope/issues
-- Email: victorbrodsky@gmail.com
 - Connection guide for every assistant: https://github.com/victorbrodsky/scope/blob/main/integrations/README.md
 - The calculator: https://samplesize.org/scope/; its manual: https://samplesize.org/scope/manual/
 

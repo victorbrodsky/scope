@@ -14,12 +14,17 @@
 // Then it checks (scripts/site_refs.mjs) that every address the staged pages name on their own site (the share image, the icons, the
 // manifest, the canonical address) is a staged file of the declared type and size, and stops with an error if one is not: a file the
 // site does not serve breaks link previews without any other sign. A new file that a page names goes on the lists above.
+// #775 (scope-fix:site-icons): the calculator and the manual link the site's icon files only where the site serves them. After the
+// check above, every staged page that carries the calculator's inline icon gets their five links right after it (src/site_icons.mjs,
+// at the site address the pages name), and every address is checked again, the links required. version.json names the SHA-256 of
+// the release's files, without those links (the MCP server's version check hashes its page the same way).
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { checkStaged } from './site_refs.mjs';
+import { stageSiteIcons, stripSiteIcons, DEFAULT_SITE } from '../src/site_icons.mjs';   // #775 (scope-fix:site-icons)
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 // the set of files git tracks in a checkout (paths with '/'), or null for a folder that is not a git checkout
@@ -98,7 +103,10 @@ export function prepareStatic({ repo, out, assets = null, patcher = null, log = 
     const m = /^(\d+)\.(\d\d)/.exec(version);
     // #699: the SHA-256 of the two builds, so that a server (the MCP version check) can tell a modified copy of the same version
     const sha = {};
-    for (const f of ['index.html', 'pathology-ai-sample-size-calculator.html']) if (fs.existsSync(path.join(out, f))) sha[f] = crypto.createHash('sha256').update(fs.readFileSync(path.join(out, f))).digest('hex');
+    // #775 (scope-fix:site-icons): of each build as the release holds it, without the links to the site's icons that the staging writes
+    // below (written before them; an earlier build that wrote them itself right after its inline icon is hashed without them too, as
+    // the MCP server hashes it); read as latin1, which keeps every byte
+    for (const f of ['index.html', 'pathology-ai-sample-size-calculator.html']) if (fs.existsSync(path.join(out, f))) sha[f] = crypto.createHash('sha256').update(Buffer.from(stripSiteIcons(fs.readFileSync(path.join(out, f), 'latin1'), url || DEFAULT_SITE), 'latin1')).digest('hex');
     fs.writeFileSync(path.join(out, 'version.json'), JSON.stringify({ version: m[1] + '.' + m[2], scope_version: version, release_number: rel.release_number ?? null,
       released_at_utc: rel.released_at_utc ?? null, url, sha256: sha }) + '\n');
   }
@@ -131,6 +139,13 @@ export function prepareStatic({ repo, out, assets = null, patcher = null, log = 
   // every address a staged page names on its own site must be a staged file (the share image of 93.36 was named and not staged)
   const refs = checkStaged({ dir: out, log });
   if (refs.problems.length) throw new Error('a page names a file of its own site that is not staged:\n  ' + refs.problems.join('\n  '));
+  // #775 (scope-fix:site-icons): the links to the site's icon files, written now into every staged page that carries the calculator's
+  // inline icon (the calculator, its readable copy, the manual and any page staged above), at the site address the pages name; then
+  // every address is checked again, the links required (a staged page with the inline icon and without them stops the staging)
+  const icons = stageSiteIcons({ dir: out, site: refs.site, log });
+  const withIcons = checkStaged({ dir: out, log, icons: true });
+  if (withIcons.problems.length) throw new Error('a staged page lacks the links to the site\'s icons, or names a file of its own site that is not staged:\n  ' + withIcons.problems.join('\n  '));
+  Object.assign(refs, withIcons, { icons });
   return { out, missing, refs, differs, version, cards };
 }
 

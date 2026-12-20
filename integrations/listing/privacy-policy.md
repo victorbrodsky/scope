@@ -85,4 +85,4 @@ We will post any change to this policy on this page and update the date at the t
 
 ## Contact
 
-Questions about this policy: victorbrodsky@gmail.com. Support: https://github.com/victorbrodsky/scope/issues.
+Questions about this policy and support: https://github.com/victorbrodsky/scope/issues.

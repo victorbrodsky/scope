@@ -10,6 +10,7 @@
 // modified or unknown (#711: the server could not confirm that it is current; wrapHandler in tools.mjs). Nothing is ever stored.
 import fs from 'node:fs';
 import crypto from 'node:crypto';
+import { stripSiteIcons, siteOf } from './site_icons.mjs';   // #775 (scope-fix:site-icons)
 
 export const VERSION_URL = 'https://samplesize.org/scope/version.json';
 export const SITE_URL = 'https://samplesize.org/scope/';
@@ -45,7 +46,14 @@ export class VersionCheck {
   stop() { if (this.timer) clearInterval(this.timer); this.timer = null; }
 
   sha256() {
-    try { return this.indexPath ? crypto.createHash('sha256').update(fs.readFileSync(this.indexPath)).digest('hex') : null; } catch (e) { return null; }
+    // #775 (scope-fix:site-icons): the page as the release holds it, without the links to the site's icons that the deployment writes
+    // after its inline icon (prepare_static.mjs): a server of the site's own staging and one that serves the repository's file both
+    // compare the release's bytes with version.json (read as latin1, which keeps every byte)
+    try {
+      if (!this.indexPath) return null;
+      const t = fs.readFileSync(this.indexPath, 'latin1');
+      return crypto.createHash('sha256').update(Buffer.from(stripSiteIcons(t, siteOf(t) || undefined), 'latin1')).digest('hex');
+    } catch (e) { return null; }
   }
 
   async once() {

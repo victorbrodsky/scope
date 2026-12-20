@@ -98,7 +98,7 @@ for src, dst, title in PAGES:
             '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
             '<title>%s</title>\n<meta name="description" content="%s for the SCOPE MCP server and its assistant integrations.">\n'
             '<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,%s">\n'
-            '<style>\n%s\n</style>\n</head>\n<body>\n<main>\n%s\n<footer>SCOPE: <a href="{{PUBLIC_BASE_URL}}">{{PUBLIC_BASE_URL}}</a>. This page is released under CC BY-SA 4.0.'
+            '<style>\n%s\n</style>\n</head>\n<body>\n<main>\n%s\n<footer>SCOPE: <a href="https://samplesize.org/scope/">https://samplesize.org/scope/</a>. This page is released under CC BY-SA 4.0.'
             '</footer>\n</main>\n</body>\n</html>\n') % (
         html.escape(title), html.escape(h1 or title),
         "%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15.5' fill='%236B1E2A'/%3E"

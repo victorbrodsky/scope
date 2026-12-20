@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // robots.txt and sitemap.xml at the root of the staged hosting folder (#722). deploy/deploy-gcloud.sh writes them at each deployment
 // from the domain and the pages it staged, so neither can go stale.
+// It also writes the site's page for a missing address, 404.html, at the same root (scripts/site_404.mjs, #756), and checks it with --live.
 //   node scripts/site_index.mjs --pub <hosting public folder> --site https://<domain> [--base /scope] [--repo <tree the pages come from>]
 //   node scripts/site_index.mjs --live https://<domain> --pub <the same staged folder>      (after the deployment)
 //
@@ -24,6 +25,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { writeNotFoundPage, checkNotFoundLive } from './site_404.mjs';   // #756: the 404 page at the hosting root
 
 const arg = (name, dflt = null) => { const i = process.argv.indexOf(name); return i > 0 && i + 1 < process.argv.length ? process.argv[i + 1] : dflt; };
 const trimSlash = (s) => String(s || '').replace(/\/+$/, '');
@@ -179,8 +181,11 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   try {
     if (arg('--live')) {
       const problems = await checkLive({ site: arg('--live'), pub: arg('--pub') || '.' });
+      // #756: a missing address answers 404 with the staged page (when the deployment staged one)
+      if (fs.existsSync(path.join(arg('--pub') || '.', '404.html'))) problems.push(...await checkNotFoundLive({ site: arg('--live'), pub: arg('--pub') || '.' }));
       process.exit(problems.length ? 1 : 0);
     }
     writeSiteIndex({ pub: arg('--pub') || '.', site: arg('--site'), base: arg('--base', ''), repo: arg('--repo', null) });
+    writeNotFoundPage({ pub: arg('--pub') || '.', base: arg('--base', '') });   // #756: the countdown from SCOPE_404_SECONDS (default 10, 0 = none)
   } catch (e) { process.stderr.write('site_index failed: ' + e.message + '\n'); process.exit(1); }
 }

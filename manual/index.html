@@ -2,6 +2,16 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>/* scope-fix:file-manual-probe (#774): a calculator opened as a file finds this manual by loading it in a hidden sandboxed frame with
+   #scope-lang-probe=<nonce>; this page answers with its kind and language and stops loading at once, so nothing else of it runs there.
+   The protocol of the language selector's frames: when the selector's own responder (script#scope-lang-probe) is above, it has answered. */
+(function () {
+  var m = /^#scope-lang-probe=([A-Za-z0-9]{8,40})$/.exec(location.hash || '');
+  if (!m || location.protocol !== 'file:' || window.parent === window || document.getElementById('scope-lang-probe')) return;
+  try { window.parent.postMessage({ scopeLangProbe: m[1], kind: 'manual', lang: document.documentElement.getAttribute('lang') || '' }, '*'); } catch (e) { /* no parent to answer */ }
+  try { window.stop(); } catch (e) { /* already stopped */ }
+})();
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>S.C.O.P.E. User Manual</title>
 <meta name="description" content="The user manual of S.C.O.P.E., the sample-size calculator for artificial intelligence in pathology: the study designs, every input, how the numbers are calculated, the intervals, the results, saving and sharing a plan, and the references.">
@@ -26,14 +36,12 @@
 <meta name="twitter:image" content="https://samplesize.org/scope/og/093.39-manual.png">
 <meta name="twitter:image:alt" content="S.C.O.P.E.: every sample size, explained. AI sample-size calculator manual. Bold white type on a blue background with a tiled exclamation-mark motif.">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15.5' fill='%236B1E2A'/><circle cx='16' cy='16' r='15.5' fill='none' stroke='%23F5E5C8' stroke-width='0.6' opacity='0.5'/><ellipse cx='14.5' cy='15.5' rx='9.2' ry='8.4' fill='%23F5E0E5' transform='rotate(-12 14.5 15.5)'/><ellipse cx='14.5' cy='15.5' rx='9.2' ry='8.4' fill='none' stroke='%237A3A45' stroke-width='0.5' opacity='0.55' transform='rotate(-12 14.5 15.5)'/><ellipse cx='12.5' cy='14' rx='4.5' ry='3.9' fill='%234A1820' transform='rotate(-12 12.5 14)'/><circle cx='11.5' cy='13.2' r='1.3' fill='%23D9A77A'/><circle cx='13.3' cy='14.6' r='0.7' fill='%23E8C898' opacity='0.8'/></svg>">
-<!-- #690: the icon files of the site (icons/, made by development-notes/site-assets/make_site_assets.py) for search
-     results, home screens and apps, at absolute addresses as the share image; the inline icon stays for a saved copy
-     opened offline. -->
-<link rel="icon" type="image/png" sizes="96x96" href="https://samplesize.org/scope/icons/favicon-96x96.png">
-<link rel="icon" type="image/svg+xml" href="https://samplesize.org/scope/icons/favicon.svg">
-<link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href="https://samplesize.org/scope/icons/favicon.ico">
-<link rel="apple-touch-icon" sizes="180x180" href="https://samplesize.org/scope/icons/apple-touch-icon.png">
-<link rel="manifest" href="https://samplesize.org/scope/icons/site.webmanifest">
+<!-- scope-fix:site-icons (#775): the site's icon files (icons/, made by development-notes/site-assets/make_site_assets.py: a 96 px
+     PNG for search results, the SVG, the ICO, the 180 px touch icon for home screens and the web app manifest) are linked only by the
+     pages the site serves. The deployment (mcp/scripts/prepare_static.mjs with mcp/src/site_icons.mjs) writes their five links, at
+     absolute addresses as the share image, right after the inline icon above. This file names none of them, so a copy of it (a
+     download of the repository, the archive, a page saved alone, the GitHub Pages mirror) never asks the site for them; the inline
+     icon is its icon, online and offline. -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -151,13 +159,14 @@
   You pick a few study-design options (what the AI does, what it predicts, where you are in its lifecycle, and how you will sample cases), you adjust a handful of numbers (target performance, error rates, prevalences), and the calculator returns a model-based planning cohort, with a planning uncertainty interval, a plain-language methods paragraph you can paste into a protocol, and a full audit trail of how it got there.
 </div>
 
+<!-- scope-fix:manual-toc: the links of sections 4, 7 and 9 close before their sub-lists -->
 <nav class="toc" aria-label="Table of contents">
   <h2>Contents</h2>
   <ol>
     <li><a href="#what">1. What the calculator is</a></li>
     <li><a href="#audiences">2. How to read this manual (a guide for each kind of reader)</a></li>
     <li><a href="#quickstart">3. Quick start: your first calculation in five minutes</a></li>
-    <li><a href="#design">4. Study design: the five decisions
+    <li><a href="#design">4. Study design: the five decisions</a>
       <ol>
         <li><a href="#mode">4.1 Mode: autonomous, assistive, or hybrid</a></li>
         <li><a href="#outcome">4.2 Task type: what the AI predicts</a></li>
@@ -167,7 +176,7 @@
       </ol></li>
     <li><a href="#inputs">5. Input parameters, grouped, with when-to-change guidance</a></li>
     <li><a href="#composition">6. Composition panels: classes, risk strata, routing, and per-stratum scope</a></li>
-    <li><a href="#methods">7. How the numbers are calculated (methods, formulas, order, justifications)
+    <li><a href="#methods">7. How the numbers are calculated (methods, formulas, order, justifications)</a>
       <ol>
         <li><a href="#m-order">7.1 The order of operations</a></li>
         <li><a href="#m-binom">7.2 Single-arm proportion claims (Wilson, Wald, Clopper-Pearson)</a></li>
@@ -186,7 +195,7 @@
         <li><a href="#ci-attrition">8.2 Reader attrition</a></li>
         <li><a href="#ci-training">8.3 Training priors</a></li>
       </ol></li>
-    <li><a href="#results">9. Reading the results
+    <li><a href="#results">9. Reading the results</a>
       <ol>
         <li><a href="#r-cards">9.1 Number cards and the sticky bar</a></li>
         <li><a href="#r-formula">9.2 Active formula and semantic formula</a></li>
@@ -213,7 +222,7 @@
 <ul>
   <li><strong>Published methods and calculator-specific planning choices are distinguished.</strong> Sizing formulas link to their methodological sources (for example Riley 2022 for the calibration precision criteria of prognostic external validation, or Obuchowski-Rockette 1995 for reader studies), and those sources are linked in the References section (<a href="#refs">section 14</a>) and in tooltips inside the app. Every in-text citation in the app is a clickable "Author Year" link to the same work the References section lists, and every reference with a DOI, PubMed or arXiv number is checked against its registry record. The conventions the calculator adds (minimum-case floors, the per-stratum events floor, the learning-curve constants and training modifiers, the uncertainty-interval priors and the cadence limits) are marked as SCOPE planning choices wherever they appear.</li>
   <li><strong>It shows its work.</strong> For every result it displays the live "Active formula", a typeset "semantic formula", and a "semantic formula with current values" that plugs your numbers in and reconciles to the number on the card. It also writes a draft sample-size justification paragraph, for statistical review, that you can paste into a protocol.</li>
-  <li><strong>One self-contained file, no server-side code, no calculator-side analytics.</strong> The entire application (interface, math, preset library, glossary, and the full bibliography) is a single HTML file. Calculations run in your browser, on the main thread or in a local Web Worker, and work offline. When online, the page requests no fonts from other servers (its fonts (Cormorant Garamond, Manrope and JetBrains Mono, under the SIL Open Font License 1.1) are part of the page) and may request its own hosted manual, release-notes and guided-tour files; at https://samplesize.org/scope/ and on its GitHub Pages mirror the page also reads a small file there that names the current version (the same site also answers at its hosting service's own addresses, and reads the file there); a copy opened anywhere else (a saved file, another site) first asks whether to check for a newer version and reads that file only if you agree, and an earlier version kept in the legacy archive does not check (nothing about you or your inputs is sent and nothing is stored; adding <code>?nvc</code> to the address turns the check off). Ordinary calculation inputs are not submitted automatically by the calculator. If you open or share a hosted link that contains encoded inputs, those inputs are included in the URL sent to the hosting service and may be retained in browser history or server logs; review a shared plan before distributing it (<a href="#saveshare">section 10</a>). It is also print-ready, so "Print to PDF" is a complete export.</li>
+  <li><strong>One self-contained file, no server-side code, no calculator-side analytics.</strong> The entire application (interface, math, preset library, glossary, and the full bibliography) is a single HTML file. Calculations run in your browser, on the main thread or in a local Web Worker, and work offline. When online, the page requests no fonts from other servers (its fonts (Cormorant Garamond, Manrope and JetBrains Mono, under the SIL Open Font License 1.1) are part of the page) and may request its own hosted manual, release-notes and guided-tour files (a page on the website, or saved from it, also requests the website&#39;s icons); at https://samplesize.org/scope/ and on its GitHub Pages mirror the page also reads a small file there that names the current version (the same site also answers at its hosting service's own addresses, and reads the file there); a copy opened anywhere else (a saved file, another site) first asks whether to check for a newer version and reads that file only if you agree, and an earlier version kept in the legacy archive does not check (nothing about you or your inputs is sent and nothing is stored; adding <code>?nvc</code> to the address turns the check off). Ordinary calculation inputs are not submitted automatically by the calculator. If you open or share a hosted link that contains encoded inputs, those inputs are included in the URL sent to the hosting service and may be retained in browser history or server logs; review a shared plan before distributing it (<a href="#saveshare">section 10</a>). It is also print-ready, so "Print to PDF" is a complete export.</li>
   <li><strong>A pure calculation core.</strong> All of the arithmetic lives in one function, <code>compute_n_kernel</code>, that never touches the on-screen page: every value it uses, including those read by its helper formulas, comes from an input snapshot taken before it runs. That purity is what lets the same code run hundreds of times, off the main thread, to build honest Monte-Carlo uncertainty intervals by perturbing your inputs (explained in <a href="#ci">section 8</a>).</li>
   <li><strong>It is tested.</strong> The project is tested with a large automated regression suite (more than one hundred tests across two harnesses) plus a comprehensive acceptance battery, run on both the readable source file and the minified build before every release, including a runtime test that feeds the calculation core a frozen input snapshot, changes the page behind its back, and requires identical numbers from the main thread and from the background worker, which is what lets the Web Worker complete the Monte Carlo planning uncertainty interval calculations in the background.</li>
 </ul>
@@ -235,7 +244,7 @@
 
 <h2 id="quickstart">3. Quick start: your first calculation in five minutes</h2>
 <ol>
-  <li><strong>Start from a preset.</strong> Open the preset picker near the top of the page and type a few letters (for example "HER2" or "Gleason" or "prognosis"). Pick one that resembles your study. A preset fills in every field with a starting configuration and shows a citation explaining where its numbers came from (values a source does not give, such as reader-variance components, are marked illustrative). If you prefer, the "Where do I start?" onboarding callout points you to the first control, and its "Show me!" button starts a short narrated <a href="../?tour">tour</a> that walks through the whole page and then puts your own settings back. The tour also runs in a copy of the calculator saved to your computer and opened as a file, when its <code>tour</code> folder is beside the page (a downloaded copy of the repository or the archive has it).</li>
+  <li><strong>Start from a preset.</strong> Open the preset picker near the top of the page and type a few letters (for example "HER2" or "Gleason" or "prognosis"). Pick one that resembles your study. A preset fills in every field with a starting configuration and shows a citation explaining where its numbers came from (values a source does not give, such as reader-variance components, are marked illustrative). If you prefer, the "Where do I start?" onboarding callout points you to the first control, and its "Show me!" button starts a short narrated <a href="../?tour">tour</a> that walks through the whole page and then puts your own settings back. The tour also runs in a copy of the calculator saved to your computer and opened as a file, when its <code>tour</code> folder is beside the page (a downloaded copy of the repository or the archive has it). If its narration cannot be played, for example on a network that blocks audio, the tour says so briefly and goes on without sound.</li>
   <li><strong>Check the five study-design choices</strong> at the top (section 4): mode, task type, phase, statistical style, and sampling. The preset sets these, but confirm they match your real study.</li>
   <li><strong>Adjust the few numbers that matter</strong> (section 5): usually your target performance (for example target sensitivity and specificity, or a target accuracy), the smallest difference you care about (the margin), and the disease prevalence or event rate.</li>
   <li><strong>Read the answer.</strong> The Results section shows the per-class minimum, the total cohort, and (where relevant) approximate patients, events, and patient-years, each with a 95% interval and a small marker that tells you how the interval was computed (section 8).</li>
@@ -308,7 +317,7 @@
 
 <h2 id="inputs">5. Input parameters, grouped, with when-to-change guidance</h2>
 <p>The Input parameters section holds about 190 fields, but any one study shows only the handful that matter for its design. Fields appear and disappear as you change the five study-design choices, so you are never shown a control that does nothing. Here are the groups and when each kind of reader should touch them.</p>
-<p>Every numeric field has a supported range shown beneath it. A value you type outside that range, a blank field, or a zero margin or half-width is kept exactly as you entered it and flagged with an explanation under the field; no sample size, interval or methods text is produced until you correct it. The + and &minus; buttons stop at the field's limits, so one press moves a flagged value to the nearest allowed value.</p>
+<p>Every numeric field has a supported range shown beneath it. A value you type outside that range, a blank field, or a zero margin or half-width is kept exactly as you entered it and flagged with an explanation under the field; no sample size, interval or methods text is produced until you correct it. The + and &minus; buttons stop at the field's limits, so one press moves a flagged value to the nearest allowed value. In a field that takes fractions, a decimal comma typed or pasted is read as the decimal point (0,95 is 0.95), whatever the language of your browser; an entry that could be read two ways, such as 1,775 in a field that accepts both 1775 and 1.775, is flagged until you type the one you mean.</p>
 
 <h4>Performance targets and the margin</h4>
 <ul>
@@ -539,7 +548,7 @@
 <p>For stratified prognostic studies the per-stratum events breakdown (section 6.4) is the single place that reconciles the per-stratum arithmetic to the headline total, including the Monte-Carlo refinement provenance; its alternative equal-events recruitment share, the last (rightmost) column, adds up to 100% and to the same Total. The card for the largest per-stratum events and the delivered-events indicator count the events expected to be observed by the horizon after censoring; the column of events before censoring stays for comparison. It is responsive, stacking into cards on narrow screens.</p>
 
 <h2 id="saveshare">10. Saving, uploading, sharing, and printing</h2>
-<p>Calculations run locally in your browser and work offline; the page has no server-side code. When online it requests no fonts from other servers (its fonts are part of the page) and may request its own hosted manual, release-notes and guided-tour files (the page at https://samplesize.org/scope/, and at its hosting service's own addresses, also reads a small file there that names the current version, and so does an earlier version kept on that site when it is opened outside its notice page, which then tells you when it is outdated; a copy opened anywhere else asks you first, and only then tells you whether a newer version exists), and a hosted share link carries your encoded inputs in the URL it sends to the host (see "What makes it trustworthy" in <a href="#what">section 1</a>).</p>
+<p>Calculations run locally in your browser and work offline; the page has no server-side code. When online it requests no fonts from other servers (its fonts are part of the page) and may request its own hosted manual, release-notes and guided-tour files and, in a page on the website or saved from it, the website&#39;s icons (the page at https://samplesize.org/scope/, and at its hosting service's own addresses, also reads a small file there that names the current version, and so does an earlier version kept on that site when it is opened outside its notice page, which then tells you when it is outdated; a copy opened anywhere else asks you first, and only then tells you whether a newer version exists), and a hosted share link carries your encoded inputs in the URL it sends to the host (see "What makes it trustworthy" in <a href="#what">section 1</a>).</p>
 <ul>
   <li><strong>Download a value set.</strong> One JSON file captures every input (all radios, the about 190 fields, the 50 uncertainty-interval dials and the two simulation-budget fields, the composition and strata tables, and all toggles) and, optionally, every output card, breakdown table, the operating-point summary, and the methods paragraph. Every displayed interval is written as a structured object that records its method (closed-form, Monte-Carlo, or fast-estimate) and its bounds, as the page shows them: an unbounded upper limit is recorded as unbounded, a bound printed with &le; or &ge; keeps that sign, and the words printed with the interval are kept with it: the description before it (for the agreement sub-study, the kind of interval) as its label, and a note after it as its note. Each number and interval is taken from the value the page displays, not read back from its printed text, so the saved values are the same whatever the browser&rsquo;s language, number format or page translation. The file is stamped with the version, a timestamp, and a SHA-256 checksum. The checksum can detect a content mismatch; it does not authenticate the author or validate statistical assumptions. The Download button is disabled while a calculation is still producing interval values, so you never save a half-finished result.</li>
   <li><strong>Upload a value set.</strong> Loading such a file restores the inputs through the same path presets use, with gentle colored notices for an invalid file, a checksum mismatch, or a version drift. A value set collected on one configuration reproduces its total when applied to another. A saved plan reopens exactly as saved: the "Cause of sub-optimal quantity" choice is restored as saved even when the reopened design shows a limited-sample shortfall, and a share link made while a shortfall is showing carries that choice too, together with the Available sample budget and the per-row counts it produced. A plan or share link saved before an input existed opens with the value its saved count was computed with, and a note says so: for example a training plan opens with labels on patches and 1,000,000 patches per part, a periodic, ordinal or correlation check on Re-establish, and an assistive or hybrid reader study at a design effect of 1.0, so the saved cohort reproduces.</li>
@@ -745,7 +754,8 @@
 /* Reveal the "See release notes." sentence ONLY when scope-release-notes.json is reachable
    one level up (it is served at the calculator root; the manual lives at /manual/). Mirrors the calculator's
    release-notes availability probe: HEAD first, with a byte-range GET fallback for hosts that reject HEAD.
-   The manual is otherwise fully static; this is its only script. On a locally-saved or standalone copy (or if
+   The manual is otherwise fully static: its only other script answers the file:// probe of the calculator (#774). On a
+   locally-saved or standalone copy (or if
    the host blocks the request) the probe fails and the sentence stays hidden, so there is never a broken link.
    The "release notes" link points at ../#release-notes; the calculator opens its Release Notes section and
    smooth-scrolls to it on that hash. */
@@ -753,6 +763,7 @@
   var PATH = '../scope-release-notes.json';
   var sentence = document.getElementById('relNotesSentence');
   if (!sentence || typeof fetch !== 'function') return;
+  if (location.protocol === 'file:' && !window.__SCOPE_PROBE_LOCAL) return;   // scope-fix:manual-rn-file: no engine reads a local file here (as the calculator since #703; tests: window.__SCOPE_PROBE_LOCAL)
   var headSupported = true;
   function probeGet() {
     return fetch(PATH, { method: 'GET', cache: 'no-store', headers: { 'Range': 'bytes=0-127' } })
@@ -781,6 +792,20 @@
   }
   try { probe().then(function (ok) { if (ok) reveal(); }).catch(function () {}); }
   catch (e) { /* stay hidden on error */ }
+})();
+</script>
+<script>/* scope-fix:manual-file-links (#776): a manual opened as a file (a downloaded repository, the unpacked archive). A browser reading files opens a
+   folder address as a file listing (or not at all), not as its index.html, so each relative link whose address ends at a folder ("../",
+   "../?tour", "../#release-notes") points at that folder's index.html, its query and fragment kept. A served manual is untouched: the
+   server answers a folder with its index.html, and the addresses stay as written (tests that simulate a served copy set
+   window.__SCOPE_PROBE_LOCAL). */
+(function () {
+  if (location.protocol !== 'file:' || window.__SCOPE_PROBE_LOCAL) return;
+  var links = document.querySelectorAll('a[href]');
+  for (var i = 0; i < links.length; i++) {
+    var m = /^([^:?#\/][^:?#]*\/|\.{1,2}\/)([?#][\s\S]*)?$/.exec(links[i].getAttribute('href') || '');
+    if (m) links[i].setAttribute('href', m[1] + 'index.html' + (m[2] || ''));
+  }
 })();
 </script>
 </body>

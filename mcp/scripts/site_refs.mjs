@@ -12,10 +12,14 @@
 //       and as Facebook's link-preview crawler ask for it), the share image must be under 5 MB (X) and should be under 600 KB
 //       (WhatsApp); with --root-icons, /favicon.ico, /apple-touch-icon.png and /apple-touch-icon-precomposed.png at the domain root;
 //       each --entry (for example http://<domain>/) must lead, by its redirects, to the page itself.
+//   --require-icons (both modes; #775, scope-fix:site-icons): a page that carries the calculator's inline icon must also name the five
+//       links to the site's icon files (src/site_icons.mjs), which the deployment writes (prepare_static.mjs): a served page
+//       without them is a problem.
 // Exit status 1 when a check fails. Import: { collectRefs, checkStaged, checkLive }.
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { iconProblems, siteOf } from '../src/site_icons.mjs';   // #775 (scope-fix:site-icons)
 
 const IMAGE_KEYS = ['og:image', 'og:image:url', 'og:image:secure_url', 'twitter:image', 'twitter:image:src'];
 const PAGE_KEYS = ['og:url'];
@@ -128,7 +132,7 @@ function readHead(file) {
 }
 
 /** Before deploying: { problems, checked, notChecked } for the pages of a staged folder. */
-export function checkStaged({ dir, site = null, root = null, log = () => {} }) {
+export function checkStaged({ dir, site = null, root = null, icons = false, log = () => {} }) {
   dir = path.resolve(dir);
   const idx = path.join(dir, 'index.html');
   if (!site && fs.existsSync(idx)) {
@@ -168,6 +172,8 @@ export function checkStaged({ dir, site = null, root = null, log = () => {} }) {
     const pageUrl = new URL(rel.endsWith('index.html') ? rel.slice(0, -'index.html'.length) : rel, base).href;
     for (const ref of collectRefs(readHead(page), pageUrl)) check(ref, page);
   }
+  // #775 (scope-fix:site-icons): with icons, every page that carries the calculator's inline icon names the site's icon files
+  if (icons) for (const page of htmlFiles(dir)) for (const p of iconProblems(readHead(page), base.href)) problems.push(`${path.relative(dir, page) || page}: ${p}`);
   log(`site_refs: ${checked.length} addresses on ${base.href} checked in the staged files, ${problems.length} problems${notChecked.length ? ', not checked: ' + notChecked.join('; ') : ''}`);
   return { site: base.href, problems, checked, notChecked };
 }
@@ -179,12 +185,14 @@ async function get(url, ua, redirect = 'follow') {
 }
 
 /** After deploying: { problems, lines } for the live page at siteUrl. */
-export async function checkLive({ siteUrl, rootIcons = false, entries = [], log = () => {} }) {
+export async function checkLive({ siteUrl, rootIcons = false, entries = [], icons = false, log = () => {} }) {
   const problems = [], lines = [];
   const page = await get(siteUrl, UA_BROWSER);
   if (page.status !== 200 || page.type !== 'text/html') { problems.push(`${siteUrl}: ${page.status} ${page.type}`); return { problems, lines }; }
   const origin = new URL(page.url).origin;
   const refs = collectRefs(page.buf.toString('utf8'), page.url).filter((r) => new URL(r.url).origin === origin);
+  // #775 (scope-fix:site-icons): with icons, the page names the site's icon files (the deployment writes them after its inline icon)
+  if (icons) { const html = page.buf.toString('latin1'); for (const p of iconProblems(html, siteOf(html) || page.url)) problems.push(`${siteUrl}: ${p}`); }
   const seen = new Set();
   const one = async (ref) => {
     const id = ref.key + ' ' + ref.url; if (seen.has(id)) return; seen.add(id);
@@ -244,8 +252,8 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     process.exit(problems.length ? 1 : 0);
   };
   try {
-    if (arg('--staged')) done(checkStaged({ dir: arg('--staged'), site: arg('--site'), root: arg('--root'), log: (m) => process.stderr.write(m + '\n') }).problems);
-    else if (arg('--live')) done((await checkLive({ siteUrl: arg('--live'), rootIcons: argv.includes('--root-icons'), entries, log: (m) => process.stdout.write(m + '\n') })).problems);
-    else { process.stderr.write('usage: site_refs.mjs --staged <folder> [--site URL] [--root <folder>] | --live URL [--root-icons] [--entry URL ...]\n'); process.exit(2); }
+    if (arg('--staged')) done(checkStaged({ dir: arg('--staged'), site: arg('--site'), root: arg('--root'), icons: argv.includes('--require-icons'), log: (m) => process.stderr.write(m + '\n') }).problems);
+    else if (arg('--live')) done((await checkLive({ siteUrl: arg('--live'), rootIcons: argv.includes('--root-icons'), entries, icons: argv.includes('--require-icons'), log: (m) => process.stdout.write(m + '\n') })).problems);
+    else { process.stderr.write('usage: site_refs.mjs --staged <folder> [--site URL] [--root <folder>] [--require-icons] | --live URL [--root-icons] [--require-icons] [--entry URL ...]\n'); process.exit(2); }
   } catch (e) { process.stderr.write('site_refs failed: ' + e.message + '\n'); process.exit(1); }
 }

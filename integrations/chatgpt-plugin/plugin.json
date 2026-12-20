@@ -5,7 +5,6 @@
   "description": "Plan the sample size of pathology AI studies with the SCOPE calculator: Study design, inputs, Results with their intervals, the methods paragraph, the Limited-sample scenario, formulas, references, share links and the JSON Download.",
   "author": {
     "name": "Victor Brodsky",
-    "email": "victorbrodsky@gmail.com",
     "url": "https://samplesize.org/scope/"
   },
   "homepage": "https://samplesize.org/scope/",

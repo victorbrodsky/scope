@@ -68,6 +68,21 @@ No difference is unexplained.
 
 Every figure has the same pixels. The paper regenerated on 93.38 had kept the archive of 93.37 in reference 90 and in the supplement: the script that made the 93.38 package changed the DOI only in the text and the cover letter. On 93.39 they name this release's archive (10.5281/zenodo.25314243), and `make_package_939.py` changes them too.
 
+## The re-release of 2026-12-19
+
+Release 93.39 was re-released on 2026-12-19 (tags `v93.390` and `v93.39` on `4e312cb6`; readable build `044fe4f6…`, compressed build `5a7b8228…`). Its changes move no number:
+- #764: the typed decimal comma, the minimum-target icons, three wording errors, the manual's contents links, the tour's audio notice;
+- #765, #762, #756, #755, #771 to #777: release notes, public addresses, the 404 page, the tour, copies opened as files, the site's icon links, retired code;
+- #778 and #779: wording, and no development notes in the glossary or two formulas;
+- #781: the explanation of a reader study's minimum;
+- #780 and #782: English-identical phrases for the language pages.
+
+The machine view of every design compared (the 60 designs of #749 and the designs of each ticket) is identical before and after, and the DM baselines (`DL_suite_v91_62.js`) pass. So the census and the studies were not run again. What reads the page whatever the change was measured on the re-released builds:
+- **Study 653** (`browser653.js`): every value identical to the previous record; only the two builds' SHA-256 changed. `compare653.R` agrees (24 of 24 designs, every documentation example).
+- **The freeze:** `make_manifest.sh v93.390`, then `verify_freeze.sh`: "the files are the frozen release".
+- **Figure 1** (`capture_interface.js` on the frozen build): the three captures are pixel-identical to the committed ones (0 differing bytes). The cards are the same; the record names the new build.
+- **The paper:** the manuscript's number of test scripts, 741 → 751 (the re-release adds EA664 to EA673). `build/build.sh manuscript` and `build/check.sh` pass every check.
+
 ## Notes
 
 1. **The L2 simulation.** As on 93.38, the check runs the simulation at 200 studies, not the stored 20,000. N, n, the planned power and the planned size are identical, and the simulated power agrees with the stored one within Monte Carlo error (z = 0.02, −0.26, 0.24, 0.84, the same as on 93.38: the check's seed is fixed).

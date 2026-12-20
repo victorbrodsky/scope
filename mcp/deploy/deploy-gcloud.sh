@@ -298,8 +298,9 @@ for f in favicon.ico apple-touch-icon.png; do
   if [ -f "$REPO_ROOT/icons/$f" ]; then run cp "$REPO_ROOT/icons/$f" "$PUB/$f"; else note "warning: icons/$f is missing (the site-assets script of the development repository makes it)"; fi
 done
 if [ -f "$REPO_ROOT/icons/apple-touch-icon.png" ]; then run cp "$REPO_ROOT/icons/apple-touch-icon.png" "$PUB/apple-touch-icon-precomposed.png"; fi
-# every address a staged page names on its own site must be a staged file (prepare_static checked the base path; this adds the root)
-run node "$SERVER_DIR/scripts/site_refs.mjs" --staged "$SITE" --root "$PUB"
+# every address a staged page names on its own site must be a staged file (prepare_static checked the base path; this adds the root),
+# and every page that carries the inline icon names the site's icon files, which prepare_static writes into it (#775, scope-fix:site-icons)
+run node "$SERVER_DIR/scripts/site_refs.mjs" --staged "$SITE" --root "$PUB" --require-icons
 # #691: the published legacy copies under /legacy/scope/: each version's exact files (checked against its manifest), which stay
 # bit-identical to their public release tag, its notice pages around them, the orange cards and icons, and the Legacy Archive page
 if [ "$WITH_LEGACY" -eq 1 ]; then run python3 "$HERE/release_versions.py" --root "$REPO_ROOT" stage --pub "$PUB" --site "https://$DOMAIN"; fi
@@ -379,7 +380,7 @@ write_file "$STAGE/hosting/.firebaserc" <<EOF
 { "projects": { "default": "$PROJECT" } }
 EOF
 note "No X-Frame-Options header is set, so assistants can show the calculator in their chat."
-note "Headers: version.json and the web-app manifest may be read from any origin (the version check of saved copies; every copy links the site's manifest, #704); /legacy/** is out of search results"
+note "Headers: version.json and the web-app manifest may be read from any origin (the version check of saved copies; the pages at the hosting service's own names, and copies of earlier versions, link the site's manifest, #704); /legacy/** is out of search results"
 note "(X-Robots-Tag noindex), and the exact files of a legacy copy are cached for a year (they never change) and are framed only by its own"
 note "notice page (Content-Security-Policy frame-ancestors 'self', #710)."
 if [ "$STAGE_ONLY" -eq 1 ]; then
@@ -468,7 +469,7 @@ if [ -n "$WWW" ]; then run curl -sSI --max-time 30 "https://$WWW$BASE_PATH/?chec
 # every address the page names on its own site, fetched as a browser and as a link-preview crawler (status, type, size), the icons at
 # the domain root, and the addresses people type, followed redirect by redirect to the page with its share image
 SITE_CHECK=0
-if ! run node "$SERVER_DIR/scripts/site_refs.mjs" --live "$PUBLIC_BASE_URL" --root-icons --entry "https://$DOMAIN/" --entry "http://$DOMAIN/" \
+if ! run node "$SERVER_DIR/scripts/site_refs.mjs" --live "$PUBLIC_BASE_URL" --root-icons --require-icons --entry "https://$DOMAIN/" --entry "http://$DOMAIN/" \
   ${BASE_PATH:+--entry "https://$DOMAIN$BASE_PATH"} ${WWW:+--entry "https://$WWW/"}; then SITE_CHECK=1; fi
 # robots.txt and sitemap.xml as staged, each sitemap address an indexable page that names itself as canonical, /legacy/ noindex (#722)
 if ! run node "$SERVER_DIR/scripts/site_index.mjs" --live "https://$DOMAIN" --pub "$PUB"; then SITE_CHECK=1; fi
@@ -507,6 +508,6 @@ note "Staged files: $STAGE (delete when no longer needed)"
 if [ "$SITE_CHECK" -ne 0 ]; then
   note "A CHECK FAILED (above): a file that a page names is missing or wrong on the live site, a host or a legacy copy failed its check, or"
   note "  the MCP server's version check did not say current (#728). Before the domain is connected, run"
-  note "  node $SERVER_DIR/scripts/site_refs.mjs --live $PUBLIC_BASE_URL --root-icons  again once it is)"
+  note "  node $SERVER_DIR/scripts/site_refs.mjs --live $PUBLIC_BASE_URL --root-icons --require-icons  again once it is)"
   exit 1
 fi

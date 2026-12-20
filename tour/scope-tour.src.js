@@ -1,5 +1,6 @@
 /*!
  * scope-tour.js: guided product tour for the S.C.O.P.E. calculator.
+ * scope-fix:tour-notice (#755 Part A): the notice "Audio content is not available." when the narration cannot be played.
  * No dependencies. Load it next to the calculator's index.html; it reveals the hidden
  * #scopeTourBtn ("Show me!") button and runs the tour when that button is pressed.
  *
@@ -9,6 +10,13 @@
  *          segment using the start/end times in scope-tour.json → audio.segments.
  *
  * Public API: window.ScopeTour.open() (show the start dialog), .start('auto'|'manual'), .stop().
+ *   #755: when the narration cannot be played (its files missing or undecodable, playback refused, a clip
+ *          failing later), a narrated tour goes on silently on its timed path and says so for 2 seconds
+ *          (ui.audioUnavailable, "Audio content is not available."; once per tour, again only after the narration worked since).
+ * scope-fix:tour-audio-followups (#771, #772): the tooltip's sound button stays while any narration can play (the per-stop clips when
+ *          the combined file is missing); a stop waits at most 3 s for narration still on its way, which then starts late,
+ *          and takes that wait off its timed length (never a second full wait).
+ *
  * The tour never changes the calculator's code paths: it uses the page's own controls and its
  * exported helpers (applyPreset, _v9253_collectValueSet / _v9253_applyValueSet, showGlossaryTooltip),
  * and it restores the visitor's own inputs when it ends.
@@ -52,7 +60,8 @@
   "play": "Resume",
   "mute": "Mute narration",
   "unmute": "Turn narration on",
-  "stepOf": "{n} of {total}"
+  "stepOf": "{n} of {total}",
+  "audioUnavailable": "Audio content is not available."
  },
  "steps": {
   "welcome": {
@@ -631,6 +640,7 @@
     el: null, src: null, blobUrl: null, fetching: null, available: null, segs: {},
     rafId: 0, current: null, tried: [],
     segBlobs: {}, segFetching: null, segErrored: false, muted: false,
+    combined: null, segFail: {}, segDone: false, clipErr: 0, clipOk: false, spentMs: 0,
     candidates() {
       const probe = doc.createElement('audio');
       return ((CONTENT.audio && CONTENT.audio.sources) || [])
@@ -656,12 +666,12 @@
       if (this.fetching) return this.fetching;
       this.segs = (CONTENT.audio && CONTENT.audio.segments) || {};
       const list = this.candidates();
-      if (!Object.keys(this.segs).length || !list.length) { this.available = false; return (this.fetching = Promise.resolve(false)); }
+      if (!Object.keys(this.segs).length || !list.length) { this.noCombined(); return (this.fetching = Promise.resolve(false)); }
       const conn = navigator.connection || {};
       const lite = !!(conn.saveData || /(^|-)2g$/.test(conn.effectiveType || ''));
       const self = this;
       const tryAt = i => {
-        if (i >= list.length) { self.available = false; return Promise.resolve(false); }
+        if (i >= list.length) return Promise.resolve(self.noCombined());
         const src = list[i].src;
         return (LOCAL ? Promise.resolve({ ok: true, local: true }) : fetch(src, { cache: 'force-cache' })).then(r => {
           if (r.local) return src;
@@ -674,7 +684,7 @@
           if (url.indexOf('blob:') === 0) self.blobUrl = url;
           if (a.src !== url && !self.current) { a.src = url; a.load(); }
           self.src = src;
-          return self.verify(a).then(ok => { if (ok) { self.available = true; return true; } return tryAt(i + 1); });
+          return self.verify(a).then(ok => { if (ok) { self.available = true; self.combined = true; return true; } return tryAt(i + 1); });
         }).catch(() => tryAt(i + 1));
       };
       this.fetching = tryAt(0);
@@ -702,16 +712,17 @@
         const url = self.segUrl(id); if (!url) { self.segErrored = true; return Promise.resolve(false); }
         return fetch(url, { cache: 'force-cache' }).then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.blob(); })
           .then(b => { self.segBlobs[id] = URL.createObjectURL(new Blob([b], { type: mime })); return true; })
-          .catch(() => { self.segErrored = true; return false; });
+          .catch(() => { self.segErrored = true; self.segFail[id] = true; return false; });
       };
       const warmCombinedIfNeeded = () => { if (self.segErrored && !self._combinedWarmed) { self._combinedWarmed = true; try { return self.preload(); } catch (e) {} } return null; };
       this.segFetching = fetchOne(ids[0]).then(first => {
-        let chain = Promise.resolve();
-        ids.slice(1).forEach(id => { chain = chain.then(() => fetchOne(id)); });
-        chain.then(warmCombinedIfNeeded);
+        const w = first ? null : warmCombinedIfNeeded();
+        const verdict = first ? Promise.resolve(true) : ((w && w.then) ? w.then(ok => ok === true) : self.preload());
+        const rest = (k, failed) => ((k >= ids.length || (failed >= 2 && failed === k)) ? Promise.resolve()
+          : fetchOne(ids[k]).then(ok => rest(k + 1, ok ? failed : failed + 1)));
+        verdict.then(ok => (ok ? rest(1, first ? 0 : 1) : null)).then(() => { self.segDone = true; return warmCombinedIfNeeded(); });
         if (first) { self.available = true; return true; }
-        const w = warmCombinedIfNeeded();
-        return (w && w.then) ? w.then(ok => ok === true) : self.preload();
+        return verdict;
       });
       return this.segFetching;
     },
@@ -727,67 +738,99 @@
     has(id) {
       if (!(this.segs && this.segs[id])) return false;
       if (this.segBlobs && this.segBlobs[id]) return true;
+      if (this.mayArrive(id)) return true;
       return !!(this.available !== false && this.el && this.el.src && !this.el.error);
     },
+    mayArrive(id) {
+      const clip = !LOCAL && !!this.segFetching && !this.segDone && !!this.segUrl(id) && !(this.segBlobs || {})[id] && !this.segFail[id];
+      return clip || (this.combined === null && !!this.fetching);
+    },
+    isClip(u) { return !!u && Object.keys(this.segBlobs || {}).some(k => this.segBlobs[k] === u); },
+    clipsUsable() { return Object.keys(this.segBlobs || {}).length > 0 && !(this.clipErr && !this.clipOk); },
+    noCombined() { this.combined = false; if (!Object.keys(this.segs || {}).length || !this.clipsUsable()) this.available = false; return false; },
     play(id, isCancelled, isPaused) {
       this.stop();
+      this.spentMs = 0;
       const seg = this.segs[id]; const a = this.ensureEl();
       if (!seg || !a) return Promise.resolve(false);
-      const self = this;
+      const self = this, LATE_MS = 3000, bad = {};
       const padL = (CONTENT.audio && typeof CONTENT.audio.clipPadL === 'number') ? CONTENT.audio.clipPadL : 0.12;
-      const blob = this.segBlobs && this.segBlobs[id];
-      if (blob) { if (a.src !== blob) { a.src = blob; a.load(); } }
-      else if (this.blobUrl && a.src !== this.blobUrl) { a.src = this.blobUrl; a.load(); }
-      if (!a.src || (a.error && !blob)) return Promise.resolve(false);
+      const pick = () => {
+        const clip = self.segBlobs && self.segBlobs[id];
+        if (clip && !bad[clip]) return { src: clip, rank: 2, clip: true, start: 0, end: (seg[1] - seg[0]) + padL + 0.20 };
+        if (self.combined === false) return null;
+        const s = self.blobUrl || self.src || (a.src && !a.error ? a.src : '');
+        return (s && !bad[s] && !self.isClip(s)) ? { src: s, rank: self.blobUrl ? 1 : 0, start: seg[0], end: seg[1] } : null;
+      };
+      const first = pick();
+      if (!first && !this.mayArrive(id)) return Promise.resolve(false);
       a.muted = this.muted;
-      const start = blob ? 0 : seg[0];
-      const end = blob ? ((seg[1] - seg[0]) + padL + 0.20) : seg[1];
       return new Promise(resolve => {
-        let done = false, started = false, requested = false, iv = 0;
-        let budget = (end - start) * 1000 + 4000, last = performance.now();
+        let done = false, started = false, requested = false, iv = 0, cur = null, gen = 0;
+        let budget = (first ? first.end - first.start : seg[1] - seg[0]) * 1000 + 4000, last = performance.now();
+        const budget0 = budget;
+        const clock = () => { const now = performance.now(); if (!(isPaused && isPaused())) budget -= now - last; last = now; };
         const off = () => {
           a.removeEventListener('ended', onEnd); a.removeEventListener('error', onErr); a.removeEventListener('timeupdate', check);
           a.removeEventListener('playing', onPlaying); a.removeEventListener('pause', onPauseEv); a.removeEventListener('play', onPlayEv);
+          a.removeEventListener('loadedmetadata', check);
         };
-        const finish = ok => { if (done) return; done = true; cancelAnimationFrame(self.rafId); clearInterval(iv); off(); try { a.pause(); } catch (e) {} self.current = null; resolve(ok); };
-        const onEnd = () => finish(true), onErr = () => finish(false);
-        const onPlaying = () => { if (requested) started = true; };
+        const finish = ok => { if (done) return; done = true; clock(); self.spentMs = Math.max(0, budget0 - budget); cancelAnimationFrame(self.rafId); clearInterval(iv); off(); try { a.pause(); } catch (e) {} self.current = null; resolve(ok); };
+        const begin = () => { if (started) return; started = true; self.available = true; if (cur && cur.clip) self.clipOk = true; };
+        const onEnd = () => finish(true);
+        const onErr = () => {
+          if (done || !cur || !a.error || a.src !== cur.src) return;
+          if (started) return finish(false);
+          bad[cur.src] = true;
+          if (cur.clip) { self.clipErr++; if (self.combined === false && !self.clipsUsable()) self.available = false; }
+          cur = null; requested = false; check();
+        };
+        const onPlaying = () => { if (requested) begin(); };
         const atOwnEnd = () => !!(a.ended || (isFinite(a.duration) && a.duration > 0 && a.currentTime >= a.duration - 0.25));
-        const onPauseEv = () => { if (!done && started && !atOwnEnd() && !(isPaused && isPaused()) && a.currentTime < end - 0.1 && self.onExternal) self.onExternal(true); };
+        const onPauseEv = () => { if (!done && started && !atOwnEnd() && !(isPaused && isPaused()) && a.currentTime < cur.end - 0.1 && self.onExternal) self.onExternal(true); };
         const onPlayEv = () => { if (!done && requested && isPaused && isPaused() && self.onExternal) self.onExternal(false); };
+        const use = s => { cur = s; requested = false; gen++; self.current.requested = false; if (a.src !== s.src) { a.src = s.src; a.load(); } };
+        const go = () => {
+          if (done || requested || !cur) return;
+          try { a.currentTime = cur.start; } catch (e) {}
+          requested = true; self.current.requested = true; self.current.end = cur.end;
+          const g = gen;
+          let p;
+          try { p = a.play(); } catch (e) { return finish(false); }
+          if (p && p.then) p.then(() => { if (g === gen) begin(); }).catch(err => {
+            if (err && err.name === 'AbortError') return;
+            if (g === gen) finish(false);
+          });
+          else begin();
+        };
         function check() {
           if (done) return;
           if (isCancelled && isCancelled()) return finish(false);
-          const now = performance.now();
-          if (!(isPaused && isPaused())) budget -= now - last;
-          last = now;
-          if (started && (a.ended || a.currentTime >= end - 0.03)) return finish(true);
+          clock();
+          if (!started) {
+            const late = budget0 - budget >= LATE_MS;
+            if (!late) { const nx = pick(); if (nx && (!cur || nx.rank > cur.rank)) use(nx); }
+            if (!requested) {
+              if (cur && a.error && a.src === cur.src) return onErr();
+              if (late || (!cur && !self.mayArrive(id))) return finish(false);
+              if (cur && a.readyState >= 1 && !(isPaused && isPaused())) go();
+            }
+          }
+          if (started && (a.ended || a.currentTime >= cur.end - 0.03)) return finish(true);
           if (budget <= 0) return finish(started);
         }
         const tick = () => { check(); if (!done) self.rafId = requestAnimationFrame(tick); };
-        self.current = { id, finish, end };
+        self.current = { id, finish, end: NaN, requested: false };
         a.addEventListener('ended', onEnd); a.addEventListener('error', onErr); a.addEventListener('timeupdate', check);
         a.addEventListener('playing', onPlaying); a.addEventListener('pause', onPauseEv); a.addEventListener('play', onPlayEv);
-        self.rafId = requestAnimationFrame(tick);
+        a.addEventListener('loadedmetadata', check);
         iv = setInterval(check, 250);
-        const go = () => {
-          if (done) return;
-          try { a.currentTime = start; } catch (e) {}
-          requested = true;
-          let p;
-          try { p = a.play(); } catch (e) { return finish(false); }
-          if (p && p.then) p.then(() => { started = true; }).catch(err => {
-            if (err && err.name === 'AbortError') return;
-            finish(false);
-          });
-          else started = true;
-        };
-        if (a.readyState >= 1) go();
-        else self.verify(a).then(ok => { if (done) return; if (ok) go(); else finish(false); });
+        check();
+        if (!done) self.rafId = requestAnimationFrame(tick);
       });
     },
     pause() { if (this.el && this.current) this.el.pause(); },
-    resume() { if (this.el && this.current) { const p = this.el.play(); if (p && p.catch) p.catch(() => {}); } },
+    resume() { if (this.el && this.current && this.current.requested !== false) { const p = this.el.play(); if (p && p.catch) p.catch(() => {}); } },
     stop() { if (this.current) this.current.finish(false); },
     remainingMs() { try { const c = this.current, a = this.el; if (!c || !a || !isFinite(c.end)) return NaN; return Math.max(0, (c.end - a.currentTime) * 1000 / (a.playbackRate || 1)); } catch (e) { return NaN; } },
     setMuted(m) { this.muted = !!m; if (this.el) this.el.muted = this.muted; },
@@ -1446,6 +1489,12 @@ button.ic[aria-pressed="false"]{color:var(--ink-3,#807D72)}
 .tight .aud{font-size:13px;margin-top:7px;padding:5px 8px}.tight.rm .aud{font-size:14px}.tight .prog{margin:8px 0 7px}
 .tight button.b{padding:7px 10px;min-height:32px}.tight button.ic{width:32px;height:32px}
 @media (prefers-reduced-motion: reduce){.tip,.tip.glide,.modal,.backdrop{transition:none}.pulse{animation:none}}
+/* #755: "Audio content is not available.", 2 s, centred on the top or bottom edge (placeToast), never over the tooltip */
+.toast{position:fixed;z-index:6;left:50%;transform:translateX(-50%);width:max-content;max-width:min(420px,calc(100vw - 32px));padding:9px 16px 10px;border:1px solid var(--border,#D4C9B3);border-top:3px solid var(--accent,#6B1E2A);border-radius:6px;background:var(--surface-2,#FBF8F1);color:var(--ink,#1C1B17);font-size:14px;line-height:1.45;font-weight:600;text-align:center;box-shadow:0 14px 40px rgba(0,0,0,.42),0 4px 12px rgba(0,0,0,.22);opacity:0;pointer-events:none;transition:opacity .2s ease}
+.toast.at-bottom{bottom:calc(12px + env(safe-area-inset-bottom,0px))}.toast.at-top{top:calc(12px + env(safe-area-inset-top,0px))}
+.toast.show{opacity:1;pointer-events:auto}
+.rm .toast{font-size:16px}
+@media (prefers-reduced-motion: reduce){.toast{transition:none}}
 @media print{.layer{display:none}}
 `;
   const ICON = {
@@ -1696,7 +1745,57 @@ button.ic[aria-pressed="false"]{color:var(--ink-3,#807D72)}
     return pos;
   }
 
+  let toastEl = null, toastT = 0, toastRaf = 0, toastSig = '';
+  function ensureToast() {
+    if (toastEl && toastEl.isConnected) return toastEl;
+    toastEl = doc.createElement('div'); toastEl.className = 'toast at-bottom'; toastEl.dir = 'auto';
+    toastEl.setAttribute('role', 'status'); toastEl.setAttribute('aria-live', 'polite'); toastEl.setAttribute('aria-atomic', 'true');
+    layer.appendChild(toastEl);
+    return toastEl;
+  }
+  function showToast(text) {
+    if (!layer || !text) return;
+    const t = ensureToast();
+    clearTimeout(toastT); cancelAnimationFrame(toastRaf);
+    t.textContent = text; toastSig = ''; placeToast(); t.classList.add('show');
+    const follow = () => { placeToast(); toastRaf = requestAnimationFrame(follow); };
+    toastRaf = requestAnimationFrame(follow);
+    toastT = setTimeout(() => hideToast(false), 2000);
+  }
+  function hideToast(now) {
+    clearTimeout(toastT); cancelAnimationFrame(toastRaf);
+    const t = toastEl; if (!t) return;
+    t.classList.remove('show');
+    if (now) { t.remove(); toastEl = null; return; }
+    toastT = setTimeout(() => { if (!t.classList.contains('show')) t.textContent = ''; }, 260);
+  }
+  function placeToast() {
+    const t = toastEl; if (!t) return;
+    const tip = tipEl && tipEl.classList.contains('show') ? tipEl.getBoundingClientRect() : null, hole = run && run.hole;
+    const box = r => (r ? [r.left, r.top, r.width, r.height].map(Math.round).join(',') : '');
+    const sig = [box(tip), box(hole), vw(), vh(), layer.className, t.textContent].join('|');
+    if (sig === toastSig) return;
+    toastSig = sig;
+    const ov = (a, b) => (b ? Math.max(0, Math.min(a.right, b.left + b.width) - Math.max(a.left, b.left)) * Math.max(0, Math.min(a.bottom, b.top + b.height) - Math.max(a.top, b.top)) : 0);
+    let best = null;
+    ['at-bottom', 'at-top'].forEach(side => {
+      t.classList.remove('at-bottom', 'at-top'); t.classList.add(side);
+      const r = t.getBoundingClientRect(), cost = ov(r, tip) * 1e6 + ov(r, hole);
+      if (!best || cost < best.cost) best = { side, cost };
+    });
+    t.classList.remove('at-bottom', 'at-top'); t.classList.add(best.side);
+  }
+  function audioNotice(spoke) {
+    if (!run || run.mode !== 'auto' || !run.wantSound) return;
+    if (spoke) { run.audioWorked = true; return; }
+    if (run.audio && run.muted) return;
+    if (run.noticed && !run.audioWorked) return;
+    run.noticed = true; run.audioWorked = false;
+    showToast(T('audioUnavailable'));
+  }
+
   let modalEl = null, backdropEl = null, lastFocus = null, soundOn = true;
+  let soundWish = true;
   function openModal() {
     if (run) return;
     loadContent().then(() => {
@@ -1798,6 +1897,7 @@ button.ic[aria-pressed="false"]{color:var(--ink-3,#807D72)}
     doc.documentElement.style.scrollBehavior = 'auto';
     const order = stepOrder();
     run = { mode, audio: wantAudio, muted: !wantAudio, paused: false, idx: -1, token: 0, order, visited: {}, hole: null };
+    run.wantSound = mode === 'auto' && soundWish; ensureToast();
     run.countList = order.filter(id => STEPS[id].dynamic || stepExists(id));
     armEvents();
     buildTooltip(); tipEl.classList.remove('show');
@@ -1879,13 +1979,14 @@ button.ic[aria-pressed="false"]{color:var(--ink-3,#807D72)}
     if (def.act) cur.busy = true;
     const acting = def.act ? Promise.resolve().then(() => def.act(ctx)).catch(() => {}).then(() => { cur.busy = false; }) : Promise.resolve();
     if (run.mode === 'auto') {
-      let spoke = false;
-      if (run.audio && Narration.has(id)) { Narration.setMuted(run.muted); spoke = await Narration.play(id, () => !ctx.alive(), () => !!(run && run.paused)); }
+      let spoke = false, spent = 0;
+      if (run.audio && Narration.has(id)) { Narration.setMuted(run.muted); spoke = await Narration.play(id, () => !ctx.alive(), () => !!(run && run.paused)); spent = Narration.spentMs || 0; }
       if (!ctx.alive()) return;
+      audioNotice(spoke);
       if (!spoke) {
         const c = (CONTENT.steps || {})[id] || {};
         const ms = run.audio ? Math.max(2600, words(c.narration) * 400 + 600) : Math.max(4500, words((c.text || '') + ' ' + ((c.tip && c.tip.text) || '')) * 270 + 1600);
-        if (!(await ctx.wait(ms))) return;
+        if (!(await ctx.wait(Math.max(0, ms - spent)))) return;
       }
       await acting;
       if (!(await ctx.wait(150))) return;
@@ -1928,6 +2029,7 @@ button.ic[aria-pressed="false"]{color:var(--ink-3,#807D72)}
     restore();
     clearHighlights();
     if (tipEl) { tipEl.remove(); tipEl = null; }
+    hideToast(true);
     closeModal(true);
     disarmEvents();
     restoreFocus();
@@ -2154,7 +2256,7 @@ button.ic[aria-pressed="false"]{color:var(--ink-3,#807D72)}
       case 'pause': togglePause(); break;
       case 'mute': if (run) { run.muted = !run.muted; Narration.setMuted(run.muted); updateTransportButtons(); } break;
       case 'modal-close': closeModal(); break;
-      case 'sound': if (modalEl && modalEl._audioDisabled) break; soundOn = !soundOn; if (modalEl && modalEl._syncSound) modalEl._syncSound(); break;
+      case 'sound': if (modalEl && modalEl._audioDisabled) break; soundOn = !soundOn; soundWish = soundOn; if (modalEl && modalEl._syncSound) modalEl._syncSound(); break;
       case 'start-auto': start('auto'); break;
       case 'start-manual': start('manual'); break;
     }
