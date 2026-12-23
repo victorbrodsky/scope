@@ -13,6 +13,7 @@ is the calculator's share payload: pass the `state` of the last result to the ne
 | `composition` | Rows of the composition table: `[{ "index": 0, "values": { "compTitle": "Benign", "compPrev": 0.7 } }]`, indexed from 0. Field names come from the `cells` of each row in `scope_get_inputs`. The number of rows follows a count field of the design (for example `N`, the number of classes): set that field in `inputs` in the same call. |
 | `dials` | Section-03 uncertainty-interval dials as `{ id: value }`. Leave them alone unless the person asks. |
 | `section` | One of `studyDesign`, `inputs`, `results`, `justification`, `limitedSample`, `glossary`, `references`. |
+| `language` | Every tool takes it: the language of the SCOPE page that the result's links and the calculator view open, as a code that `scope_about` lists under `languages` (for example `es`). Default English. A language that SCOPE does not publish opens the English page, and the result's `language` says so (`available: false`, with a `note`). It never changes a number, and the tools' texts stay in English. |
 
 The server applies the choices in this order: phase, mode, timing, continuousMethod, style, outcome, sampling, perfMetric,
 prognosticEndpoint, multTest, then the fields, the composition table and the dials. A disabled option is refused with its reason.
@@ -20,8 +21,9 @@ prognosticEndpoint, multTest, then the fields, the composition table and the dia
 ## Tools
 
 ### `scope_about`
-No parameters. Returns the SCOPE version and release, what the server can do, the addresses of the calculator, the manual and the
-release notes, and the workflow in brief.
+Parameters: `language?`. Returns the SCOPE version and release, what the server can do, the addresses of the calculator, the manual
+and the release notes (in that language when it is published), the workflow in brief, and, when the calculator is published in other
+languages, `languages` (each with its `code`, `name`, `url` and `manualUrl`).
 
 ### `scope_list_study_designs`
 Parameters: `state?`. Returns each Study-design group: `name`, `title`, `letter`, `visible`, the current `value`, and `options`
@@ -91,8 +93,9 @@ Parameters: `count?` (default 3), `version?`, `kind?` (NEW, FIX or IMPROVED). Re
 Parameters: `query?`, `section?`. Returns matching manual sections with their text and links.
 
 ### `scope_show_calculator`
-Parameters: `state?`, `section?`. Shows the live calculator, opened on the plan at that section, in the chat where the host shows
-interactive views (MCP Apps). Elsewhere it returns the link as text. In the view the person can change the page themselves. Where
+Parameters: `state?`, `section?`, `language?`. Shows the live calculator, opened on the plan at that section, in the chat where the
+host shows interactive views (MCP Apps), on the page in that language when it is published. Elsewhere it returns the link as text.
+In the view the person can change the page themselves. Where
 the host passes the view's updates to you, they name the design, the edited inputs, the budget and the headline; your `state` is
 then out of date, so rebuild it with `scope_calculate` from those values, or ask the person for the page's share link.
 

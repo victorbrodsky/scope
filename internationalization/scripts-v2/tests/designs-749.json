@@ -1,0 +1,722 @@
+[
+{
+"name": "default",
+"preset": null,
+"acts": []
+},
+{
+"name": "fda",
+"preset": null,
+"acts": [
+[
+"r",
+"style",
+"fda"
+]
+]
+},
+{
+"name": "cap-gold",
+"preset": null,
+"acts": [
+[
+"r",
+"style",
+"cap-gold"
+]
+]
+},
+{
+"name": "natural",
+"preset": null,
+"acts": [
+[
+"r",
+"sampling",
+"natural"
+]
+]
+},
+{
+"name": "multi",
+"preset": null,
+"acts": [
+[
+"r",
+"outcome",
+"multi"
+]
+]
+},
+{
+"name": "multi-holm",
+"preset": null,
+"acts": [
+[
+"r",
+"outcome",
+"multi"
+],
+[
+"r",
+"multTest",
+"holm"
+]
+]
+},
+{
+"name": "ordinal",
+"preset": null,
+"acts": [
+[
+"r",
+"outcome",
+"ordinal"
+]
+]
+},
+{
+"name": "binned",
+"preset": null,
+"acts": [
+[
+"r",
+"outcome",
+"cont-segmented"
+]
+]
+},
+{
+"name": "binned-fda",
+"preset": null,
+"acts": [
+[
+"r",
+"style",
+"fda"
+],
+[
+"r",
+"outcome",
+"cont-segmented"
+]
+]
+},
+{
+"name": "corr",
+"preset": null,
+"acts": [
+[
+"r",
+"outcome",
+"cont-correlation"
+]
+]
+},
+{
+"name": "prog",
+"preset": null,
+"acts": [
+[
+"r",
+"outcome",
+"prognostic-time-to-event"
+]
+]
+},
+{
+"name": "prog-fda-tdauc",
+"preset": null,
+"acts": [
+[
+"r",
+"style",
+"fda"
+],
+[
+"r",
+"outcome",
+"prognostic-time-to-event"
+],
+[
+"r",
+"perfMetric",
+"tdauc"
+]
+]
+},
+{
+"name": "ba-fda",
+"preset": null,
+"acts": [
+[
+"r",
+"style",
+"fda"
+],
+[
+"r",
+"perfMetric",
+"ba"
+]
+]
+},
+{
+"name": "mcc-fda",
+"preset": null,
+"acts": [
+[
+"r",
+"style",
+"fda"
+],
+[
+"r",
+"perfMetric",
+"mcc"
+]
+]
+},
+{
+"name": "f1",
+"preset": null,
+"acts": [
+[
+"r",
+"perfMetric",
+"f1"
+]
+]
+},
+{
+"name": "auroc",
+"preset": null,
+"acts": [
+[
+"r",
+"perfMetric",
+"auroc"
+]
+]
+},
+{
+"name": "auprc",
+"preset": null,
+"acts": [
+[
+"r",
+"perfMetric",
+"auprc"
+]
+]
+},
+{
+"name": "auprc-fda",
+"preset": null,
+"acts": [
+[
+"r",
+"style",
+"fda"
+],
+[
+"r",
+"perfMetric",
+"auprc"
+]
+]
+},
+{
+"name": "asst",
+"preset": null,
+"acts": [
+[
+"r",
+"mode",
+"assistive"
+]
+]
+},
+{
+"name": "asst-fda",
+"preset": null,
+"acts": [
+[
+"r",
+"mode",
+"assistive"
+],
+[
+"r",
+"style",
+"fda"
+]
+]
+},
+{
+"name": "asst-multi",
+"preset": null,
+"acts": [
+[
+"r",
+"mode",
+"assistive"
+],
+[
+"r",
+"outcome",
+"multi"
+]
+]
+},
+{
+"name": "asst-ord",
+"preset": null,
+"acts": [
+[
+"r",
+"mode",
+"assistive"
+],
+[
+"r",
+"outcome",
+"ordinal"
+]
+]
+},
+{
+"name": "asst-binned",
+"preset": null,
+"acts": [
+[
+"r",
+"mode",
+"assistive"
+],
+[
+"r",
+"outcome",
+"cont-segmented"
+]
+]
+},
+{
+"name": "asst-corr",
+"preset": null,
+"acts": [
+[
+"r",
+"mode",
+"assistive"
+],
+[
+"r",
+"outcome",
+"cont-correlation"
+]
+]
+},
+{
+"name": "asst-prog",
+"preset": null,
+"acts": [
+[
+"r",
+"mode",
+"assistive"
+],
+[
+"r",
+"outcome",
+"prognostic-time-to-event"
+]
+]
+},
+{
+"name": "hyb",
+"preset": null,
+"acts": [
+[
+"r",
+"mode",
+"hybrid"
+]
+]
+},
+{
+"name": "hyb-fda",
+"preset": null,
+"acts": [
+[
+"r",
+"mode",
+"hybrid"
+],
+[
+"r",
+"style",
+"fda"
+]
+]
+},
+{
+"name": "hyb-multi",
+"preset": null,
+"acts": [
+[
+"r",
+"mode",
+"hybrid"
+],
+[
+"r",
+"outcome",
+"multi"
+]
+]
+},
+{
+"name": "hyb-ord",
+"preset": null,
+"acts": [
+[
+"r",
+"mode",
+"hybrid"
+],
+[
+"r",
+"outcome",
+"ordinal"
+]
+]
+},
+{
+"name": "hyb-binned",
+"preset": null,
+"acts": [
+[
+"r",
+"mode",
+"hybrid"
+],
+[
+"r",
+"outcome",
+"cont-segmented"
+]
+]
+},
+{
+"name": "hyb-corr",
+"preset": null,
+"acts": [
+[
+"r",
+"mode",
+"hybrid"
+],
+[
+"r",
+"outcome",
+"cont-correlation"
+]
+]
+},
+{
+"name": "hyb-prog",
+"preset": null,
+"acts": [
+[
+"r",
+"mode",
+"hybrid"
+],
+[
+"r",
+"outcome",
+"prognostic-time-to-event"
+]
+]
+},
+{
+"name": "train-cnn",
+"preset": null,
+"acts": [
+[
+"r",
+"phase",
+"training-cnn"
+]
+]
+},
+{
+"name": "train-wsi-multi",
+"preset": null,
+"acts": [
+[
+"r",
+"phase",
+"training-wsi"
+],
+[
+"r",
+"outcome",
+"multi"
+]
+]
+},
+{
+"name": "ft-found-ord",
+"preset": null,
+"acts": [
+[
+"r",
+"phase",
+"fine-tuning-foundation"
+],
+[
+"r",
+"outcome",
+"ordinal"
+]
+]
+},
+{
+"name": "train-prog",
+"preset": null,
+"acts": [
+[
+"r",
+"phase",
+"training-cnn"
+],
+[
+"r",
+"outcome",
+"prognostic-time-to-event"
+]
+]
+},
+{
+"name": "verif-samd",
+"preset": null,
+"acts": [
+[
+"r",
+"phase",
+"verification-samd"
+]
+]
+},
+{
+"name": "verif-ivd",
+"preset": null,
+"acts": [
+[
+"r",
+"phase",
+"verification-ivd"
+]
+]
+},
+{
+"name": "samd-hyb-per-gold-ord",
+"preset": null,
+"acts": [
+[
+"r",
+"phase",
+"verification-samd"
+],
+[
+"r",
+"mode",
+"hybrid"
+],
+[
+"r",
+"timing",
+"periodic"
+],
+[
+"r",
+"style",
+"cap-gold"
+],
+[
+"r",
+"outcome",
+"ordinal"
+]
+]
+},
+{
+"name": "periodic",
+"preset": null,
+"acts": [
+[
+"r",
+"timing",
+"periodic"
+]
+]
+},
+{
+"name": "periodic-fda",
+"preset": null,
+"acts": [
+[
+"r",
+"timing",
+"periodic"
+],
+[
+"r",
+"style",
+"fda"
+]
+]
+},
+{
+"name": "cont-cusum",
+"preset": null,
+"acts": [
+[
+"r",
+"timing",
+"continuous"
+]
+]
+},
+{
+"name": "cont-ewma",
+"preset": null,
+"acts": [
+[
+"r",
+"timing",
+"continuous"
+],
+[
+"r",
+"continuousMethod",
+"ewma"
+]
+]
+},
+{
+"name": "asst-periodic",
+"preset": null,
+"acts": [
+[
+"r",
+"mode",
+"assistive"
+],
+[
+"r",
+"timing",
+"periodic"
+]
+]
+},
+{
+"name": "unit-cell",
+"preset": null,
+"acts": [
+[
+"s",
+"diagnosticUnit",
+"cell"
+]
+]
+},
+{
+"name": "unit-patch-fda",
+"preset": null,
+"acts": [
+[
+"r",
+"style",
+"fda"
+],
+[
+"s",
+"diagnosticUnit",
+"patch-nonover"
+]
+]
+},
+{
+"name": "P:autonomous-ihc-er-validation",
+"preset": "autonomous-ihc-er-validation",
+"acts": []
+},
+{
+"name": "P:autonomous-ihc-ki67-breast-validation",
+"preset": "autonomous-ihc-ki67-breast-validation",
+"acts": []
+},
+{
+"name": "P:autonomous-gleason-continuous",
+"preset": "autonomous-gleason-continuous",
+"acts": []
+},
+{
+"name": "P:assistive-ihc-her2-periodic",
+"preset": "assistive-ihc-her2-periodic",
+"acts": []
+},
+{
+"name": "P:hybrid-ihc-pdl1-lung-verification",
+"preset": "hybrid-ihc-pdl1-lung-verification",
+"acts": []
+},
+{
+"name": "P:autonomous-lab-ai-fda-clearance-prostate-prognostic-validation",
+"preset": "autonomous-lab-ai-fda-clearance-prostate-prognostic-validation",
+"acts": []
+},
+{
+"name": "P:hybrid-lab-ai-fda-clearance-prostate-prognostic-validation",
+"preset": "hybrid-lab-ai-fda-clearance-prostate-prognostic-validation",
+"acts": []
+},
+{
+"name": "P:autonomous-lab-ai-fda-clearance-sample-breast-algorithm-01-prognosis-distant-metastasis-validation",
+"preset": "autonomous-lab-ai-fda-clearance-sample-breast-algorithm-01-prognosis-distant-metastasis-validation",
+"acts": []
+},
+{
+"name": "P:test-prognostic-g5-approx-marker-regression",
+"preset": "test-prognostic-g5-approx-marker-regression",
+"acts": []
+},
+{
+"name": "P:autonomous-lab-ai-academic-prostate-03-gleason-validation",
+"preset": "autonomous-lab-ai-academic-prostate-03-gleason-validation",
+"acts": []
+},
+{
+"name": "P:assistive-lab-ai-fda-clearance-prostate-02-gleason-validation",
+"preset": "assistive-lab-ai-fda-clearance-prostate-02-gleason-validation",
+"acts": []
+},
+{
+"name": "P:hybrid-gleason-continuous",
+"preset": "hybrid-gleason-continuous",
+"acts": []
+},
+{
+"name": "P:autonomous-ihc-egfr-hscore-periodic",
+"preset": "autonomous-ihc-egfr-hscore-periodic",
+"acts": []
+},
+{
+"name": "P:autonomous-lab-ai-fda-clearance-prostate-01-verification",
+"preset": "autonomous-lab-ai-fda-clearance-prostate-01-verification",
+"acts": []
+}
+]

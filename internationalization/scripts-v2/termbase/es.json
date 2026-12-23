@@ -1,0 +1,495 @@
+{
+ "lang": "es",
+ "status": "draft for expert review (biostatistician, pathologist, AI developer, native speakers); the pipeline enforces every term marked enforce",
+ "keep": [
+  "S.C.O.P.E.",
+  "SCOPE",
+  "Sample, Cadence, and Offset Parameter Estimator",
+  "FDA",
+  "CAP",
+  "CLSI",
+  "EP12",
+  "EP15",
+  "EP09",
+  "MCP",
+  "AI-assistant names",
+  "AUROC",
+  "AUPRC",
+  "MCC",
+  "F1",
+  "Se",
+  "Sp",
+  "PPV",
+  "NPV",
+  "BA",
+  "DEFF",
+  "ICC",
+  "MRMC",
+  "OR",
+  "EPV",
+  "ARL",
+  "CUSUM",
+  "EWMA",
+  "WSI",
+  "TOST",
+  "Bonferroni",
+  "Holm",
+  "Benjamini-Hochberg (BH)",
+  "Benjamini-Yekutieli (BY)",
+  "Wilson",
+  "Clopper-Pearson",
+  "Bland-Altman",
+  "Obuchowski-Rockette",
+  "Hillis",
+  "author-year citations (Riley 2019, Lu 2016)",
+  "mathematical symbols and variable names (α, β, κ_w, n_TP, N, π_T)",
+  "R and Python code"
+ ],
+ "terms": [
+  [
+   "sample size",
+   "tamaño muestral",
+   true
+  ],
+  [
+   "sample-size justification",
+   "justificación del tamaño muestral",
+   true
+  ],
+  [
+   "power",
+   "potencia",
+   true
+  ],
+  [
+   "significance level",
+   "nivel de significación",
+   true
+  ],
+  [
+   "confidence interval",
+   "intervalo de confianza",
+   true
+  ],
+  [
+   "uncertainty interval",
+   "intervalo de incertidumbre",
+   true
+  ],
+  [
+   "95% UI",
+   "II 95%",
+   true
+  ],
+  [
+   "planning interval",
+   "intervalo de planificación",
+   false
+  ],
+  [
+   "half-width",
+   "semiamplitud",
+   true
+  ],
+  [
+   "non-inferiority",
+   "no inferioridad",
+   true
+  ],
+  [
+   "margin",
+   "margen",
+   false
+  ],
+  [
+   "superiority",
+   "superioridad",
+   false
+  ],
+  [
+   "sensitivity",
+   "sensibilidad",
+   true
+  ],
+  [
+   "specificity",
+   "especificidad",
+   true
+  ],
+  [
+   "balanced accuracy",
+   "exactitud equilibrada",
+   true
+  ],
+  [
+   "accuracy",
+   "exactitud",
+   false
+  ],
+  [
+   "weighted kappa",
+   "kappa ponderada",
+   true
+  ],
+  [
+   "area under the ROC curve",
+   "área bajo la curva ROC",
+   false
+  ],
+  [
+   "reader study",
+   "estudio de lectores",
+   true
+  ],
+  [
+   "reader",
+   "lector",
+   false
+  ],
+  [
+   "reference standard",
+   "estándar de referencia",
+   true
+  ],
+  [
+   "imperfect reference",
+   "referencia imperfecta",
+   true
+  ],
+  [
+   "gold-standard reference",
+   "referencia de estándar de oro",
+   false
+  ],
+  [
+   "enriched sampling",
+   "muestreo enriquecido",
+   true
+  ],
+  [
+   "natural sampling",
+   "muestreo natural",
+   true
+  ],
+  [
+   "prevalence",
+   "prevalencia",
+   true
+  ],
+  [
+   "cohort",
+   "cohorte",
+   true
+  ],
+  [
+   "Total cohort",
+   "Cohorte total",
+   true
+  ],
+  [
+   "per-class minimum",
+   "mínimo por clase",
+   true
+  ],
+  [
+   "collection target",
+   "objetivo de recolección",
+   true
+  ],
+  [
+   "evaluable cases",
+   "casos evaluables",
+   true
+  ],
+  [
+   "dropout",
+   "abandono",
+   false
+  ],
+  [
+   "design effect",
+   "efecto de diseño",
+   true
+  ],
+  [
+   "intraclass correlation",
+   "correlación intraclase",
+   true
+  ],
+  [
+   "drift",
+   "deriva",
+   true
+  ],
+  [
+   "monitoring",
+   "monitorización",
+   true
+  ],
+  [
+   "validation",
+   "validación",
+   true
+  ],
+  [
+   "verification",
+   "verificación",
+   true
+  ],
+  [
+   "training",
+   "entrenamiento",
+   true
+  ],
+  [
+   "fine-tuning",
+   "ajuste fino",
+   true
+  ],
+  [
+   "Autonomous",
+   "Autónomo",
+   false
+  ],
+  [
+   "Assistive",
+   "Asistivo",
+   false
+  ],
+  [
+   "Hybrid",
+   "Híbrido",
+   false
+  ],
+  [
+   "selective prediction",
+   "predicción selectiva",
+   true
+  ],
+  [
+   "coverage",
+   "cobertura",
+   false
+  ],
+  [
+   "conformal prediction",
+   "predicción conforme",
+   true
+  ],
+  [
+   "part (specimen)",
+   "parte",
+   false
+  ],
+  [
+   "whole-slide image",
+   "imagen de portaobjetos completo",
+   true
+  ],
+  [
+   "slide",
+   "portaobjetos",
+   false
+  ],
+  [
+   "tile",
+   "tesela",
+   false
+  ],
+  [
+   "patch",
+   "parche",
+   false
+  ],
+  [
+   "calibration slope",
+   "pendiente de calibración",
+   true
+  ],
+  [
+   "C-statistic",
+   "estadístico C",
+   true
+  ],
+  [
+   "net benefit",
+   "beneficio neto",
+   true
+  ],
+  [
+   "time-to-event",
+   "tiempo hasta el evento",
+   true
+  ],
+  [
+   "censoring",
+   "censura",
+   true
+  ],
+  [
+   "events per variable",
+   "eventos por variable",
+   true
+  ],
+  [
+   "multiple testing",
+   "comparaciones múltiples",
+   false
+  ],
+  [
+   "multiplicity",
+   "multiplicidad",
+   false
+  ],
+  [
+   "false-coverage rate",
+   "tasa de falsa cobertura",
+   false
+  ],
+  [
+   "preset",
+   "configuración predefinida",
+   true
+  ],
+  [
+   "glossary",
+   "glosario",
+   true
+  ],
+  [
+   "share link",
+   "enlace para compartir",
+   true
+  ],
+  [
+   "Readability mode",
+   "modo de legibilidad",
+   true
+  ],
+  [
+   "Limited-sample scenario",
+   "Escenario de muestra limitada",
+   true
+  ],
+  [
+   "Available sample budget",
+   "Presupuesto de muestra disponible",
+   true
+  ],
+  [
+   "Statistical style",
+   "Estilo estadístico",
+   true
+  ],
+  [
+   "CAP-style",
+   "estilo CAP",
+   true
+  ],
+  [
+   "FDA-style",
+   "estilo FDA",
+   true
+  ],
+  [
+   "binding",
+   "determinante",
+   false
+  ],
+  [
+   "Study design",
+   "Diseño del estudio",
+   true
+  ],
+  [
+   "Input parameters",
+   "Parámetros de entrada",
+   true
+  ],
+  [
+   "Results",
+   "Resultados",
+   true
+  ],
+  [
+   "A note for patients",
+   "Una nota para los pacientes",
+   false
+  ],
+  [
+   "Safety notice",
+   "Aviso de seguridad",
+   true
+  ],
+  [
+   "References",
+   "Referencias",
+   true
+  ],
+  [
+   "guided tour",
+   "visita guiada",
+   false
+  ],
+  [
+   "Monte-Carlo",
+   "Monte Carlo",
+   false
+  ],
+  [
+   "diagnostic unit",
+   "unidad diagnóstica",
+   true
+  ],
+  [
+   "multi-label",
+   "multietiqueta",
+   true
+  ],
+  [
+   "single-label",
+   "etiqueta única",
+   true
+  ],
+  [
+   "ordinal",
+   "ordinal",
+   false
+  ],
+  [
+   "binned continuous",
+   "continuo por intervalos",
+   false
+  ],
+  [
+   "prognostic",
+   "pronóstico",
+   false
+  ],
+  ["assurance", "aseguramiento", true, "review-terms es-6 (owner, 2026-12-20): one term everywhere, \"(assurance)\" at first mention; never \"seguridad\""]
+ ],
+ "style": [
+  "Neutral international Spanish readable in Spain and Latin America; address the reader as usted.",
+  "Decimal point and English digit grouping stay exactly as in the source (1,775 and 0.95): the page writes numbers in es-MX form, the decimal point the RAE/ASALE Ortografía recommends.",
+  "No em-dash (raya) as sentence punctuation; use a comma, colon, semicolon, parentheses or a new sentence.",
+  "Do not use 'garantizar' or 'garantía' for a statistical result; avoid hedge words ('se supone', 'supuestamente'): write 'previsto' or 'modelado como'.",
+  "Statistical style names never imply endorsement: 'estilo FDA', 'estilo CAP'.",
+  "Keep straight apostrophes and straight double quotes as in the source; Spanish opening marks ¿ ¡ where a question or exclamation is translated."
+ ],
+ "resources": {
+  "offer": "Esta página también está disponible en español.",
+  "go": "Ver en español",
+  "no": "No, gracias",
+  "pctUnitWords": [
+   "punto porcentual",
+   "puntos porcentuales"
+  ],
+  "labels": {
+   "95% UI": "II 95%",
+   "95% CI": "IC 95%"
+  },
+  "numberFormat": "point-space",
+  "numberInput": "parser",
+  "numberFormatNote": "D4 (owner, 2026-12-20): Spanish prints a decimal point and a narrow no-break space between groups of three (0.95, 1 775), as French and Italian do (RAE/ASALE Ortografia 2010: the point and the space are both accepted; no reader takes 1 775 for a decimal); the number fields read 0,95 and 0.95 (the field reader)"
+ }
+}

@@ -1,0 +1,1046 @@
+{
+ "lang": "fr",
+ "status": "draft: researched with web sources, for expert review",
+ "keep": [
+  "S.C.O.P.E.",
+  "SCOPE",
+  "Sample, Cadence, and Offset Parameter Estimator",
+  "FDA",
+  "CAP",
+  "CLSI",
+  "EP12",
+  "EP15",
+  "EP09",
+  "PCCP",
+  "MCP",
+  "AI-assistant names",
+  "AUROC",
+  "AUPRC",
+  "MCC",
+  "F1",
+  "Se",
+  "Sp",
+  "PPV",
+  "NPV",
+  "BA",
+  "DEFF",
+  "ICC",
+  "MRMC",
+  "OR",
+  "EPV",
+  "ARL",
+  "CUSUM",
+  "EWMA",
+  "WSI",
+  "TOST",
+  "IVD",
+  "SaMD",
+  "IHC",
+  "biomarker and disease abbreviations (ER, PR, HER2, Ki-67, PD-L1, EGFR, H-score, NSCLC, Gleason)",
+  "CNN",
+  "ImageNet",
+  "Bonferroni",
+  "Holm",
+  "Benjamini-Hochberg (BH)",
+  "Benjamini-Yekutieli (BY)",
+  "Wilson",
+  "Clopper-Pearson",
+  "Bland-Altman",
+  "Obuchowski-Rockette",
+  "Hillis",
+  "DeLong",
+  "Hanley-McNeil",
+  "Farrington-Manning",
+  "Kaplan-Meier",
+  "author-year citations (Riley 2019, Lu 2016)",
+  "mathematical symbols and variable names (α, β, κ_w, n_TP, N, π_T, Δ_drift)",
+  "R and Python code",
+  "CSS class names, element ids and other identifiers",
+  "bibliographic references in reference lists (authors, titles, journal abbreviations such as Stat Med., Pharm Stat.)"
+ ],
+ "terms": [
+  [
+   "sample size",
+   "taille d'échantillon",
+   true
+  ],
+  [
+   "sample-size justification",
+   "justification de la taille d'échantillon",
+   true
+  ],
+  [
+   "power",
+   "puissance",
+   true
+  ],
+  [
+   "significance level",
+   "niveau de signification",
+   false
+  ],
+  [
+   "one-sided",
+   "unilatéral",
+   true
+  ],
+  [
+   "two-sided",
+   "bilatéral",
+   true
+  ],
+  [
+   "null hypothesis",
+   "hypothèse nulle",
+   true
+  ],
+  [
+   "critical value",
+   "valeur critique",
+   false
+  ],
+  [
+   "standard deviation",
+   "écart type",
+   true
+  ],
+  [
+   "standard error",
+   "erreur type",
+   true
+  ],
+  [
+   "mean square",
+   "carré moyen",
+   true
+  ],
+  [
+   "noncentral",
+   "non centré",
+   false
+  ],
+  [
+   "score test",
+   "test du score",
+   false
+  ],
+  [
+   "large-sample",
+   "asymptotique",
+   false
+  ],
+  [
+   "closed form",
+   "forme explicite",
+   false
+  ],
+  [
+   "confidence interval",
+   "intervalle de confiance",
+   true
+  ],
+  [
+   "95% CI",
+   "IC 95%",
+   false
+  ],
+  [
+   "uncertainty interval",
+   "intervalle d'incertitude",
+   true
+  ],
+  [
+   "95% UI",
+   "II 95%",
+   true
+  ],
+  [
+   "planning interval",
+   "intervalle de planification",
+   false
+  ],
+  [
+   "half-width",
+   "demi-largeur",
+   true
+  ],
+  [
+   "Monte-Carlo",
+   "Monte-Carlo",
+   false
+  ],
+  [
+   "draw (Monte-Carlo)",
+   "tirage",
+   false
+  ],
+  [
+   "prior (distribution)",
+   "loi a priori",
+   false
+  ],
+  [
+   "assurance (probability of success)",
+   "assurance",
+   false
+  ],
+  [
+   "non-inferiority",
+   "non-infériorité",
+   true
+  ],
+  [
+   "non-inferiority margin",
+   "marge de non-infériorité",
+   true
+  ],
+  [
+   "margin",
+   "marge",
+   false
+  ],
+  [
+   "superiority",
+   "supériorité",
+   false
+  ],
+  [
+   "primary endpoint",
+   "critère de jugement principal",
+   true
+  ],
+  [
+   "co-primary endpoints",
+   "critères de jugement co-principaux",
+   false
+  ],
+  [
+   "claim (performance claim)",
+   "revendication",
+   false
+  ],
+  [
+   "multiple testing",
+   "tests multiples",
+   false
+  ],
+  [
+   "Multiple-testing correction",
+   "Correction pour tests multiples",
+   false
+  ],
+  [
+   "multiplicity",
+   "multiplicité",
+   false
+  ],
+  [
+   "family-wise error rate",
+   "taux d'erreur global (FWER)",
+   false
+  ],
+  [
+   "false discovery rate",
+   "taux de fausses découvertes",
+   true
+  ],
+  [
+   "false-coverage rate",
+   "taux de fausse couverture",
+   false
+  ],
+  [
+   "step-up / step-down procedure",
+   "procédure ascendante / descendante",
+   false
+  ],
+  [
+   "sensitivity",
+   "sensibilité",
+   true
+  ],
+  [
+   "specificity",
+   "spécificité",
+   true
+  ],
+  [
+   "balanced accuracy",
+   "exactitude équilibrée",
+   true
+  ],
+  [
+   "accuracy",
+   "exactitude",
+   false
+  ],
+  [
+   "precision (positive predictive value, precision-recall)",
+   "précision",
+   false
+  ],
+  [
+   "recall",
+   "rappel",
+   false
+  ],
+  [
+   "precision-recall curve",
+   "courbe précision-rappel",
+   false
+  ],
+  [
+   "positive predictive value",
+   "valeur prédictive positive",
+   true
+  ],
+  [
+   "negative predictive value",
+   "valeur prédictive négative",
+   true
+  ],
+  [
+   "area under the ROC curve",
+   "aire sous la courbe ROC",
+   true
+  ],
+  [
+   "weighted kappa",
+   "kappa pondéré",
+   true
+  ],
+  [
+   "inter-rater",
+   "inter-observateurs",
+   false
+  ],
+  [
+   "agreement",
+   "concordance",
+   false
+  ],
+  [
+   "limits of agreement",
+   "limites de concordance",
+   false
+  ],
+  [
+   "mean absolute error",
+   "erreur absolue moyenne",
+   true
+  ],
+  [
+   "signed error",
+   "erreur signée",
+   false
+  ],
+  [
+   "mean bias",
+   "biais moyen",
+   false
+  ],
+  [
+   "reference standard",
+   "standard de référence",
+   false
+  ],
+  [
+   "imperfect reference",
+   "référence imparfaite",
+   true
+  ],
+  [
+   "gold-standard reference",
+   "référence étalon-or",
+   false
+  ],
+  [
+   "ground truth",
+   "vérité terrain",
+   false
+  ],
+  [
+   "prevalence",
+   "prévalence",
+   true
+  ],
+  [
+   "enriched sampling",
+   "échantillonnage enrichi",
+   true
+  ],
+  [
+   "natural sampling",
+   "échantillonnage naturel",
+   true
+  ],
+  [
+   "case mix",
+   "composition des cas",
+   false
+  ],
+  [
+   "evaluable cases",
+   "cas évaluables",
+   true
+  ],
+  [
+   "dropout",
+   "abandons",
+   false
+  ],
+  [
+   "cohort",
+   "cohorte",
+   true
+  ],
+  [
+   "Total cohort",
+   "Cohorte totale",
+   true
+  ],
+  [
+   "per-class minimum",
+   "minimum par classe",
+   true
+  ],
+  [
+   "collection target",
+   "objectif de collecte",
+   true
+  ],
+  [
+   "floor (minimum count)",
+   "plancher",
+   false
+  ],
+  [
+   "binding (the claim or row that sets the cohort)",
+   "déterminant",
+   false
+  ],
+  [
+   "Required (count)",
+   "requis",
+   false
+  ],
+  [
+   "stratum",
+   "strate",
+   true
+  ],
+  [
+   "strata",
+   "strates",
+   true
+  ],
+  [
+   "bin",
+   "tranche",
+   true
+  ],
+  [
+   "binned continuous",
+   "continu par tranches",
+   false
+  ],
+  [
+   "class",
+   "classe",
+   false
+  ],
+  [
+   "multi-label",
+   "multi-étiquette",
+   true
+  ],
+  [
+   "single-label",
+   "mono-étiquette",
+   true
+  ],
+  [
+   "label (multi-label)",
+   "étiquette",
+   false
+  ],
+  [
+   "ordinal",
+   "ordinal",
+   false
+  ],
+  [
+   "prognostic",
+   "pronostique",
+   false
+  ],
+  [
+   "design effect",
+   "effet de plan",
+   true
+  ],
+  [
+   "intraclass correlation",
+   "corrélation intraclasse",
+   true
+  ],
+  [
+   "Study design",
+   "Plan d'étude",
+   true
+  ],
+  [
+   "Sampling design",
+   "Plan d'échantillonnage",
+   true
+  ],
+  [
+   "Input parameters",
+   "Paramètres d'entrée",
+   true
+  ],
+  [
+   "Results",
+   "Résultats",
+   true
+  ],
+  [
+   "A note for patients",
+   "Note à l'intention des patients",
+   false
+  ],
+  [
+   "Safety notice",
+   "Avertissement de sécurité",
+   true
+  ],
+  [
+   "References",
+   "Références",
+   true
+  ],
+  [
+   "Statistical style",
+   "Style statistique",
+   true
+  ],
+  [
+   "Testing route",
+   "Approche par test",
+   true
+  ],
+  [
+   "Estimation route",
+   "Approche par estimation",
+   true
+  ],
+  [
+   "CAP-style",
+   "style CAP",
+   true
+  ],
+  [
+   "FDA-style",
+   "style FDA",
+   true
+  ],
+  [
+   "Limited-sample scenario",
+   "Scénario d'échantillon limité",
+   true
+  ],
+  [
+   "Available sample budget",
+   "Budget d'échantillon disponible",
+   true
+  ],
+  [
+   "Timing (initial, periodic, continuous)",
+   "Temporalité",
+   false
+  ],
+  [
+   "preset",
+   "préréglage",
+   true
+  ],
+  [
+   "glossary",
+   "glossaire",
+   true
+  ],
+  [
+   "share link",
+   "lien de partage",
+   true
+  ],
+  [
+   "Readability mode",
+   "mode Lisibilité",
+   true
+  ],
+  [
+   "guided tour",
+   "visite guidée",
+   false
+  ],
+  [
+   "trade-off slider",
+   "curseur de compromis",
+   false
+  ],
+  [
+   "shortfall",
+   "déficit",
+   false
+  ],
+  [
+   "card (a Results tile)",
+   "carte",
+   false
+  ],
+  [
+   "diagnostic unit",
+   "unité diagnostique",
+   true
+  ],
+  [
+   "validation",
+   "validation",
+   true
+  ],
+  [
+   "verification",
+   "vérification",
+   true
+  ],
+  [
+   "monitoring",
+   "surveillance",
+   true
+  ],
+  [
+   "ongoing performance monitoring",
+   "surveillance continue des performances",
+   false
+  ],
+  [
+   "drift",
+   "dérive",
+   true
+  ],
+  [
+   "control chart",
+   "carte de contrôle",
+   true
+  ],
+  [
+   "average run length",
+   "période opérationnelle moyenne (ARL)",
+   false
+  ],
+  [
+   "false alarm",
+   "fausse alarme",
+   false
+  ],
+  [
+   "deployment",
+   "déploiement",
+   false
+  ],
+  [
+   "throughput",
+   "volume de cas",
+   false
+  ],
+  [
+   "re-test",
+   "nouveau test",
+   false
+  ],
+  [
+   "training",
+   "entraînement",
+   true
+  ],
+  [
+   "training set",
+   "jeu d'entraînement",
+   true
+  ],
+  [
+   "fine-tuning",
+   "réglage fin",
+   true
+  ],
+  [
+   "pretraining",
+   "préentraînement",
+   true
+  ],
+  [
+   "pre-trained model",
+   "modèle préentraîné",
+   true
+  ],
+  [
+   "foundation model",
+   "modèle de fondation",
+   false
+  ],
+  [
+   "transfer learning",
+   "apprentissage par transfert",
+   true
+  ],
+  [
+   "machine learning",
+   "apprentissage automatique",
+   true
+  ],
+  [
+   "deep learning",
+   "apprentissage profond",
+   true
+  ],
+  [
+   "learning curve",
+   "courbe d'apprentissage",
+   true
+  ],
+  [
+   "data augmentation",
+   "augmentation de données",
+   false
+  ],
+  [
+   "Autonomous (mode)",
+   "Autonome",
+   false
+  ],
+  [
+   "Assistive (mode)",
+   "Assistance (adjective: d'assistance)",
+   false
+  ],
+  [
+   "Hybrid (mode)",
+   "Hybride",
+   false
+  ],
+  [
+   "concurrent read",
+   "lecture concomitante",
+   false
+  ],
+  [
+   "reader study",
+   "étude de lecteurs",
+   true
+  ],
+  [
+   "reader",
+   "lecteur",
+   false
+  ],
+  [
+   "aided / unaided reading",
+   "lecture avec aide / sans aide",
+   false
+  ],
+  [
+   "random readers / fixed readers",
+   "lecteurs aléatoires / lecteurs fixes",
+   false
+  ],
+  [
+   "fully crossed design",
+   "plan entièrement croisé",
+   false
+  ],
+  [
+   "split-plot design",
+   "plan en parcelles divisées (split-plot)",
+   false
+  ],
+  [
+   "nested",
+   "emboîté",
+   false
+  ],
+  [
+   "selective prediction",
+   "prédiction sélective",
+   true
+  ],
+  [
+   "coverage",
+   "couverture",
+   false
+  ],
+  [
+   "conformal prediction",
+   "prédiction conforme",
+   true
+  ],
+  [
+   "pathology (the specialty)",
+   "pathologie",
+   false
+  ],
+  [
+   "digital pathology",
+   "pathologie numérique",
+   true
+  ],
+  [
+   "pathologist",
+   "pathologiste",
+   true
+  ],
+  [
+   "part (specimen)",
+   "prélèvement",
+   false
+  ],
+  [
+   "tissue block",
+   "bloc",
+   false
+  ],
+  [
+   "slide",
+   "lame",
+   true
+  ],
+  [
+   "whole-slide image",
+   "lame numérique",
+   true
+  ],
+  [
+   "tile",
+   "tuile",
+   false
+  ],
+  [
+   "patch",
+   "patch (pluriel : patchs)",
+   false
+  ],
+  [
+   "calibration",
+   "calibration",
+   true
+  ],
+  [
+   "calibration slope",
+   "pente de calibration",
+   true
+  ],
+  [
+   "calibration-in-the-large",
+   "calibration globale",
+   false
+  ],
+  [
+   "C-statistic",
+   "statistique C",
+   true
+  ],
+  [
+   "net benefit",
+   "bénéfice net",
+   true
+  ],
+  [
+   "time-to-event",
+   "délai de survenue de l'événement",
+   false
+  ],
+  [
+   "censoring",
+   "censure",
+   true
+  ],
+  [
+   "horizon",
+   "horizon",
+   false
+  ],
+  [
+   "events per variable",
+   "événements par variable",
+   true
+  ],
+  [
+   "event / non-event",
+   "événement / non-événement",
+   false
+  ],
+  [
+   "observed/expected ratio",
+   "rapport observé/attendu",
+   false
+  ],
+  [
+   "hazard ratio",
+   "rapport des risques instantanés",
+   false
+  ],
+  [
+   "net reclassification improvement",
+   "indice de reclassification nette",
+   false
+  ],
+  [
+   "What it is. (glossary heading)",
+   "Définition.",
+   false
+  ],
+  [
+   "Read more: (glossary heading)",
+   "Pour en savoir plus :",
+   false
+  ],
+  [
+   "Why the default works. (glossary heading)",
+   "Pourquoi cette valeur par défaut.",
+   false
+  ],
+  [
+   "Why it must be included. (glossary heading)",
+   "Pourquoi l'inclure.",
+   false
+  ],
+  [
+   "Where it applies. (glossary heading)",
+   "Champ d'application.",
+   false
+  ],
+  [
+   "Why it matters. (glossary heading)",
+   "Pourquoi c'est important.",
+   false
+  ],
+  [
+   "How it is used. (glossary heading)",
+   "Utilisation.",
+   false
+  ],
+  [
+   "How to pick a value. (glossary heading)",
+   "Comment choisir une valeur.",
+   false
+  ],
+  [
+   "Plain-language analogy. (glossary heading)",
+   "Analogie simple.",
+   false
+  ],
+  [
+   "Plain-English explanation. (glossary heading)",
+   "Explication simple.",
+   false
+  ],
+  [
+   "Bottom line:",
+   "En résumé :",
+   false
+  ]
+ ],
+ "style": [
+  "French (France). Address the reader as 'vous' (never 'tu'). Buttons and actions use the infinitive ('Télécharger', 'Réinitialiser'); labels, titles and options use noun phrases ('Plan d'étude', 'Cohorte totale').",
+  "Keep the tone and reading level of the English: plain, direct sentences, no more formal or more complex than the source; keep the order of ideas and split nothing into longer nominal chains.",
+  "Numbers stay exactly as in the English: decimal point and comma grouping (0.95, 1,775, 0.0001), and the percent sign attached (95%, 5%). Never write 0,95, 1 775 or 95 %: the page's inputs parse only this format, the program prints its own numbers the same way, and a validator rejects any change.",
+  "French punctuation spacing: put a space before ; : ! ? and inside guillemets (« texte »); a later pass makes each of these a narrow no-break space (U+202F), so an ordinary space is correct here and a reviewer should not report it. An item that begins with ; or : begins with that space (the program joins it to text that ends without a space). A ! or ? at the very start of an item, or a lone ? inside <gN>?</gN>, is an icon (a warning mark or a help button), not punctuation: keep it exactly where it is, with no space before it. Never add a space inside a code, a formula, a ratio or time such as 1:1, or a URL.",
+  "A 'bin' is a range of a continuous output's values: 'tranche' (never 'classe', which is a diagnostic class). Write 'lame numérique (WSI)' where the English writes 'whole-slide image (WSI)'.",
+  "Quotation marks in prose are guillemets with narrow no-break spaces (« style FDA »); keep straight quotes only where they delimit code, a regular expression, an attribute value or a URL.",
+  "Apostrophe: the straight apostrophe ' as in the source (the page's convention), never the curly one.",
+  "Sentence case for titles, labels and options (only the first word and proper nouns capitalized: 'Plan d'étude', 'Cohorte totale'); keep accents on capitals (É, À).",
+  "No em-dash (tiret cadratin) as sentence punctuation; use a comma, colon, semicolon, parentheses or a new sentence. Keep a dash only where the English has one in a name or a range.",
+  "Never write 'garantir' or 'garantie' for a statistical result; avoid hedge words ('supposé', 'présumé', 'censé'): write 'prévu', 'anticipé' or 'modélisé comme'.",
+  "Statistical style names never imply endorsement: « style FDA », « style CAP ».",
+  "Keep English abbreviations used as symbols or names exactly (PPV, NPV, IVD, SaMD, IHC, ER, PR, NSCLC, WSI, AUROC, MRMC); where the English spells a term out, use the French term (valeur prédictive positive, récepteurs des œstrogènes). The specialty 'pathology' is 'pathologie' ('IA en pathologie', 'pathologie numérique'); write 'anatomie et cytologie pathologiques (ACP)' only where the English names the medical specialty formally.",
+  "Where the program inserts a word through ⟦n⟧ (class, label, stratum, bin), prefer wording that needs no gender or number agreement with it.",
+  "Bibliographic references in reference lists (authors, titles, journal names such as Stat Med.) stay exactly as in the source.",
+  "In prose, write 'et' for an English '&' or '&amp;'; keep '&' in author citations and names (Rogan & Gladen 1978)."
+ ],
+ "sources": [
+  {
+   "title": "HAS, Guide méthodologique pour le développement clinique des dispositifs médicaux (2013)",
+   "url": "https://has-sante.fr/upload/docs/application/pdf/2013-11/guide_methodologique_pour_le_developpement_clinique_des_dispositifs_medicaux.pdf",
+   "settled": "HAS writes 'nombre de sujets nécessaires' (11 times) for trial sample size, with 'puissance', 'non-infériorité', 'critère de jugement', 'perdus de vue', 'plan d'étude' and 'schéma d'étude'; 'effet cluster' for clustering in cluster trials."
+  },
+  {
+   "title": "Mancini J, Gaudart J. Nombre de sujets nécessaires (SESSTIM, Aix-Marseille Université, 2018)",
+   "url": "https://sesstim.univ-amu.fr/sites/default/files/ressources_pedagogiques/nsn2018.pdf",
+   "settled": "Teaching usage: 'nombre de sujets nécessaires', 'puissance', 'bilatéral'. SCOPE sizes cases, slides and parts, not only subjects, so 'taille d'échantillon' is the general term; 'nombre de sujets nécessaires' fits only a count of patients in a trial."
+  },
+  {
+   "title": "Commission d'enrichissement de la langue française (DGLFLF), 50 termes clés de l'intelligence artificielle (2025); Journal officiel du 6 septembre 2024",
+   "url": "https://www.culture.gouv.fr/Thematiques/langue-francaise-et-langues-de-france/Agir-pour-les-langues/moderniser-et-enrichir-la-langue-francaise/Nos-publications/50-termes-cles-de-l-intelligence-artificielle",
+   "settled": "Recommended terms: apprentissage automatique, apprentissage profond, apprentissage par transfert, apprentissage supervisé, modèle préentraîné, jeu (de données) d'entraînement. It lists 'foundation model' under 'modèle génératif' and calls 'modèle de fondation' déconseillé; SCOPE keeps 'modèle de fondation' because pathology foundation models are mostly encoders, not generative models (for expert review)."
+  },
+  {
+   "title": "OQLF, Grand dictionnaire terminologique: données d'entraînement",
+   "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/26544096/donnees-dentrainement",
+   "settled": "'Données d'entraînement' preferred over 'données d'apprentissage'; 'apprentissage' is the generic process, 'entraînement' the component that fits the model's parameters. Hence training = entraînement."
+  },
+  {
+   "title": "Wikipédia (fr): Réglage fin; Ajustement fin de l'Univers",
+   "url": "https://fr.wikipedia.org/wiki/R%C3%A9glage_fin",
+   "settled": "'Réglage fin' is the machine-learning sense of fine-tuning (a pretrained model's parameters adjusted on new data); 'ajustement fin' redirects to the physics notion (fine-tuning of the Universe), so it was not chosen. No FranceTerme or OQLF entry was found for fine-tuning."
+  },
+  {
+   "title": "ARS Île-de-France, Une nouvelle ère de l'anatomie et de la cytologie pathologiques avec l'intelligence artificielle",
+   "url": "https://www.iledefrance.ars.sante.fr/une-nouvelle-ere-de-lanatomie-et-de-la-cytologie-pathologiques-avec-lintelligence-artificielle",
+   "settled": "Specialty 'anatomie et cytologie pathologiques (ACP)', physicians 'pathologistes', 'pathologie numérique', 'lames de verre', 'lames numérisées', 'scanner de lames', 'aide au diagnostic'."
+  },
+  {
+   "title": "Statistique Canada, Techniques d'enquête (2020): Tenir compte des effets de l'intervieweur et du plan de sondage dans la planification des tailles d'échantillon",
+   "url": "https://www150.statcan.gc.ca/pub/12-001-x/2020001/article/00005/01-fra.htm",
+   "settled": "'Effet de plan' for Kish's design effect, 'tailles d'échantillon', 'corrélation intraclasse'."
+  },
+  {
+   "title": "BIPM, Le Système international d'unités, 9e édition (2019), § 5.4.4 Écriture des nombres et séparateur décimal",
+   "url": "https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-FR.pdf",
+   "settled": "The decimal marker may be the point or the comma on the line, the one in common use for the language and context; groups of three digits are separated by a space and 'ne sont jamais séparées par des points, ni par des virgules'."
+  },
+  {
+   "title": "Académie française, Questions de langue: Nombres (écriture, lecture, accord)",
+   "url": "https://dictionnaire-academie.fr/article/QDL057",
+   "settled": "French norm: the decimal comma ('et non le point comme chez les anglo-saxons') and a no-break space between thousands (1 000)."
+  },
+  {
+   "title": "OCDE, Guide de style, 3e édition (2015), Nombres",
+   "url": "https://oecd-ilibrary.org/nombres_5jrrz75dr4d7.pdf",
+   "settled": "A precedent for the decimal point in French: 'La règle de l'OCDE est d'écrire les nombres comme en anglais [...] : le point remplace la virgule décimale' (464.2), while 'une espace insécable sépare toujours les milliers'."
+  },
+  {
+   "title": "OQLF, Banque de dépannage linguistique: Espacement avant et après les signes de ponctuation et les symboles",
+   "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/22039/la-typographie/espacement/espacement-avant-et-apres-les-signes-de-ponctuation-et-les-symboles",
+   "settled": "No-break space before the colon and inside guillemets; a thin space (or none, Québec usage) before ; ! ?; a no-break space before %. France's usage (Imprimerie nationale) puts a thin no-break space before ; ! ? and a no-break space before the colon; this termbase uses U+202F before all four, as the coordinator asked, and keeps % attached to match the numbers the program prints."
+  },
+  {
+   "title": "La Revue du Praticien, Situation du paludisme dans le monde",
+   "url": "https://www.larevuedupraticien.fr/article/situation-du-paludisme-dans-le-monde",
+   "settled": "French notation of an interval in medical text: 'IC à 95 % : 218-278'; tables and compact labels use 'IC 95 %'. Hence the card label 'II 95%' (intervalle d'incertitude), parallel to 'IC 95%', with the percent sign attached like every number the program prints."
+  }
+ ],
+ "resources": {
+  "offer": "Cette page est également disponible en français.",
+  "go": "Afficher en français",
+  "no": "Non, merci",
+  "pctUnitWords": [
+   "point de pourcentage",
+   "points de pourcentage"
+  ],
+  "labels": {
+   "95% UI": "II 95%",
+   "95% CI": "IC 95%"
+  },
+  "numberFormat": "point-space"
+ }
+}

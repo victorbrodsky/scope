@@ -1,0 +1,90 @@
+{
+ "round": "r940f",
+ "development_run": false,
+ "reproduction": true,
+ "release": "93.40",
+ "deviation": null,
+ "selectors": [
+  "the four AUPRC verification pathways read while their simulation was pending in round r940"
+ ],
+ "why": "Round r940 read three AUPRC pathways while the simulated count was pending (machine load up to 930), and one confirmation read of a fourth; read again alone on the same builds.",
+ "selected": {
+  "the four AUPRC verification pathways read while their simulation was pending in round r940": 4
+ },
+ "read_again": 4,
+ "builds": {
+  "minified": {
+   "file": "index.html",
+   "sha256": "93eba86512a00ae2fe21ef65433f9e09c88c654baec3e3f3d528351a5e3b5e64",
+   "bytes": 6287470
+  },
+  "readable": {
+   "file": "pathology-ai-sample-size-calculator.html",
+   "sha256": "739d7ee6d6add1f2f67e06181d65876869eaae9d1d2d13f4e584b0bf4080b2e0",
+   "bytes": 10617686
+  }
+ },
+ "readable_sample": 8,
+ "compared_outside_selection": {
+  "readable": 0,
+  "fresh": 0
+ },
+ "outside_differences": [],
+ "widened_groups": [],
+ "checks_on_this_build": {},
+ "started_utc": "2026-12-22T04:48:20Z",
+ "seconds": {
+  "walk_all": 143,
+  "walk_readable": 130
+ },
+ "load_average": null,
+ "result": {
+  "round": "r940f",
+  "re_read": 4,
+  "identical": 1,
+  "changed_rows": 3,
+  "changed_fields": {
+   "nTotal": 1,
+   "card": 1,
+   "ids": 3,
+   "formula": 2
+  },
+  "changed": [
+   {
+    "signature": "verification-samd|autonomous|initial|n/a|cap-gold|single|natural|auprc|n/a|bonferroni",
+    "fields": [
+     "nTotal",
+     "card",
+     "ids"
+    ],
+    "total_before": 63.15789473684212,
+    "total_after": 328.42105263157896,
+    "card_before": "64",
+    "card_after": "330"
+   },
+   {
+    "signature": "verification-samd|hybrid|periodic|n/a|fda|single|enriched|auprc|n/a|n/a",
+    "fields": [
+     "formula",
+     "ids"
+    ],
+    "total_before": 1264,
+    "total_after": 1264,
+    "card_before": "1,264",
+    "card_after": "1,264"
+   },
+   {
+    "signature": "verification-samd|hybrid|periodic|n/a|fda|single|natural|auprc|n/a|n/a",
+    "fields": [
+     "formula",
+     "ids"
+    ],
+    "total_before": 1264,
+    "total_after": 1264,
+    "card_before": "1,264",
+    "card_after": "1,264"
+   }
+  ],
+  "unreachable_or_on_another_state": 0
+ }
+}

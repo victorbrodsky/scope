@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<title>Page not found · S.C.O.P.E.</title>
+<!-- The site's page for an address it does not serve (Firebase Hosting answers it with status 404 at any such address). A template:
+     mcp/scripts/site_404.mjs writes it to the hosting root at each deployment, with the base path, the site's own fonts and the
+     countdown. English by default and without JavaScript. -->
+<!--i18n{-->
+<!-- The languages: the language comes from the address (<base>/<code>/... or /<code>/...) and is set here, in <head>, before the
+     first paint, so no English is drawn first. -->
+<!--}i18n-->
+<script>
+(function () {
+  'use strict';
+  // the texts, in this order: tag line, eyebrow, heading, lede, calculator link, manual link, countdown ({s} = the seconds left),
+  // stay button, cancelled, "in English" note. h: <html lang>, n: the locale of the countdown's number, d: direction.
+  var K = ['tag', 'eyebrow', 'h1', 'lede', 'go', 'manual', 'count', 'stay', 'stopped', 'inEn'];
+  var T = {
+    en: { h: "en", n: "en-US", s: ["Pathology AI Sample-Size Calculator", "Error 404", "Page not found", "The address may be mistyped, or the page may have moved.", "Go to the calculator", "User manual", "Opening the calculator in {s}.", "Stay on this page", "Automatic opening cancelled.", "These pages are in English."] },
+    es: { h: "es", n: "es-MX", s: ["Calculadora de tamaño muestral para IA en patología", "Error 404", "Página no encontrada", "Puede que la dirección esté mal escrita o que la página se haya trasladado.", "Ir a la calculadora", "Manual del usuario", "La calculadora se abrirá en {s}.", "Permanecer en esta página", "Apertura automática cancelada.", "Estas páginas están en inglés."] },
+    de: { h: "de", n: "de-DE", s: ["Fallzahlrechner für KI in der Pathologie", "Fehler 404", "Seite nicht gefunden", "Die Adresse ist möglicherweise falsch geschrieben, oder die Seite wurde verschoben.", "Zum Rechner", "Handbuch", "Der Rechner öffnet sich in {s}.", "Auf dieser Seite bleiben", "Automatisches Öffnen abgebrochen.", "Diese Seiten sind auf Englisch."] },
+    ja: { h: "ja", n: "ja-JP", s: ["病理AIサンプルサイズ計算ツール", "エラー 404", "ページが見つかりません", "アドレスが間違っているか、ページが移動した可能性があります。", "計算ツールへ移動", "ユーザーマニュアル", "{s}後に計算ツールを開きます。", "このページにとどまる", "自動での移動を取り消しました。", "これらのページは英語です。"] },
+    fr: { h: "fr", n: "fr-FR", s: ["Calculateur de taille d'échantillon pour l'IA en pathologie", "Erreur 404", "Page introuvable", "L'adresse est peut-être mal saisie, ou la page a été déplacée.", "Aller au calculateur", "Manuel d'utilisation", "Le calculateur s'ouvrira dans {s}.", "Rester sur cette page", "Ouverture automatique annulée.", "Ces pages sont en anglais."] },
+    pt: { h: "pt", n: "pt-BR", s: ["Calculadora de tamanho amostral para IA em patologia", "Erro 404", "Página não encontrada", "O endereço pode ter sido digitado incorretamente, ou a página pode ter sido movida.", "Ir para a calculadora", "Manual do usuário", "A calculadora será aberta em {s}.", "Permanecer nesta página", "Abertura automática cancelada.", "Estas páginas estão em inglês."] },
+    it: { h: "it", n: "it-IT", s: ["Calcolatore della dimensione campionaria per l'IA in patologia", "Errore 404", "Pagina non trovata", "L'indirizzo potrebbe contenere un errore di battitura, oppure la pagina è stata spostata.", "Vai al calcolatore", "Manuale d'uso", "Il calcolatore si aprirà tra {s}.", "Resta su questa pagina", "Apertura automatica annullata.", "Queste pagine sono in inglese."] },
+    sv: { h: "sv", n: "sv-SE", s: ["Kalkylator för urvalsstorlek för AI inom patologi", "Fel 404", "Sidan hittades inte", "Adressen kan vara felstavad, eller så har sidan flyttats.", "Gå till kalkylatorn", "Användarhandbok", "Kalkylatorn öppnas om {s}.", "Stanna på den här sidan", "Automatisk öppning avbruten.", "De här sidorna är på engelska."] },
+    no: { h: "no", n: "nb-NO", s: ["Kalkulator for utvalgsstørrelse for KI i patologi", "Feil 404", "Siden ble ikke funnet", "Adressen kan være feilstavet, eller siden kan ha blitt flyttet.", "Gå til kalkulatoren", "Brukerhåndbok", "Kalkulatoren åpnes om {s}.", "Bli på denne siden", "Automatisk åpning er avbrutt.", "Disse sidene er på engelsk."] },
+    nl: { h: "nl", n: "nl-NL", s: ["Calculator voor de steekproefgrootte bij AI in de pathologie", "Fout 404", "Pagina niet gevonden", "Het adres is misschien verkeerd getypt, of de pagina is verplaatst.", "Naar de calculator", "Gebruikershandleiding", "De calculator wordt geopend over {s}.", "Op deze pagina blijven", "Automatisch openen geannuleerd.", "Deze pagina's zijn in het Engels."] },
+    da: { h: "da", n: "da-DK", s: ["Beregner af stikprøvestørrelse til AI i patologi", "Fejl 404", "Siden blev ikke fundet", "Adressen kan være stavet forkert, eller siden kan være flyttet.", "Gå til beregneren", "Brugervejledning", "Beregneren åbner om {s}.", "Bliv på denne side", "Automatisk åbning annulleret.", "Disse sider er på engelsk."] },
+    he: { h: "he", n: "he-IL", d: "rtl", s: ["מחשבון גודל מדגם לבינה מלאכותית בפתולוגיה", "שגיאה 404", "הדף לא נמצא", "ייתכן שהכתובת שגויה, או שהדף הועבר.", "מעבר למחשבון", "מדריך למשתמש", "המחשבון ייפתח בעוד {s}.", "להישאר בדף זה", "הפתיחה האוטומטית בוטלה.", "דפים אלה הם באנגלית."] },
+    zh: { h: "zh-Hans-CN", n: "zh-Hans-CN", s: ["病理AI样本量计算器", "404错误", "找不到页面", "地址可能输入有误，或者页面已被移动。", "前往计算器", "用户手册", "{s}后将打开计算器。", "留在此页面", "已取消自动打开。", "这些页面为英文版。"] },
+    ms: { h: "ms", n: "ms-MY", s: ["Kalkulator saiz sampel untuk AI dalam patologi", "Ralat 404", "Halaman tidak dijumpai", "Alamat mungkin tersalah taip, atau halaman telah dipindahkan.", "Pergi ke kalkulator", "Manual pengguna", "Kalkulator akan dibuka dalam {s}.", "Kekal di halaman ini", "Pembukaan automatik dibatalkan.", "Halaman ini dalam bahasa Inggeris."] },
+    id: { h: "id", n: "id-ID", s: ["Kalkulator ukuran sampel untuk AI dalam patologi", "Kesalahan 404", "Halaman tidak ditemukan", "Alamatnya mungkin salah ketik, atau halamannya sudah dipindahkan.", "Buka kalkulator", "Panduan pengguna", "Kalkulator akan dibuka dalam {s}.", "Tetap di halaman ini", "Pembukaan otomatis dibatalkan.", "Halaman ini berbahasa Inggris."] },
+    th: { h: "th", n: "th-TH", s: ["เครื่องคำนวณขนาดตัวอย่างสำหรับ AI ทางพยาธิวิทยา", "ข้อผิดพลาด 404", "ไม่พบหน้าที่ต้องการ", "ที่อยู่อาจพิมพ์ผิด หรือหน้านี้อาจถูกย้ายไปแล้ว", "ไปที่เครื่องคำนวณ", "คู่มือผู้ใช้", "เครื่องคำนวณจะเปิดในอีก {s}", "อยู่ที่หน้านี้ต่อ", "ยกเลิกการเปิดอัตโนมัติแล้ว", "หน้าเหล่านี้เป็นภาษาอังกฤษ"] },
+    ru: { h: "ru", n: "ru-RU", s: ["Калькулятор объёма выборки для ИИ в патологии", "Ошибка 404", "Страница не найдена", "Возможно, адрес введён с ошибкой или страница была перемещена.", "Перейти к калькулятору", "Руководство пользователя", "Калькулятор откроется через {s}.", "Остаться на этой странице", "Автоматическое открытие отменено.", "Эти страницы на английском языке."] },
+    uk: { h: "uk", n: "uk-UA", s: ["Калькулятор обсягу вибірки для ШІ в патоморфології", "Помилка 404", "Сторінку не знайдено", "Можливо, адресу введено з помилкою або сторінку було переміщено.", "Перейти до калькулятора", "Посібник користувача", "Калькулятор відкриється через {s}.", "Залишитися на цій сторінці", "Автоматичне відкриття скасовано.", "Ці сторінки англійською мовою."] },
+    ko: { h: "ko", n: "ko-KR", s: ["병리 AI 표본 크기 계산기", "오류 404", "페이지를 찾을 수 없습니다", "주소를 잘못 입력했거나 페이지가 이동되었을 수 있습니다.", "계산기로 이동", "사용자 설명서", "{s} 후에 계산기가 열립니다.", "이 페이지에 머무르기", "자동 열기가 취소되었습니다.", "이 페이지들은 영어로 되어 있습니다."] },
+    hi: { h: "hi", n: "hi-IN", s: ["पैथोलॉजी में AI के लिए सैंपल साइज़ कैलकुलेटर", "त्रुटि 404", "पेज नहीं मिला", "हो सकता है कि पता गलत लिखा गया हो, या पेज कहीं और ले जाया गया हो।", "कैलकुलेटर पर जाएँ", "उपयोगकर्ता मैनुअल", "कैलकुलेटर {s} में खुलेगा।", "इसी पेज पर रहें", "अपने-आप खुलना रद्द कर दिया गया।", "ये पेज अंग्रेज़ी में हैं।"] },
+    ar: { h: "ar", n: "ar", d: "rtl", s: ["حاسبة حجم العينة للذكاء الاصطناعي في علم الأمراض", "خطأ 404", "الصفحة غير موجودة", "ربما كُتب العنوان بشكل خاطئ، أو نُقلت الصفحة إلى مكان آخر.", "الانتقال إلى الحاسبة", "دليل المستخدم", "ستُفتح الحاسبة خلال {s}.", "البقاء في هذه الصفحة", "أُلغي الفتح التلقائي.", "هذه الصفحات باللغة الإنجليزية."] },
+    pl: { h: "pl", n: "pl-PL", s: ["Kalkulator liczebności próby dla AI w patologii", "Błąd 404", "Nie znaleziono strony", "Adres mógł zostać wpisany z błędem albo strona została przeniesiona.", "Przejdź do kalkulatora", "Podręcznik użytkownika", "Kalkulator otworzy się za {s}.", "Zostań na tej stronie", "Automatyczne otwarcie anulowane.", "Te strony są w języku angielskim."] },
+    tr: { h: "tr", n: "tr-TR", s: ["Patolojide yapay zekâ için örneklem büyüklüğü hesaplayıcı", "Hata 404", "Sayfa bulunamadı", "Adres yanlış yazılmış ya da sayfa taşınmış olabilir.", "Hesaplayıcıya git", "Kullanım kılavuzu", "Hesaplayıcı {s} içinde açılacak.", "Bu sayfada kal", "Otomatik açılma iptal edildi.", "Bu sayfalar İngilizcedir."] },
+    fa: { h: "fa", n: "fa-IR", d: "rtl", s: ["ماشین‌حساب حجم نمونه برای هوش مصنوعی در آسیب‌شناسی", "خطای 404", "صفحه پیدا نشد", "ممکن است نشانی اشتباه وارد شده باشد یا صفحه جابه‌جا شده باشد.", "رفتن به ماشین‌حساب", "راهنمای کاربر", "ماشین‌حساب تا {s} دیگر باز می‌شود.", "ماندن در این صفحه", "باز شدن خودکار لغو شد.", "این صفحه‌ها به زبان انگلیسی هستند."] },
+    bn: { h: "bn", n: "bn-BD", s: ["প্যাথলজিতে এআই-এর জন্য নমুনার আকার নির্ণয়ের ক্যালকুলেটর", "ত্রুটি 404", "পৃষ্ঠাটি পাওয়া যায়নি", "ঠিকানাটি হয়তো ভুল লেখা হয়েছে, অথবা পৃষ্ঠাটি অন্য জায়গায় সরানো হয়েছে।", "ক্যালকুলেটরে যান", "ব্যবহারকারী নির্দেশিকা", "{s} পরে ক্যালকুলেটর খুলবে।", "এই পৃষ্ঠাতেই থাকুন", "স্বয়ংক্রিয়ভাবে খোলা বাতিল করা হয়েছে।", "এই পৃষ্ঠাগুলো ইংরেজিতে।"] },
+    vi: { h: "vi", n: "vi-VN", s: ["Công cụ tính cỡ mẫu cho AI trong giải phẫu bệnh", "Lỗi 404", "Không tìm thấy trang", "Có thể địa chỉ bị gõ sai, hoặc trang đã được chuyển đi nơi khác.", "Đến công cụ tính", "Hướng dẫn sử dụng", "Công cụ tính sẽ mở sau {s}.", "Ở lại trang này", "Đã hủy việc tự động mở.", "Các trang này bằng tiếng Anh."] },
+    yue: { h: "yue-Hant-HK", n: "zh-Hant-HK", s: ["病理 AI 樣本量計算器", "錯誤 404", "搵唔到呢個頁面", "網址可能打錯咗，或者頁面已經搬咗去第度。", "去計算器", "用戶手冊", "{s}後會打開計算器。", "留喺呢頁", "已經取消自動打開。", "呢啲頁面係英文嘅。"] }
+  };
+  var BASE = '{{BASE}}', code = 'en', de = document.documentElement;
+  /*i18n{*/
+  // the language folder of the address: the one after the base path, or else the first one; English when it names no language
+  var segs = location.pathname.split('/'), b = BASE.split('/').filter(Boolean), at = 1, k;
+  for (k = 0; k < b.length && (segs[1 + k] || '').toLowerCase() === b[k].toLowerCase(); k++);
+  if (k === b.length) at = 1 + b.length;
+  code = (segs[at] || '').toLowerCase();
+  try { code = decodeURIComponent(code); } catch (e) { /* kept as it is */ }
+  if (!Object.prototype.hasOwnProperty.call(T, code)) code = 'en';
+  /*}i18n*/
+  var L = T[code];
+  // what the page offers to a script added after this one (the #725 analytics of the site, when the owner turns it on): the language,
+  // the requested path (never its query or fragment), and hold(promise), which delays the automatic opening until the promise settles
+  // (at most 1.5 s). The page also fires scope404:ready, scope404:stay and scope404:open on document (see deploy/README.md).
+  var S = window.__scope404 = { code: code, lang: L.h, dir: L.d || 'ltr', base: BASE, path: location.pathname, L: L, K: K,
+    target: null, published: null, holds: [], hold: function (p) { if (p && typeof p.then === 'function') S.holds.push(p); } };
+  /*i18n{*/
+  if (code !== 'en') {
+    de.setAttribute('lang', L.h);
+    de.setAttribute('dir', L.d || 'ltr');
+    de.className += ' l10n';   // the texts are replaced at the end of <body>; until then they are hidden (no English flash)
+    document.title = L.s[2] + ' · S.C.O.P.E.' + (L.d === 'rtl' ? '‎' : '');
+  }
+  /*}i18n*/
+})();
+</script>
+<!-- scope-404:analytics -->
+<style>
+{{FONTS}}
+  :root {
+    --bg: #F5F1E8; --surface: #FFFFFF; --ink: #1C1B17; --ink-2: #4A4840; --muted: #5E5A52; --accent: #6B1E2A; --link: #6B3A1C;
+    --border: #D4C9B3; --border-strong: #8C7F66; --btn: #6B1E2A; --btn-ink: #FFFFFF; --btn-hover: #4F1520; --focus: #1C1B17;
+    --serif: 'Cormorant Garamond', 'scope-fallback-garamond', 'scope-fallback-baskerville', 'scope-fallback-times', 'scope-fallback-notoserif', Garamond, Baskerville, 'Times New Roman', serif;
+    --sans: 'Manrope', 'scope-fallback-arial', 'scope-fallback-roboto', Arial, Roboto, system-ui, sans-serif;
+    --mono: 'JetBrains Mono', 'scope-fallback-menlo', 'scope-fallback-consolas', 'scope-fallback-droidmono', Menlo, 'DejaVu Sans Mono', Consolas, 'Droid Sans Mono', monospace;
+    /* the calculator's Standard sizes (its masthead, lede and body text) */
+    --f-brand: clamp(28px, 4.4vw, 42px); --f-tag: clamp(13px, 1.7vw, 18px); --f-eyebrow: 11px; --f-h1: clamp(28px, 3vw, 36px);
+    --f-lede: 17px; --f-body: 15px; --top: clamp(24px, 11vh, 112px); --gap: 1;
+  }
+  /* the calculator's dark Results panel (ink ground, cream text, copper links), for a browser set to dark mode */
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #1C1B17; --surface: #27251F; --ink: #F5F1E8; --ink-2: #DDD6C8; --muted: #C2BAA9; --accent: #E8B888; --link: #E8B888;
+            --border: #4A463C; --border-strong: #8C846F; --btn: #E8B888; --btn-ink: #1C1B17; --btn-hover: #F2CDA6; --focus: #F5F1E8; }
+  }
+  /* a phone held upright: the calculator opens in Readability mode there (at most 600 px wide, portrait), so these are its sizes */
+  @media (max-width: 600px) and (orientation: portrait) {
+    :root { --f-brand: 36px; --f-tag: 16px; --f-eyebrow: 16px; --f-h1: 32px; --f-lede: 22.5px; --f-body: 16px; --top: 28px; }
+  }
+  /* a short window (a phone held sideways, or a small phone upright): less space between the blocks, so that the countdown and its
+     button fit on the first screen */
+  @media (max-height: 500px) { :root { --top: 14px; --gap: .55; } }
+  @media (max-width: 600px) and (orientation: portrait) and (max-height: 640px) { :root { --top: 14px; --gap: .6; } }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; background: var(--bg); }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 400 var(--f-body)/1.55 var(--sans); -webkit-font-smoothing: antialiased; }
+  main { display: block; max-width: 42rem; margin: 0 auto; padding: var(--top) 16px 40px; overflow-wrap: break-word; }
+  .mast { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; padding-bottom: calc(14px * var(--gap));
+          margin-bottom: calc(26px * var(--gap)); border-bottom: 1px solid var(--border); }
+  .brand { margin: 0; font: italic 600 var(--f-brand)/1 var(--serif); color: var(--accent); letter-spacing: .01em; white-space: nowrap; }
+  .tag { margin: 0; font: italic 400 var(--f-tag)/1.25 var(--serif); color: var(--ink-2); }
+  .eyebrow { margin: 0 0 calc(10px * var(--gap)); font: 500 var(--f-eyebrow)/1.5 var(--mono); letter-spacing: .18em; text-transform: uppercase; color: var(--accent); }
+  h1 { margin: 0; font: 500 var(--f-h1)/1.12 var(--serif); color: var(--ink); letter-spacing: -.005em; }
+  .lede { margin: calc(12px * var(--gap)) 0 0; font: italic 400 var(--f-lede)/1.45 var(--serif); color: var(--ink-2); max-width: 36em; }
+  .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 24px; margin: calc(28px * var(--gap)) 0 0; }
+  .btn { display: inline-flex; align-items: center; min-height: 44px; padding: 10px 20px; border-radius: 6px; border: 1px solid var(--btn);
+         background: var(--btn); color: var(--btn-ink); font: 600 var(--f-body)/1.25 var(--sans); text-decoration: none; }
+  .btn:hover { background: var(--btn-hover); border-color: var(--btn-hover); }
+  .link { display: inline-flex; align-items: center; min-height: 44px; color: var(--link); font: 500 var(--f-body)/1.35 var(--sans);
+          text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  .timer { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin: calc(24px * var(--gap)) 0 0; padding: 10px 12px 10px 14px;
+           border: 1px solid var(--border); border-inline-start: 3px solid var(--accent); border-radius: 6px; background: var(--surface); }
+  .timer[hidden] { display: none; }
+  .timer p { margin: 0; flex: 1 1 15em; color: var(--ink-2); }
+  .stay { min-height: 44px; padding: 8px 16px; border-radius: 6px; border: 1px solid var(--border-strong); background: var(--bg); color: var(--ink);
+          font: 600 var(--f-body)/1.2 var(--sans); cursor: pointer; }
+  .stay:hover { border-color: var(--ink); }
+  .status { margin: calc(16px * var(--gap)) 0 0; color: var(--ink-2); }
+  .status:empty { margin: 0; }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+  /*i18n{*/
+  .note { margin: calc(18px * var(--gap)) 0 0; color: var(--muted); }
+  .note[hidden] { display: none; }
+  .l10n main { visibility: hidden; animation: s404-show 0s 2s forwards; }   /* a safety net: shown after 2 s whatever happens */
+  @keyframes s404-show { to { visibility: visible; } }
+  /* scripts without italics or capitals: upright text; the small label in the text font (a monospaced fallback spreads Hebrew, Arabic
+     or Thai letters apart), with no wide letter spacing (it breaks the joins of Arabic and Persian) and at 13 px at least (the 11 px of
+     the calculator's Latin capitals is too small for kana, hanzi, Arabic or Devanagari) */
+  :lang(ar) :is(.tag, .lede), :lang(fa) :is(.tag, .lede), :lang(he) :is(.tag, .lede), :lang(ja) :is(.tag, .lede), :lang(zh) :is(.tag, .lede),
+  :lang(yue) :is(.tag, .lede), :lang(ko) :is(.tag, .lede), :lang(th) :is(.tag, .lede), :lang(hi) :is(.tag, .lede), :lang(bn) :is(.tag, .lede) { font-style: normal; }
+  :lang(ar) .eyebrow, :lang(fa) .eyebrow, :lang(he) .eyebrow, :lang(ja) .eyebrow, :lang(zh) .eyebrow, :lang(yue) .eyebrow, :lang(ko) .eyebrow,
+  :lang(th) .eyebrow, :lang(hi) .eyebrow, :lang(bn) .eyebrow { letter-spacing: .02em; font-size: max(var(--f-eyebrow), 13px); font-family: var(--sans); }
+  /*}i18n*/
+</style>
+</head>
+<body>
+<main id="main">
+  <header class="mast">
+    <p class="brand" translate="no"><span dir="ltr">S.C.O.P.E.</span></p>
+    <p class="tag" data-k="tag">Pathology AI Sample-Size Calculator</p>
+  </header>
+  <p class="eyebrow" data-k="eyebrow">Error 404</p>
+  <h1 data-k="h1">Page not found</h1>
+  <p class="lede" data-k="lede">The address may be mistyped, or the page may have moved.</p>
+  <div class="actions">
+    <a class="btn" id="go" href="{{BASE}}/" data-k="go">Go to the calculator</a>
+    <a class="link" id="manual" href="{{BASE}}/manual/" data-k="manual">User manual</a>
+  </div>
+  <div class="timer" id="timer" hidden>
+    <p id="count"></p>
+    <button type="button" class="stay" id="stay" data-k="stay">Stay on this page</button>
+  </div>
+  <p class="status" id="status" role="status"></p>
+<!--i18n{-->
+  <p class="note" id="inen" data-k="inEn" hidden>These pages are in English.</p>
+<!--}i18n-->
+</main>
+<script>
+(function () {
+  'use strict';
+  var S = window.__scope404, de = document.documentElement;
+  if (!S) {
+    /*i18n{*/
+    de.className = de.className.replace(/\bl10n\b/g, '');
+    /*}i18n*/
+    return;
+  }
+  var L = S.L, SECONDS = {{SECONDS}};
+  var $ = function (id) { return document.getElementById(id); };
+  /*i18n{*/
+  try {
+    if (S.code !== 'en') {
+      var els = document.querySelectorAll('[data-k]');
+      for (var i = 0; i < els.length; i++) { var t = L.s[S.K.indexOf(els[i].getAttribute('data-k'))]; if (t) els[i].textContent = t; }
+    }
+  } finally { de.className = de.className.replace(/\bl10n\b/g, ''); }
+  /*}i18n*/
+  var go = $('go'), man = $('manual'), timer = $('timer'), count = $('count'), status = $('status');
+  var target = S.base + '/';
+  function emit(name, detail) { try { document.dispatchEvent(new CustomEvent('scope404:' + name, { detail: detail })); } catch (e) { /* an old browser */ } }
+
+  // The automatic opening: a visible countdown with a control that stops it (WCAG 2.2.1), only in a visible tab of a person's browser,
+  // never in a frame, for a crawler or an automated browser, for the probe of the language selector, towards this same address, or
+  // twice within 15 s (no loop if the calculator itself were missing).
+  var auto = SECONDS > 0 && /^https?:$/.test(location.protocol) && !/#scope-lang-probe=/.test(location.hash) && !/[?&]embed=/.test(location.search);
+  try { if (window.top !== window.self) auto = false; } catch (e) { auto = false; }
+  var nav = window.navigator || {};
+  if (/bot|crawl|spider|slurp|mediapartners|facebookexternalhit|embedly|preview|lighthouse|headless/i.test(nav.userAgent || '')) auto = false;
+  if (nav.webdriver && !window.__SCOPE_404_TEST) auto = false;
+  var KEY = 'scope-404-opened', last = 0;
+  try { last = +sessionStorage.getItem(KEY) || 0; } catch (e) { auto = false; }
+  if (Date.now() - last < 15000) auto = false;
+  var here = location.pathname.replace(/index\.html$/, '').replace(/\/?$/, '/');
+
+  var left = SECONDS * 1000, tick = null, stamp = 0, running = false, stopped = false, opening = false;
+  function fmt(n) {
+    try { return new Intl.NumberFormat(L.n, { style: 'unit', unit: 'second', unitDisplay: 'short' }).format(n); } catch (e) { return n + ' s'; }
+  }
+  function show() { count.textContent = L.s[6].replace('{s}', fmt(Math.max(1, Math.ceil(left / 1000)))).replace(/\.\s*\.$/, '.'); }
+  function pause() { if (!running) return; clearTimeout(tick); left -= Date.now() - stamp; running = false; }
+  function run() {
+    if (running || stopped || document.visibilityState === 'hidden') return;
+    running = true; stamp = Date.now();
+    tick = setTimeout(function step() {
+      var now = Date.now(); left -= now - stamp; stamp = now;
+      if (left <= 0) { running = false; open(); return; }
+      show(); tick = setTimeout(step, Math.min(1000, left % 1000 || 1000));
+    }, Math.min(1000, left % 1000 || 1000));
+  }
+  function open() {
+    if (here === target) { stop(false); return; }
+    try { sessionStorage.setItem(KEY, String(Date.now())); } catch (e) { stop(false); return; }
+    opening = true;
+    emit('open', { target: target });
+    // a script that registered a promise with hold() (for example to send a hit) is waited for, at most 1.5 s
+    var gone = false, leave = function () { if (!gone) { gone = true; location.replace(target); } };
+    if (!S.holds.length) return leave();
+    setTimeout(leave, 1500);
+    Promise.all(S.holds.map(function (p) { return Promise.resolve(p).catch(function () {}); })).then(leave, leave);
+  }
+  function stop(byPerson) {
+    if (stopped || opening) return;
+    stopped = true; pause();
+    var hadFocus = document.activeElement === $('stay');
+    timer.hidden = true;
+    if (byPerson) { status.textContent = L.s[8]; emit('stay', { code: S.code }); }
+    if (hadFocus) go.focus();
+  }
+  function start() {
+    if (!auto || stopped || here === target) return;
+    show(); timer.hidden = false; run();
+    $('stay').addEventListener('click', function () { stop(true); });
+    // a person who starts to use the page (a key, a click, a touch, a scroll) keeps it
+    ['keydown', 'pointerdown', 'wheel', 'touchstart'].forEach(function (ev) {
+      document.addEventListener(ev, function (e) { if (!(e.target && e.target.id === 'stay')) stop(true); }, { passive: true, capture: true });
+    });
+    document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden') pause(); else run(); });
+    window.addEventListener('pagehide', pause);
+    window.addEventListener('pageshow', function (e) { if (e.persisted) stop(false); });
+  }
+  // the links are set: tell a script that listens, then start the countdown
+  function ready(published) {
+    S.target = target; S.published = published;
+    emit('ready', { code: S.code, lang: S.lang, path: S.path, target: target, published: published, countdown: auto && !stopped && here !== target });
+    start();
+  }
+  /*i18n{*/
+  // Where the links lead: the calculator (and the manual) in the address's language when that language is published (the site's
+  // languages.json lists it), else in English. The links work without this (English).
+  if (S.code !== 'en') {
+    var done = false, finish = function (lang) {
+      if (done) return; done = true;
+      if (lang) { target = S.base + '/' + S.code + '/'; go.href = target; if (lang.manual !== false) man.href = S.base + '/' + S.code + '/manual/'; }
+      else $('inen').hidden = false;
+      ready(!!lang);
+    };
+    setTimeout(function () { finish(null); }, 2500);
+    if (typeof fetch !== 'function' || !/^https?:$/.test(location.protocol)) return finish(null);
+    fetch(S.base + '/languages.json', { credentials: 'same-origin' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+      var hit = null;
+      if (j && j.schema === 1 && Array.isArray(j.languages)) j.languages.forEach(function (x) { if (x && x.code === S.code) hit = x; });
+      finish(hit);
+    }).catch(function () { finish(null); });
+    return;
+  }
+  /*}i18n*/
+  ready(true);
+})();
+</script>
+</body>
+</html>

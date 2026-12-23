@@ -1,0 +1,889 @@
+{
+ "lang": "it",
+ "status": "draft: researched with web sources, for expert review",
+ "keep": [
+  "S.C.O.P.E.",
+  "SCOPE",
+  "Sample, Cadence, and Offset Parameter Estimator",
+  "FDA",
+  "CAP",
+  "CLSI",
+  "EP12",
+  "EP15",
+  "EP09",
+  "MCP",
+  "AI-assistant names",
+  "AUROC",
+  "AUPRC",
+  "AUC",
+  "ROC",
+  "tdAUC",
+  "MCC",
+  "F1",
+  "Se",
+  "Sp",
+  "PPV",
+  "NPV",
+  "BA",
+  "DEFF",
+  "ICC",
+  "MRMC",
+  "OR",
+  "EPV",
+  "ARL",
+  "CUSUM",
+  "EWMA",
+  "SPRT",
+  "WSI",
+  "SaMD",
+  "IVD",
+  "IHC",
+  "ImageNet",
+  "MAE",
+  "LoA",
+  "FDR",
+  "FWER",
+  "IDI",
+  "NRI",
+  "O/E",
+  "TOST",
+  "Bonferroni",
+  "Holm",
+  "Benjamini-Hochberg (BH)",
+  "Benjamini-Yekutieli (BY)",
+  "Wilson",
+  "Clopper-Pearson",
+  "Bland-Altman",
+  "Obuchowski-Rockette",
+  "Hillis",
+  "Kaplan-Meier",
+  "McNemar",
+  "Fleiss",
+  "Landis-Koch",
+  "author-year citations (Riley 2019, Lu 2016)",
+  "R and Python package names (pmvalsampsize, MRMCaov, irrCAC, kappaSize)",
+  "mathematical symbols and variable names (α, β, κ_w, n_TP, N, π_T, m_u, CV_u, Q, W, Δ_drift)",
+  "R and Python code"
+ ],
+ "terms": [
+  [
+   "sample size",
+   "dimensione campionaria",
+   true
+  ],
+  [
+   "sample-size justification",
+   "giustificazione della dimensione campionaria",
+   true
+  ],
+  [
+   "power",
+   "potenza",
+   true
+  ],
+  [
+   "significance level",
+   "livello di significatività",
+   true
+  ],
+  [
+   "type I error",
+   "errore di tipo I",
+   true
+  ],
+  [
+   "one-sided",
+   "unilaterale",
+   true
+  ],
+  [
+   "two-sided",
+   "bilaterale",
+   true
+  ],
+  [
+   "confidence interval",
+   "intervallo di confidenza",
+   true
+  ],
+  [
+   "95% CI",
+   "IC 95%",
+   true
+  ],
+  [
+   "uncertainty interval",
+   "intervallo di incertezza",
+   true
+  ],
+  [
+   "95% UI",
+   "II 95%",
+   true
+  ],
+  [
+   "planning interval",
+   "intervallo di pianificazione",
+   false
+  ],
+  [
+   "half-width",
+   "semiampiezza",
+   true
+  ],
+  [
+   "mean square",
+   "quadrato medio",
+   true
+  ],
+  [
+   "non-inferiority",
+   "non inferiorità",
+   true
+  ],
+  [
+   "superiority",
+   "superiorità",
+   true
+  ],
+  [
+   "margin",
+   "margine",
+   true
+  ],
+  [
+   "claim (performance claim)",
+   "dichiarazione di prestazione",
+   false
+  ],
+  [
+   "endpoint",
+   "endpoint",
+   true
+  ],
+  [
+   "sensitivity",
+   "sensibilità",
+   true
+  ],
+  [
+   "specificity",
+   "specificità",
+   true
+  ],
+  [
+   "diagnostic accuracy",
+   "accuratezza diagnostica",
+   true
+  ],
+  [
+   "accuracy",
+   "accuratezza",
+   true
+  ],
+  [
+   "balanced accuracy",
+   "accuratezza bilanciata",
+   true
+  ],
+  [
+   "Matthews correlation coefficient",
+   "coefficiente di correlazione di Matthews",
+   true
+  ],
+  [
+   "F1 score",
+   "punteggio F1",
+   false
+  ],
+  [
+   "precision-recall curve",
+   "curva precision-recall",
+   false
+  ],
+  [
+   "area under the ROC curve",
+   "area sotto la curva ROC",
+   true
+  ],
+  [
+   "concordance index (C-index)",
+   "indice di concordanza (C-index)",
+   false
+  ],
+  [
+   "weighted kappa",
+   "kappa ponderato",
+   true
+  ],
+  [
+   "agreement",
+   "concordanza",
+   true
+  ],
+  [
+   "limits of agreement",
+   "limiti di concordanza",
+   true
+  ],
+  [
+   "mean absolute error",
+   "errore assoluto medio",
+   true
+  ],
+  [
+   "rater",
+   "valutatore",
+   false
+  ],
+  [
+   "reader study",
+   "studio con lettori",
+   false
+  ],
+  [
+   "reader",
+   "lettore",
+   true
+  ],
+  [
+   "aided (reading)",
+   "assistita (lettura con l'IA)",
+   false
+  ],
+  [
+   "unaided (reading)",
+   "non assistita (lettura senza IA)",
+   false
+  ],
+  [
+   "reference standard",
+   "standard di riferimento",
+   true
+  ],
+  [
+   "imperfect reference",
+   "riferimento imperfetto",
+   true
+  ],
+  [
+   "gold-standard reference",
+   "riferimento gold standard",
+   false
+  ],
+  [
+   "index test",
+   "test in studio",
+   false
+  ],
+  [
+   "enriched sampling",
+   "campionamento arricchito",
+   true
+  ],
+  [
+   "natural sampling",
+   "campionamento naturale",
+   true
+  ],
+  [
+   "sampling design",
+   "disegno di campionamento",
+   true
+  ],
+  [
+   "prevalence",
+   "prevalenza",
+   true
+  ],
+  [
+   "case mix",
+   "case mix",
+   false
+  ],
+  [
+   "cohort",
+   "coorte",
+   true
+  ],
+  [
+   "Total cohort",
+   "Coorte totale",
+   true
+  ],
+  [
+   "per-class minimum",
+   "minimo per classe",
+   true
+  ],
+  [
+   "collection target",
+   "obiettivo di raccolta",
+   true
+  ],
+  [
+   "evaluable cases",
+   "casi valutabili",
+   true
+  ],
+  [
+   "non-evaluable",
+   "non valutabile",
+   true
+  ],
+  [
+   "floor (minimum-count safeguard)",
+   "limite minimo",
+   false
+  ],
+  [
+   "dropout",
+   "drop-out",
+   false
+  ],
+  [
+   "design effect",
+   "effetto del disegno",
+   true
+  ],
+  [
+   "intraclass correlation",
+   "correlazione intraclasse",
+   true
+  ],
+  [
+   "stratum",
+   "strato",
+   true
+  ],
+  [
+   "bin (range of a binned continuous output)",
+   "fascia",
+   false
+  ],
+  [
+   "drift",
+   "deriva",
+   true
+  ],
+  [
+   "monitoring",
+   "monitoraggio",
+   true
+  ],
+  [
+   "control chart",
+   "carta di controllo",
+   true
+  ],
+  [
+   "false alarm",
+   "falso allarme",
+   true
+  ],
+  [
+   "detection lag",
+   "ritardo di rilevazione",
+   false
+  ],
+  [
+   "deployment",
+   "messa in servizio",
+   false
+  ],
+  [
+   "validation",
+   "validazione",
+   true
+  ],
+  [
+   "verification",
+   "verifica",
+   true
+  ],
+  [
+   "training",
+   "addestramento",
+   true
+  ],
+  [
+   "fine-tuning",
+   "fine-tuning",
+   true
+  ],
+  [
+   "pretrained",
+   "preaddestrato",
+   false
+  ],
+  [
+   "foundation model",
+   "foundation model",
+   false
+  ],
+  [
+   "learning curve",
+   "curva di apprendimento",
+   true
+  ],
+  [
+   "label (class label)",
+   "etichetta",
+   false
+  ],
+  [
+   "multi-label",
+   "multi-etichetta",
+   true
+  ],
+  [
+   "single-label",
+   "a etichetta singola",
+   true
+  ],
+  [
+   "ordinal",
+   "ordinale",
+   false
+  ],
+  [
+   "binned continuous",
+   "continuo per fasce",
+   false
+  ],
+  [
+   "prognostic",
+   "prognostico",
+   false
+  ],
+  [
+   "AI (artificial intelligence)",
+   "IA",
+   true
+  ],
+  [
+   "Autonomous (mode)",
+   "Autonoma",
+   false
+  ],
+  [
+   "Assistive (mode)",
+   "Assistiva",
+   false
+  ],
+  [
+   "Hybrid (mode)",
+   "Ibrida",
+   false
+  ],
+  [
+   "arm",
+   "braccio",
+   true
+  ],
+  [
+   "selective prediction",
+   "predizione selettiva",
+   false
+  ],
+  [
+   "coverage",
+   "copertura",
+   false
+  ],
+  [
+   "conformal prediction",
+   "conformal prediction",
+   false
+  ],
+  [
+   "part (pathology specimen part)",
+   "campione",
+   false
+  ],
+  [
+   "diagnostic unit",
+   "unità diagnostica",
+   true
+  ],
+  [
+   "whole-slide image",
+   "vetrino digitale (WSI)",
+   true
+  ],
+  [
+   "slide",
+   "vetrino",
+   true
+  ],
+  [
+   "tissue block",
+   "blocchetto",
+   false
+  ],
+  [
+   "tile",
+   "tile",
+   false
+  ],
+  [
+   "patch",
+   "patch",
+   false
+  ],
+  [
+   "pathologist",
+   "patologo",
+   false
+  ],
+  [
+   "anatomic pathology",
+   "anatomia patologica",
+   true
+  ],
+  [
+   "calibration slope",
+   "pendenza di calibrazione",
+   true
+  ],
+  [
+   "calibration-in-the-large",
+   "calibrazione globale (calibration-in-the-large)",
+   false
+  ],
+  [
+   "C-statistic",
+   "statistica C",
+   true
+  ],
+  [
+   "net benefit",
+   "beneficio netto",
+   true
+  ],
+  [
+   "time-to-event",
+   "tempo all'evento",
+   false
+  ],
+  [
+   "censoring",
+   "censura",
+   true
+  ],
+  [
+   "follow-up",
+   "follow-up",
+   false
+  ],
+  [
+   "horizon (time horizon)",
+   "orizzonte temporale",
+   false
+  ],
+  [
+   "events per variable",
+   "eventi per variabile",
+   true
+  ],
+  [
+   "hazard ratio",
+   "hazard ratio",
+   false
+  ],
+  [
+   "multiple testing",
+   "test multipli",
+   false
+  ],
+  [
+   "multiplicity",
+   "molteplicità",
+   false
+  ],
+  [
+   "family-wise error rate",
+   "tasso di errore family-wise (FWER)",
+   false
+  ],
+  [
+   "false discovery rate",
+   "tasso di false scoperte (FDR)",
+   false
+  ],
+  [
+   "false-coverage rate",
+   "tasso di falsa copertura",
+   false
+  ],
+  [
+   "intersection-union test",
+   "test di intersezione-unione",
+   false
+  ],
+  [
+   "Monte-Carlo",
+   "Monte Carlo",
+   false
+  ],
+  [
+   "prior (distribution)",
+   "distribuzione a priori",
+   false
+  ],
+  [
+   "assurance",
+   "assurance",
+   false
+  ],
+  [
+   "success probability",
+   "probabilità di successo",
+   true
+  ],
+  [
+   "shortfall",
+   "deficit",
+   false
+  ],
+  [
+   "trade-off slider",
+   "cursore di compromesso",
+   false
+  ],
+  [
+   "binding (claim, row, stratum)",
+   "vincolante",
+   false
+  ],
+  [
+   "preset",
+   "configurazione predefinita",
+   true
+  ],
+  [
+   "glossary",
+   "glossario",
+   true
+  ],
+  [
+   "share link",
+   "link di condivisione",
+   true
+  ],
+  [
+   "Readability mode",
+   "modalità Leggibilità",
+   true
+  ],
+  [
+   "guided tour",
+   "tour guidato",
+   false
+  ],
+  [
+   "Study design",
+   "Disegno dello studio",
+   true
+  ],
+  [
+   "Input parameters",
+   "Parametri di input",
+   true
+  ],
+  [
+   "Uncertainty-interval configuration",
+   "Configurazione degli intervalli di incertezza",
+   true
+  ],
+  [
+   "Results",
+   "Risultati",
+   true
+  ],
+  [
+   "Limited-sample scenario",
+   "Scenario a campione limitato",
+   true
+  ],
+  [
+   "Available sample budget",
+   "Budget di campioni disponibili",
+   true
+  ],
+  [
+   "Statistical style",
+   "Stile statistico",
+   true
+  ],
+  [
+   "CAP-style",
+   "stile CAP",
+   true
+  ],
+  [
+   "FDA-style",
+   "stile FDA",
+   true
+  ],
+  [
+   "Testing route",
+   "Percorso del test d'ipotesi",
+   false
+  ],
+  [
+   "Estimation route",
+   "Percorso della stima",
+   false
+  ],
+  [
+   "A note for patients",
+   "Una nota per i pazienti",
+   false
+  ],
+  [
+   "Safety notice",
+   "Avvertenza sulla sicurezza",
+   true
+  ],
+  [
+   "References",
+   "Bibliografia",
+   true
+  ],
+  [
+   "percentage point",
+   "punto percentuale",
+   true
+  ],
+  [
+   "concurrent read",
+   "lettura concomitante",
+   false
+  ],
+  [
+   "regulatory submission",
+   "presentazione regolatoria",
+   false
+  ]
+ ],
+ "style": [
+  "Standard Italian as used in Italian medical and statistical writing. Address the reader with the formal Lei: Lei-form verbs in sentences ('selezioni', 'inserisca', 'può'), or an impersonal construction ('si consiglia', 'è possibile') where Italian technical prose would use one. Courtesy pronouns and possessives are written in lowercase inside sentences ('le', 'suo', 'sua'). Labels, buttons, menu items and section titles use the plain imperative or a noun phrase, as Italian software does ('Scarica', 'Copia i metodi', 'Reimposta', 'Disegno dello studio').",
+  "Reading level: keep the plain, direct tone and about the same length and complexity as the English. Prefer active verbs and short sentences; avoid bureaucratic Italian (no 'effettuare', 'provvedere a', 'avvalersi di' where a plain verb fits) and do not add politeness formulas the English does not have.",
+  "Numbers stay exactly as in the source, in the English format (decimal point, comma grouping: 1,775 and 0.95 and 0.005), because the inputs parse only that format and a validator rejects any change. Never switch to the decimal comma, never add or drop a number, never write a number in words that the source writes in digits.",
+  "No em-dash or en-dash as sentence punctuation (no 'trattino lungo' for an aside); use a comma, colon, semicolon, parentheses or a new sentence.",
+  "Never use 'garantire', 'garanzia' or 'garantito' for a statistical result or a design property; say what the design does ('ha una potenza dell'80%', 'è dimensionato per'). Avoid hedge words such as 'si presume', 'presumibilmente', 'supposto': write 'previsto', 'atteso' or 'modellato come'.",
+  "Statistical style names never imply endorsement: write 'stile FDA' and 'stile CAP' (the names of the routes, not of a body that reviewed SCOPE).",
+  "Use the straight apostrophe (') and straight double quotes (\") exactly as the source does, never the typographic ’ or the caporali « »; elision with the straight apostrophe is normal Italian ('l'IA', 'dell'evento', 'un'altra').",
+  "Correct Italian accents: 'è' (verb), capital 'È' (never \"E'\"), 'perché', 'poiché', 'affinché', 'né', 'più', 'già', 'così', 'qual è' (no apostrophe), 'po'' (apostrophe).",
+  "Sentence case in titles, labels and headings (only the first word and proper names capitalized: 'Parametri di input', 'Coorte totale'). Names of languages, months and weekdays are lowercase.",
+  "English loanwords that Italian specialists use stay in English and are invariable in the plural, with Italian articles: 'l'endpoint', 'gli endpoint', 'il follow-up', 'il fine-tuning', 'il dataset', 'le patch', 'i tile', 'il case mix', 'lo hazard ratio', 'il drop-out'. Do not invent Italian calques for them.",
+  "'AI' is 'IA' (intelligenza artificiale), feminine: 'l'IA', 'dell'IA', 'un sistema di IA', as in the Italian text of the EU AI Act and in SIRM usage. Keep 'AI' only inside a product name, a code, a variable name or a quoted English title.",
+  "Abbreviations: 'e.g.' is 'es.' (in parentheses: '(es. ...)'), 'i.e.' is 'cioè', 'etc.' is 'ecc.', 'vs' stays 'vs'. Do not translate units, symbols or citations.",
+  "A 'part' is the specimen part of anatomic pathology (what Italian laboratories count 'per ciascun campione': one container or anatomic subsite). Translate 'part' as 'campione' (or 'campione anatomopatologico' where a sentence also speaks of the statistical sample), never as 'parte'. The statistical sample of the study is 'il campione dello studio', and 'sample size' is always 'dimensione campionaria'.",
+  "The modes are named in the feminine, agreeing with 'modalità': 'Autonoma', 'Assistiva', 'Ibrida'; inflect them to agree with the noun they qualify ('il disegno autonomo', 'il braccio assistivo'). 'Aided' and 'unaided' reading are 'lettura assistita' and 'lettura non assistita'.",
+  "A 'floor' is a minimum count set by a guideline or by the user ('limite minimo'); the 'per-class minimum' is the computed requirement ('minimo per classe'). Keep the two distinct.",
+  "'Mean square' in an ANOVA or Obuchowski-Rockette context is 'quadrato medio', never 'media quadratica' (which is the root mean square). 'Null' as in a null value or a null F1 or MCC means the value under the null hypothesis ('il valore sotto l'ipotesi nulla', 'l'F1 sotto l'ipotesi nulla'; never add a symbol with a digit such as H0, which the number check rejects); never write 'nullo' or 'nulla' alone, which reads as zero.",
+  "Articles before acronyms follow their spoken letters: 'l'FDA', 'dell'FDA', 'all'FDA', 'l'IRB', 'l'IVD' (elided before the vowel sound). AUROC, AUPRC and AUC are feminine, like 'l'area': 'l'AUROC attesa', 'un'AUPRC di 0.80'.",
+  "Where a courtesy possessive 'suo/sua/suoi' could be read as 'its' (the test's, the rule's, the AI's), rephrase without it: 'con gli input inseriti', 'i valori che ha inserito'.",
+  "Where '&amp;' stands for the word 'and' in a label or a sentence, write 'e' in Italian; keep every other entity as it is.",
+  "A leading ! or ? in the English (a warning mark, a help button) and a lone ? inside a code (<g4>?</g4>) are icons, not punctuation: keep them exactly where they are, with no added space.",
+  "Clinical-pathology hierarchy in the glossary and the Diagnostic unit menu: Specimen = 'campione primario', Sample = 'sottocampione', Aliquot = 'aliquota' (ISO 15189 Italian says 'campione primario' and 'campione'; 'campione' alone is kept for the anatomic-pathology part). In anatomic pathology a 'specimen' is a 'campione'."
+ ],
+ "sources": [
+  {
+   "ref": "Schulz KF, Altman DG, Moher D; CONSORT Group. CONSORT Statement 2010: linee guida aggiornate per il reporting di trial randomizzati a gruppi paralleli. Evidence 2012;4(7):e1000024 (Fondazione GIMBE).",
+   "url": "https://www.evidence.it/articoli/pdf/e1000024.pdf",
+   "settled": "'dimensione del campione' (item 7a), 'limiti di confidenza al 95%' (17a), 'outcome primario', 'persi al follow-up', 'cecità', 'trial di non-inferiorità'."
+  },
+  {
+   "ref": "Bossuyt PM, et al. for the STARD Group. STARD 2015: checklist aggiornata per il reporting degli studi di accuratezza diagnostica. Evidence 2016;8(1):e1000129.",
+   "url": "https://www.evidence.it/articolodettaglio/209/it/480/stard-2015-checklist-aggiornata-per-il-reporting-degli-studi-di/articolo",
+   "settled": "'accuratezza diagnostica', 'standard di riferimento' (and 'gold standard'), 'test in studio' for index test, 'sensibilità, specificità, valori predittivi o area sotto la curva ROC', 'disegno dello studio', 'intervalli di confidenza al 95%', 'condizione target', 'cut-off di positività', 'IC 95%' (checklist: https://www.evidence.it/articoli/pdf/e1000129_checklist.doc)."
+  },
+  {
+   "ref": "Regolamento (UE) 2024/1689 (regolamento sull'intelligenza artificiale), testo italiano, art. 3 punti 29-32 e considerando 97.",
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/ita",
+   "settled": "'IA' and 'sistema di IA'; 'dati di addestramento' (training); 'dati di convalida' (the machine-learning validation split, distinct from clinical 'validazione'); 'dati di prova'; recital 97 renders fine-tuned as 'perfezionati' (not used by Italian developers, see below). Article text also at https://artificialintelligenceact.eu/it/article/3/."
+  },
+  {
+   "ref": "Ministero della Salute, Consiglio Superiore di Sanità, Sezione V. I sistemi di intelligenza artificiale come strumento di supporto alla diagnostica. 9 novembre 2021.",
+   "url": "https://www.salute.gov.it/imgs/C_17_pubblicazioni_3218_allegato.pdf",
+   "settled": "'dati di addestramento' with 'training set' in parentheses; 'validazione' (13 times) over 'convalida' (once); decimal comma in results ('87,0% (IC 95% 83,0-...)'). It writes 'AI' (101 times, never 'IA'): both abbreviations are used in Italian health institutions."
+  },
+  {
+   "ref": "SIRM Sezione di Studio Senologia. Intelligenza artificiale in senologia: integrazione nella pratica clinica e implicazioni medico-legali. Quotidiano Sanità, 7 maggio 2026 (recommendations signed by SIRM and GISMa).",
+   "url": "https://www.quotidianosanita.it/sirm/intelligenza-artificiale-in-senologia-integrazione-nella-pratica-clinica-e-implicazioni-medico-legali/",
+   "settled": "'Intelligenza Artificiale (IA)'; 'secondo lettore', 'doppia lettura', 'lettura singola' (so 'lettore' for reader); 'validazione clinica'; 'dati di addestramento'."
+  },
+  {
+   "ref": "Brancati N, De Pietro G (CNR-ICAR). Intelligenza artificiale e digital pathology: cosa cambia per diagnosi, prognosi e cura. Agenda Digitale, 23 marzo 2022.",
+   "url": "https://www.agendadigitale.eu/sanita/intelligenza-artificiale-e-digital-pathology-cosa-cambia-per-diagnosi-prognosi-e-cura/",
+   "settled": "'Whole Slide Image (WSI)', 'vetrini istologici digitalizzati', 'vetrino istologico'; 'porzioni (patch)'; 'addestramento', 'validazione', reti 'pre-addestrate'; 'patologo' and 'anatomopatologo'; 'etichetta'; 'dataset' kept in English."
+  },
+  {
+   "ref": "Regione Emilia-Romagna, Nomenclatore tariffario, Allegato 4 Laboratorio: definizione di 'Per ciascun campione' (anatomia patologica).",
+   "url": "https://salute.regione.emilia-romagna.it/ssr/strumenti-e-informazioni/nomenclatore-tariffario-rer/all_4_lab.pdf/@@download/file/All_4_LAB.pdf",
+   "settled": "Italian anatomic pathology counts 'campioni': 'i campioni inviati al patologo dal clinico in contenitori separati e/o distinti per sottosede anatomica', the unit that US practice calls a 'part'; also 'prelievi', 'vetrino portaoggetti'."
+  },
+  {
+   "ref": "ACCREDIA. RT-35 rev. 02 (requisiti per l'accreditamento dei laboratori medici, UNI EN ISO 15189).",
+   "url": "https://www.accredia.it/app/uploads/2024/02/RT-35-rev02.pdf",
+   "settled": "'verifica' (7.3.2) and 'validazione' (7.3.3) of examination methods: the laboratory pair that SCOPE's verification and validation phases map to."
+  },
+  {
+   "ref": "Regolamento (UE) 2017/745 sui dispositivi medici, testo italiano, articolo 7 'Dichiarazioni'.",
+   "url": "https://eur-lex.europa.eu/eli/reg/2017/745/oj/ita",
+   "settled": "The English 'Claims' is 'Dichiarazioni' in the Italian regulation: 'dichiarazione di prestazione' for a performance claim; 'fabbricante' for manufacturer."
+  },
+  {
+   "ref": "Montico M (IRCCS Burlo Garofolo). Dimensione campionaria e piano di analisi (corso).",
+   "url": "https://www.burlo.trieste.it/sites/default/files/slides-corsi/Montico_dimensione_campionaria_e_piano_di_analisi.pdf",
+   "settled": "'dimensione campionaria' as the term of an Italian research hospital's (IRCCS) biostatistics course; 'numerosità campionaria' and 'dimensione del campione' are common synonyms in Italian universities and in the CONSORT translation."
+  },
+  {
+   "ref": "Franco F, Di Napoli A. Valutazione della riproducibilità di una misura: la statistica Kappa. Giornale di Tecniche Nefrologiche e Dialitiche 2016;28(4):289-292. doi:10.5301/GTND.2016.16402.",
+   "url": "https://journals.aboutscience.eu/index.php/gcnd/article/download/738/666",
+   "settled": "'kappa ponderato' (masculine: 'il kappa'), 'concordanza', 'riproducibilità'."
+  },
+  {
+   "ref": "Università di Firenze, DiSIA. Stima (dispensa di statistica, cap. 8-9).",
+   "url": "https://labdisia.disia.unifi.it/gmm/eco/esame/cap89-stima.pdf",
+   "settled": "'semiampiezza' of a confidence interval."
+  },
+  {
+   "ref": "Petrucci A (Università di Firenze). Introduzione alla teoria dell'indagine campionaria (dispensa, 4 marzo 2010).",
+   "url": "https://www.psicologia.unifi.it/upload/sub/Materiali%20/Petrucci/Introduzione_alla_teoria_de_indagine_4_marzo2010.pdf",
+   "settled": "'effetto del disegno' (5 times) and 'coefficiente di correlazione intraclasse' (the ρ of cluster sampling, 'grado di omogeneità interna ai grappoli')."
+  },
+  {
+   "ref": "Zamagni G, et al. The burden of disease in Italy, 1990-2023: a subnational analysis from the Global Burden of Disease Study 2023. Epidemiol Prev 2026;50(1):67-77 (Italian abstract).",
+   "url": "https://www.epiprev.it/articoli_scientifici/the-burden-of-disease-in-italy-1990-2023-a-subnational-analysis-from-the-global-burden-of-disease-study-2023",
+   "settled": "Italian writes 'intervalli di incertezza al 95%' but abbreviates them 'IC95%', and uses the decimal comma ('81,4 anni (IC95% 81,1-81,6)'). No Italian abbreviation for an uncertainty interval was found: 'II 95%' is formed on the pattern of 'IC 95%' (see the hard decisions)."
+  },
+  {
+   "ref": "ITTIG-CNR e Accademia della Crusca. Guida alla redazione degli atti amministrativi: regole e suggerimenti (2011), numeri.",
+   "url": "https://www.regione.sicilia.it/system/files/2022-12/Guida%20alla%20redazione%20degli%20atti%20amministrativi%20del%20CNR%20in%20collaborazione%20con%20Accademia%20della%20Crusca.pdf",
+   "settled": "'per separare i numeri interi dai decimali si usa la virgola e non il punto' (14,02); the point groups thousands (120.678). The page keeps the English format for now (owner's decision)."
+  },
+  {
+   "ref": "Italian machine-learning usage: Salesforce Trailhead (italiano), modulo 'Model fine-tuning'; Ultralytics glossario italiano ('fine-tuning', 'data drift', 'conformal prediction'); Google, Glossario del machine learning (italiano).",
+   "url": "https://trailhead.salesforce.com/it/content/learn/modules/model-fine-tuning/get-to-know-fine-tuning",
+   "settled": "'fine-tuning' kept in English ('messa a punto' only as a gloss; Google's 'ottimizzazione' collides with optimization); 'conformal prediction' kept in English in Italian theses (Padova, Politecnico di Milano). Also https://www.ultralytics.com/it/glossary/fine-tuning and https://developers.google.com/machine-learning/glossary/generative?hl=it."
+  }
+ ],
+ "resources": {
+  "offer": "Questa pagina è disponibile anche in italiano.",
+  "go": "Visualizza in italiano",
+  "no": "No, grazie",
+  "pctUnitWords": [
+   "punto percentuale",
+   "punti percentuali"
+  ],
+  "labels": {
+   "95% UI": "II 95%",
+   "95% CI": "IC 95%"
+  },
+  "numberFormat": "point-space"
+ }
+}

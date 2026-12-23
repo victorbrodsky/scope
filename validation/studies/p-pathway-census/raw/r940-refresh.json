@@ -1,0 +1,102 @@
+{
+ "round": "r940",
+ "development_run": false,
+ "reproduction": true,
+ "release": "93.40",
+ "deviation": null,
+ "selectors": [
+  "every pathway of pathway-census.csv"
+ ],
+ "why": null,
+ "selected": {
+  "every pathway of pathway-census.csv": 8988
+ },
+ "read_again": 8988,
+ "builds": {
+  "minified": {
+   "file": "index.html",
+   "sha256": "93eba86512a00ae2fe21ef65433f9e09c88c654baec3e3f3d528351a5e3b5e64",
+   "bytes": 6287470
+  },
+  "readable": {
+   "file": "pathology-ai-sample-size-calculator.html",
+   "sha256": "739d7ee6d6add1f2f67e06181d65876869eaae9d1d2d13f4e584b0bf4080b2e0",
+   "bytes": 10617686
+  }
+ },
+ "readable_sample": 457,
+ "compared_outside_selection": {
+  "readable": 0,
+  "fresh": 0
+ },
+ "outside_differences": [],
+ "widened_groups": [],
+ "checks_on_this_build": {
+  "fresh": 45,
+  "saved_plans": 307,
+  "design_texts": "all",
+  "hidden_radio": 71,
+  "correction_note": 8
+ },
+ "started_utc": "2026-12-21T15:58:05Z",
+ "seconds": {
+  "walk_all": 25792,
+  "walk_readable": 2880,
+  "correction_note": 140,
+  "apply_only": 2392,
+  "fresh_check": 360,
+  "hidden_radio": 816,
+  "design_texts": 556,
+  "reopen_check": 1288
+ },
+ "load_average": null,
+ "result": {
+  "round": "r940",
+  "re_read": 8988,
+  "identical": 8985,
+  "changed_rows": 3,
+  "changed_fields": {
+   "nTotal": 1,
+   "card": 1,
+   "ids": 3,
+   "formula": 2
+  },
+  "changed": [
+   {
+    "signature": "verification-samd|autonomous|initial|n/a|cap-gold|single|natural|auprc|n/a|bonferroni",
+    "fields": [
+     "nTotal",
+     "card",
+     "ids"
+    ],
+    "total_before": 328.42105263157896,
+    "total_after": 63.15789473684212,
+    "card_before": "330",
+    "card_after": "64"
+   },
+   {
+    "signature": "verification-samd|hybrid|periodic|n/a|fda|single|enriched|auprc|n/a|n/a",
+    "fields": [
+     "formula",
+     "ids"
+    ],
+    "total_before": 1264,
+    "total_after": 1264,
+    "card_before": "1,264",
+    "card_after": "1,264"
+   },
+   {
+    "signature": "verification-samd|hybrid|periodic|n/a|fda|single|natural|auprc|n/a|n/a",
+    "fields": [
+     "formula",
+     "ids"
+    ],
+    "total_before": 1264,
+    "total_after": 1264,
+    "card_before": "1,264",
+    "card_after": "1,264"
+   }
+  ],
+  "unreachable_or_on_another_state": 0
+ }
+}

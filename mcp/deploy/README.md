@@ -170,6 +170,17 @@ are written from the domain and the staged pages, so they cannot go stale. After
 In Google Search Console, add the domain as a **Domain** property (verified by one TXT record at the DNS host), then submit
 `https://<domain>/sitemap.xml` under Sitemaps. Bing Webmaster Tools can import the property from Search Console.
 
+### The consent banner and analytics (`--analytics FILE`, #725)
+
+Without `--analytics` the site has no banner and no analytics. With it, the deployment adds the consent banner and Google Analytics 4
+to the hosted pages only (never to the repositories, the MCP server's copy or a legacy version's exact files): see
+`site-analytics/README.md` (kept in the development repository, not published) for what the banner does, the private file of ids (kept outside the repositories),
+the choices (`--analytics-tag`, `--analytics-events`, `--analytics-audience`) and the settings to make once in Google Analytics.
+`--mcp-analytics calls|full-claude|full-both` adds the MCP server's usage events (the Measurement Protocol API secret from Secret
+Manager, secret `scope-ga-mp-secret`). The privacy policy must describe the same choices
+(`development-notes/hand-off-93-36-materials/725/render_texts.py`), or the deployment stops. After the deployment,
+`scripts/site_analytics.mjs --check-live` checks that each served page is the public file plus the snippet, nothing else.
+
 ### Updating and removing
 
 Run the script again to deploy a new calculator build or server version. For a change to the site's files alone (the share image, the

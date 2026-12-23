@@ -59,7 +59,7 @@
   var fallbackEl = document.getElementById('fallback'), openBtn = document.getElementById('openBtn'), linkText = document.getElementById('linkText');
   var FALLBACK_AFTER_LOAD_MS = 8000, FALLBACK_NO_LOAD_MS = 20000, fallbackTimer = null, frameLoaded = false;
   var nextId = 1, pending = {}, hostCaps = {}, hostCtx = {}, displayMode = 'inline', calcOrigin = null, embedUrl = null, openUrl = null;
-  var helloTimer = null, helloTries = 0, gotState = false, lastContext = null, initialized = false;
+  var helloTimer = null, helloTries = 0, gotState = false, lastContext = null, initialized = false, calcReady = false;   // scope-fix:view-open-link: calcReady
 
   function post(msg) { try { window.parent.postMessage(msg, '*'); } catch (e) { /* no host */ } }
   function request(method, params) {
@@ -76,13 +76,53 @@
   function setStatus(html) { statusEl.innerHTML = html || ''; }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
 
+  // #748: the view's own words. English, unless the tool result names a published language with its reviewed strings
+  // (structuredContent.language.viewText, from the site's languages.json); the embedded page is then that language's page.
+  var EN = { title: 'S.C.O.P.E. calculator', fullScreen: 'Full screen', exitFullScreen: 'Exit full screen', openTab: 'Open in a new tab',
+    loading: 'Loading the calculator… If it does not appear, {link}.', loadingLink: 'open it in a new tab',
+    fallback: 'The calculator cannot be shown inside this chat. Open it in your browser: the link carries the whole plan, so the page opens with the same design, inputs and results.',
+    openCalculator: 'Open the calculator', linkLabel: 'Plan link (select and copy it)', frameTitle: 'S.C.O.P.E. sample-size calculator', total: 'Total {total}' };
+  var T = EN, viewLang = null, numFmt = 'en', numLocale = 'en';
+  // #753: the Total and its interval in the language page's number format (languages.json numberFormat, the page's SCOPE_NUM_FORMAT):
+  // point-space groups an English-grouped number with U+202F (1,674 -> 1 674); native uses the language's own format; a number the
+  // page already printed in its format is left as it is
+  function fmtNums(s) {
+    s = String(s == null ? '' : s);
+    if (numFmt === 'point-space') return s.replace(/(^|[^\d.,])(\d{1,3}(?:,\d{3})+)(?![\d,])/g, function (m, a, n) { return a + n.replace(/,/g, '\u202F'); });
+    if (numFmt === 'native' && viewLang && typeof Intl === 'object') {
+      return s.replace(/(^|[^\d.,])(\d{1,3}(?:,\d{3})+|\d+)(?:\.(\d+))?(?![\d,]|\.\d)/g, function (m, a, i, f) {
+        try { var x = Number(i.replace(/,/g, '') + (f ? '.' + f : '')); return a + new Intl.NumberFormat(numLocale, { minimumFractionDigits: f ? f.length : 0, maximumFractionDigits: f ? f.length : 0 }).format(x); } catch (e) { return m; }
+      });
+    }
+    return s;
+  }
+  function applyLanguage(lg) {
+    var vt = lg && lg.available && lg.viewText && typeof lg.viewText === 'object' ? lg.viewText : null, t = {};
+    for (var k in EN) if (Object.prototype.hasOwnProperty.call(EN, k)) {
+      var v = vt ? vt[k] : null;
+      var good = typeof v === 'string' && v.length > 0 && v.length <= 600 && (k !== 'loading' || v.split('{link}').length === 2) && (k !== 'total' || v.split('{total}').length === 2);
+      t[k] = good ? v : EN[k];
+    }
+    T = t;
+    viewLang = lg && lg.available && lg.code && lg.code !== 'en' ? { code: String(lg.code), name: String(lg.name || lg.code) } : null;
+    numFmt = viewLang && (lg.numberFormat === 'point-space' || lg.numberFormat === 'native') ? lg.numberFormat : 'en';
+    numLocale = viewLang && typeof lg.htmlLang === 'string' && /^[A-Za-z]{2,3}(-[A-Za-z0-9]{1,8})*$/.test(lg.htmlLang) ? lg.htmlLang : 'en';
+    var tag = vt && typeof lg.htmlLang === 'string' && /^[A-Za-z]{2,3}(-[A-Za-z0-9]{1,8})*$/.test(lg.htmlLang) ? lg.htmlLang : 'en';
+    document.documentElement.setAttribute('lang', tag);
+    if (vt && lg.dir === 'rtl') document.documentElement.setAttribute('dir', 'rtl'); else document.documentElement.removeAttribute('dir');
+    document.title = T.title; document.querySelector('.bar .name').textContent = T.title;
+    openLink.textContent = T.openTab; openBtn.textContent = T.openCalculator; frame.title = T.frameTitle;
+    fallbackEl.querySelector('p').textContent = T.fallback; fallbackEl.querySelector('label').textContent = T.linkLabel;
+    fullBtn.textContent = displayMode === 'fullscreen' ? T.exitFullScreen : T.fullScreen;
+  }
+
   function applyContext(ctx) {
     if (!ctx) return;
     for (var k in ctx) if (Object.prototype.hasOwnProperty.call(ctx, k)) hostCtx[k] = ctx[k];
     if (ctx.theme === 'light' || ctx.theme === 'dark') document.documentElement.setAttribute('data-theme', ctx.theme);
     var vars = ctx.styles && ctx.styles.variables;
     if (vars) for (var v in vars) if (vars[v] != null && /^--[\w-]+$/.test(v)) document.documentElement.style.setProperty(v, String(vars[v]));
-    if (ctx.displayMode) { displayMode = ctx.displayMode; fullBtn.textContent = displayMode === 'fullscreen' ? 'Exit full screen' : 'Full screen'; }
+    if (ctx.displayMode) { displayMode = ctx.displayMode; fullBtn.textContent = displayMode === 'fullscreen' ? T.exitFullScreen : T.fullScreen; }
     var modes = hostCtx.availableDisplayModes || [];
     fullBtn.hidden = !(modes.indexOf && modes.indexOf('fullscreen') >= 0);
     layout();
@@ -118,9 +158,11 @@
     embedUrl = u.toString(); calcOrigin = u.origin;
     openUrl = typeof sc.openUrl === 'string' ? sc.openUrl : (typeof sc.shareUrl === 'string' ? sc.shareUrl : embedUrl.replace(/([?&])embed=mcp&?/, '$1').replace(/[?&]$/, ''));
     openLink.href = openUrl; linkText.value = openUrl;
-    gotState = false; helloTries = 0; frameLoaded = false;
+    if (sc.language || T !== EN) applyLanguage(sc.language || null);   // #748
+    gotState = false; calcReady = false; helloTries = 0; frameLoaded = false;
     hideFallback();
-    setStatus('Loading the calculator&#8230; If it does not appear, <a href="' + esc(openUrl) + '" target="_blank" rel="noopener noreferrer">open it in a new tab</a>.');
+    var lp = T.loading.split('{link}');
+    setStatus(esc(lp[0]) + '<a href="' + esc(openUrl) + '" target="_blank" rel="noopener noreferrer">' + esc(T.loadingLink) + '</a>' + esc(lp.slice(1).join('{link}')));
     frame.hidden = false;
     frame.src = embedUrl;
     armFallback(FALLBACK_NO_LOAD_MS);   // a frame the host blocks may never load
@@ -129,7 +171,7 @@
 
   // Some hosts do not show embedded sites (or only after the person allows the origin): when the calculator does not answer, show the
   // link instead of an empty frame. A late answer brings the frame back.
-  function armFallback(ms) { clearTimeout(fallbackTimer); fallbackTimer = setTimeout(function () { if (!gotState) showFallback(); }, ms); }
+  function armFallback(ms) { clearTimeout(fallbackTimer); fallbackTimer = setTimeout(function () { if (!gotState && !calcReady) showFallback(); }, ms); }
   function showFallback() {
     if (!openUrl) return;
     clearTimeout(fallbackTimer);
@@ -149,7 +191,7 @@
   function sayHello() {
     clearTimeout(helloTimer);
     if (!frame.contentWindow || !calcOrigin) return;
-    try { frame.contentWindow.postMessage({ type: 'scope:hello' }, calcOrigin); } catch (e) { /* not ready */ }
+    try { frame.contentWindow.postMessage({ type: 'scope:hello', openLink: true }, calcOrigin); /* scope-fix:view-open-link: the view opens tabs for the calculator */ } catch (e) { /* not ready */ }
     if (!gotState && helloTries++ < 15) helloTimer = setTimeout(sayHello, 2000);
   }
   frame.addEventListener('load', function () {
@@ -171,14 +213,19 @@
     t += ' Total cohort ' + (h.total || 'not shown') + (h.interval ? ' (' + h.interval + ')' : '') + ', status ' + (h.status || 'unknown') + '.';
     if (s.state) t += ' The plan itself (preset, inputs, tables and dials) is state="' + s.state + '": pass it as state to any SCOPE tool (scope_calculate, scope_explain, scope_show_calculator...) to get exactly these numbers (the page is the source of every number).';
     else t += ' To use these numbers, call scope_calculate with this design and these inputs; they may not hold everything a preset set, so compare the Total with the page\u0027s (the page is the source of every number).';
+    if (viewLang) t += ' The calculator is shown in ' + viewLang.name + ' (' + viewLang.code + '): pass language="' + viewLang.code + '" to the SCOPE tools so that their links open it in that language too.';   // #748
     return t;
   }
 
   function onCalcState(s) {
     gotState = true; clearTimeout(fallbackTimer);
+    // scope-fix:view-open-link: "Open in a new tab" opens the person's plan as the page reports it now, at the same section
+    if (typeof s.state === 'string' && s.state && embedUrl) {
+      try { var ou = new URL(embedUrl); ou.searchParams.delete('embed'); ou.searchParams.set('input', s.state); openUrl = ou.toString(); openLink.href = openUrl; linkText.value = openUrl; } catch (e) { /* keep the last link */ }
+    }
     if (!fallbackEl.hidden) { hideFallback(); frame.hidden = false; layout(); }
     var h = s.headline || {};
-    headEl.textContent = h.total ? 'Total ' + h.total + (h.interval ? ' (' + h.interval + ')' : '') + (h.status && h.status !== 'ok' ? ', ' + h.status : '') : '';
+    headEl.textContent = h.total ? T.total.split('{total}').join(fmtNums(h.total)) + (h.interval ? ' (' + fmtNums(h.interval) + ')' : '') + (h.status && h.status !== 'ok' ? ', ' + h.status : '') : '';
     var caps = hostCaps.updateModelContext;
     if (!caps) return;
     var text = contextText(s);
@@ -186,7 +233,23 @@
     lastContext = text;
     var params = { content: [{ type: 'text', text: text }] };
     if (caps.structuredContent) params.structuredContent = { scope: { design: s.design, preset: s.preset || null, edited: s.edited, budget: s.budget, available: s.available, headline: s.headline, scopeVersion: s.scopeVersion, state: s.state || null, shareUrl: s.shareUrl || null } };
+    if (caps.structuredContent && viewLang) params.structuredContent.scope.language = viewLang.code;   // #748
     request('ui/update-model-context', params).catch(function () { /* the host may decline */ });
+  }
+
+  // scope-fix:view-open-link (93.40): the calculator asks to open one of its own pages in a new tab (its guided tour, with the plan), which its frame
+  // cannot do in the assistants' sandboxes: the host opens it (ui/open-link; ChatGPT: window.openai.openExternal), or the view where the
+  // host offers neither; the calculator is told the result. Only an address of the calculator's own origin is opened.
+  function openForCalc(m) {
+    var id = typeof m.id === 'string' ? m.id.slice(0, 64) : null, url = null;
+    var answer = function (r) { try { frame.contentWindow.postMessage({ type: 'scope:open-link-result', id: id, result: r }, calcOrigin); } catch (e) { /* the frame is gone */ } };
+    try { var u = new URL(String(m.url)); if (u.origin === calcOrigin && (u.protocol === 'https:' || u.protocol === 'http:')) url = u.toString(); } catch (e) { url = null; }
+    if (!id || !url) { answer('blocked'); return; }
+    if (hostCaps.openLinks) { request('ui/open-link', { url: url }).then(function (r) { answer(r && r.isError ? 'denied' : 'opened'); }, function () { answer('denied'); }); return; }
+    if (window.openai && typeof window.openai.openExternal === 'function') { try { window.openai.openExternal({ href: url }); answer('opened'); } catch (e) { answer('blocked'); } return; }
+    var w = null;
+    try { w = window.open(url, '_blank'); } catch (e) { w = null; }
+    if (w) { try { w.opener = null; } catch (e) { /* none */ } answer('opened'); } else answer('blocked');
   }
 
   window.addEventListener('message', function (ev) {
@@ -194,6 +257,8 @@
     if (!m || typeof m !== 'object') return;
     if (frame.contentWindow && ev.source === frame.contentWindow) {
       if (ev.origin === calcOrigin && m.type === 'scope:state') onCalcState(m);
+      else if (ev.origin === calcOrigin && m.type === 'scope:open-link') openForCalc(m);   // scope-fix:view-open-link
+      else if (ev.origin === calcOrigin && m.type === 'scope:ready') { calcReady = true; clearTimeout(fallbackTimer); if (!fallbackEl.hidden) { hideFallback(); frame.hidden = false; layout(); } }
       return;
     }
     if (ev.source !== window.parent || m.jsonrpc !== '2.0') return;

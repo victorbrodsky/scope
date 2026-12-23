@@ -1,0 +1,11 @@
+--- a/lib/units.mjs	2026-12-17 23:54:01
++++ b/lib/units.mjs	2026-12-17 23:54:01
+@@ -30,7 +30,7 @@
+ export const CONTEXT_TEXTS = new Map(Object.entries({
+   // the monitoring event, returned bare or as "per ⟦0⟧" (the cards' "Approx. patients per re-validation", the frequency labels). The callers
+   // also write `${eventLabel}s` and n_${eventLabel}: a plural needs the source change of the report (a plural form per language).
+-  getEventLabel: ['re-validation', 're-verification', 'event', 'per ⟦0⟧'],
++  getEventLabel: ['re-validation', 're-verification', 'event', 'per ⟦0⟧', 're-validations', 're-verifications'],   // the plurals: #748 i18n readiness
+   getEventLabelShort: ['re-val', 're-verif', 'event'],                                // the sticky labels "Total cohort / re-val"
+   // the interval in time units ("every 5 months", "q 36 mo"); the unit words are the expressions' choices (pass 3)
+   formatIntervalTime: ['every ⟦0⟧ ⟦1⟧', 'q ⟦0⟧ d', 'q ⟦0⟧ w', 'q ⟦0⟧ mo', '< 1 d'],

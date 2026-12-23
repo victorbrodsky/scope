@@ -1,0 +1,6 @@
+2026-12-21 18:31:36 START x-manifest | load 236.45 144.60 119.20 | cmd: bash development-notes/publication-93.40/freeze/make_manifest.sh candidate
+2026-12-21 18:31:38 END   x-manifest | exit 0 | 2 s | load 236.45 144.60 119.20
+2026-12-21 18:31:38 START x-run_all | load 236.45 144.60 119.20 | cmd: TRIAL=1 STREAMS=1 bash development-notes/publication-93.40/examples/run_all.sh
+2026-12-21 21:56:31 END   x-run_all | exit 0 | 12293 s | load 28.72 55.26 83.20
+2026-12-21 21:56:31 START x-check_run | load 28.72 55.26 83.20 | cmd: node development-notes/publication-93.40/examples/check_run.js
+2026-12-21 21:56:31 END   x-check_run | exit 0 | 1 s | load 28.72 55.26 83.20

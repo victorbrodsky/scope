@@ -1,0 +1,1219 @@
+{
+ "lang": "he",
+ "status": "researched 2026-12-21 (agent, from the sources below); not yet read by a native reviewer",
+ "keep": [
+  "S.C.O.P.E.",
+  "SCOPE",
+  "Sample, Cadence, and Offset Parameter Estimator",
+  "FDA",
+  "CAP",
+  "CLSI",
+  "EP12",
+  "EP15",
+  "EP09",
+  "MCP",
+  "AI-assistant names",
+  "AUROC",
+  "AUPRC",
+  "MCC",
+  "F1",
+  "Se",
+  "Sp",
+  "PPV",
+  "NPV",
+  "BA",
+  "DEFF",
+  "ICC",
+  "MRMC",
+  "OR",
+  "EPV",
+  "ARL",
+  "CUSUM",
+  "EWMA",
+  "WSI",
+  "TOST",
+  "Bonferroni",
+  "Holm",
+  "Benjamini-Hochberg (BH)",
+  "Benjamini-Yekutieli (BY)",
+  "Wilson",
+  "Clopper-Pearson",
+  "Bland-Altman",
+  "Obuchowski-Rockette",
+  "Hillis",
+  "author-year citations (Riley 2019, Lu 2016)",
+  "mathematical symbols and variable names (α, β, κ_w, n_TP, N, π_T)",
+  "R and Python code"
+ ],
+ "terms": [
+  [
+   "sample size",
+   "גודל מדגם",
+   true,
+   "Academy of the Hebrew Language, Statistics dictionary (1946/1952) gives היקף של מדגם (https://terms.hebrew-academy.org.il/munnah/44871_2); current Israeli usage (CBS, Helsinki-committee forms, Hebrew statistics courses) is גודל המדגם; מדגם = the statistical sample (CBS: Israel Central Bureau of Statistics, Household Income and Expenditure Survey 2021, methods chapter (Hebrew): https://www.cbs.gov.il/he/publications/doclib/2023/1924_household_income_expenditure_2021/intro_h.pdf)"
+  ],
+  [
+   "sample-size justification",
+   "הצדקת גודל מדגם",
+   true,
+   "the usual phrase of Israeli research protocols (Helsinki committee submissions)"
+  ],
+  [
+   "power",
+   "עוצמה",
+   true,
+   "statistical power = עוצמה (עוצמה סטטיסטית, עוצמת המבחן) in Hebrew statistics teaching; https://terms.hebrew-academy.org.il/munnah/2912_2 (Academy: עוצמה)"
+  ],
+  [
+   "significance level",
+   "רמת מובהקות",
+   true,
+   "Academy of the Hebrew Language, Statistics dictionary (1946/1952): רמת מובהקות is the standard alternative (חלופה תקנית), https://terms.hebrew-academy.org.il/munnah/44883_2"
+  ],
+  [
+   "type I error",
+   "טעות מסוג ראשון",
+   false,
+   "Hebrew statistics teaching (Tel Aviv University course glossary)"
+  ],
+  [
+   "type II error",
+   "טעות מסוג שני",
+   false,
+   "as type I"
+  ],
+  [
+   "one-sided",
+   "חד-צדדי",
+   true,
+   "Hebrew statistics usage (מבחן חד-צדדי)"
+  ],
+  [
+   "two-sided",
+   "דו-צדדי",
+   true,
+   "Hebrew statistics usage (מבחן דו-צדדי)"
+  ],
+  [
+   "null hypothesis",
+   "השערת אפס",
+   true,
+   "Academy of the Hebrew Language, Epidemiology dictionary (Public health, 2021): השערת אפס"
+  ],
+  [
+   "critical value",
+   "ערך קריטי",
+   false
+  ],
+  [
+   "standard deviation",
+   "סטיית תקן",
+   true,
+   "Academy of the Hebrew Language, Statistics dictionary (1946/1952) and the Demography dictionary 1987"
+  ],
+  [
+   "standard error",
+   "טעות תקן",
+   true,
+   "Academy of the Hebrew Language, Statistics dictionary (1946/1952) (טעות תקן); CBS writes טעות דגימה for the sampling error"
+  ],
+  [
+   "mean square",
+   "ממוצע ריבועים",
+   false
+  ],
+  [
+   "noncentral",
+   "לא מרכזי",
+   false,
+   "התפלגות F לא מרכזית, as in Hebrew statistics textbooks"
+  ],
+  [
+   "score test",
+   "מבחן score",
+   false,
+   "no settled Hebrew term; Hebrew texts keep the English name"
+  ],
+  [
+   "large-sample",
+   "מדגם גדול (אסימפטוטי)",
+   false
+  ],
+  [
+   "closed form",
+   "נוסחה סגורה",
+   false
+  ],
+  [
+   "confidence interval",
+   "רווח סמך",
+   true,
+   "CBS: \"רווח-סמך לאומדן הוא רווח שמכיל את הערך ... ברמת ביטחון\" (Israel Central Bureau of Statistics, Household Income and Expenditure Survey 2021, methods chapter (Hebrew): https://www.cbs.gov.il/he/publications/doclib/2023/1924_household_income_expenditure_2021/intro_h.pdf); Academy of the Hebrew Language, Statistics dictionary (1946/1952): גבולות סמך (fiducial limits)"
+  ],
+  [
+   "confidence level",
+   "רמת ביטחון",
+   false,
+   "CBS (same document)"
+  ],
+  [
+   "95% CI",
+   "רווח סמך 95%",
+   false,
+   "CBS prints \"רווח-סמך 99.5%\": the word, then the level"
+  ],
+  [
+   "uncertainty interval",
+   "רווח אי-ודאות",
+   true,
+   "no settled Hebrew term; formed on רווח סמך (CBS); אי-ודאות is the usual word for uncertainty"
+  ],
+  [
+   "95% UI",
+   "רווח אי-ודאות 95%",
+   true,
+   "in running text, formed on the CBS form \"רווח-סמך 99.5%\"; the cards and the sticky bar keep the program label 95% UI in Latin letters (no Hebrew abbreviation exists; the Hebrew label overflowed the sticky bar at 768 px and 390 px and broke the interval digit by digit): to review"
+  ],
+  [
+   "planning interval",
+   "רווח תכנון",
+   false
+  ],
+  [
+   "half-width",
+   "חצי רוחב",
+   true,
+   "חצי רוחב הרווח: the usual Hebrew description of a precision target"
+  ],
+  [
+   "Monte-Carlo",
+   "מונטה קרלו",
+   false,
+   "Academy of the Hebrew Language, information-technology dictionaries: שיטת מונטה קרלו (https://terms.hebrew-academy.org.il/munnah/ \"Monte Carlo method\", 2002)"
+  ],
+  [
+   "draw (Monte-Carlo)",
+   "הגרלה",
+   false
+  ],
+  [
+   "prior (distribution)",
+   "התפלגות אפריורית",
+   false,
+   "Hebrew Bayesian statistics usage (התפלגות אפריורית / פוסטריורית)"
+  ],
+  [
+   "simulation",
+   "הדמיה",
+   false,
+   "Academy of the Hebrew Language, information-technology dictionaries (Artificial intelligence 1997, Basic IT 2002): הדמיה; סימולציה is also current"
+  ],
+  [
+   "non-inferiority",
+   "אי-נחיתות",
+   true,
+   "Academy of the Hebrew Language, Epidemiology dictionary (Public health, 2021): ניסוי אי-נחיתות (https://terms.hebrew-academy.org.il/munnah/110428_2)"
+  ],
+  [
+   "non-inferiority margin",
+   "שולי אי-נחיתות",
+   true,
+   "formed on Academy of the Hebrew Language, Epidemiology dictionary (Public health, 2021) (אי-נחיתות); שוליים for margin"
+  ],
+  [
+   "margin",
+   "שוליים",
+   false
+  ],
+  [
+   "superiority",
+   "עליונות",
+   false,
+   "ניסוי עליונות, Hebrew clinical-trial usage"
+  ],
+  [
+   "primary endpoint",
+   "נקודת קצה ראשית",
+   true,
+   "Hebrew clinical-trial usage (נקודת קצה ראשית / משנית)"
+  ],
+  [
+   "claim (performance claim)",
+   "טענה",
+   false,
+   "a planned statistical statement (טענת הרגישות); to review, see expert_flags"
+  ],
+  [
+   "multiple testing",
+   "השוואות מרובות",
+   false,
+   "Hebrew statistics usage (בעיית ההשוואות המרובות)"
+  ],
+  [
+   "Multiple-testing correction",
+   "תיקון להשוואות מרובות",
+   false
+  ],
+  [
+   "multiplicity",
+   "ריבוי השוואות",
+   false
+  ],
+  [
+   "family-wise error rate",
+   "שיעור הטעות המשפחתי (FWER)",
+   false
+  ],
+  [
+   "false discovery rate",
+   "שיעור גילויים שגויים (FDR)",
+   true,
+   "Hebrew name of the Benjamini-Hochberg criterion as taught at Tel Aviv University"
+  ],
+  [
+   "false-coverage rate",
+   "שיעור הכיסוי השגוי (FCR)",
+   false,
+   "formed on FDR (Benjamini-Yekutieli 2005)"
+  ],
+  [
+   "step-up / step-down procedure",
+   "הליך עולה / הליך יורד",
+   false
+  ],
+  [
+   "sensitivity",
+   "רגישות",
+   true,
+   "Academy of the Hebrew Language, Epidemiology dictionary (Public health, 2021): רגישות, \"שיעור התוצאות החיוביות האמיתיות\" (https://terms.hebrew-academy.org.il/munnah/14792_2)"
+  ],
+  [
+   "specificity",
+   "סגוליות",
+   true,
+   "Academy of the Hebrew Language, Epidemiology dictionary (Public health, 2021): סגוליות (https://terms.hebrew-academy.org.il/munnah/34616_2); Israeli clinical usage \"רגישות וסגוליות\""
+  ],
+  [
+   "balanced accuracy",
+   "דיוק מאוזן",
+   true,
+   "דיוק = accuracy (Academy of the Hebrew Language, information-technology dictionaries, https://terms.hebrew-academy.org.il/munnah/5058_2)"
+  ],
+  [
+   "accuracy",
+   "דיוק",
+   false,
+   "Academy of the Hebrew Language, information-technology dictionaries (https://terms.hebrew-academy.org.il/munnah/5058_2)"
+  ],
+  [
+   "precision (of an estimate)",
+   "דייקנות",
+   false,
+   "measurement usage (דיוק ודייקנות); keeps precision apart from accuracy (דיוק)"
+  ],
+  [
+   "precision (positive predictive value, precision-recall)",
+   "ערך ניבוי חיובי (precision)",
+   false,
+   "the classifier metric precision is the PPV"
+  ],
+  [
+   "recall",
+   "רגישות (recall)",
+   false,
+   "recall is the sensitivity"
+  ],
+  [
+   "positive predictive value",
+   "ערך ניבוי חיובי",
+   true,
+   "Israeli medical usage (ערך ניבוי חיובי / שלילי, PPV / NPV)"
+  ],
+  [
+   "negative predictive value",
+   "ערך ניבוי שלילי",
+   true,
+   "as PPV"
+  ],
+  [
+   "false positive",
+   "תוצאה חיובית שגויה",
+   false,
+   "Academy of the Hebrew Language, Epidemiology dictionary (Public health, 2021)"
+  ],
+  [
+   "area under the ROC curve",
+   "השטח מתחת לעקומת ROC",
+   true,
+   "Hebrew medical usage (השטח מתחת לעקומה, AUC)"
+  ],
+  [
+   "weighted kappa",
+   "קאפה משוקלל",
+   true,
+   "מקדם קאפה (Cohen); משוקלל agrees with מקדם"
+  ],
+  [
+   "inter-rater",
+   "בין-מעריכים",
+   false
+  ],
+  [
+   "agreement",
+   "הסכמה",
+   false,
+   "הסכמה בין מעריכים (inter-rater agreement), Hebrew usage"
+  ],
+  [
+   "limits of agreement",
+   "גבולות ההסכמה",
+   false,
+   "Bland-Altman"
+  ],
+  [
+   "mean absolute error",
+   "שגיאה מוחלטת ממוצעת",
+   true,
+   "Hebrew statistics usage (שגיאה מוחלטת ממוצעת, MAE); built from Academy of the Hebrew Language, Statistics dictionary (1946/1952) terms (טעות/שגיאה, ממוצע)"
+  ],
+  [
+   "signed error",
+   "שגיאה מסומנת",
+   false
+  ],
+  [
+   "mean bias",
+   "הטיה ממוצעת",
+   false,
+   "Academy of the Hebrew Language, Epidemiology dictionary (Public health, 2021): הטיה (https://terms.hebrew-academy.org.il/munnah/15477_2)"
+  ],
+  [
+   "bias",
+   "הטיה",
+   false,
+   "Academy of the Hebrew Language, Epidemiology dictionary (Public health, 2021) and Academy of the Hebrew Language, Statistics dictionary (1946/1952): הטיה"
+  ],
+  [
+   "reference standard",
+   "תקן ייחוס",
+   true,
+   "Hebrew diagnostic-accuracy usage; gold standard = תקן הזהב"
+  ],
+  [
+   "imperfect reference",
+   "ייחוס לא מושלם",
+   true,
+   "formed on תקן ייחוס"
+  ],
+  [
+   "gold-standard reference",
+   "תקן זהב",
+   false
+  ],
+  [
+   "ground truth",
+   "אמת ייחוס",
+   false
+  ],
+  [
+   "prevalence",
+   "שכיחות",
+   true,
+   "Israeli Ministry of Health and medical usage (שכיחות); Academy of the Hebrew Language, Epidemiology dictionary (Public health, 2021) coins הימצאות (https://terms.hebrew-academy.org.il/munnah/97960_2), little used: to review"
+  ],
+  [
+   "incidence",
+   "היארעות",
+   false,
+   "Academy of the Hebrew Language, Epidemiology dictionary (Public health, 2021)"
+  ],
+  [
+   "enriched sampling",
+   "דגימה מועשרת",
+   true,
+   "Academy of the Hebrew Language, Statistics dictionary (1946/1952): דגימה = sampling"
+  ],
+  [
+   "natural sampling",
+   "דגימה טבעית",
+   true,
+   "as enriched sampling"
+  ],
+  [
+   "case mix",
+   "תמהיל המקרים",
+   false
+  ],
+  [
+   "evaluable cases",
+   "מקרים הניתנים להערכה",
+   true,
+   "descriptive (מקרים הניתנים להערכה), as Hebrew study protocols write it"
+  ],
+  [
+   "dropout",
+   "נשירה",
+   false,
+   "Hebrew clinical-trial usage (נשירה ממעקב)"
+  ],
+  [
+   "cohort",
+   "עוקבה",
+   true,
+   "Academy of the Hebrew Language, Epidemiology dictionary (Public health, 2021): עוקבה, מחקר עוקבה (https://terms.hebrew-academy.org.il/munnah/58702_2), the word of Harefuah papers"
+  ],
+  [
+   "Total cohort",
+   "עוקבה כוללת",
+   true,
+   "from עוקבה"
+  ],
+  [
+   "per-class minimum",
+   "מינימום לכל מחלקה",
+   true,
+   "מחלקה = class (classification), Academy machine-learning usage"
+  ],
+  [
+   "collection target",
+   "יעד איסוף",
+   true,
+   "interface label: no external standard; Hebrew software and research usage, consistent with the termbase"
+  ],
+  [
+   "floor (minimum count)",
+   "סף מינימום",
+   false
+  ],
+  [
+   "binding (the claim or row that sets the cohort)",
+   "מכריע",
+   false
+  ],
+  [
+   "Required (count)",
+   "נדרש",
+   false
+  ],
+  [
+   "stratum",
+   "שכבה",
+   true,
+   "Academy of the Hebrew Language, Epidemiology dictionary (Public health, 2021): ריבוד (stratification); שכבה = stratum"
+  ],
+  [
+   "strata",
+   "שכבות",
+   true,
+   "as stratum"
+  ],
+  [
+   "bin",
+   "תחום",
+   true,
+   "a range of a continuous value; never מחלקה (a diagnostic class)"
+  ],
+  [
+   "binned continuous",
+   "רציף לפי תחומים",
+   false
+  ],
+  [
+   "class",
+   "מחלקה",
+   false
+  ],
+  [
+   "multi-label",
+   "רב-תוויתי",
+   true,
+   "תווית = label (ML labelling: תיוג)"
+  ],
+  [
+   "single-label",
+   "חד-תוויתי",
+   true,
+   "as multi-label"
+  ],
+  [
+   "label (multi-label)",
+   "תווית",
+   false
+  ],
+  [
+   "ordinal",
+   "סודר",
+   false,
+   "משתנה סודר, Hebrew statistics usage"
+  ],
+  [
+   "prognostic",
+   "פרוגנוסטי",
+   false
+  ],
+  [
+   "design effect",
+   "אפקט התכנון",
+   true,
+   "the term of Israeli survey statistics (CBS methods chapters, Hebrew survey-sampling courses)"
+  ],
+  [
+   "intraclass correlation",
+   "מתאם תוך-מחלקתי",
+   true,
+   "Academy of the Hebrew Language, Statistics dictionary (1946/1952): מתאם תוך-מחלקתי"
+  ],
+  [
+   "correlation",
+   "מתאם",
+   false,
+   "Academy of the Hebrew Language, Statistics dictionary (1946/1952)"
+  ],
+  [
+   "Study design",
+   "מערך מחקר",
+   true,
+   "מערך מחקר = study design in Hebrew research methods"
+  ],
+  [
+   "Sampling design",
+   "מערך דגימה",
+   true,
+   "interface label: no external standard; Hebrew software and research usage, consistent with the termbase"
+  ],
+  [
+   "Input parameters",
+   "פרמטרי קלט",
+   true,
+   "interface label: no external standard; Hebrew software and research usage, consistent with the termbase"
+  ],
+  [
+   "Results",
+   "תוצאות",
+   true,
+   "interface label: no external standard; Hebrew software and research usage, consistent with the termbase"
+  ],
+  [
+   "A note for patients",
+   "הערה למטופלים",
+   false
+  ],
+  [
+   "Safety notice",
+   "הודעת בטיחות",
+   true,
+   "interface label: no external standard; Hebrew software and research usage, consistent with the termbase"
+  ],
+  [
+   "References",
+   "מקורות",
+   true,
+   "interface label: no external standard; Hebrew software and research usage, consistent with the termbase"
+  ],
+  [
+   "Statistical style",
+   "סגנון סטטיסטי",
+   true,
+   "interface label: no external standard; Hebrew software and research usage, consistent with the termbase"
+  ],
+  [
+   "Testing route",
+   "מסלול בדיקת השערות",
+   true,
+   "interface label: no external standard; Hebrew software and research usage, consistent with the termbase"
+  ],
+  [
+   "Estimation route",
+   "מסלול אמידה",
+   true,
+   "interface label: no external standard; Hebrew software and research usage, consistent with the termbase"
+  ],
+  [
+   "CAP-style",
+   "סגנון CAP",
+   true,
+   "interface label: no external standard; Hebrew software and research usage, consistent with the termbase"
+  ],
+  [
+   "FDA-style",
+   "סגנון FDA",
+   true,
+   "interface label: no external standard; Hebrew software and research usage, consistent with the termbase"
+  ],
+  [
+   "Limited-sample scenario",
+   "תרחיש מדגם מוגבל",
+   true,
+   "interface label: no external standard; Hebrew software and research usage, consistent with the termbase"
+  ],
+  [
+   "Available sample budget",
+   "תקציב מדגם זמין",
+   true,
+   "interface label: no external standard; Hebrew software and research usage, consistent with the termbase"
+  ],
+  [
+   "Timing (initial, periodic, continuous)",
+   "תזמון",
+   false
+  ],
+  [
+   "preset",
+   "תצורה מוכנה",
+   true,
+   "interface label: no external standard; Hebrew software and research usage, consistent with the termbase"
+  ],
+  [
+   "glossary",
+   "מילון מונחים",
+   true,
+   "interface label: no external standard; Hebrew software and research usage, consistent with the termbase"
+  ],
+  [
+   "share link",
+   "קישור לשיתוף",
+   true,
+   "interface label: no external standard; Hebrew software and research usage, consistent with the termbase"
+  ],
+  [
+   "Readability mode",
+   "מצב קריאות",
+   true,
+   "interface label: no external standard; Hebrew software and research usage, consistent with the termbase"
+  ],
+  [
+   "guided tour",
+   "סיור מודרך",
+   false
+  ],
+  [
+   "trade-off slider",
+   "מחוון פשרה",
+   false
+  ],
+  [
+   "shortfall",
+   "פער",
+   false
+  ],
+  [
+   "card (a Results tile)",
+   "כרטיס",
+   false
+  ],
+  [
+   "diagnostic unit",
+   "יחידה אבחנתית",
+   true,
+   "interface label: no external standard; Hebrew software and research usage, consistent with the termbase"
+  ],
+  [
+   "validation",
+   "תיקוף",
+   true,
+   "Academy of the Hebrew Language, information-technology dictionaries: תיקוף (https://terms.hebrew-academy.org.il/munnah/22288_2); Israeli research usage (תיקוף שאלון, תיקוף מודל)"
+  ],
+  [
+   "verification",
+   "אימות",
+   true,
+   "Academy of the Hebrew Language, information-technology dictionaries: אימות (https://terms.hebrew-academy.org.il/munnah/5209_2); keeps verification apart from validation"
+  ],
+  [
+   "monitoring",
+   "ניטור",
+   true,
+   "Academy, Public health 2022 and Medicine 1999: ניטור (https://terms.hebrew-academy.org.il/munnah/13639_2)"
+  ],
+  [
+   "ongoing performance monitoring",
+   "ניטור ביצועים שוטף",
+   false
+  ],
+  [
+   "drift",
+   "סחיפה",
+   true,
+   "סחיפת נתונים / סחיפת מודל, Hebrew machine-learning usage"
+  ],
+  [
+   "control chart",
+   "תרשים בקרה",
+   true,
+   "statistical process control (בקרת תהליכים סטטיסטית)"
+  ],
+  [
+   "average run length",
+   "אורך ריצה ממוצע (ARL)",
+   false
+  ],
+  [
+   "false alarm",
+   "התרעת שווא",
+   false
+  ],
+  [
+   "deployment",
+   "הטמעה",
+   false,
+   "putting the model into clinical use"
+  ],
+  [
+   "throughput",
+   "נפח מקרים",
+   false
+  ],
+  [
+   "re-test",
+   "בדיקה חוזרת",
+   false
+  ],
+  [
+   "training",
+   "אימון",
+   true,
+   "Academy of the Hebrew Language, information-technology dictionaries: אימון (in neural networks, https://terms.hebrew-academy.org.il/munnah/19387_2)"
+  ],
+  [
+   "training set",
+   "מערך אימון",
+   true,
+   "built on Academy of the Hebrew Language, information-technology dictionaries: אימון; מערך as in Hebrew data-science usage"
+  ],
+  [
+   "fine-tuning",
+   "כוונון עדין",
+   true,
+   "Hebrew machine-learning usage"
+  ],
+  [
+   "pretraining",
+   "אימון מקדים",
+   true,
+   "Hebrew machine-learning usage; built on Academy of the Hebrew Language, information-technology dictionaries: אימון"
+  ],
+  [
+   "pre-trained model",
+   "מודל מאומן מראש",
+   true,
+   "built on Academy of the Hebrew Language, information-technology dictionaries: אימון"
+  ],
+  [
+   "foundation model",
+   "מודל יסוד",
+   false
+  ],
+  [
+   "transfer learning",
+   "למידת העברה",
+   true,
+   "Hebrew machine-learning usage; no Academy entry"
+  ],
+  [
+   "machine learning",
+   "למידת מכונה",
+   true,
+   "Academy of the Hebrew Language, information-technology dictionaries (https://terms.hebrew-academy.org.il/munnah/69249_2)"
+  ],
+  [
+   "deep learning",
+   "למידה עמוקה",
+   true,
+   "Hebrew machine-learning usage (Israel Innovation Authority, university courses); no Academy entry"
+  ],
+  [
+   "learning curve",
+   "עקומת למידה",
+   true,
+   "Hebrew machine-learning usage (עקומת למידה, also in psychology)"
+  ],
+  [
+   "data augmentation",
+   "הרחבת נתונים",
+   false
+  ],
+  [
+   "AI (artificial intelligence)",
+   "בינה מלאכותית",
+   false,
+   "in running text; a short label or a table head may keep AI (בסיוע AI) as Israeli texts do; Academy of the Hebrew Language, information-technology dictionaries"
+  ],
+  [
+   "user manual",
+   "מדריך למשתמש",
+   false
+  ],
+  [
+   "Show me! (the tour button)",
+   "הראו לי!",
+   false
+  ],
+  [
+   "algorithm",
+   "אלגוריתם",
+   false,
+   "Academy of the Hebrew Language, information-technology dictionaries"
+  ],
+  [
+   "Autonomous (mode)",
+   "אוטונומי",
+   false
+  ],
+  [
+   "Assistive (mode)",
+   "מסייע",
+   false
+  ],
+  [
+   "Hybrid (mode)",
+   "היברידי",
+   false
+  ],
+  [
+   "reader study",
+   "מחקר מפענחים",
+   true,
+   "reader = מפענח (פענוח: Israeli radiology and pathology usage for reading images and slides); to review"
+  ],
+  [
+   "reader",
+   "מפענח",
+   false,
+   "as reader study"
+  ],
+  [
+   "aided / unaided reading",
+   "פענוח בסיוע / ללא סיוע",
+   false
+  ],
+  [
+   "random readers / fixed readers",
+   "מפענחים אקראיים / מפענחים קבועים",
+   false
+  ],
+  [
+   "fully crossed design",
+   "מערך מוצלב מלא",
+   false
+  ],
+  [
+   "split-plot design",
+   "מערך split-plot",
+   false
+  ],
+  [
+   "nested",
+   "מקונן",
+   false
+  ],
+  [
+   "selective prediction",
+   "חיזוי סלקטיבי",
+   true,
+   "no Hebrew term; the English adjective transliterated (סלקטיבי), as Hebrew ML texts do"
+  ],
+  [
+   "coverage",
+   "כיסוי",
+   false
+  ],
+  [
+   "conformal prediction",
+   "חיזוי קונפורמי",
+   true,
+   "no Hebrew term; transliterated (קונפורמי)"
+  ],
+  [
+   "pathology (the specialty)",
+   "פתולוגיה",
+   false,
+   "Academy, Biology 2009"
+  ],
+  [
+   "digital pathology",
+   "פתולוגיה דיגיטלית",
+   true,
+   "Israeli hospital usage (Sheba, Ynet 2021)"
+  ],
+  [
+   "pathologist",
+   "פתולוג",
+   true,
+   "the specialist title of the Israeli Ministry of Health (מומחה בפתולוגיה) and Israeli hospitals; the Academy's 1939 נתחן is obsolete"
+  ],
+  [
+   "part (specimen)",
+   "חלק",
+   false,
+   "the part of an accession (A, B, C); to review"
+  ],
+  [
+   "specimen",
+   "תכשיר",
+   false,
+   "Hebrew pathology usage (תכשיר ניתוחי, surgical specimen)"
+  ],
+  [
+   "tissue block",
+   "בלוק",
+   false,
+   "Hebrew pathology usage (בלוק פרפין)"
+  ],
+  [
+   "slide",
+   "שקף",
+   true,
+   "microscope slide (זכוכית נושאת); Israeli pathology says שקפים (and colloquially זכוכיות); to review"
+  ],
+  [
+   "whole-slide image",
+   "תמונת שקף שלם",
+   true,
+   "the WSI stays in Latin after it: תמונת שקף שלם (WSI)"
+  ],
+  [
+   "tile",
+   "אריח",
+   false,
+   "Academy of the Hebrew Language, information-technology dictionaries: אריח (Computer graphics 1997)"
+  ],
+  [
+   "patch",
+   "פאץ׳",
+   false
+  ],
+  [
+   "object (a unit inside a part)",
+   "אובייקט",
+   false,
+   "Hebrew computer-vision usage (זיהוי אובייקטים)"
+  ],
+  [
+   "biopsy",
+   "ביופסיה",
+   false,
+   "Academy, Medicine 1999: ביופסייה (full spelling with one yod is the common form)"
+  ],
+  [
+   "immunohistochemistry",
+   "אימונוהיסטוכימיה",
+   false
+  ],
+  [
+   "calibration",
+   "כיול",
+   true,
+   "Academy (several dictionaries): כיול"
+  ],
+  [
+   "calibration slope",
+   "שיפוע כיול",
+   true,
+   "built from Academy terms (כיול; שיפוע, mathematics)"
+  ],
+  [
+   "calibration-in-the-large",
+   "כיול כללי",
+   false
+  ],
+  [
+   "C-statistic",
+   "מדד C",
+   true,
+   "מדד C, as Hebrew clinical papers name Harrell's C"
+  ],
+  [
+   "net benefit",
+   "תועלת נטו",
+   true,
+   "Hebrew decision-analysis usage (תועלת נטו)"
+  ],
+  [
+   "time-to-event",
+   "זמן עד אירוע",
+   true,
+   "Hebrew survival-analysis usage (זמן עד אירוע); Academy of the Hebrew Language, Statistics dictionary (1946/1952): מאורע / אירוע"
+  ],
+  [
+   "censoring",
+   "צנזור",
+   true,
+   "Hebrew survival-analysis usage (תצפיות מצונזרות)"
+  ],
+  [
+   "horizon",
+   "אופק",
+   false
+  ],
+  [
+   "events per variable",
+   "אירועים למשתנה",
+   true,
+   "Hebrew usage of the EPV rule (אירועים למשתנה)"
+  ],
+  [
+   "event / non-event",
+   "אירוע / אי-אירוע",
+   false
+  ],
+  [
+   "observed/expected ratio",
+   "יחס נצפה/צפוי",
+   false
+  ],
+  [
+   "hazard ratio",
+   "יחס סיכונים רגעי",
+   false,
+   "Academy of the Hebrew Language, Epidemiology dictionary (Public health, 2021): יחס סיכונים רגעי"
+  ],
+  [
+   "net reclassification improvement",
+   "שיפור נטו בסיווג מחדש",
+   false
+  ],
+  [
+   "follow-up",
+   "מעקב",
+   false,
+   "Academy, Public health 2022"
+  ],
+  [
+   "assurance",
+   "הסתברות עמידה ביעד",
+   true,
+   "the probability that the planned study meets its goal; no Hebrew term; never הבטחה or ערובה (guarantee); to review"
+  ],
+  [
+   "What it is. (glossary heading)",
+   "מה זה.",
+   false
+  ],
+  [
+   "Read more: (glossary heading)",
+   "לקריאה נוספת:",
+   false
+  ],
+  [
+   "Why the default works. (glossary heading)",
+   "מדוע ערך ברירת המחדל מתאים.",
+   false
+  ],
+  [
+   "Why it must be included. (glossary heading)",
+   "מדוע יש לכלול אותו.",
+   false
+  ],
+  [
+   "Where it applies. (glossary heading)",
+   "היכן זה חל.",
+   false
+  ],
+  [
+   "Why it matters. (glossary heading)",
+   "מדוע זה חשוב.",
+   false
+  ],
+  [
+   "How it is used. (glossary heading)",
+   "אופן השימוש.",
+   false
+  ],
+  [
+   "How to pick a value. (glossary heading)",
+   "כיצד לבחור ערך.",
+   false
+  ],
+  [
+   "Plain-language analogy. (glossary heading)",
+   "משל בשפה פשוטה.",
+   false
+  ],
+  [
+   "Plain-English explanation. (glossary heading)",
+   "הסבר בשפה פשוטה.",
+   false
+  ],
+  [
+   "Bottom line:",
+   "בשורה התחתונה:",
+   false
+  ]
+ ],
+ "style": [
+  "Terms in the termbase are given in their indefinite form; use the definite form (ה-), the construct state and the plural as Hebrew grammar requires (מערך המחקר, שולי אי-הנחיתות, השערת האפס).",
+  "Modern Hebrew (Israel) as in Israeli medical and statistical publications (Harefuah, Ministry of Health guidance, the Central Bureau of Statistics), in full spelling without niqqud (כתיב מלא, the Academy of the Hebrew Language's rules). Use the Academy's terms of the termbase.",
+  "Register: formal and neutral. Never address the reader in the gendered singular (no אתה / את, no singular imperative such as הזן or הזיני). Instructions use יש + infinitive (יש להזין ערך) or the plural imperative (הזינו, בחרו) consistently within one item; prefer יש + infinitive in explainers, methods and messages. Buttons and menu items are action nouns (הורדה, שיתוף, איפוס, חישוב) or infinitives (להורדה); labels, headings, options and preset names are noun phrases.",
+  "Reading level: plain, direct sentences of about the length and level of the English; never more formal or more complex than the source.",
+  "Right to left: write the sentence in natural Hebrew order; leave every Latin abbreviation, symbol, formula, code and number exactly as in the English and in the same position relative to its words (the page isolates them). Do not add direction marks (LRM, RLM) or reverse anything.",
+  "A Hebrew prefix letter (ה, ו, ב, כ, ל, מ, ש) before a number, a symbol or a Latin word is joined with a hyphen: ב-95%, ה-FDA, ל-AUROC, מ-0.80, ש-N. Before a code ⟦n⟧ or <gN> write the prefix as a separate word where possible (בתוך ⟦0⟧ rather than a bare prefix), because the inserted value may be a number or a word.",
+  "Numbers: copy every number exactly as the English writes it (1,775; 0.95; 4,500 – 5,400; 95%; 10^9): decimal point, comma grouping, percent sign after the number, as Israeli texts and the Central Bureau of Statistics print them. A count the English writes as a word (one to twelve) may stay a Hebrew word or become a digit; do not add other numbers.",
+  "Punctuation: Western punctuation as in Israeli texts (, . : ; ? !), with no space before it. Acronyms and abbreviations of Hebrew words take the Hebrew gershayim and geresh characters ״ and ׳ (U+05F4, U+05F3), never the ASCII \" or ': ת״ז, וכו׳, פאץ׳. Compound words take the ASCII hyphen: אי-ודאות, חד-צדדי, רב-תוויתי. Quotations take straight double quotes as in the source.",
+  "No em-dash (—) or horizontal bar as sentence punctuation; use a comma, colon, parentheses or a new sentence. Keep a dash only where the English has one in a name or a range.",
+  "Never write מבטיח, הבטחה, ערובה or מובטח for a statistical result; say what the design achieves. No hedges (כנראה, ככל הנראה, אולי, ייתכן) unless the English hedges; 'anticipated' is צפוי or משוער, 'modelled as' is ממודל כ-.",
+  "Statistical style names never imply endorsement: סגנון FDA, סגנון CAP; the FDA and the CAP did not review or endorse SCOPE.",
+  "Eponyms, proper names and abbreviations stay in Latin letters: Wilson, Clopper-Pearson, Bonferroni, Holm, Bland-Altman, Obuchowski-Rockette, Hillis, Fisher, Cohen, AUROC, AUPRC, MCC, F1, PPV, NPV, WSI, MRMC, EPV, CUSUM, EWMA, ICC, DEFF. Where the English spells a term out, use the Hebrew term, and keep an abbreviation in parentheses where the English has it: תמונת שקף שלם (WSI), מתאם תוך-מחלקתי (ICC). Author-year citations and bibliographic references stay exactly as in the source.",
+  "'validation' is תיקוף and 'verification' is אימות throughout, so that the two phases stay distinct; 'training' is אימון; 'monitoring' is ניטור.",
+  "'accuracy' (the metric) is דיוק; 'precision' of an estimate (the width of its interval) is דייקנות; the classifier metric precision is ערך ניבוי חיובי (precision).",
+  "A 'bin' (a range of a continuous output) is תחום, never מחלקה, which is kept for a diagnostic class; a 'stratum' is שכבה; a 'level' of an ordinal output is רמה, while the significance and confidence levels are רמת מובהקות and רמת ביטחון.",
+  "Gender and number agreement: where the program inserts a word through ⟦n⟧ (class, label, stratum, bin), prefer wording that needs no agreement with it (a construct with מספר, or a colon: מקרים לכל ⟦0⟧). Where a count stands before a noun outside a plural unit, prefer the noun first and the count after it where Hebrew allows (מקרים: ⟦0⟧).",
+  "Sentence pieces: where items with the same context are pieces of one sentence, or one piece is inserted into another (⟦0⟧), write each piece so that the joined Hebrew sentence is grammatical; keep each item's leading and trailing spaces exactly as in the English.",
+  "Icons are not punctuation: a leading '! ' (warning mark), a leading '?' and a lone ? inside a code (<g4>?</g4>, the help and glossary icons) stay unchanged.",
+  "An &amp; that joins words in prose is the conjunction 'and': write ו- or 'ו' attached to the next word; keep &amp; only inside a name or formula (H&amp;E, Se &amp; Sp) and in author citations.",
+  "SCOPE and S.C.O.P.E. stay in Latin letters; the guided tour and the page say SCOPE."
+ ],
+ "resources": {
+  "offer": "דף זה זמין גם בעברית.",
+  "go": "הצגה בעברית",
+  "no": "לא, תודה",
+  "pctUnitWords": [
+   "נקודות אחוז",
+   "נקודת אחוז",
+   "נק׳ אחוז",
+   "נקודות האחוז"
+  ],
+  "labels": {}
+ },
+ "sources": [
+  {
+   "title": "Academy of the Hebrew Language, terminology database (מונחי האקדמיה), Epidemiology dictionary in Public health (2021)",
+   "url": "https://terms.hebrew-academy.org.il/munnah/14792_2",
+   "settled": "רגישות (sensitivity), סגוליות (specificity), עוקבה and מחקר עוקבה (cohort), הימצאות (prevalence), היארעות (incidence), השערת אפס, הטיה, ניסוי אי-נחיתות, יחס סיכונים רגעי, תוצאה חיובית שגויה, ריבוד, מעקב, מהימנות, תוקף."
+  },
+  {
+   "title": "Academy of the Hebrew Language, Statistics dictionary (1946, 1952)",
+   "url": "https://terms.hebrew-academy.org.il/munnah/44883_2",
+   "settled": "רמת מובהקות (standard alternative of רמת משמעות), היקף של מדגם, מדגם מקרי, דגימה, טעות תקן, סטיית תקן, מתאם, מתאם תוך-מחלקתי, גבולות סמך, הסתברות, שונות, נראות, מאורע."
+  },
+  {
+   "title": "Academy of the Hebrew Language, information-technology dictionaries (Artificial intelligence 1997; Basic IT 2002; Machine learning 2004; Computer vision 2010; E-learning 2014)",
+   "url": "https://terms.hebrew-academy.org.il/munnah/22288_2",
+   "settled": "תיקוף (validation), אימות (verification, https://terms.hebrew-academy.org.il/munnah/5209_2), אימון (training of neural networks, https://terms.hebrew-academy.org.il/munnah/19387_2), למידת מכונה, בינה מלאכותית, אלגוריתם, הדמיה, שיטת מונטה קרלו, אריח (tile), דיוק (accuracy), קוקית (cookie), פרטיות."
+  },
+  {
+   "title": "Academy of the Hebrew Language, Medicine and Biology dictionaries",
+   "url": "https://terms.hebrew-academy.org.il/munnah/13639_2",
+   "settled": "ניטור (monitoring), ביופסייה / דגימת רקמה, היסטולוגיה, חתך (section), פתולוגיה."
+  },
+  {
+   "title": "Israel Central Bureau of Statistics, Household Income and Expenditure Survey 2021, methods (Hebrew)",
+   "url": "https://www.cbs.gov.il/he/publications/doclib/2023/1924_household_income_expenditure_2021/intro_h.pdf",
+   "settled": "רווח-סמך, רמת ביטחון, אומדן, טעות דגימה, מדגם; numbers printed 13,590 and 73.0% (comma grouping, decimal point, percent sign after the number)."
+  },
+  {
+   "title": "Sheba Medical Center digital pathology institute (Ynet health, 2021)",
+   "url": "https://www.ynet.co.il/health/article/rkUQ5birO",
+   "settled": "פתולוגיה דיגיטלית, סריקה of slides, תכשירים ניתוחיים (surgical specimens), דגימות; the spoken word for slides is סליידים (written: שקפים)."
+  }
+ ],
+ "expert_flags": [
+  "95% UI: the card and sticky-bar label stays 95% UI in Latin letters (the Hebrew רווח אי-ודאות 95% overflowed the narrow tiles); running text says רווח אי-ודאות 95%. Biostatistician reviewer to confirm.",
+  "שכיחות for prevalence: the clinical word; the Academy's 2021 epidemiology term is הימצאות, which clinicians rarely use.",
+  "עוקבה for cohort (Academy 2021, מחקר עוקבה in Harefuah); Total cohort = עוקבה כוללת. Alternative: קוהורט (spoken).",
+  "מפענח / מחקר מפענחים for reader / reader study (פענוח of images and slides); alternative: קורא / מחקר קוראים (calque).",
+  "שקף for slide; Israeli pathologists also say זכוכית; WSI = תמונת שקף שלם.",
+  "חלק for part (of an accession), תכשיר for specimen, דגימה for the Sample option (the statistical sample is מדגם): pathologist to confirm.",
+  "הסתברות העמידה ביעד for assurance: descriptive, no Hebrew term; alternative: אשורנס (transliteration).",
+  "מכריע for binding, סף מינימום for floor, תצורה מוכנה for preset: interface coinages."
+ ]
+}

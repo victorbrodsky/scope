@@ -19,15 +19,45 @@ p, li { overflow-wrap: anywhere; }
 .updated { color: var(--muted); margin-top: 0; }
 a { color: var(--accent); }
 code { background: var(--code); padding: 0 4px; border-radius: 4px; font-size: 0.92em; }
-ul, ol { padding-left: 1.4rem; }
+ul, ol { padding-inline-start: 1.4rem; }
 li { margin: 0.3rem 0; }
 footer { margin-top: 3rem; color: var(--muted); font-size: 0.9rem; }
+.back { margin: 0 0 1.25rem; font-size: 0.95rem; }
+.back-link { color: var(--accent); font-weight: 600; text-decoration: none; }
+.back-link:hover, .back-link:focus-visible { text-decoration: underline; text-underline-offset: 2px; }
+footer .back { margin: 0 0 0.6rem; }
+.translation-note { color: var(--muted); font-style: italic; }
+</style>
+<style id="scope-i18n-layout">/*! scope-fix:rtl (#790): right-to-left layout (dir="rtl") and the font stacks of Hebrew and Chinese; no rule applies to an English page */
+
+:root:lang(he) {
+  --serif: 'Cormorant Garamond', 'Noto Serif Hebrew', 'David', 'Frank Ruehl CLM', 'New Peninim MT', 'Times New Roman', serif;
+  --sans: 'Manrope', 'Noto Sans Hebrew', 'Arial Hebrew', 'Segoe UI', 'Rubik', Arial, sans-serif;
+  --mono: 'JetBrains Mono', 'Noto Sans Hebrew', 'Arial Hebrew', 'Segoe UI', Arial, monospace;
+}
+:lang(he) { font-synthesis: weight; }   /* as :lang(ja), :lang(zh), :lang(ko) already: no synthesized slant (Hebrew has no italic) */
+:root:lang(zh) {
+  --serif: 'Cormorant Garamond', 'Songti SC', 'STSong', 'Noto Serif SC', 'Source Han Serif SC', 'Noto Serif CJK SC', 'SimSun', serif;
+  --sans: 'Manrope', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', 'Source Han Sans SC', 'Noto Sans CJK SC', sans-serif;
+  --mono: 'JetBrains Mono', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', 'Noto Sans CJK SC', monospace;
+}
+:root:lang(zh-Hant) {   /* a later page in Traditional characters (yue: zh-Hant-HK) takes the Traditional fonts */
+  --serif: 'Cormorant Garamond', 'Songti TC', 'Noto Serif TC', 'Noto Serif CJK TC', 'PMingLiU', serif;
+  --sans: 'Manrope', 'PingFang HK', 'PingFang TC', 'Microsoft JhengHei', 'Noto Sans TC', 'Noto Sans CJK TC', sans-serif;
+  --mono: 'JetBrains Mono', 'PingFang HK', 'PingFang TC', 'Microsoft JhengHei', 'Noto Sans TC', monospace;
+}
+
+:root:is(:lang(he), :lang(ar), :lang(fa)) body *:not(.scope-block):not(.scope-block *):not(.sticky-shy-brand) { letter-spacing: normal !important; }
+:root:is(:lang(he), :lang(ar), :lang(fa)) em:not(#refsBody *):not(.gloss-ref *):not(.scope-block *) { font-style: normal; font-weight: 600; }
+:root:is(:lang(he), :lang(ar), :lang(fa)) :is(h1, h2, h3, cite, .scope-subtitle-line, .scope-ci-inline-label):not(#refsBody *):not(.gloss-ref *) { font-style: normal; }
 </style>
 </head>
 <body>
 <main>
+<nav class="back" aria-label="SCOPE"><a class="back-link" href="./" data-file-href="index.html">← S.C.O.P.E. calculator</a></nav>
 <h1>SCOPE terms of use</h1>
-<p class="updated">Last updated: November 28, 2026</p>
+<p class="updated">Last updated: December 20, 2026</p>
+<p class="translation-note" hidden>This page is a translation of the <a href="../terms.html">English version</a>. Where they differ, the English version applies.</p>
 <p>These terms apply to the SCOPE MCP server at <a href="https://samplesize.org/scope/mcp">https://samplesize.org/scope/mcp</a> and to the SCOPE plugins, extension and skill that connect AI assistants to it ("the service"). By using the service you accept them. If you do not accept them, do not use the service.</p>
 <h2>1. What SCOPE is</h2>
 <p>SCOPE (S.C.O.P.E., Sample, Cadence, and Offset Parameter Estimator) is a calculator that plans the sample size of pathology artificial-intelligence studies. The service lets an AI assistant use the public calculator at <a href="https://samplesize.org/scope/">https://samplesize.org/scope/</a> and report its results.</p>
@@ -47,7 +77,7 @@ footer { margin-top: 3rem; color: var(--muted); font-size: 0.9rem; }
 <h2>4. No warranty</h2>
 <p>The service is provided "as is" and "as available", without warranties of any kind, express or implied, including warranties of accuracy, fitness for a particular purpose and non-infringement. We do not promise that the service will be available at any time, free of errors, or unchanged. Results can change between SCOPE versions; cite the version you used (the release notes list every change).</p>
 <h2>5. Limitation of liability</h2>
-<p>To the fullest extent the law allows, the authors and operators of SCOPE are not liable for any direct, indirect, incidental, special, consequential or exemplary damages arising from the use of, or inability to use, the service or its results, including decisions about the design, size or conduct of a study.</p>
+<p>To the fullest extent the law allows, the authors and operators of SCOPE are not liable for any direct, indirect, incidental, special, consequential or exemplary damages arising from the use of, or inability to use, the service or its results, including decisions about the design, size or conduct of a study. Nothing in these terms excludes or limits any liability that cannot be excluded or limited under the law that applies to you.</p>
 <h2>6. Licenses</h2>
 <ul>
 <li>The SCOPE calculator, its MCP server and every script are released under the GNU Affero General Public License, version 3 (AGPL-3.0). If you run a modified version as a network service, the license requires you to offer its source code to its users.</li>
@@ -62,7 +92,8 @@ footer { margin-top: 3rem; color: var(--muted); font-size: 0.9rem; }
 <p>We can change these terms, the service or its tools, or stop the service, at any time. We will post changes on this page and update the date at the top. You can stop using the service at any time by removing the connector, plugin or extension.</p>
 <h2>9. Contact</h2>
 <p>Questions and support: <a href="https://github.com/victorbrodsky/scope/issues">https://github.com/victorbrodsky/scope/issues</a>.</p>
-<footer>SCOPE: <a href="https://samplesize.org/scope/">https://samplesize.org/scope/</a>. This page is released under CC BY-SA 4.0.</footer>
+<footer><p class="back"><a class="back-link" href="./" data-file-href="index.html">← S.C.O.P.E. calculator</a></p><span translate="no">SCOPE: <a href="https://samplesize.org/scope/" data-scope-site-address>https://samplesize.org/scope/</a>.</span> <span>This page is released under CC BY-SA 4.0.</span></footer>
 </main>
+<script>if(location.protocol==='file:')document.querySelectorAll('a[data-file-href]').forEach(function(a){a.setAttribute('href',a.getAttribute('data-file-href'));});</script>
 </body>
 </html>

@@ -1,0 +1,52 @@
+A training-wsi 2 20
+A training-wsi 4 40
+A training-cnn 2 60
+A training-cnn 4 80
+A fine-tuning-imagenet 2 100
+A fine-tuning-imagenet 4 120
+A fine-tuning-foundation 2 140
+A fine-tuning-foundation 4 160
+wrote results/grid-scope-A.csv 160 rows
+B training-wsi multi 168
+B training-wsi ordinal 176
+B training-wsi cont-segmented 184
+B training-cnn multi 192
+B training-cnn ordinal 200
+B training-cnn cont-segmented 208
+B fine-tuning-imagenet multi 216
+B fine-tuning-imagenet ordinal 224
+B fine-tuning-imagenet cont-segmented 232
+B fine-tuning-foundation multi 240
+B fine-tuning-foundation ordinal 248
+B fine-tuning-foundation cont-segmented 256
+wrote results/grid-scope-B.csv 96 rows
+C training-wsi 268
+C training-cnn 280
+C fine-tuning-imagenet 292
+C fine-tuning-foundation 304
+wrote results/grid-scope-C.csv 48 rows
+D training-wsi 307
+D training-cnn 310
+D fine-tuning-imagenet 313
+D fine-tuning-foundation 316
+wrote results/grid-scope-D.csv 12 rows
+E training-wsi 323
+E training-cnn 330
+E fine-tuning-imagenet 337
+E fine-tuning-foundation 344
+wrote results/grid-scope-E.csv 28 rows
+F training-wsi 354
+F training-cnn 364
+F fine-tuning-imagenet 374
+F fine-tuning-foundation 384
+wrote results/grid-scope-F.csv 40 rows
+G training-wsi enriched 388
+G training-wsi natural 392
+G training-cnn enriched 396
+G training-cnn natural 400
+G fine-tuning-imagenet enriched 404
+G fine-tuning-imagenet natural 408
+G fine-tuning-foundation enriched 412
+G fine-tuning-foundation natural 416
+wrote results/grid-scope-G.csv 32 rows
+merged results/grid-scope.csv 416 rows

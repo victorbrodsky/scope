@@ -1,0 +1,1178 @@
+{
+ "lang": "de",
+ "status": "draft: researched with authoritative German sources (IQWiG, Deutsches Ärzteblatt statistics series, DMW, Die Pathologie, EU AI Act and IVDR in German, MeSH), for expert review; terms marked DOUBT in their notes need a native biostatistician or pathologist",
+ "keep": [
+  "S.C.O.P.E.",
+  "SCOPE",
+  "Sample, Cadence, and Offset Parameter Estimator",
+  "FDA",
+  "CAP",
+  "CLSI",
+  "EP12",
+  "EP15",
+  "EP09",
+  "PCCP",
+  "MCP",
+  "AI-assistant names",
+  "AUROC",
+  "AUPRC",
+  "MCC",
+  "F1",
+  "Se",
+  "Sp",
+  "PPV",
+  "NPV",
+  "BA",
+  "DEFF",
+  "ICC",
+  "MRMC",
+  "OR",
+  "EPV",
+  "ARL",
+  "CUSUM",
+  "EWMA",
+  "WSI",
+  "TOST",
+  "IVD",
+  "SaMD",
+  "IHC",
+  "biomarker and disease abbreviations (ER, PR, HER2, Ki-67, PD-L1, EGFR, H-score, NSCLC, Gleason)",
+  "CNN",
+  "ImageNet",
+  "Bonferroni",
+  "Holm",
+  "Benjamini-Hochberg (BH)",
+  "Benjamini-Yekutieli (BY)",
+  "Wilson",
+  "Clopper-Pearson",
+  "Bland-Altman",
+  "Obuchowski-Rockette",
+  "Hillis",
+  "DeLong",
+  "Hanley-McNeil",
+  "Farrington-Manning",
+  "Kaplan-Meier",
+  "author-year citations (Riley 2019, Lu 2016)",
+  "mathematical symbols and variable names (α, β, κ_w, n_TP, N, π_T, Δ_drift)",
+  "R and Python code",
+  "CSS class names, element ids and other identifiers",
+  "bibliographic references in reference lists (authors, titles, journal abbreviations such as Stat Med., Pharm Stat.)",
+  "KI (as the German abbreviation of AI, used for AI)",
+  "IVDR",
+  "MDR"
+ ],
+ "terms": [
+  [
+   "sample size",
+   "Fallzahl",
+   true,
+   "IQWiG Allgemeine Methoden 8.0 (Fallzahl, Fallzahlplanung; Stichprobenumfang as a synonym); Röhrig et al. 2010, Fallzahlplanung in klinischen Studien. Compounds: Fallzahlplanung, Fallzahlberechnung, Fallzahlrechner."
+  ],
+  [
+   "sample-size justification",
+   "Fallzahlbegründung",
+   true,
+   "Röhrig et al. 2010; IQWiG (Fallzahlplanung). 'Begründung der Fallzahl' is equally correct."
+  ],
+  [
+   "sample (statistical)",
+   "Stichprobe",
+   false,
+   "DIN ISO 3534-1 (Stichprobe, Stichprobenumfang)."
+  ],
+  [
+   "power",
+   "Power",
+   true,
+   "IQWiG 8.0 uses 'Power' (17 times; 'Teststärke' not used); German medical biometry keeps Power. 'Teststärke' may gloss it once in the glossary."
+  ],
+  [
+   "significance level",
+   "Signifikanzniveau",
+   true,
+   "IQWiG 8.0; DIN ISO 3534-1."
+  ],
+  [
+   "one-sided",
+   "einseitig",
+   true,
+   "IQWiG ('2-seitige 95 %-Konfidenzintervall'); standard."
+  ],
+  [
+   "two-sided",
+   "zweiseitig",
+   true,
+   "as above."
+  ],
+  [
+   "null hypothesis",
+   "Nullhypothese",
+   true,
+   "standard (DIN ISO 3534-1)."
+  ],
+  [
+   "critical value",
+   "kritischer Wert",
+   false,
+   "standard."
+  ],
+  [
+   "standard deviation",
+   "Standardabweichung",
+   true,
+   "standard."
+  ],
+  [
+   "standard error",
+   "Standardfehler",
+   true,
+   "standard."
+  ],
+  [
+   "mean square",
+   "mittleres Quadrat",
+   true,
+   "ANOVA usage (mittlere Quadratsumme also used)."
+  ],
+  [
+   "noncentral",
+   "nichtzentral",
+   false,
+   "nichtzentrale F-/t-Verteilung."
+  ],
+  [
+   "score test",
+   "Score-Test",
+   false,
+   "German statistics keeps Score-Test."
+  ],
+  [
+   "large-sample",
+   "asymptotisch",
+   false,
+   "large-sample approximation = asymptotische Näherung."
+  ],
+  [
+   "closed form",
+   "geschlossene Form",
+   false,
+   "standard."
+  ],
+  [
+   "confidence interval",
+   "Konfidenzintervall",
+   true,
+   "IQWiG 8.0 (42 times); du Prel et al. 2009, Konfidenzintervall oder p-Wert?"
+  ],
+  [
+   "95% CI",
+   "95%-KI",
+   false,
+   "Ärzteblatt usage '95-%-KI'; IQWiG writes '95 %-Konfidenzintervall'. The page keeps % attached to its number as the program prints it. DOUBT: KI also abbreviates künstliche Intelligenz on this page; review."
+  ],
+  [
+   "uncertainty interval",
+   "Unsicherheitsintervall",
+   true,
+   "German reports of the Global Burden of Disease studies (Unsicherheitsintervall, UI)."
+  ],
+  [
+   "95% UI",
+   "95%-UI",
+   true,
+   "UI = Unsicherheitsintervall, parallel to 95%-KI."
+  ],
+  [
+   "planning interval",
+   "Planungsintervall",
+   false
+  ],
+  [
+   "half-width",
+   "halbe Breite",
+   true,
+   "halbe Breite des Konfidenzintervalls (precision)."
+  ],
+  [
+   "Monte-Carlo",
+   "Monte-Carlo",
+   false,
+   "Monte-Carlo-Simulation."
+  ],
+  [
+   "draw (Monte-Carlo)",
+   "Ziehung",
+   false
+  ],
+  [
+   "prior (distribution)",
+   "A-priori-Verteilung",
+   false,
+   "Bayesian usage (Prior also common)."
+  ],
+  [
+   "assurance (probability of success)",
+   "Assurance",
+   true,
+   "Bayesian design literature keeps 'Assurance' (Erfolgswahrscheinlichkeit). DOUBT: review."
+  ],
+  [
+   "non-inferiority",
+   "Nichtunterlegenheit",
+   true,
+   "IQWiG 8.0; Röhrig et al. 2010 ('Nachweis der Wirksamkeit oder der Nichtunterlegenheit')."
+  ],
+  [
+   "non-inferiority margin",
+   "Nichtunterlegenheitsgrenze",
+   true,
+   "EMA guidance in German; IQWiG uses Irrelevanzschwelle for its own decisions."
+  ],
+  [
+   "margin",
+   "Grenze",
+   false,
+   "the non-inferiority margin; in a precision claim 'Toleranz' where the English means an allowed deviation."
+  ],
+  [
+   "superiority",
+   "Überlegenheit",
+   false,
+   "IQWiG 8.0."
+  ],
+  [
+   "primary endpoint",
+   "primärer Endpunkt",
+   true,
+   "IQWiG 8.0 (Endpunkt, 183 times)."
+  ],
+  [
+   "co-primary endpoints",
+   "koprimäre Endpunkte",
+   false
+  ],
+  [
+   "claim (performance claim)",
+   "Aussage",
+   false,
+   "a performance claim the study tests: 'Aussage' or 'Leistungsaussage'. DOUBT: review (IVDR German speaks of 'Angaben' for a manufacturer's claims)."
+  ],
+  [
+   "multiple testing",
+   "multiples Testen",
+   true,
+   "IQWiG 8.0 ('multiples Testen'); Victor et al. 2010."
+  ],
+  [
+   "Multiple-testing correction",
+   "Korrektur für multiples Testen",
+   false
+  ],
+  [
+   "multiplicity",
+   "Multiplizität",
+   false
+  ],
+  [
+   "family-wise error rate",
+   "familienweise Fehlerrate (FWER)",
+   false,
+   "Victor et al. 2010."
+  ],
+  [
+   "false discovery rate",
+   "False Discovery Rate",
+   true,
+   "German biometry keeps the English name (FDR); Victor et al. 2010."
+  ],
+  [
+   "false-coverage rate",
+   "False-Coverage-Rate",
+   false
+  ],
+  [
+   "step-up / step-down procedure",
+   "Step-up- / Step-down-Verfahren",
+   false
+  ],
+  [
+   "sensitivity",
+   "Sensitivität",
+   true,
+   "IQWiG 8.0; German MeSH 'Sensitivität und Spezifität' (D012680)."
+  ],
+  [
+   "specificity",
+   "Spezifität",
+   true,
+   "as above."
+  ],
+  [
+   "balanced accuracy",
+   "balancierte Genauigkeit",
+   true,
+   "German machine-learning usage; DOUBT: review."
+  ],
+  [
+   "accuracy",
+   "Genauigkeit",
+   false,
+   "diagnostic accuracy = diagnostische Genauigkeit."
+  ],
+  [
+   "precision (positive predictive value, precision-recall)",
+   "Präzision",
+   false,
+   "in precision-recall; for an interval's precision also Präzision."
+  ],
+  [
+   "recall",
+   "Recall",
+   false,
+   "German ML keeps Recall (= Sensitivität)."
+  ],
+  [
+   "precision-recall curve",
+   "Precision-Recall-Kurve",
+   false
+  ],
+  [
+   "positive predictive value",
+   "positiver prädiktiver Wert",
+   true,
+   "standard (positiver Vorhersagewert also used)."
+  ],
+  [
+   "negative predictive value",
+   "negativer prädiktiver Wert",
+   true
+  ],
+  [
+   "area under the ROC curve",
+   "Fläche unter der ROC-Kurve",
+   true,
+   "standard."
+  ],
+  [
+   "weighted kappa",
+   "gewichtetes Kappa",
+   true,
+   "Grouven et al. 2007, Der Kappa-Koeffizient (DMW); Kwiecien et al. 2011, Konkordanzanalyse."
+  ],
+  [
+   "inter-rater",
+   "Interrater-",
+   false,
+   "Interrater-Reliabilität, Interrater-Übereinstimmung."
+  ],
+  [
+   "agreement",
+   "Übereinstimmung",
+   false,
+   "Kwiecien et al. 2011; Grouven et al. 2007."
+  ],
+  [
+   "limits of agreement",
+   "Übereinstimmungsgrenzen",
+   false,
+   "Bland-Altman method in German (Grouven et al. 2007, Vergleich von Messmethoden)."
+  ],
+  [
+   "mean absolute error",
+   "mittlerer absoluter Fehler",
+   true
+  ],
+  [
+   "signed error",
+   "vorzeichenbehafteter Fehler",
+   false
+  ],
+  [
+   "mean bias",
+   "mittlerer Bias",
+   false,
+   "systematische Abweichung also correct."
+  ],
+  [
+   "reference standard",
+   "Referenzstandard",
+   true,
+   "diagnostic accuracy research in German (Referenzstandard, Referenztest: IQWiG 8.0)."
+  ],
+  [
+   "imperfect reference",
+   "imperfekte Referenz",
+   true,
+   "imperfekter Referenzstandard in German diagnostic research. DOUBT: review."
+  ],
+  [
+   "gold-standard reference",
+   "Goldstandard",
+   false,
+   "IQWiG 8.0."
+  ],
+  [
+   "ground truth",
+   "Ground Truth",
+   false,
+   "German AI literature keeps the term."
+  ],
+  [
+   "prevalence",
+   "Prävalenz",
+   true,
+   "IQWiG 8.0."
+  ],
+  [
+   "enriched sampling",
+   "angereicherte Stichprobenziehung",
+   true,
+   "DOUBT: review."
+  ],
+  [
+   "natural sampling",
+   "natürliche Stichprobenziehung",
+   true
+  ],
+  [
+   "case mix",
+   "Fallmix",
+   false
+  ],
+  [
+   "evaluable cases",
+   "auswertbare Fälle",
+   true
+  ],
+  [
+   "dropout",
+   "Dropout",
+   false,
+   "Studienabbrecher / Ausfälle in prose."
+  ],
+  [
+   "cohort",
+   "Kohorte",
+   true
+  ],
+  [
+   "Total cohort",
+   "Gesamtkohorte",
+   true
+  ],
+  [
+   "per-class minimum",
+   "Minimum pro Klasse",
+   true
+  ],
+  [
+   "collection target",
+   "Erhebungsziel",
+   true
+  ],
+  [
+   "floor (minimum count)",
+   "Untergrenze",
+   false,
+   "a minimum count a source sets (Mindestzahl in prose)."
+  ],
+  [
+   "binding (the claim or row that sets the cohort)",
+   "maßgeblich",
+   false
+  ],
+  [
+   "Required (count)",
+   "Erforderlich",
+   false
+  ],
+  [
+   "stratum",
+   "Stratum",
+   true,
+   "German biometry keeps Stratum / Strata."
+  ],
+  [
+   "strata",
+   "Strata",
+   true
+  ],
+  [
+   "bin",
+   "Bereich",
+   true,
+   "a range of a continuous output's values (Wertebereich); never 'Klasse', which is a diagnostic class."
+  ],
+  [
+   "binned continuous",
+   "kontinuierlich in Bereichen",
+   false
+  ],
+  [
+   "class",
+   "Klasse",
+   false
+  ],
+  [
+   "multi-label",
+   "Multi-Label",
+   true,
+   "German ML usage (Multi-Label-Klassifikation)."
+  ],
+  [
+   "single-label",
+   "Single-Label",
+   true
+  ],
+  [
+   "label (multi-label)",
+   "Label",
+   false
+  ],
+  [
+   "ordinal",
+   "ordinal",
+   false
+  ],
+  [
+   "prognostic",
+   "prognostisch",
+   false
+  ],
+  [
+   "design effect",
+   "Designeffekt",
+   true,
+   "German survey statistics (Kish)."
+  ],
+  [
+   "intraclass correlation",
+   "Intraklassenkorrelation",
+   true,
+   "Grouven et al. 2007 (ICC)."
+  ],
+  [
+   "Study design",
+   "Studiendesign",
+   true
+  ],
+  [
+   "Sampling design",
+   "Stichprobendesign",
+   true
+  ],
+  [
+   "Input parameters",
+   "Eingabeparameter",
+   true
+  ],
+  [
+   "Results",
+   "Ergebnisse",
+   true
+  ],
+  [
+   "A note for patients",
+   "Hinweis für Patientinnen und Patienten",
+   false,
+   "IQWiG writes 'Patientinnen und Patienten'."
+  ],
+  [
+   "Safety notice",
+   "Sicherheitshinweis",
+   true
+  ],
+  [
+   "References",
+   "Literatur",
+   true,
+   "the heading of a German reference list."
+  ],
+  [
+   "Statistical style",
+   "Statistischer Stil",
+   true
+  ],
+  [
+   "Testing route",
+   "Testansatz",
+   true
+  ],
+  [
+   "Estimation route",
+   "Schätzansatz",
+   true
+  ],
+  [
+   "CAP-style",
+   "CAP-Stil",
+   true,
+   "never a bare 'CAP' for the style (#744)."
+  ],
+  [
+   "FDA-style",
+   "FDA-Stil",
+   true,
+   "never a bare 'FDA' for the style (#744)."
+  ],
+  [
+   "Limited-sample scenario",
+   "Szenario mit begrenzter Fallzahl",
+   true
+  ],
+  [
+   "Available sample budget",
+   "Verfügbares Fallbudget",
+   true
+  ],
+  [
+   "Timing (initial, periodic, continuous)",
+   "Zeitpunkt",
+   false,
+   "initial / periodisch / kontinuierlich."
+  ],
+  [
+   "preset",
+   "Voreinstellung",
+   true
+  ],
+  [
+   "glossary",
+   "Glossar",
+   true
+  ],
+  [
+   "share link",
+   "Freigabelink",
+   true,
+   "as in the German consent-banner texts of the site."
+  ],
+  [
+   "Readability mode",
+   "Lesbarkeitsmodus",
+   true
+  ],
+  [
+   "guided tour",
+   "geführte Tour",
+   false
+  ],
+  [
+   "trade-off slider",
+   "Abwägungsregler",
+   false
+  ],
+  [
+   "shortfall",
+   "Defizit",
+   false
+  ],
+  [
+   "card (a Results tile)",
+   "Karte",
+   false
+  ],
+  [
+   "diagnostic unit",
+   "diagnostische Einheit",
+   true
+  ],
+  [
+   "validation",
+   "Validierung",
+   true,
+   "EU AI Act German (Validierungsdaten); IVDR German."
+  ],
+  [
+   "verification",
+   "Verifizierung",
+   true,
+   "DIN EN ISO 15189 / ISO 9000 German (Verifizierung)."
+  ],
+  [
+   "monitoring",
+   "Überwachung",
+   true,
+   "IVDR/MDR German 'Überwachung nach dem Inverkehrbringen'."
+  ],
+  [
+   "ongoing performance monitoring",
+   "laufende Leistungsüberwachung",
+   false
+  ],
+  [
+   "drift",
+   "Drift",
+   true
+  ],
+  [
+   "control chart",
+   "Regelkarte",
+   true,
+   "DIN ISO 7870 (Regelkarten)."
+  ],
+  [
+   "average run length",
+   "mittlere Lauflänge (ARL)",
+   false,
+   "German SPC usage."
+  ],
+  [
+   "false alarm",
+   "Fehlalarm",
+   false
+  ],
+  [
+   "deployment",
+   "Einsatz",
+   false,
+   "Inbetriebnahme where the English means putting into service."
+  ],
+  [
+   "throughput",
+   "Fallaufkommen",
+   false
+  ],
+  [
+   "re-test",
+   "Wiederholungstest",
+   false
+  ],
+  [
+   "training",
+   "Training",
+   true,
+   "EU AI Act German (Trainingsdaten)."
+  ],
+  [
+   "training set",
+   "Trainingsdatensatz",
+   true,
+   "EU AI Act German (Trainingsdatensatz)."
+  ],
+  [
+   "fine-tuning",
+   "Feinabstimmung",
+   true,
+   "EU AI Act German, Annex XI and recital 109 (Feinabstimmung)."
+  ],
+  [
+   "pretraining",
+   "Vortraining",
+   true
+  ],
+  [
+   "pre-trained model",
+   "vortrainiertes Modell",
+   true
+  ],
+  [
+   "foundation model",
+   "Foundation Model",
+   false,
+   "German pathology literature keeps the English term; Basismodell is also used. DOUBT: review."
+  ],
+  [
+   "transfer learning",
+   "Transfer Learning",
+   true,
+   "German ML usage keeps the term (Transferlernen also used)."
+  ],
+  [
+   "machine learning",
+   "maschinelles Lernen",
+   true
+  ],
+  [
+   "deep learning",
+   "Deep Learning",
+   true
+  ],
+  [
+   "learning curve",
+   "Lernkurve",
+   true
+  ],
+  [
+   "data augmentation",
+   "Datenaugmentierung",
+   false
+  ],
+  [
+   "artificial intelligence (AI)",
+   "künstliche Intelligenz (KI)",
+   true,
+   "EU AI Act German (KI-System, KI-Modell). 'AI' alone is 'KI'."
+  ],
+  [
+   "Autonomous (mode)",
+   "Autonom",
+   false
+  ],
+  [
+   "Assistive (mode)",
+   "Assistiv",
+   false,
+   "adjective assistiv (KI-assistierte Befundung). DOUBT: review."
+  ],
+  [
+   "Hybrid (mode)",
+   "Hybrid",
+   false
+  ],
+  [
+   "concurrent read",
+   "gleichzeitige Befundung",
+   false
+  ],
+  [
+   "reader study",
+   "Befunderstudie",
+   true,
+   "German radiology and pathology call readers Befunder (Befundung = reading and reporting); 'Reader-Studie' is also seen. DOUBT: review."
+  ],
+  [
+   "reader",
+   "Befunder",
+   false,
+   "plural Befunder; in running prose 'Befunderinnen und Befunder' only where it reads naturally."
+  ],
+  [
+   "aided / unaided reading",
+   "Befundung mit / ohne KI-Unterstützung",
+   false
+  ],
+  [
+   "random readers / fixed readers",
+   "zufällige Befunder / feste Befunder",
+   false
+  ],
+  [
+   "fully crossed design",
+   "vollständig gekreuztes Design",
+   false
+  ],
+  [
+   "split-plot design",
+   "Split-Plot-Design",
+   false
+  ],
+  [
+   "nested",
+   "geschachtelt",
+   false
+  ],
+  [
+   "selective prediction",
+   "selektive Vorhersage",
+   true
+  ],
+  [
+   "coverage",
+   "Abdeckung",
+   false
+  ],
+  [
+   "conformal prediction",
+   "konforme Vorhersage",
+   true,
+   "German ML literature also keeps 'Conformal Prediction'. DOUBT: review."
+  ],
+  [
+   "pathology (the specialty)",
+   "Pathologie",
+   false,
+   "Deutsche Gesellschaft für Pathologie."
+  ],
+  [
+   "digital pathology",
+   "digitale Pathologie",
+   true,
+   "Flinner, Boor, Wild 2024, Digitale Pathologie (Die Pathologie)."
+  ],
+  [
+   "pathologist",
+   "Pathologe",
+   true,
+   "in running prose 'Pathologinnen und Pathologen' where it reads naturally."
+  ],
+  [
+   "part (specimen)",
+   "Teilpräparat",
+   false,
+   "a specimen part (A, B, C of one case). DOUBT: review."
+  ],
+  [
+   "tissue block",
+   "Gewebeblock",
+   false,
+   "Paraffinblock."
+  ],
+  [
+   "slide",
+   "Objektträger",
+   false,
+   "the glass slide; 'Schnittpräparat' where the English means the stained section (Flinner et al. 2024)."
+  ],
+  [
+   "whole-slide image",
+   "Whole-Slide-Image",
+   true,
+   "Flinner, Boor, Wild 2024: 'Whole Slide Images (WSIs)' produced by slide scanners; German pathology keeps the English term (Duden hyphenation)."
+  ],
+  [
+   "tile",
+   "Kachel",
+   false
+  ],
+  [
+   "patch",
+   "Patch",
+   false,
+   "plural Patches (Bildausschnitt)."
+  ],
+  [
+   "calibration",
+   "Kalibrierung",
+   true
+  ],
+  [
+   "calibration slope",
+   "Kalibrierungssteigung",
+   true
+  ],
+  [
+   "calibration-in-the-large",
+   "Calibration-in-the-Large",
+   false
+  ],
+  [
+   "C-statistic",
+   "C-Statistik",
+   true
+  ],
+  [
+   "net benefit",
+   "Nettonutzen",
+   true
+  ],
+  [
+   "time-to-event",
+   "Ereigniszeit",
+   true,
+   "time-to-event analysis = Ereigniszeitanalyse (Überlebenszeitanalyse: Zwiener et al. 2011)."
+  ],
+  [
+   "censoring",
+   "Zensierung",
+   true,
+   "IQWiG 8.0; Zwiener et al. 2011."
+  ],
+  [
+   "horizon",
+   "Zeithorizont",
+   false
+  ],
+  [
+   "events per variable",
+   "Ereignisse pro Variable",
+   true
+  ],
+  [
+   "event / non-event",
+   "Ereignis / Nicht-Ereignis",
+   false
+  ],
+  [
+   "observed/expected ratio",
+   "Verhältnis beobachtet/erwartet",
+   false
+  ],
+  [
+   "hazard ratio",
+   "Hazard Ratio",
+   false,
+   "IQWiG 8.0 (Hazard Ratio)."
+  ],
+  [
+   "net reclassification improvement",
+   "Net Reclassification Improvement",
+   false
+  ],
+  [
+   "manual (user manual)",
+   "Handbuch",
+   false
+  ],
+  [
+   "What it is. (glossary heading)",
+   "Was es ist.",
+   false
+  ],
+  [
+   "Read more: (glossary heading)",
+   "Weiterlesen:",
+   false
+  ],
+  [
+   "Why the default works. (glossary heading)",
+   "Warum der Standardwert passt.",
+   false
+  ],
+  [
+   "Why it must be included. (glossary heading)",
+   "Warum es berücksichtigt werden muss.",
+   false
+  ],
+  [
+   "Where it applies. (glossary heading)",
+   "Wo es gilt.",
+   false
+  ],
+  [
+   "Why it matters. (glossary heading)",
+   "Warum es wichtig ist.",
+   false
+  ],
+  [
+   "How it is used. (glossary heading)",
+   "Wie es verwendet wird.",
+   false
+  ],
+  [
+   "How to pick a value. (glossary heading)",
+   "So wählen Sie einen Wert.",
+   false
+  ],
+  [
+   "Plain-language analogy. (glossary heading)",
+   "Anschauliche Analogie.",
+   false
+  ],
+  [
+   "Plain-English explanation. (glossary heading)",
+   "Einfach erklärt.",
+   false
+  ],
+  [
+   "Bottom line:",
+   "Fazit:",
+   false
+  ]
+ ],
+ "style": [
+  "German (Germany), standard Hochdeutsch. Address the reader with the formal 'Sie' (Sie, Ihr, Ihnen; capitalized), never 'du'. Buttons and commands use the infinitive ('Herunterladen', 'Zurücksetzen', 'Berechnen'); instructions in running text use the Sie-imperative ('Geben Sie ... ein'); labels, titles and options are noun phrases ('Studiendesign', 'Gesamtkohorte').",
+  "Keep the tone and reading level of the English: plain, direct sentences, no more formal or bureaucratic than the source; prefer verbs to long nominal chains (Nominalstil) and split no English sentence into a longer German construction than needed.",
+  "The 'Sample-size justification and methods' paragraph and other text written for a protocol or paper use the impersonal written style of German papers (passive voice: 'Die Fallzahl wurde ... berechnet'), never 'Sie' or 'wir' where the English has none.",
+  "Numbers stay exactly as in the English: decimal point and comma grouping (0.95, 1,775, 0.0001), and the percent sign attached (95%, 5%). Never write 0,95, 1.775, 1 775 or 95 %: a later pass formats grouped numbers, the page's fields read this format, and a validator rejects any change. Write 'Prozentpunkte' for 'percentage points'.",
+  "Capitalize nouns as German requires; otherwise sentence case in titles, labels and options (only the first word, nouns and proper names capitalized: 'Statistischer Stil', 'Szenario mit begrenzter Fallzahl').",
+  "Compounds with an abbreviation, a symbol, a number or an English term are joined with hyphens (Duden, Durchkopplung): 'KI-Modell', 'FDA-Stil', 'CAP-Stil', 'AUROC-Wert', 'Se/Sp-Aussage', 'Multi-Label-Design', 'Whole-Slide-Image', '95%-UI'. 'AI' is 'KI' (künstliche Intelligenz) everywhere, also in 'AI model' = 'KI-Modell'; names of AI assistants stay as they are.",
+  "Quotation marks in German prose are „…“ (U+201E, U+201C); keep straight quotes only where they delimit code, a regular expression, an attribute value or a URL. The apostrophe is the straight ' as in the source.",
+  "No em-dash and no spaced en-dash (Gedankenstrich) as sentence punctuation; use a comma, colon, semicolon, parentheses or a new sentence. Keep a dash only where the English has one in a name or a range.",
+  "Never write 'garantieren' or 'Garantie' for a statistical result; avoid hedge words ('angenommen', 'vermutlich', 'mutmaßlich', 'vermeintlich'): write 'erwartet', 'vorgesehen', 'geplant' or 'modelliert als'.",
+  "KI means künstliche Intelligenz on this page. A confidence interval is never a bare 'KI': write 'Konfidenzintervall' ('das Konfidenzintervall', 'empirisches Konfidenzintervall', 'Intervallbreite') in prose and use '95%-KI' only as the compact label of a number ('95%-KI: 0.91 bis 0.97', 'halbe Breite des 95%-KI').",
+  "Statistical style names never imply endorsement: 'FDA-Stil', 'CAP-Stil', never a bare 'FDA' or 'CAP' for the style.",
+  "People: in running prose that addresses or describes people, use the paired forms where they read naturally ('Patientinnen und Patienten', 'Pathologinnen und Pathologen'); inside compounds and short labels use the generic form ('Befunderstudie', 'Anzahl der Befunder'). Never use a gender star, colon or underscore.",
+  "Keep English abbreviations used as symbols or names exactly (PPV, NPV, IVD, SaMD, IHC, ER, PR, HER2, NSCLC, WSI, AUROC, MRMC); where the English spells a term out, use the German term (positiver prädiktiver Wert, Östrogenrezeptor). A 'bin' is a range of a continuous output's values: 'Bereich' (Wertebereich), never 'Klasse', which is a diagnostic class.",
+  "Where the program inserts a word through ⟦n⟧ (a class, label, stratum or bin name, or a unit noun), prefer wording that needs no article, case or gender agreement with it (for example 'Klasse ⟦0⟧' or a colon).",
+  "Bibliographic references in reference lists (authors, titles, journal names such as Stat Med.) stay exactly as in the source.",
+  "In prose, write 'und' for an English '&' or '&amp;'; keep '&' in author citations and names (Rogan & Gladen 1978)."
+ ],
+ "sources": [
+  {
+   "title": "IQWiG. Allgemeine Methoden, Version 8.0 (19.12.2025)",
+   "url": "https://www.iqwig.de/methoden/allgemeine-methoden_v8-0.pdf",
+   "settled": "Counted in the German text: Fallzahl/Fallzahlplanung (12), Stichprobenumfang (5), Power (17; Teststärke 0), Signifikanzniveau (5), Konfidenzintervall (42; '95 %-Konfidenzintervall', '2-seitige'), Nichtunterlegenheit (5), Überlegenheit (4), Sensitivität (59), Spezifität (7), Prävalenz (6), Zensierung (3), Hazard Ratio (7), multiples Testen (4), Endpunkt (183), Validierung (23), Goldstandard, Referenztest; 'Patientinnen und Patienten'."
+  },
+  {
+   "title": "Röhrig B, du Prel JB, Wachtlin D, Kwiecien R, Blettner M. Fallzahlplanung in klinischen Studien (Teil 13 der Serie zur Bewertung wissenschaftlicher Publikationen). Dtsch Arztebl Int 2010;107(31-32):552-6. doi:10.3238/arztebl.2010.0552",
+   "url": "https://www.aerzteblatt.de/archiv/77774/Fallzahlplanung-in-klinischen-Studien",
+   "settled": "Fallzahlplanung, Fallzahl, Stichprobenumfänge; 'Nachweis der Wirksamkeit oder der Nichtunterlegenheit'. Hence sample size = Fallzahl."
+  },
+  {
+   "title": "du Prel JB, Hommel G, Röhrig B, Blettner M. Konfidenzintervall oder p-Wert? Dtsch Arztebl Int 2009;106(19):335-9. doi:10.3238/arztebl.2009.0335",
+   "url": "https://doi.org/10.3238/arztebl.2009.0335",
+   "settled": "Konfidenzintervall, p-Wert, Signifikanz (series of the Ärzteblatt on statistics)."
+  },
+  {
+   "title": "Victor A, Elsäßer A, Hommel G, Blettner M. Wie bewertet man die p-Wert-Flut? Dtsch Arztebl Int 2010;107(4):50-6. doi:10.3238/arztebl.2010.0050",
+   "url": "https://doi.org/10.3238/arztebl.2010.0050",
+   "settled": "Multiple testing in German medical biometry (multiples Testen, Bonferroni-Korrektur, familienweise Fehlerrate, False Discovery Rate)."
+  },
+  {
+   "title": "Zwiener I, Blettner M, Hommel G. Überlebenszeitanalyse. Dtsch Arztebl Int 2011;108(10):163-9. doi:10.3238/arztebl.2011.0163",
+   "url": "https://doi.org/10.3238/arztebl.2011.0163",
+   "settled": "Time-to-event terms: Überlebenszeitanalyse, Zensierung, Hazard Ratio, Kaplan-Meier."
+  },
+  {
+   "title": "Kwiecien R, Kopp-Schneider A, Blettner M. Konkordanzanalyse. Dtsch Arztebl Int 2011;108(30):515-21. doi:10.3238/arztebl.2011.0515",
+   "url": "https://doi.org/10.3238/arztebl.2011.0515",
+   "settled": "Agreement of raters and methods (Konkordanz, Übereinstimmung, Kappa, Bland-Altman)."
+  },
+  {
+   "title": "Grouven U, Bender R, Ziegler A, Lange S. Der Kappa-Koeffizient; Vergleich von Messmethoden. Dtsch Med Wochenschr 2007;132:e65-e68 and e69-e73. doi:10.1055/s-2007-959046, 10.1055/s-2007-959047",
+   "url": "https://doi.org/10.1055/s-2007-959047",
+   "settled": "Kappa-Koeffizient (gewichtetes Kappa), Bland-Altman-Methode with Übereinstimmungsgrenzen, Intraklassen-Korrelationskoeffizient (ICC); IQWiG and Lübeck biometry authors."
+  },
+  {
+   "title": "Flinner N, Boor P, Wild PJ. Digitale Pathologie. Pathologie 2024;45:88-89. doi:10.1007/s00292-024-01306-9",
+   "url": "https://doi.org/10.1007/s00292-024-01306-9",
+   "settled": "Editorial of the German pathology journal: Schnittpräparate digitized by slide scanners produce 'Whole Slide Images (WSIs)'; digitale Pathologie, Computational Pathology. Hence WSI = Whole-Slide-Image (term kept)."
+  },
+  {
+   "title": "Verordnung (EU) 2024/1689 (KI-Verordnung), deutsche Fassung, Art. 3 and Anhang XI (European Commission, AI Act Service Desk)",
+   "url": "https://ai-act-service-desk.ec.europa.eu/de/ai-act/article-3",
+   "settled": "KI-System, KI-Modell, Trainingsdaten (Nr. 29), Validierungsdaten (Nr. 30), Testdaten; Anhang XI and recital 109: 'Feinabstimmung' for fine-tuning."
+  },
+  {
+   "title": "Verordnung (EU) 2017/746 über In-vitro-Diagnostika (IVDR), deutsche Fassung",
+   "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32017R0746",
+   "settled": "Leistungsbewertung, Leistungsstudie, diagnostische Sensitivität und Spezifität, Überwachung nach dem Inverkehrbringen."
+  },
+  {
+   "title": "MeSH, German translation (descriptor D012680 'Sensitivity and Specificity' = 'Sensitivität und Spezifität')",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D012680",
+   "settled": "The German MeSH heading 'Sensitivität und Spezifität' (cited in Thieme journals)."
+  },
+  {
+   "title": "DIN ISO 3534-1 Statistik - Begriffe und Formelzeichen; DIN ISO 7870 Regelkarten",
+   "url": "https://www.dinmedia.de/de/norm/din-iso-3534-1/",
+   "settled": "German standard statistical vocabulary (Stichprobe, Stichprobenumfang, Konfidenzintervall, Signifikanzniveau) and control charts (Regelkarte). Titles only: the standards are not open; terms are the standard German forms."
+  },
+  {
+   "title": "Duden, Rechtschreibregeln: Bindestrich in Zusammensetzungen mit Abkürzungen, Ziffern und Fremdwörtern (Durchkopplung)",
+   "url": "https://www.duden.de/sprachwissen/rechtschreibregeln/bindestrich",
+   "settled": "KI-Modell, FDA-Stil, 95%-UI, Whole-Slide-Image."
+  }
+ ],
+ "resources": {
+  "offer": "Diese Seite ist auch auf Deutsch verfügbar.",
+  "go": "Auf Deutsch anzeigen",
+  "no": "Nein, danke",
+  "pctUnitWords": [
+   "Prozentpunkt",
+   "Prozentpunkte",
+   "Prozentpunkten"
+  ],
+  "labels": {
+   "95% UI": "95%-UI",
+   "95% CI": "95%-KI"
+  },
+  "numberFormat": "point-space",
+  "numberInput": "parser",
+  "numberFormatNote": "D4 (owner, 2026-12-20; #790 2026-12-21): German prints a decimal point and a narrow no-break space between groups of three (0.95, 1 775), as es, it, fr; DIN 1333 and the SI brochure accept the space as the group separator, so no German reader takes 1 775 for a decimal; the number fields read 0,95 and 0.95 (the field reader)."
+ },
+ "expert_flags": [
+  "95% CI = 95%-KI: Ärzteblatt usage '95-%-KI'; IQWiG writes '95 %-Konfidenzintervall'. The page keeps % attached to its number as the program prints it. DOUBT: KI also abbreviates künstliche Intelligenz on this page; review.",
+  "assurance (probability of success) = Assurance: Bayesian design literature keeps 'Assurance' (Erfolgswahrscheinlichkeit). DOUBT: review.",
+  "claim (performance claim) = Aussage: a performance claim the study tests: 'Aussage' or 'Leistungsaussage'. DOUBT: review (IVDR German speaks of 'Angaben' for a manufacturer's claims).",
+  "balanced accuracy = balancierte Genauigkeit: German machine-learning usage; DOUBT: review.",
+  "imperfect reference = imperfekte Referenz: imperfekter Referenzstandard in German diagnostic research. DOUBT: review.",
+  "enriched sampling = angereicherte Stichprobenziehung: DOUBT: review.",
+  "foundation model = Foundation Model: German pathology literature keeps the English term; Basismodell is also used. DOUBT: review.",
+  "Assistive (mode) = Assistiv: adjective assistiv (KI-assistierte Befundung). DOUBT: review.",
+  "reader study = Befunderstudie: German radiology and pathology call readers Befunder (Befundung = reading and reporting); 'Reader-Studie' is also seen. DOUBT: review.",
+  "conformal prediction = konforme Vorhersage: German ML literature also keeps 'Conformal Prediction'. DOUBT: review.",
+  "part (specimen) = Teilpräparat: a specimen part (A, B, C of one case). DOUBT: review."
+ ]
+}

@@ -2,7 +2,10 @@
   "mcpServers": {
     "scope": {
       "type": "http",
-      "url": "https://samplesize.org/scope/mcp"
+      "url": "https://samplesize.org/scope/mcp",
+      "headers": {
+        "X-Scope-Channel": "claude-plugin"
+      }
     }
   }
 }

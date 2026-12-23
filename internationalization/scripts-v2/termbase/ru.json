@@ -1,0 +1,1167 @@
+{
+ "lang": "ru",
+ "status": "draft 2026-12-21: researched with Russian regulatory, standards and textbook sources (notes per term); terms marked 'на проверку' await a native expert (#790 native-review ticket)",
+ "keep": [
+  "S.C.O.P.E.",
+  "SCOPE",
+  "Sample, Cadence, and Offset Parameter Estimator",
+  "FDA",
+  "CAP",
+  "CLSI",
+  "EP12",
+  "EP15",
+  "EP09",
+  "PCCP",
+  "MCP",
+  "AI-assistant names",
+  "AUROC",
+  "AUPRC",
+  "MCC",
+  "F1",
+  "Se",
+  "Sp",
+  "PPV",
+  "NPV",
+  "BA",
+  "DEFF",
+  "ICC",
+  "MRMC",
+  "OR",
+  "EPV",
+  "ARL",
+  "CUSUM",
+  "EWMA",
+  "WSI",
+  "TOST",
+  "IVD",
+  "SaMD",
+  "biomarker and disease abbreviations (ER, PR, HER2, Ki-67, PD-L1, EGFR, H-score, NSCLC, Gleason)",
+  "CNN",
+  "ImageNet",
+  "Bonferroni",
+  "Holm",
+  "Benjamini-Hochberg (BH)",
+  "Benjamini-Yekutieli (BY)",
+  "Wilson",
+  "Clopper-Pearson",
+  "Bland-Altman",
+  "Obuchowski-Rockette",
+  "Hillis",
+  "DeLong",
+  "Hanley-McNeil",
+  "Farrington-Manning",
+  "Kaplan-Meier",
+  "author-year citations (Riley 2019, Lu 2016)",
+  "mathematical symbols and variable names (α, β, κ_w, n_TP, N, π_T, Δ_drift)",
+  "R and Python code",
+  "CSS class names, element ids and other identifiers",
+  "bibliographic references in reference lists (authors, titles, journal abbreviations such as Stat Med., Pharm Stat.)"
+ ],
+ "terms": [
+  [
+   "sample size",
+   "объём выборки",
+   true,
+   "ГОСТ Р ИСО 3534-1-2019 «Статистические методы. Словарь и условные обозначения. Часть 1» (идентичен ISO 3534-1:2006), https://meganorm.ru/Data2/1/4293727/4293727269.htm | Гржибовский А.М. и соавт. Расчёт объёма выборки (серия статей), «Морская медицина», 2020; https://seamed.bmoc-spb.ru/jour/article/download/373/351 ; «Экология человека» 2023, doi:10.17816/humeco569406 | MeSH, русская версия ЦНМБ Сеченовского университета (rucml.ru): «Sensitivity and Specificity» = «Чувствительность и специфичность», «Sample Size» = «Объем выборки», «Confidence Intervals» = «Доверительные интервалы», «ROC Curve» = «ROC-кривая», https://rucml.ru/rucml/rucml/documents/mesh_technology.pdf | ГОСТ Р ИСО 3534-1 п. 1.1 прим. 2: «подходящего объёма выборки»"
+  ],
+  [
+   "sample-size justification",
+   "обоснование объёма выборки",
+   true,
+   "Гржибовский А.М. и соавт. Расчёт объёма выборки (серия статей), «Морская медицина», 2020; https://seamed.bmoc-spb.ru/jour/article/download/373/351 ; «Экология человека» 2023, doi:10.17816/humeco569406"
+  ],
+  [
+   "power",
+   "мощность",
+   true,
+   "ГОСТ Р ИСО 3534-1-2019 «Статистические методы. Словарь и условные обозначения. Часть 1» (идентичен ISO 3534-1:2006), https://meganorm.ru/Data2/1/4293727/4293727269.htm | Гланц С. Медико-биологическая статистика. Пер. с англ. М.: Практика, 1998 (гл. 6 «Мощность критерия», объём выборки, доверительные интервалы) | «мощность критерия» (ГОСТ), «статистическая мощность» (Гржибовский)"
+  ],
+  [
+   "significance level",
+   "уровень значимости",
+   true,
+   "ГОСТ Р ИСО 3534-1-2019 «Статистические методы. Словарь и условные обозначения. Часть 1» (идентичен ISO 3534-1:2006), https://meganorm.ru/Data2/1/4293727/4293727269.htm | Гржибовский А.М. и соавт. Расчёт объёма выборки (серия статей), «Морская медицина», 2020; https://seamed.bmoc-spb.ru/jour/article/download/373/351 ; «Экология человека» 2023, doi:10.17816/humeco569406"
+  ],
+  [
+   "one-sided",
+   "односторонний",
+   false
+  ],
+  [
+   "two-sided",
+   "двусторонний",
+   false
+  ],
+  [
+   "null hypothesis",
+   "нулевая гипотеза",
+   true,
+   "ГОСТ Р ИСО 3534-1-2019 «Статистические методы. Словарь и условные обозначения. Часть 1» (идентичен ISO 3534-1:2006), https://meganorm.ru/Data2/1/4293727/4293727269.htm"
+  ],
+  [
+   "critical value",
+   "критическое значение",
+   false
+  ],
+  [
+   "standard deviation",
+   "стандартное отклонение",
+   true,
+   "ГОСТ Р ИСО 3534-1-2019 «Статистические методы. Словарь и условные обозначения. Часть 1» (идентичен ISO 3534-1:2006), https://meganorm.ru/Data2/1/4293727/4293727269.htm"
+  ],
+  [
+   "standard error",
+   "стандартная ошибка",
+   true,
+   "ГОСТ Р ИСО 3534-1-2019 «Статистические методы. Словарь и условные обозначения. Часть 1» (идентичен ISO 3534-1:2006), https://meganorm.ru/Data2/1/4293727/4293727269.htm"
+  ],
+  [
+   "mean square",
+   "средний квадрат",
+   false
+  ],
+  [
+   "noncentral",
+   "нецентральный",
+   false
+  ],
+  [
+   "score test",
+   "score-критерий",
+   false
+  ],
+  [
+   "large-sample",
+   "асимптотический",
+   false
+  ],
+  [
+   "closed form",
+   "аналитическая (замкнутая) формула",
+   false
+  ],
+  [
+   "confidence interval",
+   "доверительный интервал",
+   true,
+   "ГОСТ Р ИСО 3534-1-2019 «Статистические методы. Словарь и условные обозначения. Часть 1» (идентичен ISO 3534-1:2006), https://meganorm.ru/Data2/1/4293727/4293727269.htm | MeSH, русская версия ЦНМБ Сеченовского университета (rucml.ru): «Sensitivity and Specificity» = «Чувствительность и специфичность», «Sample Size» = «Объем выборки», «Confidence Intervals» = «Доверительные интервалы», «ROC Curve» = «ROC-кривая», https://rucml.ru/rucml/rucml/documents/mesh_technology.pdf | Гланц С. Медико-биологическая статистика. Пер. с англ. М.: Практика, 1998 (гл. 6 «Мощность критерия», объём выборки, доверительные интервалы)"
+  ],
+  [
+   "95% CI",
+   "95% ДИ",
+   false,
+   "Гланц С. Медико-биологическая статистика. Пер. с англ. М.: Практика, 1998 (гл. 6 «Мощность критерия», объём выборки, доверительные интервалы) | сокращение «ДИ» общепринято в российских медицинских журналах"
+  ],
+  [
+   "uncertainty interval",
+   "интервал неопределённости",
+   true,
+   "термин GBD/IHME в русских публикациях; РЕКОМЕНДУЕТСЯ проверка специалистом"
+  ],
+  [
+   "95% UI",
+   "95% ИН",
+   true,
+   "по образцу «95% ДИ»; сокращение «ИН» малоупотребительно: при первом упоминании расшифровывается; на проверку носителю"
+  ],
+  [
+   "planning interval",
+   "интервал планирования",
+   false
+  ],
+  [
+   "half-width",
+   "полуширина",
+   true,
+   "ГОСТ Р ИСО 3534-1-2019 «Статистические методы. Словарь и условные обозначения. Часть 1» (идентичен ISO 3534-1:2006), https://meganorm.ru/Data2/1/4293727/4293727269.htm | полуширина доверительного интервала (± от оценки)"
+  ],
+  [
+   "Monte-Carlo",
+   "метод Монте-Карло",
+   false
+  ],
+  [
+   "draw (Monte-Carlo)",
+   "реализация (розыгрыш)",
+   false
+  ],
+  [
+   "prior (distribution)",
+   "априорное распределение",
+   false
+  ],
+  [
+   "assurance (probability of success)",
+   "вероятность успеха",
+   true,
+   "байесовская «assurance» (O’Hagan 2005): средняя мощность по априорному распределению; слово «гарантия» запрещено правилами проекта; на проверку носителю | with the abbreviation or English name in parentheses where useful: (assurance)"
+  ],
+  [
+   "assurance",
+   "вероятность успеха",
+   true,
+   "см. выше"
+  ],
+  [
+   "non-inferiority",
+   "не меньшая эффективность",
+   true,
+   "Перевод руководства FDA «Клинические исследования не меньшей эффективности для установления эффективности» (GxP News, 2020), https://gxpnews.net/2020/09/opublikovan-perevod-ukazanij-fda-po-klinicheskim-issledovaniyam-ne-menshej-effektivnosti/ ; Агеев Ф.Т., Яровая Е.Б. «Кардиология» 2020, https://cardio.elpub.ru/jour/article/download/1288/837 | устоявшийся перевод non-inferiority в регуляторных текстах; для диагностической точности допустимо «не уступает»; на проверку"
+  ],
+  [
+   "non-inferiority margin",
+   "граница не меньшей эффективности",
+   true,
+   "Перевод руководства FDA «Клинические исследования не меньшей эффективности для установления эффективности» (GxP News, 2020), https://gxpnews.net/2020/09/opublikovan-perevod-ukazanij-fda-po-klinicheskim-issledovaniyam-ne-menshej-effektivnosti/ ; Агеев Ф.Т., Яровая Е.Б. «Кардиология» 2020, https://cardio.elpub.ru/jour/article/download/1288/837"
+  ],
+  [
+   "margin",
+   "граница (допустимая разница)",
+   false
+  ],
+  [
+   "superiority",
+   "превосходство",
+   false,
+   "Перевод руководства FDA «Клинические исследования не меньшей эффективности для установления эффективности» (GxP News, 2020), https://gxpnews.net/2020/09/opublikovan-perevod-ukazanij-fda-po-klinicheskim-issledovaniyam-ne-menshej-effektivnosti/ ; Агеев Ф.Т., Яровая Е.Б. «Кардиология» 2020, https://cardio.elpub.ru/jour/article/download/1288/837"
+  ],
+  [
+   "primary endpoint",
+   "первичная конечная точка",
+   true
+  ],
+  [
+   "co-primary endpoints",
+   "сопервичные конечные точки",
+   false
+  ],
+  [
+   "claim (performance claim)",
+   "утверждение (о характеристиках)",
+   false,
+   "на проверку носителю (в 93.40 трудный термин во всех языках)"
+  ],
+  [
+   "multiple testing",
+   "множественные сравнения",
+   false
+  ],
+  [
+   "Multiple-testing correction",
+   "Поправка на множественные сравнения",
+   false
+  ],
+  [
+   "multiplicity",
+   "множественность",
+   false
+  ],
+  [
+   "family-wise error rate",
+   "групповая вероятность ошибки I рода (FWER)",
+   false
+  ],
+  [
+   "false discovery rate",
+   "доля ложных открытий",
+   true,
+   "with the abbreviation or English name in parentheses where useful: (FDR)"
+  ],
+  [
+   "false-coverage rate",
+   "доля ложных покрытий (FCR)",
+   false
+  ],
+  [
+   "step-up / step-down procedure",
+   "восходящая / нисходящая процедура",
+   false
+  ],
+  [
+   "sensitivity",
+   "чувствительность",
+   true,
+   "Справочник MSD (профессиональная версия, рус.): «Понимание медицинских тестов и их результатов», https://www.msdmanuals.com/ru/professional/ («чувствительность и специфичность», «распространенность», «площадь под кривой ROC», «истинно положительный») | MeSH, русская версия ЦНМБ Сеченовского университета (rucml.ru): «Sensitivity and Specificity» = «Чувствительность и специфичность», «Sample Size» = «Объем выборки», «Confidence Intervals» = «Доверительные интервалы», «ROC Curve» = «ROC-кривая», https://rucml.ru/rucml/rucml/documents/mesh_technology.pdf | STARD 2015: перевод на русский язык, Digital Diagnostics 2021;2(3), doi:10.17816/DD71031, https://jdigitaldiagnostics.com/DD/article/view/71031 («диагностическая точность», «индексный тест», «референсный тест»)"
+  ],
+  [
+   "specificity",
+   "специфичность",
+   true,
+   "Справочник MSD (профессиональная версия, рус.): «Понимание медицинских тестов и их результатов», https://www.msdmanuals.com/ru/professional/ («чувствительность и специфичность», «распространенность», «площадь под кривой ROC», «истинно положительный») | MeSH, русская версия ЦНМБ Сеченовского университета (rucml.ru): «Sensitivity and Specificity» = «Чувствительность и специфичность», «Sample Size» = «Объем выборки», «Confidence Intervals» = «Доверительные интервалы», «ROC Curve» = «ROC-кривая», https://rucml.ru/rucml/rucml/documents/mesh_technology.pdf | STARD 2015: перевод на русский язык, Digital Diagnostics 2021;2(3), doi:10.17816/DD71031, https://jdigitaldiagnostics.com/DD/article/view/71031 («диагностическая точность», «индексный тест», «референсный тест»)"
+  ],
+  [
+   "balanced accuracy",
+   "сбалансированная точность",
+   true,
+   "Воронцов К.В. «Машинное обучение» (MachineLearning.ru, курс ВМК МГУ); ГОСТ Р 59276-2020 / ГОСТ Р 59898-2021 «Системы искусственного интеллекта» («машинное обучение», «глубокое обучение», «обучающая выборка», «дообучение», «предобученная модель»)"
+  ],
+  [
+   "accuracy",
+   "точность (доля правильных ответов)",
+   false,
+   "STARD 2015: перевод на русский язык, Digital Diagnostics 2021;2(3), doi:10.17816/DD71031, https://jdigitaldiagnostics.com/DD/article/view/71031 («диагностическая точность», «индексный тест», «референсный тест») | «диагностическая точность» (STARD RU)"
+  ],
+  [
+   "precision (positive predictive value, precision-recall)",
+   "точность (precision)",
+   false,
+   "Воронцов К.В. «Машинное обучение» (MachineLearning.ru, курс ВМК МГУ); ГОСТ Р 59276-2020 / ГОСТ Р 59898-2021 «Системы искусственного интеллекта» («машинное обучение», «глубокое обучение», «обучающая выборка», «дообучение», «предобученная модель») | в паре precision-recall: «точность и полнота» (Воронцов); не путать с accuracy"
+  ],
+  [
+   "recall",
+   "полнота",
+   false,
+   "Воронцов К.В. «Машинное обучение» (MachineLearning.ru, курс ВМК МГУ); ГОСТ Р 59276-2020 / ГОСТ Р 59898-2021 «Системы искусственного интеллекта» («машинное обучение», «глубокое обучение», «обучающая выборка», «дообучение», «предобученная модель»)"
+  ],
+  [
+   "precision-recall curve",
+   "кривая точность-полнота (PR-кривая)",
+   false
+  ],
+  [
+   "positive predictive value",
+   "прогностическая ценность положительного результата",
+   true,
+   "Флетчер Р., Флетчер С., Вагнер Э. Клиническая эпидемиология. Основы доказательной медицины. М.: Медиа Сфера, 1998 («прогностическая ценность положительного результата») | MSD пишет «положительная прогностическая значимость»"
+  ],
+  [
+   "negative predictive value",
+   "прогностическая ценность отрицательного результата",
+   true,
+   "Флетчер Р., Флетчер С., Вагнер Э. Клиническая эпидемиология. Основы доказательной медицины. М.: Медиа Сфера, 1998 («прогностическая ценность положительного результата»)"
+  ],
+  [
+   "area under the ROC curve",
+   "площадь под ROC-кривой",
+   true,
+   "Справочник MSD (профессиональная версия, рус.): «Понимание медицинских тестов и их результатов», https://www.msdmanuals.com/ru/professional/ («чувствительность и специфичность», «распространенность», «площадь под кривой ROC», «истинно положительный») | MeSH, русская версия ЦНМБ Сеченовского университета (rucml.ru): «Sensitivity and Specificity» = «Чувствительность и специфичность», «Sample Size» = «Объем выборки», «Confidence Intervals» = «Доверительные интервалы», «ROC Curve» = «ROC-кривая», https://rucml.ru/rucml/rucml/documents/mesh_technology.pdf"
+  ],
+  [
+   "weighted kappa",
+   "взвешенная каппа",
+   true,
+   "«взвешенный коэффициент каппа (Коэна)»"
+  ],
+  [
+   "inter-rater",
+   "межэкспертный",
+   false
+  ],
+  [
+   "agreement",
+   "согласованность",
+   false
+  ],
+  [
+   "limits of agreement",
+   "пределы согласия (Бланда-Альтмана)",
+   false
+  ],
+  [
+   "mean absolute error",
+   "средняя абсолютная ошибка",
+   true
+  ],
+  [
+   "signed error",
+   "ошибка со знаком",
+   false
+  ],
+  [
+   "mean bias",
+   "среднее смещение",
+   false
+  ],
+  [
+   "reference standard",
+   "референсный стандарт",
+   true,
+   "STARD 2015: перевод на русский язык, Digital Diagnostics 2021;2(3), doi:10.17816/DD71031, https://jdigitaldiagnostics.com/DD/article/view/71031 («диагностическая точность», «индексный тест», «референсный тест») | STARD RU: «референсный тест»"
+  ],
+  [
+   "imperfect reference",
+   "несовершенный референсный стандарт",
+   true,
+   "STARD 2015: перевод на русский язык, Digital Diagnostics 2021;2(3), doi:10.17816/DD71031, https://jdigitaldiagnostics.com/DD/article/view/71031 («диагностическая точность», «индексный тест», «референсный тест») | на проверку"
+  ],
+  [
+   "gold-standard reference",
+   "«золотой стандарт»",
+   false,
+   "Справочник MSD (профессиональная версия, рус.): «Понимание медицинских тестов и их результатов», https://www.msdmanuals.com/ru/professional/ («чувствительность и специфичность», «распространенность», «площадь под кривой ROC», «истинно положительный»)"
+  ],
+  [
+   "ground truth",
+   "эталонная разметка",
+   false
+  ],
+  [
+   "prevalence",
+   "распространённость",
+   true,
+   "Справочник MSD (профессиональная версия, рус.): «Понимание медицинских тестов и их результатов», https://www.msdmanuals.com/ru/professional/ («чувствительность и специфичность», «распространенность», «площадь под кривой ROC», «истинно положительный»)"
+  ],
+  [
+   "enriched sampling",
+   "обогащённая выборка",
+   true,
+   "выборочные исследования диагностической точности (STARD RU, doi:10.17816/DD71031: «отбор участников»); «обогащённая выборка» по образцу «enrichment» в переводах руководств FDA; на проверку"
+  ],
+  [
+   "natural sampling",
+   "естественная выборка",
+   true,
+   "никогда «естественный отбор»"
+  ],
+  [
+   "case mix",
+   "структура случаев",
+   false
+  ],
+  [
+   "evaluable cases",
+   "оцениваемые случаи",
+   true,
+   "ГОСТ Р 52379-2005 и протоколы КИ: «оцениваемые (пригодные для оценки) случаи/пациенты»"
+  ],
+  [
+   "dropout",
+   "выбывание",
+   false
+  ],
+  [
+   "cohort",
+   "когорта",
+   true,
+   "MeSH RU «Когортные исследования»; ГОСТ Р 52379-2005 «Надлежащая клиническая практика» (ICH E6, Росстандарт): «дизайн исследования», «первичная конечная точка», https://docs.cntd.ru/document/1200041147"
+  ],
+  [
+   "Total cohort",
+   "Общая когорта",
+   true,
+   "интерфейсный ярлык от термина «когорта» (MeSH RU)"
+  ],
+  [
+   "per-class minimum",
+   "минимум на класс",
+   true,
+   "интерфейсный ярлык; «класс» как в машинном обучении (Воронцов, MachineLearning.ru)"
+  ],
+  [
+   "collection target",
+   "целевой объём сбора",
+   true,
+   "интерфейсный ярлык (объём сбора материала); на проверку"
+  ],
+  [
+   "floor (minimum count)",
+   "нижний порог",
+   false
+  ],
+  [
+   "binding (the claim or row that sets the cohort)",
+   "определяющий",
+   false
+  ],
+  [
+   "Required (count)",
+   "требуется",
+   false
+  ],
+  [
+   "stratum",
+   "страта",
+   true,
+   "Реброва О.Ю. Статистический анализ медицинских данных. М.: Медиа Сфера, 2002; Шарашова Е.Е., Холматова К.К., Горбатова М.А., Гржибовский А.М. Анализ выживаемости в здравоохранении, «Наука и Здравоохранение» 2017 («цензурирование», «время до события», «отношение рисков»)"
+  ],
+  [
+   "strata",
+   "страты",
+   true
+  ],
+  [
+   "bin",
+   "диапазон",
+   true,
+   "диапазон значений непрерывного результата; никогда «класс»"
+  ],
+  [
+   "binned continuous",
+   "непрерывный по диапазонам",
+   false
+  ],
+  [
+   "class",
+   "класс",
+   false
+  ],
+  [
+   "label (multi-label)",
+   "метка",
+   false
+  ],
+  [
+   "ordinal",
+   "порядковый",
+   false
+  ],
+  [
+   "prognostic",
+   "прогностический",
+   false
+  ],
+  [
+   "design effect",
+   "эффект дизайна",
+   true,
+   "выборочные обследования: «эффект дизайна» (Kish); на проверку | with the abbreviation or English name in parentheses where useful: (DEFF)"
+  ],
+  [
+   "intraclass correlation",
+   "внутриклассовая корреляция",
+   true,
+   "Гржибовский А.М. и соавт., «Экология человека» (серия по статистике): «внутриклассовый коэффициент корреляции (ICC)»"
+  ],
+  [
+   "Study design",
+   "Дизайн исследования",
+   true,
+   "ГОСТ Р 52379-2005 «Надлежащая клиническая практика» (ICH E6, Росстандарт): «дизайн исследования», «первичная конечная точка», https://docs.cntd.ru/document/1200041147"
+  ],
+  [
+   "Sampling design",
+   "Дизайн выборки",
+   true
+  ],
+  [
+   "Input parameters",
+   "Входные параметры",
+   true,
+   "Microsoft Terminology / Language Portal, ru-RU (терминология интерфейсов ПО): https://learn.microsoft.com/ru-ru/globalization/reference/microsoft-terminology"
+  ],
+  [
+   "Results",
+   "Результаты",
+   true,
+   "ГОСТ Р 52379-2005 «Надлежащая клиническая практика» (ICH E6, Росстандарт): «дизайн исследования», «первичная конечная точка», https://docs.cntd.ru/document/1200041147; Microsoft Terminology / Language Portal, ru-RU (терминология интерфейсов ПО): https://learn.microsoft.com/ru-ru/globalization/reference/microsoft-terminology"
+  ],
+  [
+   "A note for patients",
+   "Примечание для пациентов",
+   false
+  ],
+  [
+   "Safety notice",
+   "Предупреждение о безопасности",
+   true,
+   "Microsoft Terminology / Language Portal, ru-RU (терминология интерфейсов ПО): https://learn.microsoft.com/ru-ru/globalization/reference/microsoft-terminology"
+  ],
+  [
+   "References",
+   "Список литературы",
+   true,
+   "ГОСТ Р 7.0.100-2018 / ГОСТ 7.32: раздел «Список литературы» («Список использованных источников»)"
+  ],
+  [
+   "Statistical style",
+   "Статистический стиль",
+   true,
+   "интерфейсный ярлык; на проверку («подход» в Testing/Estimation route)"
+  ],
+  [
+   "Testing route",
+   "Подход проверки гипотез",
+   true
+  ],
+  [
+   "Estimation route",
+   "Подход оценивания",
+   true
+  ],
+  [
+   "CAP-style",
+   "стиль CAP",
+   true,
+   "название пути, без намёка на одобрение CAP (правило проекта #647)"
+  ],
+  [
+   "FDA-style",
+   "стиль FDA",
+   true,
+   "название пути, без намёка на одобрение FDA (правило проекта #647)"
+  ],
+  [
+   "Limited-sample scenario",
+   "Сценарий ограниченной выборки",
+   true,
+   "интерфейсный ярлык от «выборка» (ГОСТ Р ИСО 3534-1)"
+  ],
+  [
+   "Available sample budget",
+   "Доступный бюджет выборки",
+   true,
+   "интерфейсный ярлык от «выборка» (ГОСТ Р ИСО 3534-1)"
+  ],
+  [
+   "Timing (initial, periodic, continuous)",
+   "Режим по времени",
+   false
+  ],
+  [
+   "preset",
+   "предустановка",
+   true,
+   "Microsoft Terminology / Language Portal, ru-RU (терминология интерфейсов ПО): https://learn.microsoft.com/ru-ru/globalization/reference/microsoft-terminology («preset» = «предустановка»)"
+  ],
+  [
+   "glossary",
+   "глоссарий",
+   true,
+   "Microsoft Terminology / Language Portal, ru-RU (терминология интерфейсов ПО): https://learn.microsoft.com/ru-ru/globalization/reference/microsoft-terminology («glossary» = «глоссарий»)"
+  ],
+  [
+   "share link",
+   "ссылка для общего доступа",
+   true,
+   "Microsoft Terminology / Language Portal, ru-RU (терминология интерфейсов ПО): https://learn.microsoft.com/ru-ru/globalization/reference/microsoft-terminology («sharing link» = «ссылка для общего доступа»)"
+  ],
+  [
+   "Readability mode",
+   "режим удобочитаемости",
+   true,
+   "интерфейсный ярлык (удобочитаемость: Microsoft Terminology / Language Portal, ru-RU (терминология интерфейсов ПО): https://learn.microsoft.com/ru-ru/globalization/reference/microsoft-terminology)"
+  ],
+  [
+   "guided tour",
+   "ознакомительный тур",
+   false
+  ],
+  [
+   "trade-off slider",
+   "ползунок компромисса",
+   false
+  ],
+  [
+   "shortfall",
+   "дефицит",
+   false
+  ],
+  [
+   "card (a Results tile)",
+   "карточка",
+   false
+  ],
+  [
+   "diagnostic unit",
+   "диагностическая единица",
+   true,
+   "интерфейсный термин от «единица наблюдения» (ГОСТ Р ИСО 3534-1 «единица выборки»)"
+  ],
+  [
+   "validation",
+   "валидация",
+   true,
+   "ГОСТ Р 59921.0-2022 … 59921.7-2022 «Системы искусственного интеллекта в клинической медицине» (Росстандарт), https://www.gostinfo.ru/catalog/Details/?id=7069155 («клиническая оценка», «технические испытания», «оценка и контроль эксплуатационных параметров»)"
+  ],
+  [
+   "verification",
+   "верификация",
+   true,
+   "ГОСТ Р ИСО 9000-2015 п. 3.8.12 «верификация», п. 3.8.13 «валидация» (Росстандарт)"
+  ],
+  [
+   "monitoring",
+   "мониторинг",
+   true,
+   "ГОСТ Р 59921.0-2022 … 59921.7-2022 «Системы искусственного интеллекта в клинической медицине» (Росстандарт), https://www.gostinfo.ru/catalog/Details/?id=7069155 («клиническая оценка», «технические испытания», «оценка и контроль эксплуатационных параметров») | ГОСТ Р 59921.4: «оценка и контроль эксплуатационных параметров»"
+  ],
+  [
+   "ongoing performance monitoring",
+   "постоянный мониторинг характеристик",
+   false
+  ],
+  [
+   "drift",
+   "дрейф",
+   true,
+   "ГОСТ Р 59921.4-2021 (контроль эксплуатационных параметров СИИ в течение жизненного цикла); «дрейф данных/модели» в русской литературе по ML"
+  ],
+  [
+   "control chart",
+   "контрольная карта",
+   true,
+   "ГОСТ Р ИСО 7870-1-2011 / 7870-4-2013 «Контрольные карты» (Росстандарт): «контрольная карта», «кумулятивные суммы (CUSUM)», «средняя длина серий (ARL)»"
+  ],
+  [
+   "average run length",
+   "средняя длина серий (ARL)",
+   false,
+   "ГОСТ Р ИСО 7870-1-2011 / 7870-4-2013 «Контрольные карты» (Росстандарт): «контрольная карта», «кумулятивные суммы (CUSUM)», «средняя длина серий (ARL)»"
+  ],
+  [
+   "false alarm",
+   "ложная тревога",
+   false
+  ],
+  [
+   "deployment",
+   "внедрение",
+   false
+  ],
+  [
+   "throughput",
+   "поток случаев",
+   false
+  ],
+  [
+   "re-test",
+   "повторная проверка",
+   false
+  ],
+  [
+   "training",
+   "обучение",
+   true,
+   "Воронцов К.В. «Машинное обучение» (MachineLearning.ru, курс ВМК МГУ); ГОСТ Р 59276-2020 / ГОСТ Р 59898-2021 «Системы искусственного интеллекта» («машинное обучение», «глубокое обучение», «обучающая выборка», «дообучение», «предобученная модель»)"
+  ],
+  [
+   "training set",
+   "обучающая выборка",
+   true,
+   "Воронцов К.В. «Машинное обучение» (MachineLearning.ru, курс ВМК МГУ); ГОСТ Р 59276-2020 / ГОСТ Р 59898-2021 «Системы искусственного интеллекта» («машинное обучение», «глубокое обучение», «обучающая выборка», «дообучение», «предобученная модель»)"
+  ],
+  [
+   "fine-tuning",
+   "дообучение",
+   true,
+   "Воронцов К.В. «Машинное обучение» (MachineLearning.ru, курс ВМК МГУ); ГОСТ Р 59276-2020 / ГОСТ Р 59898-2021 «Системы искусственного интеллекта» («машинное обучение», «глубокое обучение», «обучающая выборка», «дообучение», «предобученная модель»)"
+  ],
+  [
+   "pretraining",
+   "предобучение",
+   true,
+   "Воронцов К.В. «Машинное обучение» (MachineLearning.ru, курс ВМК МГУ); ГОСТ Р 59276-2020 / ГОСТ Р 59898-2021 «Системы искусственного интеллекта» («машинное обучение», «глубокое обучение», «обучающая выборка», «дообучение», «предобученная модель»)"
+  ],
+  [
+   "pre-trained model",
+   "предобученная модель",
+   true,
+   "Воронцов К.В. «Машинное обучение» (MachineLearning.ru, курс ВМК МГУ); ГОСТ Р 59276-2020 / ГОСТ Р 59898-2021 «Системы искусственного интеллекта» («машинное обучение», «глубокое обучение», «обучающая выборка», «дообучение», «предобученная модель»)"
+  ],
+  [
+   "foundation model",
+   "фундаментальная модель",
+   false
+  ],
+  [
+   "transfer learning",
+   "трансферное обучение",
+   true
+  ],
+  [
+   "machine learning",
+   "машинное обучение",
+   true,
+   "Воронцов К.В. «Машинное обучение» (MachineLearning.ru, курс ВМК МГУ); ГОСТ Р 59276-2020 / ГОСТ Р 59898-2021 «Системы искусственного интеллекта» («машинное обучение», «глубокое обучение», «обучающая выборка», «дообучение», «предобученная модель»)"
+  ],
+  [
+   "deep learning",
+   "глубокое обучение",
+   true,
+   "Воронцов К.В. «Машинное обучение» (MachineLearning.ru, курс ВМК МГУ); ГОСТ Р 59276-2020 / ГОСТ Р 59898-2021 «Системы искусственного интеллекта» («машинное обучение», «глубокое обучение», «обучающая выборка», «дообучение», «предобученная модель»)"
+  ],
+  [
+   "learning curve",
+   "кривая обучения",
+   true
+  ],
+  [
+   "data augmentation",
+   "аугментация данных",
+   false
+  ],
+  [
+   "Autonomous (mode)",
+   "Автономный",
+   false
+  ],
+  [
+   "Assistive (mode)",
+   "Вспомогательный",
+   false
+  ],
+  [
+   "Hybrid (mode)",
+   "Гибридный",
+   false
+  ],
+  [
+   "concurrent read",
+   "одновременная оценка",
+   false
+  ],
+  [
+   "reader study",
+   "исследование с участием экспертов",
+   true,
+   "MRMC: «множество экспертов, множество случаев»; «reader» = эксперт (врач, оценивающий случаи); на проверку"
+  ],
+  [
+   "reader",
+   "эксперт",
+   false
+  ],
+  [
+   "aided / unaided reading",
+   "оценка с помощью ИИ / без помощи ИИ",
+   false
+  ],
+  [
+   "random readers / fixed readers",
+   "случайные эксперты / фиксированные эксперты",
+   false
+  ],
+  [
+   "fully crossed design",
+   "полностью перекрёстный дизайн",
+   false
+  ],
+  [
+   "split-plot design",
+   "дизайн с расщеплёнными делянками (split-plot)",
+   false
+  ],
+  [
+   "nested",
+   "вложенный",
+   false
+  ],
+  [
+   "selective prediction",
+   "селективное предсказание",
+   true,
+   "русская литература по ML: «селективная классификация/предсказание» (с отказом от решения); на проверку"
+  ],
+  [
+   "coverage",
+   "покрытие",
+   false
+  ],
+  [
+   "conformal prediction",
+   "конформное предсказание",
+   true,
+   "Вовк В. и соавт. (основатели метода; русскоязычные публикации): «конформное предсказание»"
+  ],
+  [
+   "AI",
+   "ИИ",
+   false
+  ],
+  [
+   "pathology (the specialty)",
+   "патология (патологическая анатомия)",
+   false,
+   "Приказ Минздрава России от 14.04.2025 № 207н «Об утверждении правил проведения патолого-анатомических исследований», https://legalacts.ru/doc/prikaz-minzdrava-rossii-ot-14042025-n-207n-ob-utverzhdenii/ («врач-патологоанатом», «объект», «парафиновый блок», «микропрепарат», «полноразмерные цифровые изображения … в микропрепарате») | «патологическая анатомия» как название специальности"
+  ],
+  [
+   "digital pathology",
+   "цифровая патология",
+   true
+  ],
+  [
+   "pathologist",
+   "патологоанатом",
+   true,
+   "Приказ Минздрава России от 14.04.2025 № 207н «Об утверждении правил проведения патолого-анатомических исследований», https://legalacts.ru/doc/prikaz-minzdrava-rossii-ot-14042025-n-207n-ob-utverzhdenii/ («врач-патологоанатом», «объект», «парафиновый блок», «микропрепарат», «полноразмерные цифровые изображения … в микропрепарате») | «врач-патологоанатом» в официальном контексте"
+  ],
+  [
+   "part (specimen)",
+   "образец",
+   false,
+   "Приказ Минздрава России от 14.04.2025 № 207н «Об утверждении правил проведения патолого-анатомических исследований», https://legalacts.ru/doc/prikaz-minzdrava-rossii-ot-14042025-n-207n-ob-utverzhdenii/ («врач-патологоанатом», «объект», «парафиновый блок», «микропрепарат», «полноразмерные цифровые изображения … в микропрепарате») | 207н говорит «объект» и «флакон»; «объект» уже занят единицей object; на проверку"
+  ],
+  [
+   "tissue block",
+   "парафиновый блок",
+   false,
+   "Приказ Минздрава России от 14.04.2025 № 207н «Об утверждении правил проведения патолого-анатомических исследований», https://legalacts.ru/doc/prikaz-minzdrava-rossii-ot-14042025-n-207n-ob-utverzhdenii/ («врач-патологоанатом», «объект», «парафиновый блок», «микропрепарат», «полноразмерные цифровые изображения … в микропрепарате»)"
+  ],
+  [
+   "slide",
+   "микропрепарат",
+   true,
+   "Приказ Минздрава России от 14.04.2025 № 207н «Об утверждении правил проведения патолого-анатомических исследований», https://legalacts.ru/doc/prikaz-minzdrava-rossii-ot-14042025-n-207n-ob-utverzhdenii/ («врач-патологоанатом», «объект», «парафиновый блок», «микропрепарат», «полноразмерные цифровые изображения … в микропрепарате»)"
+  ],
+  [
+   "whole-slide image",
+   "цифровое изображение микропрепарата",
+   true,
+   "Приказ Минздрава России от 14.04.2025 № 207н «Об утверждении правил проведения патолого-анатомических исследований», https://legalacts.ru/doc/prikaz-minzdrava-rossii-ot-14042025-n-207n-ob-utverzhdenii/ («врач-патологоанатом», «объект», «парафиновый блок», «микропрепарат», «полноразмерные цифровые изображения … в микропрепарате») | 207н: «полноразмерные цифровые изображения … в микропрепарате»; первое упоминание: «полноразмерное цифровое изображение микропрепарата (WSI)»"
+  ],
+  [
+   "tile",
+   "тайл",
+   false
+  ],
+  [
+   "patch",
+   "патч",
+   false
+  ],
+  [
+   "calibration",
+   "калибровка",
+   true
+  ],
+  [
+   "calibration slope",
+   "калибровочный наклон",
+   true,
+   "Реброва О.Ю. Статистический анализ медицинских данных. М.: Медиа Сфера, 2002; Шарашова Е.Е., Холматова К.К., Горбатова М.А., Гржибовский А.М. Анализ выживаемости в здравоохранении, «Наука и Здравоохранение» 2017 («цензурирование», «время до события», «отношение рисков»)"
+  ],
+  [
+   "calibration-in-the-large",
+   "общая калибровка",
+   false
+  ],
+  [
+   "C-statistic",
+   "C-статистика",
+   true,
+   "Реброва О.Ю. 2002; российские публикации по прогностическим моделям: «C-статистика (индекс конкордантности)»"
+  ],
+  [
+   "net benefit",
+   "чистая польза",
+   true,
+   "анализ кривых принятия решений (Vickers)"
+  ],
+  [
+   "time-to-event",
+   "время до события",
+   true,
+   "Реброва О.Ю. Статистический анализ медицинских данных. М.: Медиа Сфера, 2002; Шарашова Е.Е., Холматова К.К., Горбатова М.А., Гржибовский А.М. Анализ выживаемости в здравоохранении, «Наука и Здравоохранение» 2017 («цензурирование», «время до события», «отношение рисков»)"
+  ],
+  [
+   "censoring",
+   "цензурирование",
+   true,
+   "Реброва О.Ю. Статистический анализ медицинских данных. М.: Медиа Сфера, 2002; Шарашова Е.Е., Холматова К.К., Горбатова М.А., Гржибовский А.М. Анализ выживаемости в здравоохранении, «Наука и Здравоохранение» 2017 («цензурирование», «время до события», «отношение рисков»)"
+  ],
+  [
+   "events per variable",
+   "число событий на переменную",
+   true,
+   "Шарашова и соавт. 2017 (Наука и Здравоохранение), прогностические модели: «число событий на одну переменную (EPV)»"
+  ],
+  [
+   "event / non-event",
+   "событие / отсутствие события",
+   false
+  ],
+  [
+   "observed/expected ratio",
+   "отношение наблюдаемого к ожидаемому (O/E)",
+   false
+  ],
+  [
+   "hazard ratio",
+   "отношение рисков",
+   false,
+   "Реброва О.Ю. Статистический анализ медицинских данных. М.: Медиа Сфера, 2002; Шарашова Е.Е., Холматова К.К., Горбатова М.А., Гржибовский А.М. Анализ выживаемости в здравоохранении, «Наука и Здравоохранение» 2017 («цензурирование», «время до события», «отношение рисков»)"
+  ],
+  [
+   "net reclassification improvement",
+   "индекс чистой реклассификации (NRI)",
+   false
+  ],
+  [
+   "multi-label",
+   "многометочный",
+   true,
+   "Воронцов К.В. «Машинное обучение» (MachineLearning.ru, курс ВМК МГУ); ГОСТ Р 59276-2020 / ГОСТ Р 59898-2021 «Системы искусственного интеллекта» («машинное обучение», «глубокое обучение», «обучающая выборка», «дообучение», «предобученная модель»)"
+  ],
+  [
+   "single-label",
+   "однометочный",
+   true,
+   "Воронцов К.В. «Машинное обучение» (MachineLearning.ru, курс ВМК МГУ); ГОСТ Р 59276-2020 / ГОСТ Р 59898-2021 «Системы искусственного интеллекта» («машинное обучение», «глубокое обучение», «обучающая выборка», «дообучение», «предобученная модель»)"
+  ],
+  [
+   "case",
+   "случай",
+   false
+  ],
+  [
+   "patient",
+   "пациент",
+   false
+  ],
+  [
+   "What it is. (glossary heading)",
+   "Что это.",
+   false
+  ],
+  [
+   "Read more: (glossary heading)",
+   "Подробнее:",
+   false
+  ],
+  [
+   "Why the default works. (glossary heading)",
+   "Почему подходит значение по умолчанию.",
+   false
+  ],
+  [
+   "Why it must be included. (glossary heading)",
+   "Почему это необходимо учитывать.",
+   false
+  ],
+  [
+   "Where it applies. (glossary heading)",
+   "Где применяется.",
+   false
+  ],
+  [
+   "Why it matters. (glossary heading)",
+   "Почему это важно.",
+   false
+  ],
+  [
+   "How it is used. (glossary heading)",
+   "Как используется.",
+   false
+  ],
+  [
+   "How to pick a value. (glossary heading)",
+   "Как выбрать значение.",
+   false
+  ],
+  [
+   "Plain-language analogy. (glossary heading)",
+   "Простая аналогия.",
+   false
+  ],
+  [
+   "Plain-English explanation. (glossary heading)",
+   "Простое объяснение.",
+   false
+  ],
+  [
+   "Bottom line:",
+   "Итог:",
+   false
+  ],
+  [
+   "IHC (immunohistochemistry)",
+   "ИГХ (иммуногистохимия)",
+   false,
+   "Приказ Минздрава 207н: «иммуногистохимические методы исследования»; сокращение ИГХ общепринято у российских патологоанатомов"
+  ],
+  [
+   "CI Config (prefix of uncertainty-dial labels)",
+   "Настройка ДИ",
+   false
+  ]
+ ],
+ "style": [
+  "Russian (Russia), formal written register. Address the reader with the formal pronoun вы, written lowercase as Russian interface and public texts do (capital Вы only in a letter to one named person); never ты. Buttons and actions use the infinitive ('Скачать', 'Сбросить', 'Рассчитать'); labels, titles and options use noun phrases in sentence case ('Дизайн исследования', 'Общая когорта').",
+  "Translate every reader-facing text completely, also short labels that look technical ('CI Config: σ²_R uncertainty (CV)' = 'Настройка ДИ: неопределённость σ²_R (CV)'); leave in English only code, symbols, variable names, citations and the names in the keep list. IHC is written ИГХ.",
+  "Keep the tone and reading level of the English: plain, direct sentences, no more bureaucratic than the source (no chains of genitives, no 'осуществление проведения'); keep the order of ideas.",
+  "Numbers stay exactly as in the English: decimal point and comma grouping (0.95, 1,775, 0.0001), the percent sign attached (95%, 5%). Never write 0,95 or 1 775: a later pass converts grouped numbers to the page's format, the program prints its own numbers, and a validator rejects any change.",
+  "No dash as sentence punctuation: Russian often puts a dash (тире) between subject and predicate ('Мощность — это вероятность'); here write 'Мощность есть вероятность', 'Мощность означает вероятность' or use a colon, comma or a new sentence. Never use the em-dash (—) or the horizontal bar; keep a hyphen only inside compounds (ROC-кривая, C-статистика) and an en-dash only for a numeric range where the English has one.",
+  "A number the program inserts (⟦n⟧) must never stand directly before a noun that would have to agree with it in case and number (Russian declines the noun by the number: 1 пациент, 2 пациента, 5 пациентов). Write count-neutral forms: 'пациентов: ⟦0⟧', 'число случаев: ⟦0⟧', 'N = ⟦0⟧ (случаи)'. Inside a plural unit ({N, plural, ...}) write the forms one (1, 21, 101: пациент), few (2-4, 22-24: пациента), many (5-20, 25-30, 11-14: пациентов) and other (fractions: пациента).",
+  "Where the program inserts a word through ⟦n⟧ (a class, label, stratum or bin name, a unit word), prefer wording that needs no gender, case or number agreement with it, for example 'для класса «⟦0⟧»' or a colon: 'класс: ⟦0⟧'.",
+  "Quotation marks in prose are «ёлочки» (nested „лапки“); keep straight quotes only where they delimit code, a regular expression, an attribute value or a URL. The apostrophe stays the straight ' where the English source has one inside a name.",
+  "Write ё where Russian spelling has it (объём, неопределённость, учёт, всё), consistently.",
+  "Statistical and medical terms follow the termbase; keep the English abbreviations listed under 'keep' as symbols (AUROC, MRMC, PPV, NPV, DEFF, ICC, WSI, IHC), and write the Russian term where the English spells the term out. AI is ИИ (искусственный интеллект); 'confidence interval (CI)' is 'доверительный интервал (ДИ)'.",
+  "Never write 'гарантировать' or 'гарантия' for a statistical result; avoid hedge words ('предположительно', 'якобы', 'предполагается'): write 'ожидаемый', 'запланированный' or 'моделируется как'.",
+  "Statistical style names never imply endorsement: «стиль FDA», «стиль CAP» (the agencies did not review or endorse SCOPE).",
+  "A 'bin' is a range of a continuous output's values: 'диапазон' (never 'класс', which is a diagnostic class, and never 'интервал', which is reserved for confidence and uncertainty intervals). 'Sample' in the statistical sense is 'выборка'; a tissue sample is 'образец ткани'; a 'part' (a specimen part in its own container) is 'образец'.",
+  "Bibliographic references in reference lists (authors, titles, journal names such as Stat Med.) stay exactly as in the source; author-year citations (Riley 2019) stay as they are.",
+  "In prose, write 'и' for an English '&' or '&amp;'; keep '&' in author citations and names (Rogan & Gladen 1978)."
+ ],
+ "sources": [
+  {
+   "id": "GOST3534",
+   "source": "ГОСТ Р ИСО 3534-1-2019 «Статистические методы. Словарь и условные обозначения. Часть 1» (идентичен ISO 3534-1:2006), https://meganorm.ru/Data2/1/4293727/4293727269.htm"
+  },
+  {
+   "id": "GLANTZ",
+   "source": "Гланц С. Медико-биологическая статистика. Пер. с англ. М.: Практика, 1998 (гл. 6 «Мощность критерия», объём выборки, доверительные интервалы)"
+  },
+  {
+   "id": "GRZ",
+   "source": "Гржибовский А.М. и соавт. Расчёт объёма выборки (серия статей), «Морская медицина», 2020; https://seamed.bmoc-spb.ru/jour/article/download/373/351 ; «Экология человека» 2023, doi:10.17816/humeco569406"
+  },
+  {
+   "id": "STARD",
+   "source": "STARD 2015: перевод на русский язык, Digital Diagnostics 2021;2(3), doi:10.17816/DD71031, https://jdigitaldiagnostics.com/DD/article/view/71031 («диагностическая точность», «индексный тест», «референсный тест»)"
+  },
+  {
+   "id": "MSD",
+   "source": "Справочник MSD (профессиональная версия, рус.): «Понимание медицинских тестов и их результатов», https://www.msdmanuals.com/ru/professional/ («чувствительность и специфичность», «распространенность», «площадь под кривой ROC», «истинно положительный»)"
+  },
+  {
+   "id": "FLETCHER",
+   "source": "Флетчер Р., Флетчер С., Вагнер Э. Клиническая эпидемиология. Основы доказательной медицины. М.: Медиа Сфера, 1998 («прогностическая ценность положительного результата»)"
+  },
+  {
+   "id": "NI",
+   "source": "Перевод руководства FDA «Клинические исследования не меньшей эффективности для установления эффективности» (GxP News, 2020), https://gxpnews.net/2020/09/opublikovan-perevod-ukazanij-fda-po-klinicheskim-issledovaniyam-ne-menshej-effektivnosti/ ; Агеев Ф.Т., Яровая Е.Б. «Кардиология» 2020, https://cardio.elpub.ru/jour/article/download/1288/837"
+  },
+  {
+   "id": "G59921",
+   "source": "ГОСТ Р 59921.0-2022 … 59921.7-2022 «Системы искусственного интеллекта в клинической медицине» (Росстандарт), https://www.gostinfo.ru/catalog/Details/?id=7069155 («клиническая оценка», «технические испытания», «оценка и контроль эксплуатационных параметров»)"
+  },
+  {
+   "id": "M207",
+   "source": "Приказ Минздрава России от 14.04.2025 № 207н «Об утверждении правил проведения патолого-анатомических исследований», https://legalacts.ru/doc/prikaz-minzdrava-rossii-ot-14042025-n-207n-ob-utverzhdenii/ («врач-патологоанатом», «объект», «парафиновый блок», «микропрепарат», «полноразмерные цифровые изображения … в микропрепарате»)"
+  },
+  {
+   "id": "ISO7870",
+   "source": "ГОСТ Р ИСО 7870-1-2011 / 7870-4-2013 «Контрольные карты» (Росстандарт): «контрольная карта», «кумулятивные суммы (CUSUM)», «средняя длина серий (ARL)»"
+  },
+  {
+   "id": "SURV",
+   "source": "Реброва О.Ю. Статистический анализ медицинских данных. М.: Медиа Сфера, 2002; Шарашова Е.Е., Холматова К.К., Горбатова М.А., Гржибовский А.М. Анализ выживаемости в здравоохранении, «Наука и Здравоохранение» 2017 («цензурирование», «время до события», «отношение рисков»)"
+  },
+  {
+   "id": "ML",
+   "source": "Воронцов К.В. «Машинное обучение» (MachineLearning.ru, курс ВМК МГУ); ГОСТ Р 59276-2020 / ГОСТ Р 59898-2021 «Системы искусственного интеллекта» («машинное обучение», «глубокое обучение», «обучающая выборка», «дообучение», «предобученная модель»)"
+  },
+  {
+   "id": "IATE",
+   "source": "IATE (IATE.europa.eu), русские эквиваленты отсутствуют (RU не язык ЕС); вместо IATE использованы ГОСТ Р и российские учебники"
+  },
+  {
+   "id": "MESH",
+   "source": "MeSH, русская версия ЦНМБ Сеченовского университета (rucml.ru): «Sensitivity and Specificity» = «Чувствительность и специфичность», «Sample Size» = «Объем выборки», «Confidence Intervals» = «Доверительные интервалы», «ROC Curve» = «ROC-кривая», https://rucml.ru/rucml/rucml/documents/mesh_technology.pdf"
+  },
+  {
+   "id": "MSGUIDE",
+   "source": "Microsoft Russian Style Guide (Microsoft Language Portal): местоимение «вы» со строчной буквы в интерфейсах, инфинитив на кнопках; Грамота.ру: «Вы» с прописной только при обращении к одному конкретному лицу в письмах"
+  }
+ ],
+ "resources": {
+  "offer": "Эта страница доступна также на русском языке.",
+  "go": "Открыть на русском",
+  "no": "Нет, спасибо",
+  "pctUnitWords": [
+   "процентный пункт",
+   "процентных пункта",
+   "процентных пунктов",
+   "процентного пункта",
+   "п.п.",
+   "п. п."
+  ],
+  "labels": {
+   "95% UI": "95% ИН",
+   "95% CI": "95% ДИ"
+  },
+  "numberFormat": "point-space",
+  "numberInput": "parser",
+  "numberFormatNote": "D4 (owner, 2026-12-20/21): Russian prints a decimal point and a narrow no-break space between groups of three (0.95, 1 775), as es, it, fr, de and uk do; the ru-RU locale prints 0,95 and 1 775, so the number fields read 0,95 and 0.95 (the field reader). The thin-space grouping matches GOST 8.417 practice; the decimal point is the owner’s D4 rule (0,95 would be native)."
+ }
+}

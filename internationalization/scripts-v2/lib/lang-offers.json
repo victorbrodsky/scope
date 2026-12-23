@@ -1,0 +1,32 @@
+{
+ "_readme": "The language suggester's line for each of the 27 languages (lib/langs.mjs), each written in the language it offers: offer (the sentence), go (the button that opens that language) and no (the button that declines). Every build carries all 27, so the line is there for any language a page can reach. A termbase's resources.offer/go/no, where it exists, wins over this file. dir is the line's direction. review says who checked the wording: until a native reviewer has, it reads 'native review pending' (owner's request, 2026-12-18). Written by the language-selector agent of #754 in the style of the es, it, fr and ja lines.",
+ "offers": {
+  "en": { "offer": "This page is also available in English.", "go": "View in English", "no": "No, thanks", "dir": "ltr", "review": "source text" },
+  "es": { "offer": "Esta página también está disponible en español.", "go": "Ver en español", "no": "No, gracias", "dir": "ltr", "review": "as in termbase/es.json" },
+  "de": { "offer": "Diese Seite ist auch auf Deutsch verfügbar.", "go": "Auf Deutsch anzeigen", "no": "Nein, danke", "dir": "ltr", "review": "native review pending" },
+  "ja": { "offer": "このページは日本語でもご覧いただけます。", "go": "日本語で表示", "no": "このままにする", "dir": "ltr", "review": "as in termbase/ja.json" },
+  "fr": { "offer": "Cette page est également disponible en français.", "go": "Afficher en français", "no": "Non, merci", "dir": "ltr", "review": "as in termbase/fr.json" },
+  "pt": { "offer": "Esta página também está disponível em português.", "go": "Ver em português", "no": "Não, obrigado", "dir": "ltr", "review": "native review pending" },
+  "it": { "offer": "Questa pagina è disponibile anche in italiano.", "go": "Visualizza in italiano", "no": "No, grazie", "dir": "ltr", "review": "as in termbase/it.json" },
+  "sv": { "offer": "Den här sidan finns även på svenska.", "go": "Visa på svenska", "no": "Nej tack", "dir": "ltr", "review": "native review pending" },
+  "no": { "offer": "Denne siden er også tilgjengelig på norsk.", "go": "Vis på norsk", "no": "Nei takk", "dir": "ltr", "review": "native review pending" },
+  "nl": { "offer": "Deze pagina is ook beschikbaar in het Nederlands.", "go": "Bekijken in het Nederlands", "no": "Nee, bedankt", "dir": "ltr", "review": "native review pending" },
+  "da": { "offer": "Denne side findes også på dansk.", "go": "Vis på dansk", "no": "Nej tak", "dir": "ltr", "review": "native review pending" },
+  "he": { "offer": "דף זה זמין גם בעברית.", "go": "הצגה בעברית", "no": "לא, תודה", "dir": "rtl", "review": "native review pending" },
+  "zh": { "offer": "本页面也提供简体中文版本。", "go": "以简体中文查看", "no": "不用了，谢谢", "dir": "ltr", "review": "native review pending" },
+  "ms": { "offer": "Halaman ini juga tersedia dalam bahasa Melayu.", "go": "Lihat dalam bahasa Melayu", "no": "Tidak, terima kasih", "dir": "ltr", "review": "native review pending" },
+  "id": { "offer": "Halaman ini juga tersedia dalam bahasa Indonesia.", "go": "Lihat dalam bahasa Indonesia", "no": "Tidak, terima kasih", "dir": "ltr", "review": "native review pending" },
+  "th": { "offer": "หน้านี้มีฉบับภาษาไทยด้วย", "go": "ดูเป็นภาษาไทย", "no": "ไม่ ขอบคุณ", "dir": "ltr", "review": "native review pending" },
+  "ru": { "offer": "Эта страница доступна также на русском языке.", "go": "Открыть на русском", "no": "Нет, спасибо", "dir": "ltr", "review": "native review pending" },
+  "uk": { "offer": "Ця сторінка доступна також українською мовою.", "go": "Відкрити українською", "no": "Ні, дякую", "dir": "ltr", "review": "native review pending" },
+  "ko": { "offer": "이 페이지는 한국어로도 제공됩니다.", "go": "한국어로 보기", "no": "아니요, 괜찮습니다", "dir": "ltr", "review": "native review pending" },
+  "hi": { "offer": "यह पृष्ठ हिन्दी में भी उपलब्ध है।", "go": "हिन्दी में देखें", "no": "नहीं, धन्यवाद", "dir": "ltr", "review": "native review pending" },
+  "ar": { "offer": "هذه الصفحة متاحة أيضًا باللغة العربية.", "go": "العرض باللغة العربية", "no": "لا، شكرًا", "dir": "rtl", "review": "native review pending" },
+  "pl": { "offer": "Ta strona jest dostępna również w języku polskim.", "go": "Wyświetl po polsku", "no": "Nie, dziękuję", "dir": "ltr", "review": "native review pending" },
+  "tr": { "offer": "Bu sayfa Türkçe olarak da mevcuttur.", "go": "Türkçe görüntüle", "no": "Hayır, teşekkürler", "dir": "ltr", "review": "native review pending" },
+  "fa": { "offer": "این صفحه به زبان فارسی نیز در دسترس است.", "go": "نمایش به فارسی", "no": "نه، متشکرم", "dir": "rtl", "review": "native review pending" },
+  "bn": { "offer": "এই পৃষ্ঠাটি বাংলাতেও পাওয়া যায়।", "go": "বাংলায় দেখুন", "no": "না, ধন্যবাদ", "dir": "ltr", "review": "native review pending" },
+  "vi": { "offer": "Trang này cũng có phiên bản tiếng Việt.", "go": "Xem bằng tiếng Việt", "no": "Không, cảm ơn", "dir": "ltr", "review": "native review pending" },
+  "yue": { "offer": "呢個網頁都有粵語版。", "go": "用粵語睇", "no": "唔使喇，唔該", "dir": "ltr", "review": "native review pending; written Cantonese, as lib/langs.mjs plans (the owner may choose standard written Chinese for Hong Kong readers instead)" }
+ }
+}

@@ -1,0 +1,58 @@
+[
+ {
+  "script": "run_defaults.js",
+  "build": "pathology-ai-sample-size-calculator.html",
+  "kind": "readable",
+  "sha256": "739d7ee6d6add1f2f67e06181d65876869eaae9d1d2d13f4e584b0bf4080b2e0",
+  "bytes": 10617686,
+  "read_at": "2026-12-22T02:09:09.224Z"
+ },
+ {
+  "script": "run_defaults.js",
+  "build": "index.html",
+  "kind": "minified",
+  "sha256": "93eba86512a00ae2fe21ef65433f9e09c88c654baec3e3f3d528351a5e3b5e64",
+  "bytes": 6287470,
+  "read_at": "2026-12-22T02:15:11.392Z"
+ },
+ {
+  "script": "run_inputs.js",
+  "build": "pathology-ai-sample-size-calculator.html",
+  "kind": "readable",
+  "sha256": "739d7ee6d6add1f2f67e06181d65876869eaae9d1d2d13f4e584b0bf4080b2e0",
+  "bytes": 10617686,
+  "read_at": "2026-12-22T02:20:52.879Z"
+ },
+ {
+  "script": "run_prog_cards.js",
+  "build": "pathology-ai-sample-size-calculator.html",
+  "kind": "readable",
+  "sha256": "739d7ee6d6add1f2f67e06181d65876869eaae9d1d2d13f4e584b0bf4080b2e0",
+  "bytes": 10617686,
+  "read_at": "2026-12-22T02:22:43.029Z"
+ },
+ {
+  "script": "run_grid.js A,B,C,D,E,F,G",
+  "build": "pathology-ai-sample-size-calculator.html",
+  "kind": "readable",
+  "sha256": "739d7ee6d6add1f2f67e06181d65876869eaae9d1d2d13f4e584b0bf4080b2e0",
+  "bytes": 10617686,
+  "read_at": "2026-12-22T02:34:27.845Z"
+ },
+ {
+  "script": "run_sensitivity.js",
+  "build": "pathology-ai-sample-size-calculator.html",
+  "kind": "readable",
+  "sha256": "739d7ee6d6add1f2f67e06181d65876869eaae9d1d2d13f4e584b0bf4080b2e0",
+  "bytes": 10617686,
+  "read_at": "2026-12-22T03:07:42.349Z"
+ },
+ {
+  "script": "run_contrasts.js all",
+  "build": "pathology-ai-sample-size-calculator.html",
+  "kind": "readable",
+  "sha256": "739d7ee6d6add1f2f67e06181d65876869eaae9d1d2d13f4e584b0bf4080b2e0",
+  "bytes": 10617686,
+  "read_at": "2026-12-22T03:15:38.865Z"
+ }
+]

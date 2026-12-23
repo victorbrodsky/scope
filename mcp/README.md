@@ -17,6 +17,12 @@ therefore comes from the same page a person uses.
   the chat, tells the assistant what the person changes there (`ui/update-model-context`: the design, the preset last loaded and the
   plan itself as `state`, to pass to any tool; nothing while the person takes the guided tour), and falls back to a link when the host
   does not show embedded sites.
+- **Languages (#748).** Where the site publishes the calculator in other languages (`languages.json` beside `index.html`, written by
+  `scripts/prepare_static.mjs --languages`), every tool takes `language` (a code such as `es`; `scope_about` lists them): the share and
+  section links, the manual links and the view then open that language's page (`/scope/es/`), with the same plan and the same numbers.
+  The tools still compute and read on the English page, so their numbers and texts are the English reference version; a language that
+  is not published answers with the English page and a note (`language.available: false`). Without a `language` argument every result
+  is unchanged.
 - **Two endpoints**, the same server, under the calculator's base path: `/scope/mcp` (Claude and every other client; the view's
   `_meta.ui.domain` is Claude's sandbox host derived from the server address) and `/scope/mcp/chatgpt` (the view's domain is an origin,
   also as `openai/widgetDomain`). With the calculator at the site root they are `/mcp` and `/mcp/chatgpt`.
@@ -37,6 +43,7 @@ therefore comes from the same page a person uses.
 | `src/view.html` | the MCP Apps view (self-contained, inline script and style only) |
 | `src/catalog.mjs`, `scripts/build_catalog.mjs` | the catalog for the tools that need no page (glossary, references, default Study design, release notes, manual sections), built from the calculator build into `catalog/` (git-ignored) |
 | `scripts/prepare_static.mjs` | copies the calculator files from the repository root into a folder and inserts the page interface when the build lacks it |
+| `src/languages.mjs`, `scripts/stage_languages.mjs` | the languages (#748): the manifest `languages.json` that the staging writes after checking each language build (its `<html lang>`, the English page's calculator version, its canonical address, its links, its manual's anchors, its tour files), and the server's reading of it: the `language` argument, its resolution (code, language tag, name), the links on the language's page, the note for a language that is not published |
 | `test/` | `node:test` suites (tools over HTTP, background reuse, stdio, the view and its fallback, the view metadata) |
 | `Dockerfile`, `deploy/` | the image and the deployment (Cloud Run with Firebase Hosting, or a VM with Caddy): see `deploy/README.md` |
 
@@ -54,6 +61,13 @@ SERVE_STATIC=1 node src/http.mjs                                # http://127.0.0
 
 The catalog is built at start when it is missing or was built from another calculator build (one log line says why); `npm run
 build:catalog` builds it ahead (`STATIC_DIR` selects the build).
+
+Language builds (#748) are staged with the English one: `node scripts/prepare_static.mjs --repo .. --out static --languages <folder>`,
+where the folder holds `languages.json` (`{ "schema": 1, "languages": [{ "code": "es", "name": "Español", "englishName": "Spanish",
+"htmlLang": "es", "hreflang": "es", "dir": "ltr", "manual": true, "tour": true, "view": { ... } }] }`), each `<code>/index.html` (and its
+readable copy), `<code>/manual/` and `tour/scope-tour.<code>.json`, `.js` and `tour/<code>/`. A deployment passes the folder with
+`SCOPE_LANGUAGES_DIR=<folder>`. The server offers a language only when the staged `languages.json` lists it and its page is staged with
+the declared `<html lang>` and the English page's calculator version.
 
 ## Connect a client
 
@@ -90,6 +104,9 @@ build:catalog` builds it ahead (`STATIC_DIR` selects the build).
 | `LOG_LEVEL` | `info` | `error`, `warn`, `info`, `debug`; logs carry tool names, times and error codes, never arguments |
 | `SCOPE_VERSION_CHECK` | on | `0` (or `false`, `no`, `off`) turns off the version check: once at start (up to 3 attempts, a minute apart) and every 6 hours, the server reads https://samplesize.org/scope/version.json (one request for a small file; nothing else is sent) and compares it with its calculator's version and file. `scope_about` reports the result (`versionCheck`); every other tool's result carries a `versionNotice` only when the calculator is behind the published version, ahead of it (a preview), modified, or cannot be compared with it (`unknown`: the file could not be reached or read), so that the assistant tells the person |
 | `SCOPE_VERSION_URL`, `SCOPE_VERSION_CHECK_GAP_MS`, `SCOPE_VERSION_CHECK_TIMEOUT_MS`, `SCOPE_VERSION_CHECK_EVERY_MS` | the address above, `60000`, `10000`, `21600000` | the file, the wait between attempts, each attempt's time limit and the interval of the checks (`0`: once) |
+| `MCP_ANALYTICS` | `off` | #725: usage events to Google Analytics 4 by the Measurement Protocol (`src/analytics.mjs`): `calls` (each tool call's name, endpoint, client family, status, duration and, for a computed plan, its Study-design options and preset as identifiers, never its numbers; every event carries `traffic_source` `mcp`, or `skill` when the connection's `X-Scope-Channel` header names a SCOPE package (`claude-plugin`, `chatgpt-plugin`, `gemini-extension`, `skill`), and `mcp_channel`), `full-claude` (also, on `/mcp`, the Study design, the numbers, options and switches that differ from the defaults, and the result cards; `/mcp/chatgpt` sends calls only) or `full-both`; never free text, a share link, an IP address or a user agent; a random client id per call; sent after the answer, in batches of at most 25 |
+| `GA_MP_MEASUREMENT_ID`, `GA_MP_API_SECRET` | none | the GA4 data stream and its Measurement Protocol API secret (the deployment reads the secret from Secret Manager); without both, analytics stays off |
+| `GA_MP_ENDPOINT`, `GA_MP_DEBUG` | `https://www.google-analytics.com/mp/collect`, off | the collection address (`https://region1.google-analytics.com/mp/collect` keeps it in the EU); `GA_MP_DEBUG=1` sends to Google's validation server instead and logs its messages |
 
 ## Tests
 

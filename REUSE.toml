@@ -47,6 +47,7 @@ path = [
   "legacy/scope/index.html",
   "legacy/scope/*.json",
   "legacy/scope/published.txt",
+  "internationalization/scripts-v2/termbase/**",
 ]
 precedence = "aggregate"
 SPDX-FileCopyrightText = "2026 Victor Brodsky, MD"

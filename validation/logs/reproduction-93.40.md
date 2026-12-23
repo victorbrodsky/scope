@@ -1,0 +1,83 @@
+# The validation package measured again on SCOPE 93.40
+
+Every script of the paper that reads the calculator was run again on release 93.40. Each output was compared with the same script's run on 93.39 (`results-93.39/` of each registered study, and the 93.39 readings of the census, the worked examples and the comparisons stored in this package before the run).
+
+## The runs
+
+- **Builds.** The runs read commit `4b859f3e`, readable SHA-256 `739d7ee6d6add1f2f67e06181d65876869eaae9d1d2d13f4e584b0bf4080b2e0` and minified `93eba86512a00ae2fe21ef65433f9e09c88c654baec3e3f3d528351a5e3b5e64`.
+- **Later changes to the page.** The released build comes after that commit: a fix of a layout shift while the page loads (#793) and two sentences made whole messages for the language pages. None computes a value. What reads the page whatever the change is measured again on the released build after the tag: study 653 and Figure 1 (see "After the tag" below).
+- **Scripts, seeds and design files.** The registered ones of 93.36, unchanged. When the package was copied (`hand-off-93-39-materials/940/make_package_940.py`, from `make_package_939.py`), only the version each reader checks was updated (`'93.390'` → `'93.400'`), with the release and the archive DOI the paper names (10.5281/zenodo.25314243 → 10.5281/zenodo.25439442) in the Methods, the data statement, the supplement (two places), reference SCOPE2026 and the cover letter.
+- **When.** 2026-12-21, from 09:58 to 22:53 (US Central time), at load averages from about 15 to 930 (other work shared the computer). At most two browser pages were open at a time, so the runs went in two lanes of one page each (`hand-off-93-39-materials/940/remeasure_940.sh`): the census walks with one page (`walk.js --conc 1`), then studies g and t; and studies L3, L1, k, b, q, L2, e, d2, d3, d, c, c2, then the worked examples in one stream (`STREAMS=1`). The census checks that open two pages ran alone at the end. No new registration was made: these runs reproduce the registered studies on a later release.
+- **Where the outputs are.**
+  - Each registered study's run is kept in its own `validation/<study>/results-93.40/`, with a README naming the release, the builds and the commands. The registered `results/` are unchanged (the owner's decision on #717).
+  - The census is filed as round `r940`, with the layer `r940f` (note 1).
+  - The worked examples and the comparisons in `results/` are updated in place.
+  - The L2 check at 200 studies is in `reproduction-93.40/v9332-binned-nested-sim-B200.json`, with its run record; the stored 20,000-study file and its record are kept (note 4).
+- **Comparisons.**
+  - `reproduction-93.40/studies-compared-with-93.39.md`: each study's 93.40 run against its 93.39 run with the comparator of `tools/compare_repro.py` (`compare_runs_940.py`).
+  - `reproduction-93.40/studies-compared-with-93.39-normalized.md`: the same files after the release, SHA-256 values, dates, times and the build size are set aside, every remaining difference listed (`normalized_runs_940.py`, `textdiff_940.py`).
+  - `reproduction-93.40/report-stream*.md`: the comparisons with the stored values, as on 93.39.
+  - `reproduction-93.40/outputs-compared-with-93.39.md`: the regenerated paper against the paper of 93.39 (`tools/compare_outputs.py`).
+
+## Result
+
+**No number of the package moves on 93.40.** Every difference from the 93.39 run is one of these:
+- **Provenance:** version and build (the methods paragraph's last sentence names version 93.400), read dates, run times, load averages, planner clocks, calculation counters, file names of the Downloads, the length of a share link (its payload is identical apart from the version), screenshots rendered again.
+- **The intended changes of 93.40:**
+  - #788: the eight binned designs of study q carry the cohort explainer chosen by its key (`_o9binExplainerKey`) and read "per-bin minimum × K" in place of "per-class minimum × N".
+  - #763: the Limited-sample bottom line and the methods appendix of worked example 10 are whole messages ("Bottom line: Available: 200 cases. The design requires 350. …"); the numbers are the same.
+- **Changes of the re-release of 93.39 (2026-12-19), which came after the 93.39 run:**
+  - #781: a reader study's floor line reads "N_min^MRMC = 20 per class × 2 classes = 40 total" and its methods "the per-class floor" (study b, one plan).
+  - #764: the "?" glossary icon of the ordinal minimum-target callout (two plans of example 07).
+  - The Download's operating-point record of the predictive values carries `reasonMessages` (37 plans of the examples).
+- **Readings taken under load** (notes 1 to 3): read again alone, each gave the 93.39 value.
+
+No difference is unexplained.
+
+| Study | Scripts run on 93.40 | Result against the 93.39 run |
+|---|---|---|
+| b, reader studies | `b_scope_page.js` on both builds; `b_scope_predict.js` ×3 | 28 page plans and 291 function-level rows: identical in every number; one plan's floor wording (#781) |
+| c, weighted kappa | `scope_values.js` ×4; `compare_builds.py`; `default_floors.js` | 22 designs (6 enriched): identical; readable = minified; build size and planner clocks only |
+| c2, its robustness | `drift_values.js` | 22 designs identical |
+| d, other metrics | `scope_values.js`, `scope_ap_interval.js`, `verify_implementations.R` | identical |
+| d2, d3 | `d2_values.js`, `d3_values.js` | identical |
+| e, imperfect reference | `scope_values.js` on both builds | identical |
+| g, the planning interval | the full `run_all.sh` | 19 designs: every draw, interval, endpoint, status count, derived card and text identical; run times only (the page's 500-draw run: median 13 s against 3 s, under load) |
+| k, units inside a part | `scope_values.js`, `followup-566/read_plans.js` | identical; 36 plans reopen identically |
+| p, the census | `walk.js` on all 8,988 pathways (25,792 s, one page), the readable sample (2,880 s), and every check of the study | see below |
+| q, the remaining pathways | `scope_values.js` on both builds, `scope_functions.js`, `hybrid_identities.js`, `hybrid_prognostic_corrections.js`, `compare_builds.py` | identical numbers (2,964 quantities equal between the builds); #788 explainer; three methods sentences complete where 93.39 read them while computing |
+| t, training pathways | `run_page_reads.sh`, `check_stored_inputs.py` | the 416 × 58 grid and the 16 card designs identical in every number; two monitoring designs read under load (note 2) |
+| x, worked examples | `run_all.sh` in TRIAL mode on a manifest of the release candidate, one stream | 56 of 56 designs, no failure, no problem. No Total, interval or card number changes; 223 of 223 sticky tiles equal their cards |
+| L1, L2, L3 | `browser9334.js`, `browser9334b.js`, `browser9334c.js`, `estimator.js`, `browser653.js`, the page part of `v9332_binned_nested_sim.js` | identical. The L2 check: note 4 |
+| R scripts that read these results | `published9334.R`, `reference9334.R`, `v9330_cstat_nb_reproduce.R`, `v9334_riley_part1.R`, `figures9334.R`, `figure_s4_9334.R` to `figure_s6_9334.R`, `multiplicity9334.R`, `figures_main_journal.R` | all exit 0 (`multiplicity9334.R` 1,560 s, `reference9334.R` 722 s); every log identical to the stored one apart from provenance; every result file they write identical byte for byte; the figures they draw: PNG and SVG identical byte for byte, the PDFs written again with the same pixels (the committed PDFs are kept) |
+
+**The census (p), read entirely on 93.40.** Every one of the 8,988 pathways was walked on the minified build, and `tools/census_r937.py --round r940` filed the walk as round `r940`.
+- **Against 93.39:** 8,985 rows are identical in every field. Three rows were read while their AUPRC simulation was still pending (`apSim=pending`; note 1); read again alone (layer `r940f`), each equals its 93.39 row.
+- **The study's checks all pass:**
+  - fresh page: 45 of 45, a new random draw;
+  - saved plans: 307 of 307 reopened, and 307 applied by the project tool;
+  - hidden radios: 71 of 71 cases;
+  - correction note: 8 of 8;
+  - design texts: 171 designs, identical apart from the version;
+  - the readable build equals the minified build on 307 of 307 pathways.
+- **Second read:** one of 2,894 confirmation reads differed from its first read (the AUPRC verification pathway of note 1, first read 64 while the simulation was pending, then 342), so `summary.md` lists that criterion as missed; the row holds 342, the 93.39 value, and the pathway read alone confirms it.
+
+**The paper.** Built again on the release candidate (`build/build.sh all`; `build/check.sh` passes every check). Against the paper regenerated on 93.39 (`reproduction-93.40/outputs-compared-with-93.39.md`), 111 of the 138 generated files are identical, 15 differ only in the release named and the archive DOI, and 12 (the manuscript in its two forms) differ in one more place: the number of test scripts, 751 → 766 (657 regression and 109 comprehensive tests). Every figure has the same pixels. The manuscript, the supplement and the cover letter name this release's archive (10.5281/zenodo.25439442) and the all-versions DOI (10.5281/zenodo.24771970), and no earlier archive.
+
+## After the tag
+
+Done on 2026-12-23 on the released commit `a6e18ed6` (tags `v93.400`, `v93.4`, `v93.40`): the readable calculator `b77d285ae6145ce55568170495ff8763d279cc8f1be1e015f41f0c22757eb583`, the compressed build `b1cb4222f259e3b81551f8b63c946bf82273334a8087b5735505afb432b558b9`. Its later changes after `4b859f3e` (the layout fix #793, whole phrases for the language pages #797, #800 and #767, the release time) compute no value.
+
+- **The freeze:** `make_manifest.sh v93.400` (`freeze/manifest-v93.400.tsv`, the frozen copy `freeze/calculator-93.40/`), then `verify_freeze.sh`: the files are the frozen release.
+- **Study 653** (`scripts/browser653.js`) read again on the released builds: the readable and the compressed build return identical values; `scripts/compare653.R` passes, and only the two build SHA-256 fields of `results/scope653.json` changed.
+- **Figure 1** (`scripts/capture_interface.js`): its three captures on the released build are byte for byte the committed ones, so no figure was redrawn.
+- **The test count** of the Methods is 766 for the released build (657 regression and 109 comprehensive tests; 758 at `4b859f3e`). `build/build.sh all` and `build/check.sh` (all checks passed) followed, and `tools/compare_outputs.py` (`reproduction-93.40/outputs-compared-with-93.39.md`): 138 files, 111 identical, 15 version-only, 12 differ, the manuscript in its two forms in the test count's line only.
+- **The text fixes** of the final build reach no stored text of the package: the English text of the page is unchanged by them.
+
+## Notes
+
+1. **AUPRC simulations under load (census).** At load averages up to 930, three AUPRC verification pathways were read while their simulated count was pending: the CAP-style natural Autonomous verification of a SaMD showed 64 (the 93.39 reading 330), and two Hybrid periodic FDA-style designs showed a pending Active formula with their Total unchanged (1,264). The confirmation read of a fourth pathway (Autonomous periodic FDA-style AUPRC) read 64 first, then 342. The four were read again alone on both builds (`walk.js --targets`, 143 s and 130 s) and filed as layer `r940f` (`raw/r940f-refresh.json`): each equals its 93.39 row (330, 342, 1,264, 1,264; simulation finished).
+2. **Two monitoring designs of study t read under load.** In `phase-contrasts.json` the Autonomous prognostic FDA-style continuous-monitoring design was read while its planning interval was computing (no "Achievable power" card); read again alone it gave the stored values (0.901). The Hybrid CAP-style continuous-monitoring design showed no "Achievable power" card in the run; read again alone with the registered reader's timing, the 93.39 build and the 93.40 build both show 0.800, the stored value (in both, the methods' interval sentence is still computing at the moment of reading, as in the stored reading).
+3. **Readings of the worked examples.** Under load, the Share action of example 05 (FDA-style validation) computed the planning interval again (the settled page equals the page before it, as the check reports), and the Download of example 06 (Pearson default) recorded the collection-target card's first interval while its marker was computing (`fast.method` 'unknown' with the marker's own description, where 93.39 recorded 'fast-estimate'); the limits are the same (62 to 65).
+4. **The L2 simulation.** As on 93.39, the check runs the simulation at 200 studies, not the stored 20,000. N, n, the planned power and the planned size are identical, and the simulated power is identical to the 93.39 check's (the seed is fixed). The run record of the stored file (`results/simulation-run-record.json`, `v9332_binned_nested_sim.js`) had named the 200-study check of 93.38 and 93.39 since the 93.38 package; it again names the stored 20,000-study run of 93.36, and the 200-study check's record is kept beside its results in `reproduction-93.40/`.
+5. **The fresh-page check** draws its 45 pathways at random on each run, so its index lists other pathways than 93.39's; each equals its walk reading.

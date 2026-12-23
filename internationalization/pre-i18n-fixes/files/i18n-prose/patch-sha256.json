@@ -1,0 +1,21 @@
+{
+  "methods/patch-methods.mjs": "c1d47e64bd8c1fea2620125a0b9e776f00856561245eb924635e75e3b7c7aeb2",
+  "methods/translations.json": "f1f7a51de44b1e6b8581b8bf73677bcb92f3a451d65cdc34598df4a59cbcc5b7",
+  "methods/feasibility/patch-feasibility.mjs": "e276dcb5d43032d3e93974e7ebb6ffb15ddf182a3491ad1a7a6574178a2ab8e9",
+  "methods/feasibility/original-function.txt": "ef19f7689be638efc1d31e9dc90546a318eb83d0502e99fd590913437cf4eb83",
+  "methods/feasibility/function.txt": "d4bdb716b33a7e4cd765f31444fcb16c11a85875c87aa6cf12a88f0f1cb39eea",
+  "methods/feasibility/translations.json": "5ddfdc3006fa40b91d67dacc0ab60f804bfac6ba5b12e633f78458311b83e29b",
+  "shortage/patch.cjs": "552039b1ce2483ca8009bf28c13c6c95b4c51ad9d8e82b158d2c7075140b3bf2",
+  "shortage/helpers.js": "e4b7ed7b7b3678201cb084acdef45e94ec97c62e120d4ece296b78f6febaf059",
+  "shortage/render.js": "d77a0a5b0f5acc6869e61b9c1523304a8044d8be246ba2007df2d4c579f0147e",
+  "shortage/messages.cjs": "5f24422e583ba4ad32ea0477a04d9d709f8cdce615bb4eb8973873555c073562",
+  "shortage/evaluable-counts.cjs": "16421827f125ee5d399f3fae94ff1f80b5514f1666c2a1169232590f53dcd401",
+  "shortage/patch-tm.mjs": "61597bae5ee60b0179539d066380a30b7fb4e5e9397416006fd5688bda9cf5e0",
+  "shortage/patch-row-counts.cjs": "7be8a022ae0e81ca721b548b45ae9d60430acc43fc1061e9009af1699b715b5b",
+  "shortage/patch-row-tm.mjs": "84f3ea40c2e484202c5a3f738ec79fbfc7396a60758ba63d4b9b2391caf6f2ab",
+  "patch-preset-prose.mjs": "fc3c17c7c814940cb133bb829f8123567d6cf67585aebf0a48af7d39420e460b",
+  "prepare-reviewed-copies.mjs": "0fd88c6e5ff3518eadb7524ae7073b8a1ce4ac8f01a2cc5d64e5119514e671e2",
+  "verify-combined.cjs": "70e4cc286ca382eb65dc5d9bad061a3f3518f2d8aa87356784b6391113a78282",
+  "patch-ci-count-fragments.mjs": "28e93429c775681ddd03799c5907b1c1e98f5be007369be81a77cf2116b67296",
+  "patch-selector-messages.mjs": "2e4ea7fc079ca7cf42fe7132252a7127289b1c521342a60a780c7f56f0bed8f2"
+}

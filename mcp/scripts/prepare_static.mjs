@@ -14,6 +14,9 @@
 // Then it checks (scripts/site_refs.mjs) that every address the staged pages name on their own site (the share image, the icons, the
 // manifest, the canonical address) is a staged file of the declared type and size, and stops with an error if one is not: a file the
 // site does not serve breaks link previews without any other sign. A new file that a page names goes on the lists above.
+// #748: with --languages <folder> (or SCOPE_LANGUAGES_DIR, or when --repo itself holds a languages.json) it also stages the language
+// versions that the folder's languages.json lists (each page at <code>/, its manual, its tour files), checks each one
+// (scripts/stage_languages.mjs), and writes languages.json, which the MCP server reads; the hreflang links are checked with the rest.
 // #775 (scope-fix:site-icons): the calculator and the manual link the site's icon files only where the site serves them. After the
 // check above, every staged page that carries the calculator's inline icon gets their five links right after it (src/site_icons.mjs,
 // at the site address the pages name), and every address is checked again, the links required. version.json names the SHA-256 of
@@ -24,7 +27,9 @@ import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { checkStaged } from './site_refs.mjs';
+import { stageLanguages } from './stage_languages.mjs';   // #748
 import { stageSiteIcons, stripSiteIcons, DEFAULT_SITE } from '../src/site_icons.mjs';   // #775 (scope-fix:site-icons)
+import { minifyDocs } from './minify_docs.mjs';   // 93.40 (D11): the manuals served minified
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 // the set of files git tracks in a checkout (paths with '/'), or null for a folder that is not a git checkout
@@ -39,14 +44,15 @@ function arg(n, d) { const i = process.argv.indexOf(n); return i > 0 ? process.a
 
 // the files that the public export sanitizes on purpose (comments stripped, build paths removed): the only ones that may differ
 // between the public tree and this repository for the same release
-export const SANITIZED = ['pathology-ai-sample-size-calculator.html', 'scope-release-notes.json', path.join('tour', 'scope-tour.src.js')];
+export const SANITIZED = ['pathology-ai-sample-size-calculator.html', 'scope-release-notes.json', path.join('tour', 'scope-tour.src.js'),
+  path.join('manual', 'index.html')];   // 93.40 (D11): the public tree's manual is minified
 // the site's own files, kept in this repository only (not in the public one): staged from --assets
 const SITE_ASSET_FILES = ['scope-homepage-og.png', path.join('manual', 'scope-manual-og.png')];
 const SITE_ASSET_DIRS = ['icons', 'og'];
 // the folder name of a version (93.37 -> 093.37: a three-digit major part, so that the names sort in order)
 const folderOf = (v) => { const m = /^(\d+)\.(\d\d)/.exec(v); return m ? String(+m[1]).padStart(3, '0') + '.' + m[2] : null; };
 
-export function prepareStatic({ repo, out, assets = null, patcher = null, log = (m) => process.stderr.write(m + '\n') }) {
+export function prepareStatic({ repo, out, assets = null, patcher = null, languages = null, log = (m) => process.stderr.write(m + '\n') }) {
   repo = path.resolve(repo); out = path.resolve(out); assets = path.resolve(assets || repo);
   const need = ['index.html', 'pathology-ai-sample-size-calculator.html', 'scope-release-notes.json'];
   for (const f of need) if (!fs.existsSync(path.join(repo, f))) throw new Error(`${f} is missing in ${repo} (pass --repo <repository root>)`);
@@ -136,22 +142,31 @@ export function prepareStatic({ repo, out, assets = null, patcher = null, log = 
     if (r.status !== 0) throw new Error('the page patcher failed:\n' + (r.stdout || '') + (r.stderr || ''));
     log((r.stdout || '').trim());
   }
+  // #748: the language versions that languages.json lists (in --languages, or in --repo), each checked; without the file, nothing
+  const langs = stageLanguages({ src: languages || repo, out, required: !!languages, log });
   // every address a staged page names on its own site must be a staged file (the share image of 93.36 was named and not staged)
-  const refs = checkStaged({ dir: out, log });
+  // 93.40: without the language tree (no --languages, no languages.json in --repo) the English pages' hreflang links name pages that only
+  // a deployment stages: listed, not refused (deploy-gcloud.sh refuses to stage English only when the page names language versions)
+  const englishOnly = !languages && !(langs.staged && langs.staged.length);
+  const refs = checkStaged({ dir: out, englishOnly, log });
   if (refs.problems.length) throw new Error('a page names a file of its own site that is not staged:\n  ' + refs.problems.join('\n  '));
   // #775 (scope-fix:site-icons): the links to the site's icon files, written now into every staged page that carries the calculator's
   // inline icon (the calculator, its readable copy, the manual and any page staged above), at the site address the pages name; then
   // every address is checked again, the links required (a staged page with the inline icon and without them stops the staging)
   const icons = stageSiteIcons({ dir: out, site: refs.site, log });
-  const withIcons = checkStaged({ dir: out, log, icons: true });
+  // 93.40 (owner D11): the manual and every language's manual as the site serves them, minified with the calculator's options and
+  // without development comments (scripts/minify_docs.mjs; the repository keeps the readable source); then the last check reads them
+  const docs = minifyDocs({ dir: out, log });
+  const withIcons = checkStaged({ dir: out, englishOnly, log, icons: true });
   if (withIcons.problems.length) throw new Error('a staged page lacks the links to the site\'s icons, or names a file of its own site that is not staged:\n  ' + withIcons.problems.join('\n  '));
-  Object.assign(refs, withIcons, { icons });
-  return { out, missing, refs, differs, version, cards };
+  Object.assign(refs, withIcons, { icons, docs });
+  return { out, missing, refs, differs, version, cards, languages: langs.staged };
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   try {
-    const r = prepareStatic({ repo: arg('--repo', process.cwd()), out: arg('--out', path.resolve(HERE, '..', 'static')), assets: arg('--assets', null), patcher: arg('--patcher', null) });
+    const r = prepareStatic({ repo: arg('--repo', process.cwd()), out: arg('--out', path.resolve(HERE, '..', 'static')), assets: arg('--assets', null), patcher: arg('--patcher', null),
+      languages: arg('--languages', process.env.SCOPE_LANGUAGES_DIR || null) });   // #748
     process.stderr.write('static files ready in ' + r.out + '\n');
   } catch (e) { process.stderr.write('prepare_static failed: ' + e.message + '\n'); process.exit(1); }
 }

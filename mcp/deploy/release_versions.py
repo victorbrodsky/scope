@@ -915,6 +915,11 @@ def cmd_stage(a):
             os.makedirs(os.path.dirname(dst), exist_ok=True)
             shutil.copyfile(os.path.join(legacy, folder, f['path']), dst)
         shutil.copyfile(os.path.join(legacy, folder + '.json'), os.path.join(out_legacy, folder + '.json'))
+        # 93.40: a copy with the language selector reads <its root>/languages.json; an archived copy is English only, so it gets an
+        # empty manifest instead of a 404 on every visit (the selector reads 404 the same way, but the browser logs it)
+        calc = os.path.join(files_dir, 'pathology-ai-sample-size-calculator.html')
+        if os.path.exists(calc) and "languages.json'" in open(calc, encoding='utf-8', errors='replace').read():
+            open(os.path.join(files_dir, 'languages.json'), 'w', encoding='utf-8').write('{"schema": 1, "languages": []}\n')
         if a.mode == 'wrapper':
             for suffix in ('', '-manual'):
                 if not os.path.exists(os.path.join(root, 'og', folder + suffix + '.png')):

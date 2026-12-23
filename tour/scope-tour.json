@@ -310,6 +310,11 @@
       "text": "Use Claude, ChatGPT, Gemini, Copilot, or another AI assistant? **Add to my AI assistant** shows how to connect S.C.O.P.E. to it in a few steps. No sign-in needed, and every number your assistant reports comes from this calculator.",
       "narration": "One more thing: add SCOPE to your AI assistant, like Claude or ChatGPT, so its numbers come straight from this calculator."
     },
+    "language": {
+      "title": "Choose your language",
+      "text": "Open the calculator in another language. Your plan comes with you: the same inputs, in the language you choose.",
+      "narration": "You can also switch languages, right up here."
+    },
     "finish": {
       "title": "You're all set!",
       "text": "Replay the tour any time with **Show me!**. Now pick a preset and explore. Every number updates as you go.",
@@ -319,11 +324,11 @@
   "audio": {
     "sources": [
       {
-        "src": "scope-tour.m4a?v=b2cb734911",
+        "src": "scope-tour.m4a?v=ab0666d412",
         "type": "audio/mp4; codecs=\"mp4a.40.2\""
       },
       {
-        "src": "scope-tour.mp3?v=305d5443f7",
+        "src": "scope-tour.mp3?v=4f2a98557a",
         "type": "audio/mpeg"
       }
     ],
@@ -525,9 +530,13 @@
         263.659,
         272.187
       ],
-      "finish": [
+      "language": [
         272.707,
-        278.417
+        275.669
+      ],
+      "finish": [
+        276.189,
+        281.899
       ]
     },
     "clipDir": "audio-segments/small",
@@ -582,7 +591,8 @@
       "manual": "47-manual",
       "sharePreview": "48-sharePreview",
       "addToAi": "49-addToAi",
-      "finish": "50-finish"
+      "language": "50-language",
+      "finish": "51-finish"
     },
     "clipVersions": {
       "welcome": "c966ff564c",
@@ -634,8 +644,9 @@
       "manual": "af931612a4",
       "sharePreview": "08bee66038",
       "addToAi": "0e740b67fa",
+      "language": "76f33718b9",
       "finish": "7ec48f8dc6"
     },
-    "totalSeconds": 278.82
+    "totalSeconds": 282.3
   }
 }

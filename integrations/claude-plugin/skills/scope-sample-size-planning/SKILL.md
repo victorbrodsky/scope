@@ -4,8 +4,8 @@ description: Plans the sample size of pathology AI studies with the SCOPE calcul
 license: CC-BY-SA-4.0
 compatibility: Needs the SCOPE MCP server (remote, Streamable HTTP, no sign-in) at https://samplesize.org/scope/mcp, or any copy of it.
 metadata:
-  scope-version: "93.39"
-  scope-release: "449"
+  scope-version: "93.40"
+  scope-release: "450"
   calculator: "https://samplesize.org/scope/"
 ---
 
@@ -43,9 +43,9 @@ they protect the correctness of the numbers.
 6. **No patient data.** SCOPE needs planning values only: rates, proportions, counts, margins. Never send names, record numbers,
    dates of birth, slide identifiers or other identifiers to a tool, including in free-text fields such as the system name or class
    titles. A share link can be read by anyone who has it. If the person pastes patient data, do not send it; explain why.
-7. **Inputs go to the server only to compute.** If asked, say that the SCOPE server computes the answer and returns it; it has no
-   accounts and keeps no saved plans (privacy policy: https://samplesize.org/scope/privacy.html). Saving is done by the person, with the share link or the JSON
-   file.
+7. **Inputs go to the server to compute.** If asked, say that the SCOPE server computes the answer and returns it; it has no
+   accounts and keeps no saved plans. It sends usage statistics to Google Analytics: which tools are called, whether they succeed and how long they take, and the Study-design options of a computed plan, never its numbers or any text (privacy policy:
+   https://samplesize.org/scope/privacy.html). Saving is done by the person, with the share link or the JSON file.
 8. **Not medical or regulatory advice.** SCOPE plans studies. It does not diagnose, treat or clear a device. For a real study,
    recommend that a biostatistician review the plan and the methods paragraph before the protocol is final.
 9. **A status that is not "ok" has no number.** If the result's status is `invalid`, `incomplete`, `unattainable`, `unavailable` or
@@ -83,6 +83,23 @@ When the person changes the calculator you showed in the chat (`scope_show_calcu
 inputs, the host passes you the page's report: its `state` is the person's plan as they see it, and it names the preset last loaded.
 Use that `state` for the next call (the edited inputs alone are not the whole plan), and name the preset when you describe the plan.
 Nothing is reported while the person takes the page's guided tour, which loads a demonstration preset and then restores their plan.
+
+## The person's language
+
+The calculator is published in English and, on sites that have them, in other languages: `scope_about` lists them under
+`languages`, each with its code (for example `es`). Talk to the person in their language, and:
+
+- When their language (the one they write in, or the one they ask for) is published, pass its code as `language` to every SCOPE
+  tool. The share link, the section links, the manual links and the calculator view then open the page in that language, with the
+  same plan and the same numbers.
+- When it is not published, the tools answer with the English page and say so in `language.note`. Tell the person once, then go on
+  in their language with the English page.
+- A share link on a language page (for example `https://samplesize.org/scope/es/?input=...`) keeps its language when you pass it as
+  `state` or `shareUrl`.
+- The tools' texts (card titles, call-outs, the methods paragraph, the glossary and the manual) are SCOPE's English reference text,
+  whatever the language. Report the numbers exactly as returned. Quote the methods paragraph as returned and give the link to the
+  same section of the page in the person's language (`sectionUrls.justification`), where SCOPE shows its own translation. If you
+  also translate a SCOPE text in the chat, say that the translation is yours.
 
 ## Step 1. Understand the study and choose the Study design
 

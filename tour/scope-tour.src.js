@@ -17,6 +17,9 @@
  *          the combined file is missing); a stop waits at most 3 s for narration still on its way, which then starts late,
  *          and takes that wait off its timed length (never a second full wait).
  *
+ * 93.40: stop 50 "Choose your language" lights the language selector (#langBtn), opens its panel (#langPanel) with the page's
+ *        own button and closes it again; skipped where the page shows no language button (a page that reaches no other language).
+ *
  * The tour never changes the calculator's code paths: it uses the page's own controls and its
  * exported helpers (applyPreset, _v9253_collectValueSet / _v9253_applyValueSet, showGlossaryTooltip),
  * and it restores the visitor's own inputs when it ends.
@@ -337,6 +340,11 @@
    "text": "Use Claude, ChatGPT, Gemini, Copilot, or another AI assistant? **Add to my AI assistant** shows how to connect S.C.O.P.E. to it in a few steps. No sign-in needed, and every number your assistant reports comes from this calculator.",
    "narration": "One more thing: add SCOPE to your AI assistant, like Claude or ChatGPT, so its numbers come straight from this calculator."
   },
+  "language": {
+   "title": "Choose your language",
+   "text": "Open the calculator in another language. Your plan comes with you: the same inputs, in the language you choose.",
+   "narration": "You can also switch languages, right up here."
+  },
   "finish": {
    "title": "You're all set!",
    "text": "Replay the tour any time with **Show me!**. Now pick a preset and explore. Every number updates as you go.",
@@ -346,11 +354,11 @@
  "audio": {
   "sources": [
    {
-    "src": "scope-tour.m4a?v=b2cb734911",
+    "src": "scope-tour.m4a?v=ab0666d412",
     "type": "audio/mp4; codecs=\"mp4a.40.2\""
    },
    {
-    "src": "scope-tour.mp3?v=305d5443f7",
+    "src": "scope-tour.mp3?v=4f2a98557a",
     "type": "audio/mpeg"
    }
   ],
@@ -552,12 +560,16 @@
     263.659,
     272.187
    ],
-   "finish": [
+   "language": [
     272.707,
-    278.417
+    275.669
+   ],
+   "finish": [
+    276.189,
+    281.899
    ]
   },
-  "totalSeconds": 278.82
+  "totalSeconds": 282.3
  }
 };
 
@@ -900,6 +912,7 @@
         .map(s => [s, Page.expanded(s)]),
       sharePreview: !!($('#sharePreview') || {}).open,
       aiPanel: ($('#addToAiBtn') || { getAttribute: () => 'false' }).getAttribute('aria-expanded') === 'true',
+      langPanel: ($('#langBtn') || { getAttribute: () => 'false' }).getAttribute('aria-expanded') === 'true',
       releaseNotes: ($('#releaseNotesToggle') || { getAttribute: () => 'false' }).getAttribute('aria-expanded') === 'true',
       legendOpen: $$('#legendGrid .legend-item.open'),
       changedInputs: false
@@ -918,6 +931,7 @@
     try { s.sections.forEach(([sel, open]) => { if (Page.expanded(sel) !== open) { const b = $(sel); if (b) b.click(); } }); } catch (e) {}
     try { const d = $('#sharePreview'); if (d && d.open !== s.sharePreview) d.open = s.sharePreview; } catch (e) {}
     try { const b = $('#addToAiBtn'); if (b && (b.getAttribute('aria-expanded') === 'true') !== s.aiPanel) b.click(); } catch (e) {}
+    try { const b = $('#langBtn'); if (b && (b.getAttribute('aria-expanded') === 'true') !== s.langPanel) b.click(); } catch (e) {}
     try {
       const t = $('#releaseNotesToggle');
       if (t && (t.getAttribute('aria-expanded') === 'true') !== s.releaseNotes) t.click();
@@ -952,6 +966,9 @@
   const tradeAim = () => (isPhone() ? tradeCore() : tradeTop());
   const tradeKeep = () => { const b = tradeBlock(); if (!b) return null; return $$('.live-cell-value', b).concat([$('input[type="range"]', b)]).filter(Boolean); };
   const aiBtnParts = () => { const b = $('#addToAiBtn'); if (!b) return []; const v = [$('.eyebrow-print-label', b), $('svg', b), $('.eyebrow-ai-chev', b)].filter(x => x && isShown(x)); return v.length ? v : [b]; };
+  const langBtnParts = () => { const b = $('#langBtn'); if (!b) return []; const v = [$('svg', b), $('.eyebrow-lang-name', b), $('.eyebrow-ai-chev', b)].filter(x => x && isShown(x)); return v.length ? v : [b]; };
+  const langHead = () => { const btn = langBtnParts(), eb = $('#langBtn') && $('#langBtn').parentElement; return eb && eb.classList.contains('eyebrow') && isShown(eb) && btn[0] && rectOf(btn[0]).left > eb.getBoundingClientRect().left + 2 ? [eb].concat(btn) : btn; };
+  const langState = () => (run && run.stepCtx && run.stepCtx.state) || {};
   const uiLegendItem = () => $$('#legendGrid .legend-item').find(d => /^\s*95%\s*UI/.test(($('.legend-toggle', d) || {}).textContent || '')) || $('#legendGrid .legend-item');
   const firstLegendRow = () => {
     const items = $$('#legendGrid .legend-item').slice(0, 12).filter(isShown);
@@ -1238,6 +1255,34 @@
         return true;
       },
       leave(ctx) { const b = $('#addToAiBtn'), p = $('#addToAiPanel'); if (ctx.state.opened && b && p && !p.hidden) b.click(); }
+    },
+    language: {
+      el: () => { const p = $('#langPanel'), l = $('#langList'); return langState().listOnly && p && !p.hidden && l ? [l] : langHead(); },
+      extra: () => { const p = $('#langPanel'); return p && !p.hidden && !langState().listOnly ? [p] : []; },
+      pulse: () => (langState().listOnly ? [] : langBtnParts()), pulseUnion: true, padTop: 3,
+      when: () => { const b = $('#langBtn'); return !!(b && $('#langPanel') && isShown(b)); },
+      async act(ctx) {
+        if (!(await ctx.wait(800))) return;
+        const b = $('#langBtn'), p = $('#langPanel');
+        if (!b || !p) return;
+        if (p.hidden) {
+          const y0 = window.scrollY;
+          b.click(); ctx.state.opened = true; focusNext();
+          if (!(await ctx.frame())) return;
+          const U = unionRects(langHead().concat([p]).map(rectOf)), th = tipEl ? tipEl.offsetHeight : 0;
+          if (U && U.height + 12 + th + 30 > vh()) {
+            const l = $('#langList');
+            if (l) { ctx.state.listOnly = true; ctx.state.y0 = y0; await ctx.scrollTo(window.scrollY + l.getBoundingClientRect().top - insets(false).top - 8); if (!ctx.alive()) return; }
+          }
+        }
+        if (!(await ctx.wait(1900))) return;
+        if (ctx.state.opened && !p.hidden) {
+          b.click(); ctx.state.opened = false; focusNext();
+          if (ctx.state.listOnly) { ctx.state.listOnly = false; await ctx.scrollTo(ctx.state.y0); if (!ctx.alive()) return; }
+        }
+        await ctx.wait(350);
+      },
+      leave(ctx) { const b = $('#langBtn'), p = $('#langPanel'); if (ctx.state.opened && b && p && !p.hidden) b.click(); ctx.state.opened = false; ctx.state.listOnly = false; }
     },
     finish: {
       el: '#onboardingCallout',

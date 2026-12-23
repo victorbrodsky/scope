@@ -1,0 +1,1305 @@
+{
+ "lang": "zh",
+ "status": "draft: researched with web sources (regulators' guidance downloaded and counted 2026-12-21), for expert review",
+ "keep": [
+  "S.C.O.P.E.",
+  "SCOPE",
+  "Sample, Cadence, and Offset Parameter Estimator",
+  "FDA",
+  "CAP",
+  "CLSI",
+  "EP12",
+  "EP15",
+  "EP09",
+  "MCP",
+  "AI-assistant names",
+  "AUROC",
+  "AUPRC",
+  "MCC",
+  "F1",
+  "Se",
+  "Sp",
+  "PPV",
+  "NPV",
+  "BA",
+  "DEFF",
+  "ICC",
+  "MRMC",
+  "OR",
+  "EPV",
+  "ARL",
+  "CUSUM",
+  "EWMA",
+  "SPRT",
+  "WSI",
+  "TOST",
+  "Bonferroni",
+  "Holm",
+  "Benjamini-Hochberg (BH)",
+  "Benjamini-Yekutieli (BY)",
+  "Wilson",
+  "Clopper-Pearson",
+  "Bland-Altman",
+  "Obuchowski-Rockette",
+  "Hillis",
+  "author-year citations (Riley 2019, Lu 2016)",
+  "mathematical symbols and variable names (α, β, κ_w, n_TP, N, π_T)",
+  "R and Python code",
+  "AI",
+  "IVD",
+  "SaMD",
+  "CNN",
+  "IHC",
+  "H&E",
+  "ER",
+  "PR",
+  "HER2",
+  "Ki-67",
+  "PD-L1",
+  "EGFR",
+  "H-score",
+  "Gleason",
+  "ImageNet",
+  "ROC",
+  "C-index",
+  "tdAUC",
+  "IDI",
+  "NRI",
+  "O/E",
+  "IPW",
+  "FCR",
+  "FDR",
+  "FWER",
+  "PCCP",
+  "Web Worker",
+  "JSON",
+  "URL",
+  "units and their symbols (%, μm, mL)",
+  "Latin-letter abbreviations and eponyms stay in Latin letters inside Chinese text (Wilson法, Bonferroni校正, Cohen κ, Fisher z变换)"
+ ],
+ "terms": [
+  [
+   "sample size",
+   "样本量",
+   true
+  ],
+  [
+   "sample-size justification",
+   "样本量依据",
+   true
+  ],
+  [
+   "sample size calculation",
+   "样本量估算",
+   false
+  ],
+  [
+   "power",
+   "检验效能",
+   true,
+   "CDE 2016 uses 检验效能 and its synonym 把握度; NMPA IVD 2021 writes 把握度 in its formula; 检验效能 is the textbook headword. Never 功效 or 势."
+  ],
+  [
+   "significance level",
+   "显著性水平",
+   true
+  ],
+  [
+   "type I error",
+   "Ⅰ类错误",
+   true
+  ],
+  [
+   "type II error",
+   "Ⅱ类错误",
+   true
+  ],
+  [
+   "null hypothesis",
+   "原假设",
+   true
+  ],
+  [
+   "alternative hypothesis",
+   "备择假设",
+   true
+  ],
+  [
+   "one-sided",
+   "单侧",
+   true
+  ],
+  [
+   "two-sided",
+   "双侧",
+   true
+  ],
+  [
+   "critical value",
+   "临界值",
+   true
+  ],
+  [
+   "standard deviation",
+   "标准差",
+   true
+  ],
+  [
+   "standard error",
+   "标准误",
+   true
+  ],
+  [
+   "confidence interval",
+   "置信区间",
+   true
+  ],
+  [
+   "confidence level",
+   "置信水平",
+   false
+  ],
+  [
+   "lower confidence limit",
+   "置信下限",
+   true
+  ],
+  [
+   "upper confidence limit",
+   "置信上限",
+   true
+  ],
+  [
+   "uncertainty interval",
+   "不确定性区间",
+   true
+  ],
+  [
+   "95% UI",
+   "95%UI",
+   true
+  ],
+  [
+   "95% CI",
+   "95%CI",
+   true
+  ],
+  [
+   "planning interval",
+   "规划区间",
+   false
+  ],
+  [
+   "half-width",
+   "半宽",
+   true
+  ],
+  [
+   "closed form",
+   "闭式解",
+   false
+  ],
+  [
+   "large-sample",
+   "大样本",
+   true
+  ],
+  [
+   "exact test",
+   "精确检验",
+   true
+  ],
+  [
+   "score test",
+   "得分检验",
+   false
+  ],
+  [
+   "mean square",
+   "均方",
+   true
+  ],
+  [
+   "noncentral",
+   "非中心",
+   true
+  ],
+  [
+   "degrees of freedom",
+   "自由度",
+   true
+  ],
+  [
+   "non-inferiority",
+   "非劣效",
+   true
+  ],
+  [
+   "non-inferiority margin",
+   "非劣效界值",
+   true
+  ],
+  [
+   "margin",
+   "界值",
+   false
+  ],
+  [
+   "superiority",
+   "优效",
+   true
+  ],
+  [
+   "equivalence",
+   "等效",
+   true
+  ],
+  [
+   "two one-sided tests",
+   "双单侧检验",
+   true
+  ],
+  [
+   "primary endpoint",
+   "主要终点",
+   true
+  ],
+  [
+   "co-primary endpoints",
+   "共同主要终点",
+   false
+  ],
+  [
+   "claim (performance claim)",
+   "声称",
+   false,
+   "NMPA device usage (产品声称, 性能声称); a claim is a statement the study must support"
+  ],
+  [
+   "multiplicity",
+   "多重性",
+   true
+  ],
+  [
+   "multiple testing",
+   "多重检验",
+   false
+  ],
+  [
+   "Multiple-testing correction",
+   "多重检验校正",
+   false
+  ],
+  [
+   "family-wise error rate",
+   "族错误率",
+   false
+  ],
+  [
+   "false discovery rate",
+   "错误发现率",
+   true
+  ],
+  [
+   "false coverage rate",
+   "错误覆盖率",
+   false
+  ],
+  [
+   "step-up / step-down procedure",
+   "逐步向上／逐步向下程序",
+   false
+  ],
+  [
+   "prior distribution",
+   "先验分布",
+   true
+  ],
+  [
+   "Monte-Carlo",
+   "蒙特卡洛",
+   false
+  ],
+  [
+   "draw (Monte-Carlo)",
+   "抽取",
+   false,
+   "a Monte-Carlo draw; 抽样 is kept for sampling designs"
+  ],
+  [
+   "assurance",
+   "达成概率",
+   true,
+   "never 保证 (guarantee); the probability that the planned study meets its goal"
+  ],
+  [
+   "unattainable",
+   "无法达到",
+   false
+  ],
+  [
+   "integrated power",
+   "积分检验效能",
+   false
+  ],
+  [
+   "inverse probability weighting",
+   "逆概率加权",
+   true
+  ],
+  [
+   "sensitivity",
+   "灵敏度",
+   true,
+   "NMPA IVD 2021: 临床灵敏度; never 敏感度 or 敏感性 (敏感性分析 is sensitivity analysis)"
+  ],
+  [
+   "specificity",
+   "特异度",
+   true,
+   "NMPA IVD 2021: 临床特异度; never 特异性"
+  ],
+  [
+   "positive predictive value",
+   "阳性预测值",
+   true
+  ],
+  [
+   "negative predictive value",
+   "阴性预测值",
+   true
+  ],
+  [
+   "diagnostic accuracy",
+   "诊断准确性",
+   true
+  ],
+  [
+   "accuracy (the metric)",
+   "准确率",
+   false
+  ],
+  [
+   "balanced accuracy",
+   "平衡准确率",
+   true
+  ],
+  [
+   "precision (of an estimate)",
+   "精度",
+   false
+  ],
+  [
+   "precision and recall (the metrics)",
+   "精确率和召回率",
+   true
+  ],
+  [
+   "F1 score",
+   "F1分数",
+   false
+  ],
+  [
+   "Matthews correlation coefficient",
+   "马修斯相关系数",
+   true
+  ],
+  [
+   "area under the ROC curve",
+   "ROC曲线下面积",
+   true
+  ],
+  [
+   "area under the precision-recall curve",
+   "精确率-召回率曲线下面积",
+   false
+  ],
+  [
+   "weighted kappa",
+   "加权κ系数",
+   true
+  ],
+  [
+   "inter-observer agreement",
+   "观察者间一致性",
+   true
+  ],
+  [
+   "limits of agreement",
+   "一致性界限",
+   true
+  ],
+  [
+   "mean absolute error",
+   "平均绝对误差",
+   true
+  ],
+  [
+   "signed error",
+   "有符号误差",
+   false
+  ],
+  [
+   "mean bias",
+   "平均偏倚",
+   false
+  ],
+  [
+   "C-statistic",
+   "C统计量",
+   true
+  ],
+  [
+   "concordance index (C-index)",
+   "C指数",
+   false
+  ],
+  [
+   "time-dependent AUC",
+   "时间依赖AUC",
+   false
+  ],
+  [
+   "reference standard",
+   "参考标准",
+   true
+  ],
+  [
+   "imperfect reference",
+   "不完美参考标准",
+   true
+  ],
+  [
+   "gold-standard reference",
+   "金标准",
+   false
+  ],
+  [
+   "index test",
+   "待评价试验",
+   false
+  ],
+  [
+   "ground truth",
+   "真值",
+   false
+  ],
+  [
+   "prevalence",
+   "患病率",
+   true
+  ],
+  [
+   "case mix",
+   "病例构成",
+   false
+  ],
+  [
+   "enriched sampling",
+   "富集抽样",
+   true
+  ],
+  [
+   "natural sampling",
+   "自然抽样",
+   true
+  ],
+  [
+   "evaluable cases",
+   "可评价病例",
+   true
+  ],
+  [
+   "dropout",
+   "脱落",
+   true
+  ],
+  [
+   "cohort",
+   "队列",
+   true
+  ],
+  [
+   "Total cohort",
+   "总队列",
+   true
+  ],
+  [
+   "per-class minimum",
+   "每类最小数量",
+   true
+  ],
+  [
+   "collection target",
+   "收集目标",
+   true
+  ],
+  [
+   "floor (minimum count)",
+   "最低要求",
+   false,
+   "a hard minimum count; 下限 stays for the lower limit of an interval"
+  ],
+  [
+   "binding (the requirement that sets the cohort)",
+   "起决定作用的",
+   false
+  ],
+  [
+   "Required (count)",
+   "所需数量",
+   false
+  ],
+  [
+   "shortfall",
+   "缺口",
+   false
+  ],
+  [
+   "design effect",
+   "设计效应",
+   true
+  ],
+  [
+   "intraclass correlation",
+   "组内相关系数",
+   true
+  ],
+  [
+   "stratum (strata)",
+   "层",
+   true
+  ],
+  [
+   "class",
+   "类别",
+   false
+  ],
+  [
+   "label (multi-label)",
+   "标签",
+   false
+  ],
+  [
+   "bin (of a continuous measurement)",
+   "分段",
+   true,
+   "never 区间, which is kept for intervals; binned = 分段"
+  ],
+  [
+   "ordinal level",
+   "等级",
+   true,
+   "水准 or 水平 stay for significance and confidence levels"
+  ],
+  [
+   "reader study",
+   "阅片研究",
+   true
+  ],
+  [
+   "reader",
+   "阅片者",
+   false
+  ],
+  [
+   "multi-reader multi-case",
+   "多阅片者多病例",
+   false
+  ],
+  [
+   "aided (reading with AI)",
+   "AI辅助",
+   false
+  ],
+  [
+   "unaided (reading without AI)",
+   "无AI辅助",
+   false
+  ],
+  [
+   "concurrent read",
+   "同步阅片",
+   false
+  ],
+  [
+   "random readers",
+   "随机阅片者",
+   false
+  ],
+  [
+   "fixed readers",
+   "固定阅片者",
+   false
+  ],
+  [
+   "fully crossed design",
+   "完全交叉设计",
+   false
+  ],
+  [
+   "paired split-plot",
+   "配对裂区设计",
+   true
+  ],
+  [
+   "case-nested within test",
+   "病例嵌套于检测方式内",
+   true
+  ],
+  [
+   "case-nested within reader",
+   "病例嵌套于阅片者内",
+   true
+  ],
+  [
+   "figure of merit",
+   "性能指标",
+   false
+  ],
+  [
+   "drift",
+   "漂移",
+   true
+  ],
+  [
+   "monitoring",
+   "监测",
+   true
+  ],
+  [
+   "ongoing performance monitoring",
+   "持续性能监测",
+   false
+  ],
+  [
+   "control chart",
+   "控制图",
+   true
+  ],
+  [
+   "average run length",
+   "平均运行长度",
+   false
+  ],
+  [
+   "false alarm",
+   "误报警",
+   false
+  ],
+  [
+   "sequential probability ratio test",
+   "序贯概率比检验",
+   true
+  ],
+  [
+   "deployment",
+   "部署",
+   false
+  ],
+  [
+   "throughput",
+   "通量",
+   false
+  ],
+  [
+   "validation",
+   "确认",
+   true,
+   "GB/T 19000-2016 3.8.13, NMPA software and AI guidance (验证与确认), CNAS-CL02: validation = 确认, verification = 验证; external validation = 外部确认"
+  ],
+  [
+   "verification",
+   "验证",
+   true
+  ],
+  [
+   "training",
+   "训练",
+   true
+  ],
+  [
+   "training set",
+   "训练集",
+   true
+  ],
+  [
+   "held-out",
+   "留出",
+   false
+  ],
+  [
+   "fine-tuning",
+   "微调",
+   true
+  ],
+  [
+   "pretraining",
+   "预训练",
+   false
+  ],
+  [
+   "machine learning",
+   "机器学习",
+   true
+  ],
+  [
+   "deep learning",
+   "深度学习",
+   false
+  ],
+  [
+   "convolutional neural network",
+   "卷积神经网络",
+   true
+  ],
+  [
+   "foundation model",
+   "基础模型",
+   false
+  ],
+  [
+   "transfer learning",
+   "迁移学习",
+   false
+  ],
+  [
+   "learning curve",
+   "学习曲线",
+   true
+  ],
+  [
+   "data augmentation",
+   "数据扩增",
+   false
+  ],
+  [
+   "Autonomous",
+   "自主型",
+   false
+  ],
+  [
+   "Assistive",
+   "辅助型",
+   false
+  ],
+  [
+   "Hybrid",
+   "混合型",
+   false
+  ],
+  [
+   "AI-only",
+   "仅AI",
+   false
+  ],
+  [
+   "routed (to a pathologist)",
+   "分流",
+   false
+  ],
+  [
+   "arm (of a Hybrid workflow or a trial)",
+   "组",
+   false,
+   "自主型组 (the AI-only arm), 阅片者组 (the reader arm), 辅助型组; never 臂 or 分支"
+  ],
+  [
+   "error control (type I error)",
+   "错误控制",
+   false,
+   "错误 for type I error and error rates; 误差 only for measurement error"
+  ],
+  [
+   "interval (between checks)",
+   "间隔",
+   false,
+   "the time between monitoring checks; 区间 stays for intervals"
+  ],
+  [
+   "selective prediction",
+   "选择性预测",
+   true
+  ],
+  [
+   "coverage (selective prediction)",
+   "覆盖率",
+   false
+  ],
+  [
+   "conformal prediction",
+   "保形预测",
+   true
+  ],
+  [
+   "part (specimen)",
+   "部位标本",
+   false,
+   "one separately labelled and separately diagnosed specimen of a surgical case; the clinical-pathology Specimen is 标本, Sample 样品, Aliquot 分装样品"
+  ],
+  [
+   "specimen (clinical pathology)",
+   "标本",
+   false
+  ],
+  [
+   "sample (laboratory portion)",
+   "样品",
+   false
+  ],
+  [
+   "aliquot",
+   "分装样品",
+   false
+  ],
+  [
+   "tissue block",
+   "蜡块",
+   false
+  ],
+  [
+   "whole-slide image",
+   "全切片图像",
+   true
+  ],
+  [
+   "glass slide",
+   "玻璃切片",
+   false
+  ],
+  [
+   "slide",
+   "切片",
+   false
+  ],
+  [
+   "tile",
+   "图块",
+   false
+  ],
+  [
+   "patch",
+   "图像块",
+   false
+  ],
+  [
+   "object (a unit inside a part)",
+   "对象",
+   true
+  ],
+  [
+   "pathologist",
+   "病理医师",
+   true
+  ],
+  [
+   "pathology (the specialty)",
+   "病理学",
+   false
+  ],
+  [
+   "digital pathology",
+   "数字病理学",
+   false
+  ],
+  [
+   "computational pathology",
+   "计算病理学",
+   false
+  ],
+  [
+   "immunohistochemistry",
+   "免疫组织化学",
+   true
+  ],
+  [
+   "Software as a Medical Device",
+   "独立软件",
+   true,
+   "NMPA 医疗器械软件注册审查指导原则: 独立软件 is software that is a device by itself (SaMD)"
+  ],
+  [
+   "In Vitro Diagnostic",
+   "体外诊断",
+   false
+  ],
+  [
+   "package insert",
+   "说明书",
+   false
+  ],
+  [
+   "calibration",
+   "校准",
+   false
+  ],
+  [
+   "calibration slope",
+   "校准斜率",
+   true
+  ],
+  [
+   "calibration-in-the-large",
+   "总体校准",
+   false
+  ],
+  [
+   "net benefit",
+   "净获益",
+   true
+  ],
+  [
+   "time-to-event",
+   "事件发生时间",
+   true
+  ],
+  [
+   "censoring",
+   "删失",
+   true
+  ],
+  [
+   "horizon (time-to-event)",
+   "预测时间点",
+   false
+  ],
+  [
+   "events per variable",
+   "每变量事件数",
+   true
+  ],
+  [
+   "hazard ratio",
+   "风险比",
+   false
+  ],
+  [
+   "net reclassification improvement",
+   "净重新分类改善",
+   false
+  ],
+  [
+   "preset",
+   "预设方案",
+   true
+  ],
+  [
+   "value set",
+   "数值集",
+   false
+  ],
+  [
+   "glossary",
+   "术语表",
+   true
+  ],
+  [
+   "share link",
+   "分享链接",
+   true
+  ],
+  [
+   "Readability mode",
+   "易读模式",
+   true
+  ],
+  [
+   "guided tour",
+   "导览",
+   false
+  ],
+  [
+   "trade-off slider",
+   "权衡滑块",
+   false
+  ],
+  [
+   "card (a Results tile)",
+   "卡片",
+   false
+  ],
+  [
+   "default (value)",
+   "默认值",
+   false
+  ],
+  [
+   "calculator (this tool)",
+   "计算器",
+   false
+  ],
+  [
+   "Limited-sample scenario",
+   "样本有限情景",
+   true
+  ],
+  [
+   "Available sample budget",
+   "可用样本预算",
+   true
+  ],
+  [
+   "Statistical style",
+   "统计风格",
+   true
+  ],
+  [
+   "CAP-style",
+   "CAP风格",
+   true
+  ],
+  [
+   "FDA-style",
+   "FDA风格",
+   true
+  ],
+  [
+   "Estimation route",
+   "估计路线",
+   false
+  ],
+  [
+   "Testing route",
+   "检验路线",
+   false
+  ],
+  [
+   "Study design",
+   "研究设计",
+   true
+  ],
+  [
+   "Sampling design",
+   "抽样设计",
+   false
+  ],
+  [
+   "Input parameters",
+   "输入参数",
+   true
+  ],
+  [
+   "Uncertainty Interval Configuration",
+   "不确定性区间设置",
+   false
+  ],
+  [
+   "Results",
+   "结果",
+   true
+  ],
+  [
+   "A note for patients",
+   "致患者",
+   false
+  ],
+  [
+   "Safety notice",
+   "安全须知",
+   true
+  ],
+  [
+   "References",
+   "参考文献",
+   true
+  ],
+  [
+   "diagnostic unit",
+   "诊断单元",
+   true
+  ],
+  [
+   "multi-label",
+   "多标签",
+   true
+  ],
+  [
+   "single-label",
+   "单标签",
+   true
+  ],
+  [
+   "ordinal",
+   "有序",
+   false
+  ],
+  [
+   "binned continuous",
+   "分段连续",
+   false
+  ],
+  [
+   "prognostic",
+   "预后",
+   false
+  ],
+  [
+   "Timing (Initial, Periodic, Continuous)",
+   "时机（初始、定期、连续）",
+   false
+  ],
+  [
+   "What it is. (glossary heading)",
+   "定义。",
+   false
+  ],
+  [
+   "Read more: (glossary heading)",
+   "延伸阅读：",
+   false
+  ],
+  [
+   "Why the default works. (glossary heading)",
+   "默认值的依据。",
+   false
+  ],
+  [
+   "Why it must be included. (glossary heading)",
+   "为何必须纳入。",
+   false
+  ],
+  [
+   "Where it applies. (glossary heading)",
+   "适用范围。",
+   false
+  ],
+  [
+   "Why it matters. (glossary heading)",
+   "为何重要。",
+   false
+  ],
+  [
+   "How it is used. (glossary heading)",
+   "用法。",
+   false
+  ],
+  [
+   "How to pick a value. (glossary heading)",
+   "如何取值。",
+   false
+  ],
+  [
+   "Plain-language analogy. (glossary heading)",
+   "通俗类比。",
+   false
+  ],
+  [
+   "Plain-English explanation. (glossary heading)",
+   "通俗解释。",
+   false
+  ],
+  [
+   "Bottom line:",
+   "结论：",
+   false
+  ]
+ ],
+ "style": [
+  "Variant: modern standard written Chinese of the Chinese mainland in Simplified characters (规范汉字, 通用规范汉字表 2013), as in NMPA and CDE guidance, the Chinese Medical Association journals (中华病理学杂志, 中华流行病学杂志) and Chinese medical statistics textbooks. Never Traditional characters, never Hong Kong or Taiwan usage (no 軟體, 資料, 品質, 程式, 視窗: write 软件, 数据, 质量, 程序, 窗口).",
+  "Register: formal and polite. Address the reader as 您, never 你; instructions start with 请 (请输入…, 请选择…) or are plain imperatives in labels and buttons. Labels, buttons, headings, menu items, option and preset names, card and table labels are concise noun phrases without 请, 您 or a final 。. Full sentences (explainers, callouts, tooltips, messages, glossary bodies) are complete written sentences ending in 。.",
+  "Reading level: plain, direct written Chinese (书面语) about as long and as easy as the English; common words, no classical or stiff phrasing (no 之, 乃, 予以 where 给 or 进行 is natural; no 系 for 是), never more formal or more complex than the source. Do not add words the English does not have.",
+  "Punctuation (GB/T 15834-2011 标点符号用法): full-width ，。；：？！（）“”、 in Chinese prose; 、 between the items of a list of words; “ ” around a quoted word or phrase in Chinese text (‘ ’ inside them); 《 》 only for the title of a published work. Keep half-width punctuation where it belongs to a formula, a symbol, a number, a code, a URL, a file name or an English expression: (Se + Sp) / 2, logit(p), [0, 1], N/G, 95%UI: 4,500 – 5,400, (Riley 2019). Use full-width （ ） around Chinese words and half-width ( ) around a formula or Latin-only content.",
+  "Spacing: no space between Chinese characters, nor between a Chinese character and an adjacent digit, Latin letter, symbol or code (95%置信区间, 至少3名阅片者, AUROC的下限). But keep each item's leading and trailing spaces exactly as in the English (the program joins the pieces).",
+  "No em-dash (—), double dash (——), horizontal bar (―) or long dash as sentence punctuation, although Chinese uses —— as a 破折号: write ，：；（） or a new sentence instead. Keep an em-dash only where the English has one as a separator inside a preset or option name. No ellipsis …… unless the English has one.",
+  "Numbers (GB/T 15835-2011 出版物上数字用法): copy every number exactly as the English writes it (1,775; 0.95; 4,500 – 5,400; 95%; 10^9): decimal point, comma grouping, the en-dash of a range, the % sign directly after the number. Never 万 or 亿, never full-width digits, never Chinese numerals for a number the English writes in digits; the page reads only this format and a validator rejects any change. A count the English writes as a word (one to twelve) is written in Arabic digits with a measure word, as GB/T 15835 prefers for counts in scientific text (two readers = 2名阅片者, at least three classes = 至少3个类别); the validator accepts one digit for each such English word. Chinese numerals stay in fixed words (两类, 双侧, 单侧, 第一, 一对多, 二分类, 一致性). Do not add any other number the English does not have (每个层, not 每1个层).",
+  "Measure words: 例 for cases and patients counted in a study (120例病例 is redundant: write 120例 or 120个病例), 名 for readers and pathologists, 张 for slides and images, 个 for classes, labels, bins and strata, 次 for draws, checks and repetitions.",
+  "Inequalities and directions exactly: at least N = 至少N or 不少于N; at most N = 至多N or 不超过N; more than N = 超过N or 大于N; fewer than N or below N = 少于N or 低于N; lower limit 下限, upper limit 上限; one-sided 单侧, two-sided 双侧. Never swap them.",
+  "Do not use 保证 or 确保 (guarantee, ensure) for a statistical result; say what the design achieves (达到, 满足). 'assurance' is 达成概率. No hedges (可能, 也许, 大概, 似乎) unless the English hedges; 'anticipated' is 预期 (预期灵敏度) and 'modelled as' is 按…建模.",
+  "Statistical style names never imply endorsement: FDA风格, CAP风格; the FDA and the CAP did not review or endorse SCOPE.",
+  "Eponyms, proper names, abbreviations and metric symbols stay in Latin letters: Wilson法, Clopper-Pearson区间, Bonferroni校正, Holm法, Bland-Altman法, Fisher z变换, Cohen κ, Harrell C指数, AUROC, MCC, F1, PPV. Author-year citations stay exactly (Riley 2019). A Chinese term may carry the English abbreviation in full-width parentheses where the source has it: 全切片图像（WSI）, 独立软件（SaMD）, 体外诊断（IVD）, 免疫组织化学（IHC）, 每变量事件数（EPV）. 'AI' stays AI (AI辅助, 仅AI); 'artificial intelligence' written out is 人工智能.",
+  "'validation' (the study phase) is 确认 and 'verification' is 验证 throughout, as in GB/T 19000-2016, the NMPA AI and software guidance (验证与确认) and ISO 15189 (CNAS-CL02): validation study 确认研究, external validation 外部确认, verification of an IVD 体外诊断验证. Never write 验证 for validation, so the two phases stay distinct. The machine-learning validation set is 调优集 (NMPA 2022), the test set 测试集, the training set 训练集, held-out 留出.",
+  "'precision' of an estimate (the width of its interval) is 精度; the classifier metric precision is 精确率 (阳性预测值 where the text means PPV); the metric accuracy is 准确率, 'diagnostic accuracy' is 诊断准确性. 'sensitivity' is 灵敏度 and 'specificity' 特异度 (NMPA IVD guidance), never 敏感性 or 特异性.",
+  "'bin' (a range of a continuous measurement: per-bin, binned, segmented) is 分段, never 区间, which is kept for intervals (置信区间, 不确定性区间, 规划区间); an ordinal 'level' (grade, category) is 等级, while 水平 stays for the significance and confidence level (显著性水平, 置信水平).",
+  "Pathology units, from the largest: case or accession 病例, part 部位标本 (one separately labelled, separately diagnosed specimen of a surgical case), tissue block 蜡块, slide 切片 (glass slide 玻璃切片), whole slide image 全切片图像（WSI）, image patch 图像块, tile 图块, object or structure 对象／结构, cell 细胞. Clinical pathology: Specimen 标本, Sample 样品, Aliquot 分装样品, Test / Assay / Analyte 检测／检测项目／分析物. The statistical sample is 样本 (样本量).",
+  "Sentence pieces: Chinese word order differs from English (modifiers before the noun, the verb after time and place phrases). When items with the same context are pieces of one sentence, or one piece is inserted into another (⟦0⟧), write each piece so that the joined Chinese sentence is grammatical, moving a word into the piece where Chinese needs it; an inserted piece is written as the phrase its slot needs.",
+  "Icons are not punctuation: a leading '! ' (warning mark), a leading '?' and a lone ? inside a code (<g4>?</g4>, the help and glossary icons) stay half-width and unchanged.",
+  "An &amp; that joins words in prose is the conjunction 'and': write 和 or 与 (or 、 in a list), not &amp;. Keep &amp; only inside a name or a formula (H&amp;E, Se &amp; Sp in a metric name).",
+  "English curly quotes (&ldquo; &rdquo;, “ ”) around Chinese words become Chinese “ ” directly against the characters; straight quotes ' and \" inside code, formulas and English examples stay as they are."
+ ],
+ "sources": [
+  {
+   "name": "国家药品监督管理局《药物临床试验的生物统计学指导原则》(2016年第93号通告)",
+   "url": "https://www.nmpa.gov.cn/directory/web/nmpa/images/MjAxNsTqtdo5M7rFzai45ri9vP4uZG9jeA==.docx",
+   "settled": "Downloaded and counted 2026-12-21: 样本量 (30 uses), 检验效能 (3) with its synonym 把握度 (6), 置信区间 (9; 可信区间 once), Ⅰ类错误 (10) and Ⅱ类错误率, 总Ⅰ类错误, 原假设 / 备择假设, 双侧 / 单侧, 非劣效界值, 优效, 等效, 多重性, 脱落, 主要指标 / 主要终点, 协变量, 分层, 亚组, 期中分析, 偏倚, 以事件发生时间为主要疗效指标 (time-to-event)."
+  },
+  {
+   "name": "国家药监局器审中心《人工智能医疗器械注册审查指导原则》(2022年第8号通告), full text as reposted by CIRS",
+   "url": "https://www.cirs-group.com/cn/md/gjyjjqszxgyfbrgznylqxzcsczdyzdtg-2022nd8h",
+   "settled": "训练集 / 调优集 / 测试集 (the ML validation set is 调优集, so 验证集 is avoided), 验证与确认 (software verification and validation; 软件确认 = 认定软件满足用户需求和预期目的), 金标准或参考标准, 数据扩增, 迁移学习, 独立软件, 泛化能力, 标注, 辅助决策."
+  },
+  {
+   "name": "国家药监局器审中心《深度学习辅助决策医疗器械软件审评要点》(2019)",
+   "url": "https://qx-files.yaozh.com/ssqxfj/gyfbshdxxfzhjc201907.doc",
+   "settled": "ROC曲线 / AUC as the main measures, 组内相关系数 (ICC), Kappa系数, 留出法 and 交叉验证法 (held-out, cross-validation), 训练集 / 调优集 / 测试集."
+  },
+  {
+   "name": "国家药品监督管理局《体外诊断试剂临床试验技术指导原则》(2021年第72号通告)",
+   "url": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1632727701591097002.docx",
+   "settled": "临床灵敏度 / 临床特异度 (灵敏度 10, 特异度 11 uses; 敏感性 and 特异性 0), 阳性符合率 / 阴性符合率, 临床参考标准 (14), Kappa, 置信区间, 样本量 formula with 显著性水平 and 把握度, Bland-Altman, 偏倚, 受试者工作特征 (ROC) 曲线, 剔除, 脱落."
+  },
+  {
+   "name": "姚建国. 数字病理学与人工智能. 四川大学学报(医学版) 2021;52(2):156-161. doi:10.12182/20210360101",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10408928/",
+   "settled": "全切片图像（whole slide image，WSI）, 数字病理学, 计算病理学, 玻璃切片, 扫描仪, 免疫组织化学 / 免疫组化."
+  },
+  {
+   "name": "多阅片者多病例设计在人工智能辅助阅片影像诊断试验评价中的应用. 海军军医大学学报 2025",
+   "url": "https://xuebao.smmu.edu.cn/ajsmmu/article/abstract/20250411",
+   "settled": "多阅片者多病例 (MRMC), 阅片医师, AI辅助阅片 versus 医师独立阅片, Obuchowski-Rockette 法, AUC, 灵敏度, 特异度."
+  },
+  {
+   "name": "GB/T 15834-2011《标点符号用法》; GB/T 15835-2011《出版物上数字用法》",
+   "url": "https://openstd.samr.gov.cn/bzgk/gb/",
+   "settled": "Full-width Chinese punctuation; Arabic digits for counts and measurements in scientific text, Chinese numerals in fixed expressions."
+  },
+  {
+   "name": "GB/T 19000-2016 / ISO 9000:2015《质量管理体系 基础和术语》3.8.12 验证, 3.8.13 确认; CNAS-CL02 (ISO 15189) 检验程序的验证与确认",
+   "url": "https://openstd.samr.gov.cn/bzgk/gb/",
+   "settled": "verification = 验证, validation = 确认 (also the NMPA software and AI guidance above)."
+  },
+  {
+   "name": "保形预测 (conformal prediction) in Chinese machine-learning teaching material and translated medical-imaging papers",
+   "url": "https://yanxiaodong128.github.io/第六章 保形预测.pdf",
+   "settled": "保形预测 (split / jackknife 保形预测, prediction sets); 共形预测 is the less common variant."
+  },
+  {
+   "name": "全国科学技术名词审定委员会 术语在线 (CNCTST, termonline.cn)",
+   "url": "https://www.termonline.cn",
+   "settled": "Not queried: its search API answers only to a signed-in session (2026-12-21). The statistics headwords used here (置信区间, 显著性水平, 原假设, 备择假设, 标准误, 自由度, 均方, 裂区设计) are the standard ones of Chinese statistics teaching; a reviewer with access should confirm them there."
+  }
+ ],
+ "resources": {
+  "offer": "本页面也提供简体中文版本。",
+  "go": "以简体中文查看",
+  "no": "不用了，谢谢",
+  "pctUnitWords": [
+   "百分点",
+   "个百分点"
+  ],
+  "labels": {
+   "95% UI": "95%UI",
+   "95% CI": "95%CI"
+  }
+ },
+ "expert_flags": [
+  "validation = 确认 / verification = 验证 (GB/T 19000, NMPA V&V, CNAS-CL02). Prediction-model literature writes 外部验证 for external validation; a pathologist or biostatistician reviewer should confirm that 确认 reads naturally for the SCOPE phase 'Validation'.",
+  "part = 部位标本: no settled Chinese count noun for the US anatomic-pathology 'part'; Chinese reports list 送检标本 by site. Pathologist to confirm (alternative: 标本部位).",
+  "assurance = 达成概率 (avoids 保证, 'guarantee'); Bayesian 'assurance' has no settled Chinese term. Biostatistician to confirm.",
+  "95%UI: GBD papers in Chinese write 95%不确定性区间（UI）and 95%UI; modelled on 95%CI as 中华医学会 journals print it (no space).",
+  "concurrent read = 同步阅片, and reader = 阅片者: radiology usage, also used in pathology (病理阅片). Pathologist to confirm.",
+  "floor = 最低要求, claim = 声称, Software as a Medical Device = 独立软件 (NMPA), foundation model = 基础模型 (also 基座模型), conformal prediction = 保形预测 (also 共形预测), average run length = 平均运行长度 (also 平均链长): to confirm.",
+  "Register of the methods paragraph: the register set 'methods' below (formal written, no 您, 请 or 我们), as Chinese papers and protocols write."
+ ],
+ "registers": {
+  "methods": {
+   "style": [
+    "Register: the formal written style of Chinese research papers and protocols (书面语, 论文体), because researchers paste this paragraph into a paper or a protocol. Impersonal sentences: no 您, no 你, no 请, no 我们 or 我; the English 'we' becomes no subject or 本研究. No conversational particles (吧, 呢, 啊).",
+    "Instructions to the reader inside this paragraph (correct the inputs, recalculate, add parts, enter a higher power) are written as 应… or 需…, never 请….",
+    "Keep the tense meaning of the English with Chinese means: what was done (was determined = 确定为, were pooled = 合并, was sized = 按…估算样本量), what holds (is = 为, uses = 采用, gives = 得到).",
+    "A piece that the program joins with the next one ends where Chinese needs it to continue (…，…；), and a piece that ends a sentence ends in 。.",
+    "Everything else in the Style section still applies: terminology, numbers, codes, punctuation, half-width symbols, and no em-dash."
+   ],
+   "forbid": "您|你|我们|(?<![申邀提])请(?!求)|吧|呢"
+  }
+ }
+}

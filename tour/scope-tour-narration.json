@@ -20,7 +20,7 @@
     "voice_direction": "Warm, welcoming, professional and quietly excited; a knowledgeable colleague showing a tool they are proud of. Medium pace, natural pauses, no hype.",
     "audio_tags": {
       "[warmly]": "Opening line only (stop 1).",
-      "[excited]": "Closing line only (stop 50).",
+      "[excited]": "Closing line only (stop 51).",
       "rule": "Use tags sparingly; everything else is untagged so the delivery stays even and professional."
     },
     "pauses": [
@@ -78,7 +78,7 @@
   ],
   "rebuild": {
     "script": "rebuild-audio.py (needs Python 3 and ffmpeg)",
-    "usage": "python3 rebuild-audio.py scope-tour-narration.json <folder with the 50 numbered clips> scope-tour.json <output folder> [--export-clips <folder>]",
+    "usage": "python3 rebuild-audio.py scope-tour-narration.json <folder with the 51 numbered clips> scope-tour.json <output folder> [--export-clips <folder>]",
     "what_it_does": [
       "Trims leading/trailing silence from each clip (silenceremove, RMS, -45 dB, keeps ~60–80 ms of breath).",
       "Joins the clips in order with 0.12 s of silence before and 0.40 s after each one, mono 44.1 kHz.",
@@ -731,15 +731,28 @@
     },
     {
       "n": 50,
+      "id": "language",
+      "file": "50-language.mp3",
+      "onScreenTitle": "Choose your language",
+      "text": "You can also switch languages, right up here.",
+      "generatedSeconds": 3.12,
+      "segmentInTourAudio": [
+        272.707,
+        275.669
+      ],
+      "trimmedSeconds": 2.962
+    },
+    {
+      "n": 51,
       "id": "finish",
-      "file": "50-finish.mp3",
+      "file": "51-finish.mp3",
       "onScreenTitle": "You're all set!",
       "text": "[excited] That's the tour! Replay it any time with Show me. Now pick a preset, and explore!",
       "generatedSeconds": 5.92,
       "trimmedSeconds": 5.71,
       "segmentInTourAudio": [
-        272.707,
-        278.417
+        276.189,
+        281.899
       ]
     }
   ],
@@ -773,6 +786,12 @@
       "clip": 49,
       "id": "addToAi",
       "what": "New stop 49, \"Add to my AI assistant\" (the #addToAiBtn button at the top of the page and its panel, #729). Narration: \"One more thing: add SCOPE to your AI assistant, like Claude or ChatGPT, so its numbers come straight from this calculator.\" Generated with the same voice and model; take A of two. The closing stop is now 50 (file 50-finish.mp3, audio unchanged) and starts later by the length of the new clip plus its pauses."
+    },
+    {
+      "date": "2026-12-20",
+      "clip": 50,
+      "id": "language",
+      "what": "New stop 50, \"Choose your language\" (the language button #langBtn at the top of the page and its panel #langPanel, owner's decision D5 for 93.40). Narration: \"You can also switch languages, right up here.\" Generated with the same voice and model (eleven_v4, voice lxYfHSkYm1EzQzGhdbfc, mp3_44100_128, model defaults) through the API. The closing stop is now 51 (file 51-finish.mp3, audio unchanged) and starts later by the length of the new clip plus its pauses. The stop is skipped on a page that shows no language button."
     }
   ]
 }

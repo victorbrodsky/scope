@@ -1,0 +1,218 @@
+[
+  {
+    "en": "class",
+    "ctx": "js _i18n_methodsRowNoun",
+    "ja": "クラス",
+    "es": "clase",
+    "fr": "classe",
+    "it": "classe"
+  },
+  {
+    "en": "label",
+    "ctx": "js _i18n_methodsRowNoun",
+    "ja": "ラベル",
+    "es": "etiqueta",
+    "fr": "étiquette",
+    "it": "etichetta"
+  },
+  {
+    "en": "category",
+    "ctx": "js _i18n_methodsRowNoun",
+    "ja": "カテゴリ",
+    "es": "categoría",
+    "fr": "catégorie",
+    "it": "categoria"
+  },
+  {
+    "en": "bin",
+    "ctx": "js _i18n_methodsRowNoun",
+    "ja": "ビン",
+    "es": "intervalo",
+    "fr": "tranche",
+    "it": "fascia"
+  },
+  {
+    "en": "stratum",
+    "ctx": "js _i18n_methodsRowNoun",
+    "ja": "層",
+    "es": "estrato",
+    "fr": "strate",
+    "it": "strato"
+  },
+  {
+    "en": "cases",
+    "ctx": "js _i18n_methodsCountNoun",
+    "ja": "症例",
+    "es": "casos",
+    "fr": "cas",
+    "it": "casi"
+  },
+  {
+    "en": "patients",
+    "ctx": "js _i18n_methodsCountNoun",
+    "ja": "患者",
+    "es": "pacientes",
+    "fr": "patients",
+    "it": "pazienti"
+  },
+  {
+    "en": "natural",
+    "ctx": "js _i18n_methodsSamplingName",
+    "ja": "自然",
+    "es": "natural",
+    "fr": "naturel",
+    "it": "naturale"
+  },
+  {
+    "en": "enriched",
+    "ctx": "js _i18n_methodsSamplingName",
+    "ja": "濃縮",
+    "es": "enriquecido",
+    "fr": "enrichi",
+    "it": "arricchito"
+  },
+  {
+    "en": "the specified",
+    "ctx": "js _i18n_methodsSamplingName",
+    "ja": "指定した",
+    "es": "especificado",
+    "fr": "spécifié",
+    "it": "specificato"
+  },
+  {
+    "en": "⟦0⟧ and ⟦1⟧",
+    "ctx": "js _i18n_methodsList",
+    "ja": "⟦0⟧、および⟦1⟧",
+    "es": "⟦0⟧ y ⟦1⟧",
+    "fr": "⟦0⟧ et ⟦1⟧",
+    "it": "⟦0⟧ e ⟦1⟧"
+  },
+  {
+    "en": "⟦0⟧, and ⟦1⟧",
+    "ctx": "js _i18n_methodsList",
+    "ja": "⟦0⟧、および⟦1⟧",
+    "es": "⟦0⟧ y ⟦1⟧",
+    "fr": "⟦0⟧ et ⟦1⟧",
+    "it": "⟦0⟧ e ⟦1⟧"
+  },
+  {
+    "en": ", because ⟦0⟧",
+    "ctx": "js _i18n_methodsReasonClause",
+    "ja": "（理由：⟦0⟧）",
+    "es": ", porque ⟦0⟧",
+    "fr": ", car ⟦0⟧",
+    "it": ", poiché ⟦0⟧"
+  },
+  {
+    "en": "To validate ⟦0⟧, an autonomous ⟦1⟧, against ⟦2⟧, we sized the study as follows. ",
+    "ctx": "js _v9231_modePreamble",
+    "ja": "⟦2⟧を基準として、自律的に⟦1⟧を行う⟦0⟧をバリデーションするため、研究のサンプルサイズを以下のとおり設定した。",
+    "es": "Para validar ⟦0⟧, que realiza ⟦1⟧ de forma autónoma, usando ⟦2⟧, dimensionamos el estudio como se indica a continuación. ",
+    "fr": "Pour valider ⟦0⟧ pour la tâche autonome « ⟦1⟧ », avec ⟦2⟧ comme référence, nous avons dimensionné l’étude comme suit. ",
+    "it": "Per validare ⟦0⟧ nell’attività autonoma «⟦1⟧», usando ⟦2⟧, abbiamo dimensionato lo studio come segue. "
+  },
+  {
+    "en": "To verify ⟦0⟧, an autonomous ⟦1⟧, against ⟦2⟧, we sized the study as follows. ",
+    "ctx": "js _v9231_modePreamble",
+    "ja": "⟦2⟧を基準として、自律的に⟦1⟧を行う⟦0⟧を検証するため、研究のサンプルサイズを以下のとおり設定した。",
+    "es": "Para verificar ⟦0⟧, que realiza ⟦1⟧ de forma autónoma, usando ⟦2⟧, dimensionamos el estudio como se indica a continuación. ",
+    "fr": "Pour vérifier ⟦0⟧ pour la tâche autonome « ⟦1⟧ », avec ⟦2⟧ comme référence, nous avons dimensionné l’étude comme suit. ",
+    "it": "Per verificare ⟦0⟧ nell’attività autonoma «⟦1⟧», usando ⟦2⟧, abbiamo dimensionato lo studio come segue. "
+  },
+  {
+    "en": "To evaluate ⟦0⟧, an autonomous ⟦1⟧, against ⟦2⟧, we sized the study as follows. ",
+    "ctx": "js _v9231_modePreamble",
+    "ja": "⟦2⟧を基準として、自律的に⟦1⟧を行う⟦0⟧を評価するため、研究のサンプルサイズを以下のとおり設定した。",
+    "es": "Para evaluar ⟦0⟧, que realiza ⟦1⟧ de forma autónoma, usando ⟦2⟧, dimensionamos el estudio como se indica a continuación. ",
+    "fr": "Pour évaluer ⟦0⟧ pour la tâche autonome « ⟦1⟧ », avec ⟦2⟧ comme référence, nous avons dimensionné l’étude comme suit. ",
+    "it": "Per valutare ⟦0⟧ nell’attività autonoma «⟦1⟧», usando ⟦2⟧, abbiamo dimensionato lo studio come segue. "
+  },
+  {
+    "en": " Under ⟦0⟧ sampling, this yields a ⟦1⟧ of ⟦2⟧",
+    "ctx": "js _v9231_resultLine",
+    "ja": " ⟦0⟧サンプリングで得られる⟦1⟧は⟦2⟧である",
+    "es": " Con el muestreo ⟦0⟧, se obtiene lo siguiente: ⟦1⟧ de ⟦2⟧",
+    "fr": " Avec l’échantillonnage ⟦0⟧, le résultat est le suivant : ⟦1⟧ de ⟦2⟧",
+    "it": " Con il campionamento ⟦0⟧, il risultato è il seguente: ⟦1⟧ di ⟦2⟧"
+  },
+  {
+    "en": " This yields a ⟦0⟧ of ⟦1⟧",
+    "ctx": "js _v9231_resultLine",
+    "ja": " 得られる⟦0⟧は⟦1⟧である",
+    "es": " Se obtiene lo siguiente: ⟦0⟧ de ⟦1⟧",
+    "fr": " Le résultat est le suivant : ⟦0⟧ de ⟦1⟧",
+    "it": " Il risultato è il seguente: ⟦0⟧ di ⟦1⟧"
+  },
+  {
+    "en": "{N, plural, one {⟦0⟧ object} other {⟦0⟧ objects}}",
+    "ctx": "js plural _i18n_methodsCount",
+    "ja": "{N, plural, other {⟦0⟧個の構造物}}",
+    "es": "{N, plural, one {⟦0⟧ objeto} many {⟦0⟧ objetos} other {⟦0⟧ objetos}}",
+    "fr": "{N, plural, one {⟦0⟧ objet} many {⟦0⟧ objets} other {⟦0⟧ objets}}",
+    "it": "{N, plural, one {⟦0⟧ oggetto} many {⟦0⟧ oggetti} other {⟦0⟧ oggetti}}"
+  },
+  {
+    "en": "{N, plural, one {⟦0⟧ cell} other {⟦0⟧ cells}}",
+    "ctx": "js plural _i18n_methodsCount",
+    "ja": "{N, plural, other {⟦0⟧個の細胞}}",
+    "es": "{N, plural, one {⟦0⟧ célula} many {⟦0⟧ células} other {⟦0⟧ células}}",
+    "fr": "{N, plural, one {⟦0⟧ cellule} many {⟦0⟧ cellules} other {⟦0⟧ cellules}}",
+    "it": "{N, plural, one {⟦0⟧ cellula} many {⟦0⟧ cellule} other {⟦0⟧ cellule}}"
+  },
+  {
+    "en": "{N, plural, one {⟦0⟧ image patch} other {⟦0⟧ image patches}}",
+    "ctx": "js plural _i18n_methodsCount",
+    "ja": "{N, plural, other {⟦0⟧個の画像パッチ}}",
+    "es": "{N, plural, one {⟦0⟧ parche de imagen} many {⟦0⟧ parches de imagen} other {⟦0⟧ parches de imagen}}",
+    "fr": "{N, plural, one {⟦0⟧ patch d’image} many {⟦0⟧ patchs d’image} other {⟦0⟧ patchs d’image}}",
+    "it": "{N, plural, one {⟦0⟧ patch di immagine} many {⟦0⟧ patch di immagine} other {⟦0⟧ patch di immagine}}"
+  },
+  {
+    "en": "{N, plural, one {⟦0⟧ whole slide image} other {⟦0⟧ whole slide images}}",
+    "ctx": "js plural _i18n_methodsCount",
+    "ja": "{N, plural, other {⟦0⟧枚のホールスライド画像}}",
+    "es": "{N, plural, one {⟦0⟧ imagen de portaobjetos completo} many {⟦0⟧ imágenes de portaobjetos completo} other {⟦0⟧ imágenes de portaobjetos completo}}",
+    "fr": "{N, plural, one {⟦0⟧ image de lame entière} many {⟦0⟧ images de lame entière} other {⟦0⟧ images de lame entière}}",
+    "it": "{N, plural, one {⟦0⟧ immagine dell’intero vetrino} many {⟦0⟧ immagini dell’intero vetrino} other {⟦0⟧ immagini dell’intero vetrino}}"
+  },
+  {
+    "en": "{N, plural, one {⟦0⟧ slide} other {⟦0⟧ slides}}",
+    "ctx": "js plural _i18n_methodsCount",
+    "ja": "{N, plural, other {⟦0⟧枚のスライド}}",
+    "es": "{N, plural, one {⟦0⟧ portaobjetos} many {⟦0⟧ portaobjetos} other {⟦0⟧ portaobjetos}}",
+    "fr": "{N, plural, one {⟦0⟧ lame} many {⟦0⟧ lames} other {⟦0⟧ lames}}",
+    "it": "{N, plural, one {⟦0⟧ vetrino} many {⟦0⟧ vetrini} other {⟦0⟧ vetrini}}"
+  },
+  {
+    "en": "{N, plural, one {⟦0⟧ tissue block} other {⟦0⟧ tissue blocks}}",
+    "ctx": "js plural _i18n_methodsCount",
+    "ja": "{N, plural, other {⟦0⟧個の組織ブロック}}",
+    "es": "{N, plural, one {⟦0⟧ bloque de tejido} many {⟦0⟧ bloques de tejido} other {⟦0⟧ bloques de tejido}}",
+    "fr": "{N, plural, one {⟦0⟧ bloc de tissu} many {⟦0⟧ blocs de tissu} other {⟦0⟧ blocs de tissu}}",
+    "it": "{N, plural, one {⟦0⟧ blocchetto di tessuto} many {⟦0⟧ blocchetti di tessuto} other {⟦0⟧ blocchetti di tessuto}}"
+  },
+  {
+    "ctx": "js _v9231_adjustments",
+    "en": "Their confidence limits combine the Wilson limits of ⟦0⟧ by the method of variance estimates recovery (MOVER; Zou & Donner 2008; Zou, Huang & Zhang 2009), which is the Wilson interval when both error rates are 0 (Wilson 1927). ",
+    "ja": "これらの信頼限界は、⟦0⟧のWilson限界を分散推定値回復法（MOVER、Zou & Donner 2008、Zou, Huang & Zhang 2009）で組み合わせたものであり、両方の誤り率が0のときはWilson区間になる（Wilson 1927）。 ",
+    "es": "Sus límites de confianza combinan los límites de Wilson de ⟦0⟧ mediante el método de recuperación de estimaciones de varianza (MOVER; Zou & Donner 2008; Zou, Huang & Zhang 2009), que equivale al intervalo de Wilson cuando ambas tasas de error son 0 (Wilson 1927). ",
+    "fr": "Leurs limites de confiance combinent les limites de Wilson pour ⟦0⟧ par la méthode de récupération des estimations de variance (MOVER ; Zou & Donner 2008 ; Zou, Huang & Zhang 2009), qui se réduit à l'intervalle de Wilson lorsque les deux taux d'erreur valent 0 (Wilson 1927). ",
+    "it": "I loro limiti di confidenza combinano i limiti di Wilson per ⟦0⟧ con il metodo di recupero delle stime di varianza (MOVER; Zou & Donner 2008; Zou, Huang & Zhang 2009). Il risultato coincide con l'intervallo di Wilson quando entrambi i tassi di errore sono 0 (Wilson 1927). "
+  },
+  {
+    "en": "{N, plural, one {⟦0⟧ case} other {⟦0⟧ cases}}",
+    "ctx": "js plural _i18n_methodsCount",
+    "ja": "{N, plural, other {⟦0⟧例}}",
+    "es": "{N, plural, one {⟦0⟧ caso} many {⟦0⟧ casos} other {⟦0⟧ casos}}",
+    "fr": "{N, plural, one {⟦0⟧ cas} many {⟦0⟧ cas} other {⟦0⟧ cas}}",
+    "it": "{N, plural, one {⟦0⟧ caso} many {⟦0⟧ casi} other {⟦0⟧ casi}}"
+  },
+  {
+    "en": "{N, plural, one {⟦0⟧ patient} other {⟦0⟧ patients}}",
+    "ctx": "js plural _i18n_methodsCount",
+    "ja": "{N, plural, other {⟦0⟧人の患者}}",
+    "es": "{N, plural, one {⟦0⟧ paciente} many {⟦0⟧ pacientes} other {⟦0⟧ pacientes}}",
+    "fr": "{N, plural, one {⟦0⟧ patient} many {⟦0⟧ patients} other {⟦0⟧ patients}}",
+    "it": "{N, plural, one {⟦0⟧ paziente} many {⟦0⟧ pazienti} other {⟦0⟧ pazienti}}"
+  }
+]

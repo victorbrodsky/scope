@@ -1,0 +1,51 @@
+// Per-language typography, applied by the builders to each translation after it passes the validator, so that a reviewer's later fix
+// can never bring back a wrong space.
+// French (from the French lead's pass, typo-fr.mjs, tested on its pilot): the translator writes an ordinary space before ; : ! ? and
+// inside « »; French puts a narrow no-break space (U+202F) there, so a line never breaks before the sign. A leading ! or ? in the English
+// is an icon (a warning mark, a help button), not punctuation: no space before it. Codes, raw tags, entities and URLs are left alone.
+// Other languages: unchanged.
+const NN = ' ';
+const PROTECT = /(<\/?g\d+>|<x\d+\/>|⟦\d+⟧|<[a-zA-Z\/][^>]*>|&#?\w+;|https?:\/\/\S+)/g;
+function fr(tr, en) {
+  // English curly quotes (or their entities) become guillemets (the French lead found 12 such texts)
+  const parts = tr.replace(/&ldquo;/g, '“').replace(/&rdquo;/g, '”').split(PROTECT);
+  for (let i = 0; i < parts.length; i += 2) {
+    let t = parts[i];
+    t = t.replace(/“\s*/g, '«' + NN).replace(/\s*”/g, NN + '»');
+    t = t.replace(/(?<=\S)[  ]+(?=[;:!?»])/gu, NN);
+    t = t.replace(/«[  ]+/g, '«' + NN);
+    t = t.replace(/[  ]+»/g, NN + '»');
+    parts[i] = t;
+  }
+  let out = parts.join('');
+  out = out.replace(/(⟧|<\/g\d+>|<x\d+\/>)[  ]+([;:!?»])/g, '$1' + NN + '$2');
+  out = out.replace(/^[   ]*([;:])/, NN + '$1');
+  if (/^[!?]/.test(en)) out = out.replace(/^[   ]+(?=[!?])/, '');
+  return out;
+}
+// Right to left (scope-fix:rtl, #790: he now, ar later). The bidirectional algorithm places most mixed text correctly, with two exceptions
+// that a translation cannot avoid:
+//   - the name S.C.O.P.E. ends in a full stop, which the algorithm moves to the far side of the name when Hebrew text follows ("‏.S.C.O.P.E"):
+//     the name is isolated as a left-to-right run (U+2066 LEFT-TO-RIGHT ISOLATE ... U+2069 POP DIRECTIONAL ISOLATE), invisible in the page;
+//   - an arrow points a direction, and U+2190..U+21FF are not mirrored by the algorithm: "A → B" written in a right-to-left sentence shows B
+//     on the left of A, so the arrow must point left (←) to read "A to B"; the horizontal arrows of the prose are swapped (the formulas are
+//     MathML, never units here, and run left to right in their own islands).
+// Codes, raw tags, entities and URLs are left alone; a text the English writes without these is unchanged.
+const LRI = '\u2066', PDI = '\u2069';
+const ARROWS = { '\u2192': '\u2190', '\u2190': '\u2192', '\u21D2': '\u21D0', '\u21D0': '\u21D2', '\u27F6': '\u27F5', '\u27F5': '\u27F6' };
+const arrowsOf = (t) => (String(t).split(PROTECT).filter((x, i) => i % 2 === 0).join('').match(/[\u2192\u2190\u21D2\u21D0\u27F6\u27F5]/g) || []).join('');
+function rtl(tr, en) {
+  // the arrows are swapped only when the translation kept the English arrows as they are (a translator who already mirrored them is right)
+  const swap = arrowsOf(tr) !== '' && arrowsOf(tr) === arrowsOf(en);
+  const parts = tr.split(PROTECT);
+  for (let i = 0; i < parts.length; i += 2) {
+    parts[i] = parts[i].replace(/(?<!\u2066)S\.C\.O\.P\.E\.(?!\u2069)/g, LRI + 'S.C.O.P.E.' + PDI);
+    if (swap) parts[i] = parts[i].replace(/[\u2192\u2190\u21D2\u21D0\u27F6\u27F5]/g, (a) => ARROWS[a]);
+  }
+  return parts.join('');
+}
+const RULES = { fr, he: rtl, ar: rtl, fa: rtl };
+export function typography(lang, tr, en) {
+  const f = RULES[String(lang || '').split('-')[0]];
+  return f && typeof tr === 'string' ? f(tr, en || '') : tr;
+}

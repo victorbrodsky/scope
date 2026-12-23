@@ -1,0 +1,2553 @@
+{
+ "lang": "uk",
+ "status": "draft: researched with web sources (2026-12-21, uk language agent of 93.40); entries whose notes say 'review' await a native expert",
+ "keep": [
+  "S.C.O.P.E.",
+  "SCOPE",
+  "Sample, Cadence, and Offset Parameter Estimator",
+  "FDA",
+  "CAP",
+  "CLSI",
+  "EP12",
+  "EP15",
+  "EP09",
+  "MCP",
+  "AI-assistant names",
+  "AUROC",
+  "AUPRC",
+  "MCC",
+  "F1",
+  "Se",
+  "Sp",
+  "PPV",
+  "NPV",
+  "BA",
+  "DEFF",
+  "ICC",
+  "MRMC",
+  "OR",
+  "EPV",
+  "ARL",
+  "CUSUM",
+  "EWMA",
+  "WSI",
+  "TOST",
+  "Bonferroni",
+  "Holm",
+  "Benjamini-Hochberg (BH)",
+  "Benjamini-Yekutieli (BY)",
+  "Wilson",
+  "Clopper-Pearson",
+  "Bland-Altman",
+  "Obuchowski-Rockette",
+  "Hillis",
+  "author-year citations (Riley 2019, Lu 2016)",
+  "mathematical symbols and variable names (α, β, κ_w, n_TP, N, π_T, Δ_drift)",
+  "R and Python code",
+  "IVD",
+  "SaMD",
+  "IHC",
+  "PCCP",
+  "DeLong",
+  "Hanley-McNeil",
+  "Farrington-Manning",
+  "Kaplan-Meier",
+  "CNN",
+  "ImageNet",
+  "biomarker and disease abbreviations (ER, PR, HER2, Ki-67, PD-L1, EGFR, H-score, NSCLC, Gleason)",
+  "CSS class names, element ids and other identifiers",
+  "bibliographic references in reference lists (authors, titles, journal abbreviations such as Stat Med., Pharm Stat.)"
+ ],
+ "terms": [
+  [
+   "sample size",
+   "обсяг вибірки",
+   true
+  ],
+  [
+   "sample-size justification",
+   "обґрунтування обсягу вибірки",
+   true
+  ],
+  [
+   "power",
+   "потужність",
+   true
+  ],
+  [
+   "significance level",
+   "рівень значущості",
+   true
+  ],
+  [
+   "type I error",
+   "помилка першого роду",
+   false
+  ],
+  [
+   "type II error",
+   "помилка другого роду",
+   false
+  ],
+  [
+   "one-sided",
+   "однобічний",
+   true
+  ],
+  [
+   "two-sided",
+   "двобічний",
+   true
+  ],
+  [
+   "null hypothesis",
+   "нульова гіпотеза",
+   true
+  ],
+  [
+   "alternative hypothesis",
+   "альтернативна гіпотеза",
+   false
+  ],
+  [
+   "critical value",
+   "критичне значення",
+   false
+  ],
+  [
+   "standard deviation",
+   "стандартне відхилення",
+   true
+  ],
+  [
+   "standard error",
+   "стандартна похибка",
+   true
+  ],
+  [
+   "mean square",
+   "середній квадрат",
+   true
+  ],
+  [
+   "degrees of freedom",
+   "ступені вільності",
+   false
+  ],
+  [
+   "noncentral",
+   "нецентральний",
+   false
+  ],
+  [
+   "score test",
+   "критерій рахунку (score test)",
+   false
+  ],
+  [
+   "exact test",
+   "точний критерій",
+   false
+  ],
+  [
+   "large-sample",
+   "асимптотичний",
+   false
+  ],
+  [
+   "closed form",
+   "аналітична формула",
+   false
+  ],
+  [
+   "confidence interval",
+   "довірчий інтервал",
+   true
+  ],
+  [
+   "95% CI",
+   "95% ДІ",
+   false
+  ],
+  [
+   "confidence level",
+   "довірча ймовірність",
+   false
+  ],
+  [
+   "lower confidence limit",
+   "нижня довірча межа",
+   false
+  ],
+  [
+   "upper confidence limit",
+   "верхня довірча межа",
+   false
+  ],
+  [
+   "uncertainty interval",
+   "інтервал невизначеності",
+   true
+  ],
+  [
+   "95% UI",
+   "95% ІН",
+   true
+  ],
+  [
+   "planning interval",
+   "інтервал планування",
+   false
+  ],
+  [
+   "half-width",
+   "напівширина",
+   true
+  ],
+  [
+   "Monte-Carlo",
+   "Монте-Карло",
+   false
+  ],
+  [
+   "draw (Monte-Carlo)",
+   "реалізація",
+   false
+  ],
+  [
+   "prior distribution",
+   "апріорний розподіл",
+   false
+  ],
+  [
+   "assurance",
+   "ймовірність успіху",
+   true
+  ],
+  [
+   "success probability",
+   "ймовірність успіху",
+   false
+  ],
+  [
+   "non-inferiority",
+   "не менша ефективність",
+   true
+  ],
+  [
+   "non-inferiority margin",
+   "межа не меншої ефективності",
+   true
+  ],
+  [
+   "margin",
+   "межа",
+   false
+  ],
+  [
+   "superiority",
+   "перевага",
+   false
+  ],
+  [
+   "equivalence",
+   "еквівалентність",
+   false
+  ],
+  [
+   "two one-sided tests",
+   "два однобічні критерії (TOST)",
+   false
+  ],
+  [
+   "primary endpoint",
+   "первинна кінцева точка",
+   true
+  ],
+  [
+   "endpoint",
+   "кінцева точка",
+   false
+  ],
+  [
+   "co-primary endpoints",
+   "співпервинні кінцеві точки",
+   false
+  ],
+  [
+   "claim (performance claim)",
+   "твердження",
+   false
+  ],
+  [
+   "multiple testing",
+   "множинне тестування",
+   false
+  ],
+  [
+   "Multiple-testing correction",
+   "Поправка на множинне тестування",
+   false
+  ],
+  [
+   "multiplicity",
+   "множинність",
+   false
+  ],
+  [
+   "family-wise error rate",
+   "сімейна частота помилок (FWER)",
+   false
+  ],
+  [
+   "false discovery rate",
+   "частка хибних відкриттів (FDR)",
+   true
+  ],
+  [
+   "false-coverage rate",
+   "частка хибного покриття",
+   false
+  ],
+  [
+   "intersection-union test",
+   "критерій перетину-об'єднання",
+   false
+  ],
+  [
+   "step-up / step-down procedure",
+   "висхідна / низхідна процедура",
+   false
+  ],
+  [
+   "sensitivity",
+   "чутливість",
+   true
+  ],
+  [
+   "specificity",
+   "специфічність",
+   true
+  ],
+  [
+   "balanced accuracy",
+   "збалансована точність",
+   true
+  ],
+  [
+   "accuracy",
+   "точність",
+   false
+  ],
+  [
+   "diagnostic accuracy",
+   "діагностична точність",
+   false
+  ],
+  [
+   "precision (positive predictive value, precision-recall)",
+   "прецизійність",
+   false
+  ],
+  [
+   "precision (of an estimate)",
+   "точність оцінки",
+   false
+  ],
+  [
+   "recall",
+   "повнота",
+   false
+  ],
+  [
+   "precision-recall curve",
+   "крива прецизійності та повноти",
+   false
+  ],
+  [
+   "area under the precision-recall curve",
+   "площа під кривою прецизійності та повноти (AUPRC)",
+   false
+  ],
+  [
+   "F1 score",
+   "міра F1",
+   false
+  ],
+  [
+   "Matthews correlation coefficient",
+   "коефіцієнт кореляції Метьюза (MCC)",
+   false
+  ],
+  [
+   "positive predictive value",
+   "прогностична цінність позитивного результату",
+   true
+  ],
+  [
+   "negative predictive value",
+   "прогностична цінність негативного результату",
+   true
+  ],
+  [
+   "area under the ROC curve",
+   "площа під ROC-кривою",
+   true
+  ],
+  [
+   "weighted kappa",
+   "зважена каппа",
+   true
+  ],
+  [
+   "inter-rater",
+   "міжекспертний",
+   false
+  ],
+  [
+   "inter-observer agreement",
+   "міжекспертна узгодженість",
+   false
+  ],
+  [
+   "agreement",
+   "узгодженість",
+   false
+  ],
+  [
+   "limits of agreement",
+   "межі узгодженості",
+   false
+  ],
+  [
+   "mean absolute error",
+   "середня абсолютна похибка",
+   true
+  ],
+  [
+   "signed error",
+   "похибка зі знаком",
+   false
+  ],
+  [
+   "mean bias",
+   "середнє зміщення",
+   false
+  ],
+  [
+   "reference standard",
+   "референтний стандарт",
+   true
+  ],
+  [
+   "index test",
+   "досліджуваний тест",
+   false
+  ],
+  [
+   "imperfect reference",
+   "неідеальний референтний стандарт",
+   true
+  ],
+  [
+   "gold-standard reference",
+   "референтний стандарт «золотий стандарт»",
+   false
+  ],
+  [
+   "ground truth",
+   "еталонна розмітка",
+   false
+  ],
+  [
+   "prevalence",
+   "поширеність",
+   true
+  ],
+  [
+   "enriched sampling",
+   "збагачена вибірка",
+   true
+  ],
+  [
+   "natural sampling",
+   "природна вибірка",
+   true
+  ],
+  [
+   "sampling design",
+   "план вибірки",
+   false
+  ],
+  [
+   "case mix",
+   "структура випадків",
+   false
+  ],
+  [
+   "evaluable cases",
+   "придатні для оцінювання випадки",
+   true
+  ],
+  [
+   "non-evaluable",
+   "непридатний для оцінювання",
+   false
+  ],
+  [
+   "dropout",
+   "вибування",
+   false
+  ],
+  [
+   "cohort",
+   "когорта",
+   true
+  ],
+  [
+   "Total cohort",
+   "Загальна когорта",
+   true
+  ],
+  [
+   "per-class minimum",
+   "мінімум на клас",
+   true
+  ],
+  [
+   "collection target",
+   "ціль збору",
+   true
+  ],
+  [
+   "floor (minimum count)",
+   "нижня межа",
+   false
+  ],
+  [
+   "binding (the claim or row that sets the cohort)",
+   "визначальний",
+   false
+  ],
+  [
+   "Required (count)",
+   "Потрібно",
+   false
+  ],
+  [
+   "stratum",
+   "страта",
+   true
+  ],
+  [
+   "strata",
+   "страти",
+   true
+  ],
+  [
+   "bin",
+   "інтервал значень",
+   true
+  ],
+  [
+   "binned continuous",
+   "неперервний за інтервалами",
+   false
+  ],
+  [
+   "class",
+   "клас",
+   false
+  ],
+  [
+   "multi-label",
+   "багатоміткова",
+   true
+  ],
+  [
+   "single-label",
+   "одноміткова",
+   true
+  ],
+  [
+   "label (multi-label)",
+   "мітка",
+   false
+  ],
+  [
+   "ordinal",
+   "порядковий",
+   false
+  ],
+  [
+   "ordinal level",
+   "порядковий рівень",
+   false
+  ],
+  [
+   "prognostic",
+   "прогностичний",
+   false
+  ],
+  [
+   "design effect",
+   "ефект дизайну",
+   true
+  ],
+  [
+   "intraclass correlation",
+   "внутрішньокласова кореляція",
+   true
+  ],
+  [
+   "Study design",
+   "Дизайн дослідження",
+   true
+  ],
+  [
+   "Sampling design",
+   "План вибірки",
+   true
+  ],
+  [
+   "Input parameters",
+   "Вхідні параметри",
+   true
+  ],
+  [
+   "Uncertainty-interval configuration",
+   "Налаштування інтервалів невизначеності",
+   false
+  ],
+  [
+   "Results",
+   "Результати",
+   true
+  ],
+  [
+   "A note for patients",
+   "Примітка для пацієнтів",
+   false
+  ],
+  [
+   "Safety notice",
+   "Застереження щодо безпеки",
+   true
+  ],
+  [
+   "References",
+   "Література",
+   true
+  ],
+  [
+   "Statistical style",
+   "Статистичний стиль",
+   true
+  ],
+  [
+   "Testing route",
+   "Підхід перевірки гіпотез",
+   true
+  ],
+  [
+   "Estimation route",
+   "Підхід оцінювання",
+   true
+  ],
+  [
+   "CAP-style",
+   "стиль CAP",
+   true
+  ],
+  [
+   "FDA-style",
+   "стиль FDA",
+   true
+  ],
+  [
+   "Limited-sample scenario",
+   "Сценарій обмеженої вибірки",
+   true
+  ],
+  [
+   "Available sample budget",
+   "Доступний обсяг матеріалу",
+   true
+  ],
+  [
+   "Timing (initial, periodic, continuous)",
+   "Часова схема",
+   false
+  ],
+  [
+   "preset",
+   "шаблон",
+   true
+  ],
+  [
+   "glossary",
+   "глосарій",
+   true
+  ],
+  [
+   "share link",
+   "посилання для поширення",
+   true
+  ],
+  [
+   "Readability mode",
+   "режим Читабельність",
+   true
+  ],
+  [
+   "guided tour",
+   "ознайомлювальний тур",
+   false
+  ],
+  [
+   "trade-off slider",
+   "повзунок компромісу",
+   false
+  ],
+  [
+   "shortfall",
+   "нестача",
+   false
+  ],
+  [
+   "card (a Results tile)",
+   "картка",
+   false
+  ],
+  [
+   "figure of merit",
+   "показник якості",
+   false
+  ],
+  [
+   "value set",
+   "набір значень",
+   false
+  ],
+  [
+   "default (value)",
+   "значення за замовчуванням",
+   false
+  ],
+  [
+   "calculator (this tool)",
+   "калькулятор",
+   false
+  ],
+  [
+   "diagnostic unit",
+   "діагностична одиниця",
+   true
+  ],
+  [
+   "validation",
+   "валідація",
+   true
+  ],
+  [
+   "verification",
+   "верифікація",
+   true
+  ],
+  [
+   "monitoring",
+   "моніторинг",
+   true
+  ],
+  [
+   "ongoing performance monitoring",
+   "постійний моніторинг ефективності",
+   false
+  ],
+  [
+   "drift",
+   "дрейф",
+   true
+  ],
+  [
+   "control chart",
+   "контрольна карта",
+   true
+  ],
+  [
+   "average run length",
+   "середня довжина серії (ARL)",
+   false
+  ],
+  [
+   "false alarm",
+   "хибна тривога",
+   false
+  ],
+  [
+   "detection lag",
+   "затримка виявлення",
+   false
+  ],
+  [
+   "deployment",
+   "впровадження",
+   false
+  ],
+  [
+   "throughput",
+   "потік випадків",
+   false
+  ],
+  [
+   "re-test",
+   "повторне тестування",
+   false
+  ],
+  [
+   "training",
+   "навчання",
+   true
+  ],
+  [
+   "training set",
+   "тренувальний набір",
+   true
+  ],
+  [
+   "fine-tuning",
+   "тонке налаштування",
+   true
+  ],
+  [
+   "pretraining",
+   "попереднє навчання",
+   true
+  ],
+  [
+   "pre-trained model",
+   "попередньо навчена модель",
+   true
+  ],
+  [
+   "foundation model",
+   "базова модель",
+   false
+  ],
+  [
+   "transfer learning",
+   "навчання з перенесенням знань",
+   true
+  ],
+  [
+   "machine learning",
+   "машинне навчання",
+   true
+  ],
+  [
+   "deep learning",
+   "глибоке навчання",
+   true
+  ],
+  [
+   "convolutional neural network",
+   "згорткова нейронна мережа",
+   false
+  ],
+  [
+   "learning curve",
+   "крива навчання",
+   true
+  ],
+  [
+   "data augmentation",
+   "аугментація даних",
+   false
+  ],
+  [
+   "AI (artificial intelligence)",
+   "ШІ (штучний інтелект)",
+   false
+  ],
+  [
+   "Autonomous (mode)",
+   "Автономний",
+   false
+  ],
+  [
+   "Assistive (mode)",
+   "Допоміжний",
+   false
+  ],
+  [
+   "Hybrid (mode)",
+   "Гібридний",
+   false
+  ],
+  [
+   "arm",
+   "гілка",
+   false
+  ],
+  [
+   "concurrent read",
+   "одночасне прочитання",
+   false
+  ],
+  [
+   "reader study",
+   "дослідження з читачами",
+   true
+  ],
+  [
+   "reader",
+   "читач",
+   false
+  ],
+  [
+   "rater",
+   "експерт-оцінювач",
+   false
+  ],
+  [
+   "aided / unaided reading",
+   "читання з допомогою ШІ / без допомоги ШІ",
+   false
+  ],
+  [
+   "random readers / fixed readers",
+   "випадкові читачі / фіксовані читачі",
+   false
+  ],
+  [
+   "multi-reader multi-case",
+   "багато читачів, багато випадків (MRMC)",
+   false
+  ],
+  [
+   "fully crossed design",
+   "повністю перехресний дизайн",
+   false
+  ],
+  [
+   "split-plot design",
+   "дизайн з розщепленими ділянками (split-plot)",
+   false
+  ],
+  [
+   "paired split-plot",
+   "парний дизайн з розщепленими ділянками",
+   false
+  ],
+  [
+   "nested",
+   "вкладений",
+   false
+  ],
+  [
+   "selective prediction",
+   "селективне прогнозування",
+   true
+  ],
+  [
+   "coverage",
+   "покриття",
+   false
+  ],
+  [
+   "conformal prediction",
+   "конформне прогнозування",
+   true
+  ],
+  [
+   "unattainable",
+   "недосяжний",
+   false
+  ],
+  [
+   "integrated power",
+   "інтегрована потужність",
+   false
+  ],
+  [
+   "pathology (the specialty)",
+   "патоморфологія",
+   false
+  ],
+  [
+   "anatomic pathology",
+   "патологоанатомічна діагностика",
+   false
+  ],
+  [
+   "digital pathology",
+   "цифрова патологія",
+   true
+  ],
+  [
+   "pathologist",
+   "патологоанатом",
+   true
+  ],
+  [
+   "part (specimen)",
+   "зразок",
+   false
+  ],
+  [
+   "Specimen (clinical pathology)",
+   "первинна проба",
+   false
+  ],
+  [
+   "Sample (clinical pathology)",
+   "проба",
+   false
+  ],
+  [
+   "Aliquot",
+   "аліквота",
+   false
+  ],
+  [
+   "tissue block",
+   "парафіновий блок",
+   false
+  ],
+  [
+   "slide",
+   "скельце",
+   true
+  ],
+  [
+   "glass slide",
+   "предметне скельце",
+   false
+  ],
+  [
+   "whole-slide image",
+   "цифрове зображення цілого скельця",
+   true
+  ],
+  [
+   "tile",
+   "тайл",
+   false
+  ],
+  [
+   "patch",
+   "фрагмент зображення",
+   false
+  ],
+  [
+   "immunohistochemistry",
+   "імуногістохімія",
+   false
+  ],
+  [
+   "calibration",
+   "калібрування",
+   true
+  ],
+  [
+   "calibration slope",
+   "нахил калібрування",
+   true
+  ],
+  [
+   "calibration-in-the-large",
+   "загальне калібрування",
+   false
+  ],
+  [
+   "C-statistic",
+   "C-статистика",
+   true
+  ],
+  [
+   "concordance index (C-index)",
+   "індекс узгодженості (C-індекс)",
+   false
+  ],
+  [
+   "net benefit",
+   "чиста користь",
+   true
+  ],
+  [
+   "time-to-event",
+   "час до події",
+   true
+  ],
+  [
+   "time-dependent AUC",
+   "залежна від часу AUC",
+   false
+  ],
+  [
+   "censoring",
+   "цензурування",
+   true
+  ],
+  [
+   "follow-up",
+   "спостереження",
+   false
+  ],
+  [
+   "horizon",
+   "часовий горизонт",
+   false
+  ],
+  [
+   "events per variable",
+   "кількість подій на змінну",
+   true
+  ],
+  [
+   "event / non-event",
+   "подія / відсутність події",
+   false
+  ],
+  [
+   "observed/expected ratio",
+   "відношення спостережуваного до очікуваного",
+   false
+  ],
+  [
+   "hazard ratio",
+   "відношення ризиків",
+   false
+  ],
+  [
+   "net reclassification improvement",
+   "індекс чистої перекласифікації",
+   false
+  ],
+  [
+   "inverse probability weighting",
+   "зважування оберненою ймовірністю",
+   false
+  ],
+  [
+   "sequential probability ratio test",
+   "послідовний критерій відношення ймовірностей",
+   false
+  ],
+  [
+   "Software as a Medical Device",
+   "програмне забезпечення як медичний виріб (SaMD)",
+   false
+  ],
+  [
+   "In Vitro Diagnostic",
+   "медичний виріб для діагностики in vitro (IVD)",
+   false
+  ],
+  [
+   "package insert",
+   "інструкція із застосування",
+   false
+  ],
+  [
+   "regulatory submission",
+   "регуляторне подання",
+   false
+  ],
+  [
+   "percentage point",
+   "відсотковий пункт",
+   false
+  ],
+  [
+   "What it is. (glossary heading)",
+   "Що це.",
+   false
+  ],
+  [
+   "Read more: (glossary heading)",
+   "Докладніше:",
+   false
+  ],
+  [
+   "Why the default works. (glossary heading)",
+   "Чому це значення за замовчуванням.",
+   false
+  ],
+  [
+   "Why it must be included. (glossary heading)",
+   "Чому це слід враховувати.",
+   false
+  ],
+  [
+   "Where it applies. (glossary heading)",
+   "Де застосовується.",
+   false
+  ],
+  [
+   "Why it matters. (glossary heading)",
+   "Чому це важливо.",
+   false
+  ],
+  [
+   "How it is used. (glossary heading)",
+   "Як використовується.",
+   false
+  ],
+  [
+   "How to pick a value. (glossary heading)",
+   "Як обрати значення.",
+   false
+  ],
+  [
+   "Plain-language analogy. (glossary heading)",
+   "Проста аналогія.",
+   false
+  ],
+  [
+   "Plain-English explanation. (glossary heading)",
+   "Просте пояснення.",
+   false
+  ],
+  [
+   "Bottom line:",
+   "Підсумок:",
+   false
+  ],
+  [
+   "plan (the user's set of inputs)",
+   "план",
+   false
+  ]
+ ],
+ "style": [
+  "Ukrainian (Ukraine), the standard language of the 2019 orthography (Український правопис). Formal register: address the reader with the plural-polite forms (ви, ваш, the imperative 'оберіть', 'введіть', 'натисніть'), in lowercase inside running text as Ukrainian software and government services write it; never the familiar 'ти'. Buttons and menu actions use the infinitive ('Завантажити', 'Скинути', 'Копіювати методи'); labels, titles and options use noun phrases ('Дизайн дослідження', 'Загальна когорта').",
+  "Write natural Ukrainian, never a Russian calque. Use: 'брати участь' (not 'приймати участь'), 'протягом' (not 'на протязі'), 'є' or 'становить' (not 'являється', 'являє собою'), 'наступний' (not 'слідуючий'), 'збігатися' (not 'співпадати'), 'як' (not 'у якості'), 'залежно від' (not 'в залежності від'), 'за потреби' (not 'при необхідності'), 'правильний' (not 'вірний'), 'вважати' (not 'рахувати' in that sense), 'цей' (not 'даний'), 'завдання' (not 'задача'), 'мета' (not 'ціль', except 'ціль збору'), 'висновок' (not 'заключення'), 'наведений' (not 'приведений'), 'дотримуватися' (not 'слідувати'), 'захід' (not 'міроприємство'), 'будь-який' (not 'любий'), 'за замовчуванням' (not 'по замовчуванню'), 'відсоток' and 'частка'. Prefer 'оцінювання' for the process and 'оцінка' for a statistical estimate.",
+  "Keep the tone and reading level of the English: plain, direct sentences of about the same length; no bureaucratic chains of nouns in the genitive.",
+  "Numbers stay exactly as in the English: decimal point and comma grouping (0.95, 1,775, 0.0001), and the percent sign attached (95%, 5%). Never write 0,95, 1 775 or 95 %: the page's inputs parse this format, the program prints its own numbers the same way, a later pass converts the grouping, and a validator rejects any change of a number.",
+  "No em-dash and no spaced en-dash as sentence punctuation (Ukrainian often writes 'X — це Y': write 'X є Y', 'X: це Y', or rephrase); use a comma, colon, semicolon, parentheses or a new sentence. Keep a hyphen or a dash only where the English has one in a name, a compound or a range.",
+  "Quotation marks in prose are Ukrainian « » (inner „ “); keep straight quotes only where they delimit code, a regular expression, an attribute value or a URL. The apostrophe in Ukrainian words is the straight apostrophe ' (об'єкт, пам'ять), as in the page's own text.",
+  "Sentence case for titles, labels and options (only the first word and proper names capitalized). Names of languages, months and weekdays are lowercase.",
+  "Never write 'гарантувати', 'гарантія' or 'гарантовано' for a statistical result or a design property; say what the design does. Avoid hedge words ('припускається', 'нібито', 'імовірно' as a hedge): write 'очікуваний', 'запланований' or 'змодельований як'.",
+  "Statistical style names never imply endorsement: «стиль FDA», «стиль CAP» are the names of the routes, not of a body that reviewed SCOPE.",
+  "Keep English abbreviations used as symbols or names exactly (PPV, NPV, IVD, SaMD, IHC, ER, PR, HER2, NSCLC, WSI, AUROC, AUPRC, MCC, MRMC, EPV, DEFF); where the English spells a term out, use the Ukrainian term. 'AI' is 'ШІ' (штучний інтелект), masculine ('ШІ визначив', 'режим, у якому ШІ ...'); keep 'AI' only inside a product name, code or a quoted English title.",
+  "A 'part' is the specimen part of anatomic pathology (one container of a case with its own diagnosis): 'зразок' (зразок біологічного матеріалу), plural 'зразки'; the statistical sample of a study is always 'вибірка' and 'sample size' is 'обсяг вибірки'. A 'slide' is 'скельце' (plural 'скельця', genitive plural 'скелець'; 'гістологічне скельце' in a definition or where the kind matters), a 'tissue block' 'парафіновий блок', a 'case' 'випадок'. In the Diagnostic unit menu of clinical pathology: Specimen = 'первинна проба', Sample = 'проба', Aliquot = 'аліквота'.",
+  "A 'bin' is a range of a continuous output's values: 'інтервал значень' (or 'інтервал' once named; never 'клас', which is a diagnostic class). A 'floor' is a minimum count set by a guideline or the user ('нижня межа'); the 'per-class minimum' is the computed requirement ('мінімум на клас'). Keep the two distinct.",
+  "The modes are 'Автономний', 'Допоміжний', 'Гібридний' (режим), agreeing with the noun they qualify ('автономна гілка', 'допоміжна гілка'). 'Aided' and 'unaided' reading: 'читання з допомогою ШІ' and 'читання без допомоги ШІ'. A reader study is 'дослідження з читачами' (MRMC); a reader is 'читач' (the pathologist who reads the slides).",
+  "A 'claim' (what a study is planned to support: 'the Se claim') is 'твердження' ('твердження щодо чутливості'); 'assurance' (the probability that a planned study meets its goal) is 'ймовірність успіху'; a Monte-Carlo '95% assurance that the level is not exceeded' is 'з упевненістю 95%, що рівень не перевищено'.",
+  "Ukrainian changes the noun with the number. In a plural message write every category the request asks for (one: 1, 21, 31 ... 'випадок'; few: 2-4, 22-24 'випадки'; many: 0, 5-20, 25-30 'випадків'; other: fractions '1.5 випадку'). Outside plural messages, a count the program inserts before a noun ('⟦0⟧ cases') must read correctly for any number: put the noun first with a colon ('випадків: ⟦0⟧', 'кількість випадків: ⟦0⟧') unless the sentence fixes the number.",
+  "Where the program inserts a word through ⟦n⟧ (class, label, stratum, bin), prefer wording that needs no case, gender or number agreement with it (for example 'для класу ⟦0⟧' or a colon).",
+  "Euphony (милозвучність): alternate у/в, і/й, з/із/зі as the 2019 orthography prescribes (у випадку, в оцінці; з вибірки, із страт, зі стовпця).",
+  "Abbreviations: 'e.g.' is 'напр.', 'i.e.' is 'тобто', 'etc.' is 'тощо', 'vs' stays 'vs' or 'проти'. Do not translate units, symbols or citations.",
+  "Bibliographic references in reference lists (authors, titles, journal names such as Stat Med.) stay exactly as in the source; author-year citations (Riley 2019) stay as they are.",
+  "In prose, write 'та' or 'і' for an English '&' or '&amp;'; keep '&' in author citations and names (Rogan & Gladen 1978).",
+  "A leading ! or ? in the English (a warning mark, a help button) and a lone ? inside a code (<g4>?</g4>) are icons, not punctuation: keep them exactly where they are."
+ ],
+ "sources": [
+  {
+   "id": "DSTU10017",
+   "title": "ДСТУ ISO/TR 10017:2005 Настанови щодо застосування статистичних методів згідно з ISO 9001:2000 (national standard of Ukraine, text)",
+   "url": "https://dnaop.com/html/62340_3.html",
+   "settled": "'обсяг вибірки' (визначити потрібний обсяг вибірки), 'перевіряння гіпотез', 'довірча ймовірність', 'довірчі межі', 'стандартне відхилення', 'похибка', 'регресійний аналіз', 'вибіркові методи', 'контрольні карти' (pages _3, _5, _6)."
+  },
+  {
+   "id": "DSTU3534",
+   "title": "ДСТУ ISO 3534-1:2008 Статистика. Словник термінів і познак. Частина 1. Загальні статистичні терміни та терміни теорії ймовірностей (ISO 3534-1:2006, IDT)",
+   "url": "https://online.budstandart.com/ua/catalog/doc-page.html?id_doc=29186",
+   "settled": "The Ukrainian national vocabulary of statistics (identical to ISO 3534-1:2006): the source of the general terms 'вибірка', 'обсяг вибірки', 'оцінка', 'стандартне відхилення', 'довірчий інтервал', 'рівень значущості', 'нульова гіпотеза', 'потужність критерію', 'критичне значення'. Its full text is behind the publisher's access control (403 to the automated fetch): the entries were not quoted from it; check them against the official edition (doubtful entries are marked)."
+  },
+  {
+   "id": "MINTSYFRA",
+   "title": "Мінцифри України, Експертно-консультаційний комітет з питань розвитку сфери ШІ: Словник основних термінів у сфері штучного інтелекту (оновлена редакція, 2026)",
+   "url": "https://storage.thedigital.gov.ua/files/2/d2/9a599f3249bc1b1fb0597df31b9a3d2d.pdf",
+   "settled": "'ШІ', 'машинне навчання', 'глибоке навчання (іноді вживають глибинне навчання)', 'базова модель' (foundation model), 'тонке налаштування' (fine-tuning), 'навчання з перенесенням знань' (transfer learning), 'попередньо навчені моделі', 'тренувальні дані', 'валідаційні дані', 'тестові дані', 'дрейф моделі', 'аугментація даних', 'розмітка даних', 'повнота (чутливість)', 'точність (прецизійність)' for precision, 'точність' for accuracy, 'міра F1', 'істинно позитивне', 'хибно позитивне'."
+  },
+  {
+   "id": "MOZPATH",
+   "title": "МОЗ України, проєкт наказу «Деякі питання проведення прижиттєвої патологоанатомічної діагностики»: Порядок проведення прижиттєвої патологоанатомічної діагностики",
+   "url": "https://moz.gov.ua/storage/uploads/cb9770d6-1fe5-4c50-8f03-f236e6ebc29f/%D0%9F%D0%BE%D1%80%D1%8F%D0%B4%D0%BE%D0%BA-%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%BD%D1%8F-%D0%B4%D1%96%D0%B0%D0%B3%D0%BD%D0%BE%D1%81%D1%82%D0%B8%D0%BA%D0%B8.pdf",
+   "settled": "'Кожен зразок біологічного матеріалу ... поміщається в окремий контейнер' (the part of a case = 'зразок'), 'парафінові блоки', 'гістологічні скельця', 'предметні скельця', 'патогістологічне дослідження', 'лікар-патологоанатом', 'прижиттєва патологоанатомічна діагностика', 'імуногістохімічне дослідження', 'цитологічний препарат'. A draft order (public consultation); the terms are those of the current order No. 1877 of 06.09.2021 that it cites."
+  },
+  {
+   "id": "DECPARK",
+   "title": "ДП «Державний експертний центр МОЗ України». Особливості проведення клінічних досліджень лікарських засобів для лікування хвороби Паркінсона. Методичні рекомендації (2023)",
+   "url": "https://www.dec.gov.ua/wp-content/uploads/2023/03/metodychka-hvoroba-parkinsona-finalnyj-variant-7.pdf",
+   "settled": "The regulator's clinical-research register: 'клінічні дослідження', 'кінцева точка' (Кінцевою точкою має бути ...), 'довірчі інтервали', 'рандомізовані подвійно сліпі плацебо-контрольовані дослідження', 'обсяг ... кожної фази'."
+  },
+  {
+   "id": "MSD",
+   "title": "Довідник MSD (професійна версія українською): Розуміння медичних тестів і результатів тестів",
+   "url": "https://www.msdmanuals.com/uk/professional/special-subjects/clinical-decision-making/understanding-medical-tests-and-test-results",
+   "settled": "'чутливість', 'специфічність', 'поширеність', 'крива робочих характеристик приймача (ROC)', 'коефіцієнти правдоподібності', 'гранична точка', 'поріг'. It writes predictive values as 'прогностичне значення'; Ukrainian clinical teaching more often writes 'прогностична цінність' (chosen; marked for review)."
+  },
+  {
+   "id": "WIKIUK",
+   "title": "Вікіпедія (uk): Чутливість та специфічність",
+   "url": "https://uk.wikipedia.org/wiki/%D0%A7%D1%83%D1%82%D0%BB%D0%B8%D0%B2%D1%96%D1%81%D1%82%D1%8C_%D1%82%D0%B0_%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D1%96%D1%87%D0%BD%D1%96%D1%81%D1%82%D1%8C",
+   "settled": "'чутливість', 'специфічність', 'поширеність', 'істинно позитивний (ІП)', 'хибно позитивний (ХП)', 'золотий стандарт діагностики'; secondary source (cites Ukrainian clinical journals: Клінічна онкологія 2016; Клінічна ендокринологія та ендокринна хірургія 2013)."
+  },
+  {
+   "id": "KNMU_MESH",
+   "title": "Тезаурус MeSH як основа лінгвістичного забезпечення АБІС медичних бібліотек (Харківський національний медичний університет, repository)",
+   "url": "https://repo.knmu.edu.ua/server/api/core/bitstreams/a7e7e236-a8f1-46bd-81c4-8c3b0223522b/content",
+   "settled": "States that no Ukrainian-language version of MeSH exists (national versions exist in other languages, e.g. Russian). Hence MeSH could not be used as a Ukrainian source, and IATE has no Ukrainian (it covers the EU's official languages only)."
+  },
+  {
+   "id": "IVDREG",
+   "title": "Кабінет Міністрів України, постанова від 02.10.2013 № 754: Технічний регламент щодо медичних виробів для діагностики in vitro",
+   "url": "https://zakon.rada.gov.ua/laws/show/754-2013-%D0%BF",
+   "settled": "'медичний виріб для діагностики in vitro' (IVD), the Ukrainian regulatory name of the product class (transposes Directive 98/79/EC)."
+  },
+  {
+   "id": "PRAVOPYS",
+   "title": "Український правопис (2019), затверджений постановою КМУ від 22.05.2019 № 437",
+   "url": "https://zakon.rada.gov.ua/laws/show/437-2019-%D0%BF",
+   "settled": "Spelling, the apostrophe, capitals (sentence case), the euphony alternations у/в, і/й, з/із/зі, quotation marks « »."
+  },
+  {
+   "id": "USAGE",
+   "title": "Ukrainian biostatistics and clinical-research usage (Ukrainian medical journals and university biostatistics courses)",
+   "url": "",
+   "settled": "Used where no regulator or standard defines the term; such entries are marked 'review' in the terms list's notes."
+  }
+ ],
+ "term_sources": {
+  "sample size": {
+   "sources": [
+    "DSTU10017",
+    "DSTU3534"
+   ]
+  },
+  "sample-size justification": {
+   "sources": [
+    "DSTU10017"
+   ]
+  },
+  "power": {
+   "sources": [
+    "DSTU3534"
+   ],
+   "note": "статистична потужність (потужність критерію)"
+  },
+  "significance level": {
+   "sources": [
+    "DSTU3534"
+   ]
+  },
+  "type I error": {
+   "sources": [
+    "DSTU3534"
+   ]
+  },
+  "type II error": {
+   "sources": [
+    "DSTU3534"
+   ]
+  },
+  "one-sided": {
+   "sources": [
+    "DSTU3534",
+    "USAGE"
+   ],
+   "note": "однобічний критерій; review: 'односторонній' is also common"
+  },
+  "two-sided": {
+   "sources": [
+    "DSTU3534",
+    "USAGE"
+   ],
+   "note": "review: 'двосторонній' is also common"
+  },
+  "null hypothesis": {
+   "sources": [
+    "DSTU3534"
+   ]
+  },
+  "alternative hypothesis": {
+   "sources": [
+    "DSTU3534"
+   ]
+  },
+  "critical value": {
+   "sources": [
+    "DSTU3534"
+   ]
+  },
+  "standard deviation": {
+   "sources": [
+    "DSTU10017",
+    "DSTU3534"
+   ]
+  },
+  "standard error": {
+   "sources": [
+    "DSTU3534"
+   ]
+  },
+  "mean square": {
+   "sources": [
+    "USAGE"
+   ],
+   "note": "дисперсійний аналіз (ANOVA)"
+  },
+  "degrees of freedom": {
+   "sources": [
+    "DSTU3534"
+   ]
+  },
+  "noncentral": {
+   "sources": [
+    "DSTU3534"
+   ]
+  },
+  "score test": {
+   "sources": [
+    "USAGE"
+   ],
+   "note": "review"
+  },
+  "exact test": {
+   "sources": [
+    "DSTU3534"
+   ]
+  },
+  "large-sample": {
+   "sources": [
+    "USAGE"
+   ],
+   "note": "великовибірковий наближення = асимптотичне"
+  },
+  "closed form": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "confidence interval": {
+   "sources": [
+    "DSTU3534",
+    "DECPARK"
+   ]
+  },
+  "95% CI": {
+   "sources": [
+    "USAGE"
+   ],
+   "note": "a page label (resources.labels)"
+  },
+  "confidence level": {
+   "sources": [
+    "DSTU10017"
+   ],
+   "note": "also 'рівень довіри'"
+  },
+  "lower confidence limit": {
+   "sources": [
+    "DSTU10017"
+   ]
+  },
+  "upper confidence limit": {
+   "sources": [
+    "DSTU10017"
+   ]
+  },
+  "uncertainty interval": {
+   "sources": [
+    "USAGE"
+   ],
+   "note": "review: no Ukrainian standard term; parallel to 'довірчий інтервал'"
+  },
+  "95% UI": {
+   "sources": [
+    "USAGE"
+   ],
+   "note": "coined on the pattern of '95% ДІ'; review"
+  },
+  "planning interval": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "half-width": {
+   "sources": [
+    "USAGE"
+   ],
+   "note": "напівширина довірчого інтервалу"
+  },
+  "Monte-Carlo": {
+   "sources": [
+    "USAGE"
+   ],
+   "note": "метод Монте-Карло"
+  },
+  "draw (Monte-Carlo)": {
+   "sources": [
+    "DSTU3534"
+   ],
+   "note": "a realisation of the simulation (реалізація випадкової величини); never 'вибір'"
+  },
+  "prior distribution": {
+   "sources": [
+    "DSTU3534"
+   ]
+  },
+  "assurance": {
+   "sources": [
+    "USAGE"
+   ],
+   "note": "assurance (O'Hagan): the probability that the planned study meets its goal; 'assurance' kept in brackets at its glossary heading; review"
+  },
+  "success probability": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "non-inferiority": {
+   "sources": [
+    "USAGE"
+   ],
+   "note": "дослідження не меншої ефективності (non-inferiority); no regulatory definition found; review"
+  },
+  "non-inferiority margin": {
+   "sources": [
+    "USAGE"
+   ],
+   "note": "review"
+  },
+  "margin": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "superiority": {
+   "sources": [
+    "DECPARK"
+   ],
+   "note": "дослідження переваги"
+  },
+  "equivalence": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "two one-sided tests": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "primary endpoint": {
+   "sources": [
+    "DECPARK"
+   ]
+  },
+  "endpoint": {
+   "sources": [
+    "DECPARK"
+   ]
+  },
+  "co-primary endpoints": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "claim (performance claim)": {
+   "sources": [
+    "USAGE"
+   ],
+   "note": "a planned statistical statement the study supports; review (see report)"
+  },
+  "multiple testing": {
+   "sources": [
+    "USAGE"
+   ],
+   "note": "множинні порівняння"
+  },
+  "Multiple-testing correction": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "multiplicity": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "family-wise error rate": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "false discovery rate": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "false-coverage rate": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "intersection-union test": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "step-up / step-down procedure": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "sensitivity": {
+   "sources": [
+    "MSD",
+    "WIKIUK",
+    "MINTSYFRA"
+   ]
+  },
+  "specificity": {
+   "sources": [
+    "MSD",
+    "WIKIUK"
+   ]
+  },
+  "balanced accuracy": {
+   "sources": [
+    "MINTSYFRA"
+   ]
+  },
+  "accuracy": {
+   "sources": [
+    "MINTSYFRA"
+   ]
+  },
+  "diagnostic accuracy": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "precision (positive predictive value, precision-recall)": {
+   "sources": [
+    "MINTSYFRA"
+   ],
+   "note": "the dictionary: 'Точність (прецизійність)'; 'прецизійність' keeps it apart from accuracy"
+  },
+  "precision (of an estimate)": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "recall": {
+   "sources": [
+    "MINTSYFRA"
+   ]
+  },
+  "precision-recall curve": {
+   "sources": [
+    "MINTSYFRA"
+   ]
+  },
+  "area under the precision-recall curve": {
+   "sources": [
+    "MINTSYFRA"
+   ]
+  },
+  "F1 score": {
+   "sources": [
+    "MINTSYFRA"
+   ]
+  },
+  "Matthews correlation coefficient": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "positive predictive value": {
+   "sources": [
+    "MSD",
+    "WIKIUK"
+   ],
+   "note": "review: MSD writes 'прогностичне значення', Wikipedia 'прогностична значущість'"
+  },
+  "negative predictive value": {
+   "sources": [
+    "MSD",
+    "WIKIUK"
+   ]
+  },
+  "area under the ROC curve": {
+   "sources": [
+    "MSD"
+   ]
+  },
+  "weighted kappa": {
+   "sources": [
+    "USAGE"
+   ],
+   "note": "зважений коефіцієнт каппа Коена"
+  },
+  "inter-rater": {
+   "sources": [
+    "USAGE"
+   ],
+   "note": "узгодженість між експертами"
+  },
+  "inter-observer agreement": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "agreement": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "limits of agreement": {
+   "sources": [
+    "USAGE"
+   ],
+   "note": "Бленд-Альтман"
+  },
+  "mean absolute error": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "signed error": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "mean bias": {
+   "sources": [
+    "DSTU3534"
+   ]
+  },
+  "reference standard": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "index test": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "imperfect reference": {
+   "sources": [
+    "USAGE"
+   ],
+   "note": "review"
+  },
+  "gold-standard reference": {
+   "sources": [
+    "WIKIUK"
+   ],
+   "note": "in the style name: «з еталонним референтним стандартом»; review"
+  },
+  "ground truth": {
+   "sources": [
+    "MINTSYFRA"
+   ]
+  },
+  "prevalence": {
+   "sources": [
+    "MSD",
+    "WIKIUK"
+   ]
+  },
+  "enriched sampling": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "natural sampling": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "sampling design": {
+   "sources": [
+    "DSTU10017"
+   ]
+  },
+  "case mix": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "evaluable cases": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "non-evaluable": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "dropout": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "cohort": {
+   "sources": [
+    "DECPARK"
+   ]
+  },
+  "Total cohort": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "per-class minimum": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "collection target": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "floor (minimum count)": {
+   "sources": [
+    "USAGE"
+   ],
+   "note": "a minimum count set by a guideline or the user (запобіжник)"
+  },
+  "binding (the claim or row that sets the cohort)": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "Required (count)": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "stratum": {
+   "sources": [
+    "DSTU10017"
+   ]
+  },
+  "strata": {
+   "sources": [
+    "DSTU10017"
+   ]
+  },
+  "bin": {
+   "sources": [
+    "USAGE"
+   ],
+   "note": "a range of a binned continuous output (never 'клас')"
+  },
+  "binned continuous": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "class": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "multi-label": {
+   "sources": [
+    "MINTSYFRA"
+   ],
+   "note": "класифікація з кількома мітками"
+  },
+  "single-label": {
+   "sources": [
+    "MINTSYFRA"
+   ]
+  },
+  "label (multi-label)": {
+   "sources": [
+    "MINTSYFRA"
+   ]
+  },
+  "ordinal": {
+   "sources": [
+    "DSTU3534"
+   ]
+  },
+  "ordinal level": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "prognostic": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "design effect": {
+   "sources": [
+    "USAGE"
+   ],
+   "note": "Kish's DEFF; review"
+  },
+  "intraclass correlation": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "Study design": {
+   "sources": [
+    "DECPARK"
+   ]
+  },
+  "Sampling design": {
+   "sources": [
+    "DSTU10017"
+   ]
+  },
+  "Input parameters": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "Uncertainty-interval configuration": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "Results": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "A note for patients": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "Safety notice": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "References": {
+   "sources": [
+    "USAGE"
+   ],
+   "note": "the reference list of a Ukrainian scientific text"
+  },
+  "Statistical style": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "Testing route": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "Estimation route": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "CAP-style": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "FDA-style": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "Limited-sample scenario": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "Available sample budget": {
+   "sources": [
+    "USAGE"
+   ],
+   "note": "review"
+  },
+  "Timing (initial, periodic, continuous)": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "preset": {
+   "sources": [
+    "USAGE"
+   ],
+   "note": "готовий набір значень"
+  },
+  "glossary": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "share link": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "Readability mode": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "guided tour": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "trade-off slider": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "shortfall": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "card (a Results tile)": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "figure of merit": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "value set": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "default (value)": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "calculator (this tool)": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "diagnostic unit": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "validation": {
+   "sources": [
+    "MINTSYFRA"
+   ]
+  },
+  "verification": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "monitoring": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "ongoing performance monitoring": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "drift": {
+   "sources": [
+    "MINTSYFRA"
+   ]
+  },
+  "control chart": {
+   "sources": [
+    "DSTU10017"
+   ]
+  },
+  "average run length": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "false alarm": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "detection lag": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "deployment": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "throughput": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "re-test": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "training": {
+   "sources": [
+    "MINTSYFRA"
+   ]
+  },
+  "training set": {
+   "sources": [
+    "MINTSYFRA"
+   ],
+   "note": "тренувальні дані"
+  },
+  "fine-tuning": {
+   "sources": [
+    "MINTSYFRA"
+   ]
+  },
+  "pretraining": {
+   "sources": [
+    "MINTSYFRA"
+   ]
+  },
+  "pre-trained model": {
+   "sources": [
+    "MINTSYFRA"
+   ]
+  },
+  "foundation model": {
+   "sources": [
+    "MINTSYFRA"
+   ]
+  },
+  "transfer learning": {
+   "sources": [
+    "MINTSYFRA"
+   ]
+  },
+  "machine learning": {
+   "sources": [
+    "MINTSYFRA"
+   ]
+  },
+  "deep learning": {
+   "sources": [
+    "MINTSYFRA"
+   ]
+  },
+  "convolutional neural network": {
+   "sources": [
+    "MINTSYFRA"
+   ]
+  },
+  "learning curve": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "data augmentation": {
+   "sources": [
+    "MINTSYFRA"
+   ]
+  },
+  "AI (artificial intelligence)": {
+   "sources": [
+    "MINTSYFRA"
+   ],
+   "note": "masculine: 'ШІ визначив'"
+  },
+  "Autonomous (mode)": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "Assistive (mode)": {
+   "sources": [
+    "USAGE"
+   ],
+   "note": "the AI assists the pathologist; review"
+  },
+  "Hybrid (mode)": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "arm": {
+   "sources": [
+    "USAGE"
+   ],
+   "note": "гілка дослідження"
+  },
+  "concurrent read": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "reader study": {
+   "sources": [
+    "USAGE"
+   ],
+   "note": "MRMC reader study; review (see report)"
+  },
+  "reader": {
+   "sources": [
+    "USAGE"
+   ],
+   "note": "лікар, який оцінює препарати"
+  },
+  "rater": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "aided / unaided reading": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "random readers / fixed readers": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "multi-reader multi-case": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "fully crossed design": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "split-plot design": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "paired split-plot": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "nested": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "selective prediction": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "coverage": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "conformal prediction": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "unattainable": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "integrated power": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "pathology (the specialty)": {
+   "sources": [
+    "MOZPATH"
+   ],
+   "note": "the specialty; 'патологоанатомічна діагностика' for the service"
+  },
+  "anatomic pathology": {
+   "sources": [
+    "MOZPATH"
+   ]
+  },
+  "digital pathology": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "pathologist": {
+   "sources": [
+    "MOZPATH"
+   ],
+   "note": "лікар-патологоанатом"
+  },
+  "part (specimen)": {
+   "sources": [
+    "MOZPATH"
+   ],
+   "note": "one container of a case, with its own diagnosis; review (see report)"
+  },
+  "Specimen (clinical pathology)": {
+   "sources": [
+    "USAGE"
+   ],
+   "note": "ISO 15189 hierarchy; review"
+  },
+  "Sample (clinical pathology)": {
+   "sources": [
+    "USAGE"
+   ],
+   "note": "review"
+  },
+  "Aliquot": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "tissue block": {
+   "sources": [
+    "MOZPATH"
+   ]
+  },
+  "slide": {
+   "sources": [
+    "MOZPATH"
+   ],
+   "note": "'гістологічне скельце' where the kind of slide matters (first mention, a definition); plural скельця, скелець"
+  },
+  "glass slide": {
+   "sources": [
+    "MOZPATH"
+   ]
+  },
+  "whole-slide image": {
+   "sources": [
+    "USAGE"
+   ],
+   "note": "WSI; review"
+  },
+  "tile": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "patch": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "immunohistochemistry": {
+   "sources": [
+    "MOZPATH"
+   ]
+  },
+  "calibration": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "calibration slope": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "calibration-in-the-large": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "C-statistic": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "concordance index (C-index)": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "net benefit": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "time-to-event": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "time-dependent AUC": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "censoring": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "follow-up": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "horizon": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "events per variable": {
+   "sources": [
+    "USAGE"
+   ],
+   "note": "EPV"
+  },
+  "event / non-event": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "observed/expected ratio": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "hazard ratio": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "net reclassification improvement": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "inverse probability weighting": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "sequential probability ratio test": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "Software as a Medical Device": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "In Vitro Diagnostic": {
+   "sources": [
+    "IVDREG"
+   ]
+  },
+  "package insert": {
+   "sources": [
+    "IVDREG"
+   ]
+  },
+  "regulatory submission": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "percentage point": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "What it is. (glossary heading)": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "Read more: (glossary heading)": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "Why the default works. (glossary heading)": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "Why it must be included. (glossary heading)": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "Where it applies. (glossary heading)": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "Why it matters. (glossary heading)": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "How it is used. (glossary heading)": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "How to pick a value. (glossary heading)": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "Plain-language analogy. (glossary heading)": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "Plain-English explanation. (glossary heading)": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "Bottom line:": {
+   "sources": [
+    "USAGE"
+   ]
+  },
+  "plan (the user's set of inputs)": {
+   "sources": [
+    "USAGE"
+   ],
+   "note": "'Ваш план'"
+  }
+ },
+ "resources": {
+  "offer": "Ця сторінка доступна також українською мовою.",
+  "go": "Відкрити українською",
+  "no": "Ні, дякую",
+  "pctUnitWords": [
+   "відсотковий пункт",
+   "відсоткові пункти",
+   "відсоткових пунктів",
+   "відсоткового пункту",
+   "в.п."
+  ],
+  "labels": {
+   "95% UI": "95% ІН",
+   "95% CI": "95% ДІ"
+  },
+  "numberFormat": "point-space",
+  "numberInput": "parser"
+ }
+}

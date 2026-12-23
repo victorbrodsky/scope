@@ -9,7 +9,8 @@ what the page shows. This folder holds everything an assistant needs besides the
 - **Privacy policy:** https://samplesize.org/scope/privacy.html. **Terms:** https://samplesize.org/scope/terms.html. **Support:** https://github.com/victorbrodsky/scope/issues.
 
 The server receives only the planning values the assistant sends in a tool call, computes the answer and returns it; it keeps no
-accounts or saved plans and does not log tool arguments. Never enter patient data. SCOPE plans studies; it is not medical or
+accounts or saved plans and does not log tool arguments; it sends usage statistics to Google Analytics (which tools are called, whether they succeed and how long they take, and the Study-design options of a computed plan, never its numbers or any text; see
+the privacy policy; to turn them off, add the server as https://samplesize.org/scope/mcp?analytics=off). Never enter patient data. SCOPE plans studies; it is not medical or
 regulatory advice.
 
 ## Add SCOPE in one or two clicks
@@ -71,7 +72,8 @@ copy that differs).
 | Grok API, other MCP clients | The server URL as a remote MCP tool | All 14 | Depends on the client | Give the client `SKILL.md` as instructions |
 
 Without a view, `scope_show_calculator` returns the link to the calculator opened on the plan at the chosen section, and every
-result carries a share link.
+result carries a share link. Where the calculator is published in the person's language, the assistant passes its code (`language`)
+to the tools, and the view and every link open that language's page, with the same plan and the same numbers.
 
 ## Claude
 

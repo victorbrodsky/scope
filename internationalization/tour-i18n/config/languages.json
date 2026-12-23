@@ -1,0 +1,860 @@
+{
+  "_readme": [
+    "Per-language settings of the guided-tour pipeline (tour-i18n.mjs). The page-level facts of each language (path, <html lang>, variant, script, direction) come from ../scripts-v2/lib/langs.mjs (../scripts-v1/lib/langs.mjs when scripts-v2 is absent), the one table of the site build.",
+    "voice_id: the default ElevenLabs voice of the narration. English keeps the voice of the English tour. For every other language the default is a native female voice of the ElevenLabs voice library, chosen on 2026-12-17 from the library listing (filters: language, female, sorted by use, informative/educational or narration use case; labels are set by the uploaders). Listen to the voice before a full run (README, 'Choosing a voice'); override with --voice <lang>=<voice_id>.",
+    "english_voice_listed: true when the English tour's voice (lxYfHSkYm1EzQzGhdbfc) is listed for the language in the voice library (inferred from the library filter on 2026-12-17; the voice's public page names only English and Hindi plus about 20 more). Such a language can also use the English voice: --voice <lang>=lxYfHSkYm1EzQzGhdbfc.",
+    "tts_language_code: sent as language_code to the API (ISO 639-1; the API ignores a code the model does not support). Cantonese has no ISO 639-1 code: 'yue' is sent and must be checked with the first take.",
+    "char_ratio: expected characters of the narration relative to English (an estimate used only before the translation exists, for the cost estimate). narration_length: the accepted range of that ratio once translated (a narration outside it is sent back once to the translator).",
+    "say_voice: the macOS voice of the offline stand-in backend (--backend say), used only to test the pipeline without ElevenLabs; never deployed.",
+    "pronunciation: language-specific rules given to the narration writer, in addition to the general rules of prompts/tour-narration.system.md. Every rule is a proposal for the native listener to confirm."
+  ],
+  "defaults": {
+    "model_id": "eleven_v4",
+    "output_format": "mp3_44100_128",
+    "english_voice_id": "lxYfHSkYm1EzQzGhdbfc",
+    "english_voice_name": "Jessica Anne Bogart - Narration (professional voice, American English, female)",
+    "brand_ipa": "/skoʊp/",
+    "credits_per_character_measured": 0.44,
+    "credits_per_character_note": "Measured once for eleven_v4 on 2026-12-17 (Creator plan): 1,896 credits for 4,310 characters (the sum of the character-cost headers). generate-approved-audio.mjs prints it as an estimate; its checks use one credit per character, the upper bound."
+  },
+  "languages": {
+    "en": {
+      "tts_language_code": "en",
+      "voice_id": "lxYfHSkYm1EzQzGhdbfc",
+      "voice_name": "Jessica Anne Bogart - Narration",
+      "voice_accent": "American English",
+      "english_voice_listed": true,
+      "char_ratio": 1.0,
+      "narration_length": [
+        0.5,
+        2.0
+      ],
+      "say_voice": "Samantha",
+      "pronunciation": []
+    },
+    "es": {
+      "tts_language_code": "es",
+      "voice_id": "x5IDPSl4ZUbhosMmVFTk",
+      "voice_name": "Lúminā - Clara & Natural",
+      "voice_accent": "neutral Spanish",
+      "alternates": [
+        {
+          "voice_id": "zl1Ut8dvwcVSuQSB9XkG",
+          "voice_name": "Ninoska - Pro Spanish Voice",
+          "voice_accent": "neutral Latin American"
+        },
+        {
+          "voice_id": "SDVJaMLoJa7wc3s2sn7d",
+          "voice_name": "Lydia",
+          "voice_accent": "Spain (peninsular)"
+        },
+        {
+          "voice_id": "rixsIpPlTphvsJd2mI03",
+          "voice_name": "Isabel",
+          "voice_accent": "Mexican, neutral Latin American"
+        },
+        {
+          "voice_id": "lxYfHSkYm1EzQzGhdbfc",
+          "voice_name": "Jessica Anne Bogart - Narration (the English tour's voice)",
+          "voice_accent": "American English speaker"
+        }
+      ],
+      "english_voice_listed": true,
+      "char_ratio": 1.2,
+      "narration_length": [
+        0.85,
+        1.6
+      ],
+      "say_voice": "Paulina",
+      "pronunciation": [
+        {
+          "term": "AI",
+          "write": "IA",
+          "why": "Spanish says 'inteligencia artificial', abbreviated IA and read letter by letter (i, a)."
+        },
+        {
+          "term": "HER2",
+          "write": "HER2 said as 'her dos': write /xeɾ/ dos",
+          "why": "Spanish clinical usage says the marker as a syllable plus the number in Spanish; IPA keeps the h audible. Native listener to confirm."
+        },
+        {
+          "term": "FDA, CAP",
+          "write": "FDA, CAP",
+          "why": "Read letter by letter with Spanish letter names, as Spanish-speaking clinicians say them."
+        },
+        {
+          "term": "JSON",
+          "write": "/ˈjei̯son/",
+          "why": "Said 'yéison' in Spanish technical speech. Native listener to confirm."
+        },
+        {
+          "term": "Q",
+          "write": "cu",
+          "why": "The letter name in Spanish."
+        },
+        {
+          "term": "usted",
+          "write": "usted forms",
+          "why": "The tour addresses the reader formally, as the Spanish page does."
+        }
+      ]
+    },
+    "de": {
+      "tts_language_code": "de",
+      "voice_id": "rKiu7lQ4c5P3az3745s3",
+      "voice_name": "Carla Blum - Voice Agent & E-Learning",
+      "voice_accent": "Standard German",
+      "alternates": [
+        {
+          "voice_id": "pMrwpTuGOma7Nubxs5jo",
+          "voice_name": "Lea Brandt - Explainer",
+          "voice_accent": "Standard German"
+        }
+      ],
+      "english_voice_listed": true,
+      "char_ratio": 1.3,
+      "narration_length": [
+        0.85,
+        1.7
+      ],
+      "say_voice": "Anna",
+      "pronunciation": [
+        {
+          "term": "AI",
+          "write": "KI",
+          "why": "Künstliche Intelligenz, read letter by letter (Ka-I), as German speakers say it."
+        },
+        {
+          "term": "HER2",
+          "write": "Her zwei",
+          "why": "German clinical speech says the marker as the syllable 'Her' plus the German number (Her-zwei). Native listener to confirm."
+        },
+        {
+          "term": "FDA, CAP",
+          "write": "F D A, C A P (letters)",
+          "why": "Read letter by letter with German letter names (Ef-De-A, Ze-A-Pe), as German clinicians say them; write 'C-A-P' if the voice says it as a word."
+        },
+        {
+          "term": "JSON",
+          "write": "/ˈdʒeɪsən/",
+          "why": "Said 'Jason' in German technical speech. Native listener to confirm."
+        },
+        {
+          "term": "Q",
+          "write": "Ku",
+          "why": "The German letter name."
+        },
+        {
+          "term": "κ, kappa",
+          "write": "Kappa",
+          "why": "The Greek letter name as German statisticians say it."
+        },
+        {
+          "term": "AUROC",
+          "write": "A-U-ROC",
+          "why": "Letters A, U, then ROC as in 'ROC-Kurve'. Native listener to confirm."
+        },
+        {
+          "term": "Sie",
+          "write": "Sie forms",
+          "why": "The tour addresses the reader formally, as the German page does."
+        }
+      ]
+    },
+    "ja": {
+      "tts_language_code": "ja",
+      "voice_id": "sMn4G4mQjSqzhvSaltjg",
+      "voice_name": "Ayana",
+      "voice_accent": "Standard Japanese",
+      "alternates": [
+        {
+          "voice_id": "ozfS3gQtjFX3kQyJ12dX",
+          "voice_name": "Saori",
+          "voice_accent": "Standard Japanese"
+        }
+      ],
+      "english_voice_listed": false,
+      "char_ratio": 0.5,
+      "narration_length": [
+        0.25,
+        0.9
+      ],
+      "say_voice": "Kyoko",
+      "pronunciation": []
+    },
+    "fr": {
+      "tts_language_code": "fr",
+      "voice_id": "6vTyAgAT8PncODBcLjRf",
+      "voice_name": "Claire Estelle - Premium French Voice",
+      "voice_accent": "French (France)",
+      "alternates": [
+        {
+          "voice_id": "5OnMHwgTFgvPVwE8jP6B",
+          "voice_name": "Anaïs",
+          "voice_accent": "French (France)"
+        }
+      ],
+      "english_voice_listed": true,
+      "char_ratio": 1.25,
+      "narration_length": [
+        0.85,
+        1.7
+      ],
+      "say_voice": "Amélie",
+      "pronunciation": [
+        {
+          "term": "AI",
+          "write": "IA",
+          "why": "Intelligence artificielle, read letter by letter."
+        }
+      ]
+    },
+    "pt": {
+      "tts_language_code": "pt",
+      "voice_id": "fUAUU80st9SqdYx319Zk",
+      "voice_name": "Luciana Cadar",
+      "voice_accent": "Brazilian Portuguese",
+      "alternates": [
+        {
+          "voice_id": "WlyexGXUZChMcXINS0SV",
+          "voice_name": "Amanda",
+          "voice_accent": "Brazilian Portuguese"
+        }
+      ],
+      "english_voice_listed": true,
+      "char_ratio": 1.2,
+      "narration_length": [
+        0.85,
+        1.6
+      ],
+      "say_voice": "Luciana",
+      "pronunciation": [
+        {
+          "term": "AI",
+          "write": "IA",
+          "why": "Inteligência artificial."
+        }
+      ]
+    },
+    "it": {
+      "tts_language_code": "it",
+      "voice_id": "uV2Bhcm1HwmAqPqkbjfl",
+      "voice_name": "Sara - E-learning and audiobook",
+      "voice_accent": "Italian",
+      "alternates": [
+        {
+          "voice_id": "BZc8d1MPTdZkyGbE9Sin",
+          "voice_name": "LUNA",
+          "voice_accent": "Italian"
+        }
+      ],
+      "english_voice_listed": true,
+      "char_ratio": 1.2,
+      "narration_length": [
+        0.85,
+        1.6
+      ],
+      "say_voice": "Alice",
+      "pronunciation": [
+        {
+          "term": "AI",
+          "write": "IA",
+          "why": "Intelligenza artificiale."
+        }
+      ]
+    },
+    "sv": {
+      "tts_language_code": "sv",
+      "voice_id": "zyfJspwEDo0sxPeFmtsn",
+      "voice_name": "Malin - Professional Swedish Narration",
+      "voice_accent": "Standard Swedish",
+      "alternates": [
+        {
+          "voice_id": "a2RZfOPKpyNO38vDv3DD",
+          "voice_name": "Annie Svensk",
+          "voice_accent": "Standard Swedish"
+        }
+      ],
+      "english_voice_listed": false,
+      "char_ratio": 1.1,
+      "narration_length": [
+        0.8,
+        1.5
+      ],
+      "say_voice": "Alva",
+      "pronunciation": []
+    },
+    "no": {
+      "tts_language_code": "no",
+      "voice_id": "MULNGIATG7qUsJ0Sjuhy",
+      "voice_name": "Kristine - Norwegian (Oslo)",
+      "voice_accent": "Eastern Norwegian (Oslo)",
+      "alternates": [
+        {
+          "voice_id": "uNsWM1StCcpydKYOjKyu",
+          "voice_name": "Mia Starset",
+          "voice_accent": "Oslo"
+        }
+      ],
+      "english_voice_listed": true,
+      "char_ratio": 1.1,
+      "narration_length": [
+        0.8,
+        1.5
+      ],
+      "say_voice": "Nora",
+      "pronunciation": [
+        {
+          "term": "AI",
+          "write": "KI",
+          "why": "Kunstig intelligens."
+        }
+      ]
+    },
+    "nl": {
+      "tts_language_code": "nl",
+      "voice_id": "7kJ33vnB1HkX76L4U5km",
+      "voice_name": "Leonie",
+      "voice_accent": "Standard Dutch",
+      "alternates": [
+        {
+          "voice_id": "YUdpWWny7k5yb4QCeweX",
+          "voice_name": "Ruth",
+          "voice_accent": "Dutch"
+        }
+      ],
+      "english_voice_listed": true,
+      "char_ratio": 1.2,
+      "narration_length": [
+        0.85,
+        1.6
+      ],
+      "say_voice": "Xander",
+      "pronunciation": []
+    },
+    "da": {
+      "tts_language_code": "da",
+      "voice_id": "4RklGmuxoAskAbGXplXN",
+      "voice_name": "Camilla",
+      "voice_accent": "Danish",
+      "alternates": [
+        {
+          "voice_id": "dwnjYQ4toNcqZ7MYsbQA",
+          "voice_name": "Susan",
+          "voice_accent": "Standard Danish"
+        }
+      ],
+      "english_voice_listed": false,
+      "char_ratio": 1.1,
+      "narration_length": [
+        0.8,
+        1.5
+      ],
+      "say_voice": "Sara",
+      "pronunciation": []
+    },
+    "he": {
+      "tts_language_code": "he",
+      "voice_id": "nuuc5IxOF8nXjwigOQWK",
+      "voice_name": "Shani - Warm, Professional Hebrew",
+      "voice_accent": "Standard Hebrew",
+      "alternates": [
+        {
+          "voice_id": "PhPWomYAknMwwIN7FAh0",
+          "voice_name": "Sarah",
+          "voice_accent": "Hebrew"
+        }
+      ],
+      "english_voice_listed": false,
+      "char_ratio": 0.85,
+      "narration_length": [
+        0.55,
+        1.3
+      ],
+      "say_voice": "Carmit",
+      "pronunciation": [
+        {
+          "term": "AI",
+          "write": "בינה מלאכותית",
+          "why": "Israeli clinicians write and say בינה מלאכותית; a Latin AI inside Hebrew speech is read unpredictably."
+        },
+        {
+          "term": "HER2",
+          "write": "הֶר טוּ",
+          "why": "Israeli oncology and pathology say the marker 'her two' in English; Hebrew letters with niqqud make the voice say it so (native listener to confirm)."
+        },
+        {
+          "term": "FDA, CAP",
+          "write": "FDA, CAP",
+          "why": "Kept in Latin letters and read letter by letter with English letter names, as Israeli clinicians say them; check the speech-to-text round trip."
+        },
+        {
+          "term": "JSON",
+          "write": "ג׳ייסון",
+          "why": "Said 'jay-son' in Israeli technical speech; the Latin word may be spelled out."
+        },
+        {
+          "term": "Q",
+          "write": "קְיוּ",
+          "why": "The letter Q said with its English name, as Israeli speakers do; a bare Latin Q may be skipped."
+        },
+        {
+          "term": "SCOPE",
+          "write": "/skoʊp/",
+          "why": "The product name said as the English word scope (the pipeline's rule for every language)."
+        },
+        {
+          "term": "numbers",
+          "write": "in words with Hebrew agreement (שמונים אחוז, תשעים, ארבע מאות חמישים)",
+          "why": "Digits and percent signs are read unpredictably; numbers are written out."
+        }
+      ]
+    },
+    "zh": {
+      "tts_language_code": "zh",
+      "voice_id": "8RCmdqih4CKjJ7Bd3ZxT",
+      "voice_name": "Ladaisy - Clear Mandarin Explainer",
+      "voice_accent": "Standard Mandarin",
+      "alternates": [
+        {
+          "voice_id": "WfA47nTEqsxcbtplkPLI",
+          "voice_name": "Alina P",
+          "voice_accent": "Beijing Mandarin"
+        }
+      ],
+      "english_voice_listed": true,
+      "char_ratio": 0.35,
+      "narration_length": [
+        0.18,
+        0.7
+      ],
+      "say_voice": "Tingting",
+      "pronunciation": [
+        {
+          "term": "AI",
+          "write": "AI",
+          "why": "Chinese technical speech says the letters A-I; 人工智能 only where the tooltip writes it out."
+        },
+        {
+          "term": "FDA, CAP, CLSI, JSON, AUROC, Q, WSI",
+          "write": "in Latin capitals as on the page (FDA风格, CAP风格)",
+          "why": "Chinese speakers name these letter by letter (JSON may be said as one word); a Mandarin voice reads Latin capitals as English letters."
+        },
+        {
+          "term": "HER2",
+          "write": "HER二",
+          "why": "no digits in the narration; Chinese clinicians say the letters H-E-R followed by the number two."
+        },
+        {
+          "term": "kappa (κ)",
+          "write": "卡帕",
+          "why": "the usual spoken Chinese name of the Greek letter in statistics (加权卡帕系数); no Greek letters in the narration."
+        },
+        {
+          "term": "95% UI, 95% CI",
+          "write": "百分之九十五不确定性区间, 百分之九十五置信区间",
+          "why": "Chinese reads a percentage as 百分之 followed by the number; the page's labels are 95%UI and 95%CI."
+        },
+        {
+          "term": "numbers",
+          "write": "Chinese numerals in words (四百五十篇参考文献, 百分之九十, 两名阅片者)",
+          "why": "no digits or % in the narration; 两 before a measure word, 二 in a number."
+        },
+        {
+          "term": "punctuation",
+          "write": "full-width ，。：？！ and the ellipsis …… only for a deliberate pause",
+          "why": "Mandarin voices pause on full-width punctuation; half-width marks between Chinese characters are read less reliably."
+        }
+      ]
+    },
+    "ms": {
+      "tts_language_code": "ms",
+      "voice_id": "BeIxObt4dYBRJLYoe1hU",
+      "voice_name": "Athira",
+      "voice_accent": "Standard Malay",
+      "alternates": [
+        {
+          "voice_id": "vzENlyfJ5X29uOlVQMWY",
+          "voice_name": "Aina",
+          "voice_accent": "Malaysian Malay"
+        }
+      ],
+      "english_voice_listed": false,
+      "char_ratio": 1.25,
+      "narration_length": [
+        0.85,
+        1.7
+      ],
+      "say_voice": "Amira",
+      "pronunciation": []
+    },
+    "id": {
+      "tts_language_code": "id",
+      "voice_id": "GdyFAZdMpKMBHw5pc1Bu",
+      "voice_name": "Livna - HQ Neutral Female Voice",
+      "voice_accent": "Standard Indonesian",
+      "alternates": [
+        {
+          "voice_id": "HnnPtoATgzx4ubChwm24",
+          "voice_name": "Zaak",
+          "voice_accent": "Indonesian"
+        }
+      ],
+      "english_voice_listed": false,
+      "char_ratio": 1.25,
+      "narration_length": [
+        0.85,
+        1.7
+      ],
+      "say_voice": "Damayanti",
+      "pronunciation": []
+    },
+    "th": {
+      "tts_language_code": "th",
+      "voice_id": "8NwLQzLG93MiNxGxKyvC",
+      "voice_name": "Nikita - Polished Thai Broadcaster",
+      "voice_accent": "Standard Thai",
+      "alternates": [
+        {
+          "voice_id": "7XW5JhaNn90bnFojQ5DA",
+          "voice_name": "Mali",
+          "voice_accent": "Standard Thai"
+        }
+      ],
+      "english_voice_listed": false,
+      "char_ratio": 1.0,
+      "narration_length": [
+        0.55,
+        1.6
+      ],
+      "say_voice": "Kanya",
+      "pronunciation": []
+    },
+    "ru": {
+      "tts_language_code": "ru",
+      "voice_id": "xcVbjGhhLIoKi3va6mAe",
+      "voice_name": "Viktoriya Voloshina - Curious Educator",
+      "voice_accent": "Standard Russian",
+      "alternates": [
+        {
+          "voice_id": "d60rsXo2p0OwikDR5bS7",
+          "voice_name": "Olga Orlova",
+          "voice_accent": "Standard Russian"
+        }
+      ],
+      "english_voice_listed": true,
+      "char_ratio": 1.15,
+      "narration_length": [
+        0.8,
+        1.6
+      ],
+      "say_voice": "Milena",
+      "pronunciation": [
+        {
+          "term": "AI",
+          "write": "ИИ",
+          "why": "Искусственный интеллект; читается по буквам «и-и»."
+        },
+        {
+          "term": "HER2",
+          "write": "хер два",
+          "why": "Так произносят маркер российские онкологи и патологоанатомы (HER2-положительный: «хер-два-положительный»). Носителю языка подтвердить."
+        },
+        {
+          "term": "FDA, CAP",
+          "write": "эф-ди-эй, си-эй-пи",
+          "why": "Английские названия букв, как говорят российские специалисты; латиницу голос может прочитать по-русски."
+        },
+        {
+          "term": "JSON",
+          "write": "джейсон",
+          "why": "Обычное произношение в русской технической речи."
+        },
+        {
+          "term": "Q",
+          "write": "ку",
+          "why": "Название латинской буквы в русской математической речи."
+        },
+        {
+          "term": "κ, AUROC, ROC",
+          "write": "каппа; площадь под рок-кривой",
+          "why": "Греческая буква словом; AUROC произносится как «площадь под ROC-кривой», ROC как «рок»."
+        },
+        {
+          "term": "Claude, ChatGPT",
+          "write": "Клод, чат джи-пи-ти",
+          "why": "Принятое русское произношение названий ассистентов."
+        },
+        {
+          "term": "вы",
+          "write": "вежливая форма «вы» (со строчной буквы)",
+          "why": "Формальное обращение, как на странице."
+        }
+      ]
+    },
+    "uk": {
+      "tts_language_code": "uk",
+      "voice_id": "yMBZR4SLoc24wOJLWAB2",
+      "voice_name": "Solomiya Vitlitska - Podcast Pro",
+      "voice_accent": "Standard Ukrainian",
+      "alternates": [
+        {
+          "voice_id": "0ZQZuw8Sn4cU0rN1Tm2K",
+          "voice_name": "Yaroslava",
+          "voice_accent": "Ukrainian"
+        }
+      ],
+      "english_voice_listed": true,
+      "char_ratio": 1.1,
+      "narration_length": [
+        0.8,
+        1.6
+      ],
+      "say_voice": "Lesya",
+      "pronunciation": [
+        {
+          "term": "AI",
+          "write": "штучний інтелект",
+          "why": "Said in full in Ukrainian narration; the on-screen abbreviation is ШІ (Мінцифри, Словник термінів у сфері ШІ), which a voice may read as one syllable."
+        },
+        {
+          "term": "HER2",
+          "write": "хер два",
+          "why": "Ukrainian clinical speech says the marker as the syllable 'хер' plus the number in Ukrainian. Native listener to confirm."
+        },
+        {
+          "term": "FDA, CAP",
+          "write": "FDA, CAP",
+          "why": "Kept in Latin letters and read letter by letter; checked by speech-to-text in the voice test."
+        },
+        {
+          "term": "JSON",
+          "write": "джейсон",
+          "why": "Said 'джейсон' in Ukrainian technical speech."
+        },
+        {
+          "term": "Q",
+          "write": "кью",
+          "why": "The letter name as Ukrainian speakers say the Latin Q."
+        },
+        {
+          "term": "SCOPE",
+          "write": "/skoʊp/",
+          "why": "The product name, said as the English word."
+        },
+        {
+          "term": "ви",
+          "write": "formal plural address (ви, оберіть, натисніть)",
+          "why": "The tour addresses the reader formally, as the Ukrainian page does."
+        }
+      ]
+    },
+    "ko": {
+      "tts_language_code": "ko",
+      "voice_id": "0oqpliV6dVSr9XomngOW",
+      "voice_name": "Jini - Warm & Intelligent Korean Female",
+      "voice_accent": "Standard Korean",
+      "alternates": [
+        {
+          "voice_id": "KNy9usSxeZXzNA3l10Jy",
+          "voice_name": "Jian - Calm Korean Narrator",
+          "voice_accent": "Standard Korean"
+        }
+      ],
+      "english_voice_listed": true,
+      "char_ratio": 0.45,
+      "narration_length": [
+        0.25,
+        0.9
+      ],
+      "say_voice": "Yuna",
+      "pronunciation": []
+    },
+    "hi": {
+      "tts_language_code": "hi",
+      "voice_id": "ZI6I4a3UGgs1DXxqWjBV",
+      "voice_name": "Riya Rao - E-Learning Narration",
+      "voice_accent": "Standard Hindi",
+      "alternates": [
+        {
+          "voice_id": "wmIQDUiVl74MwMw9Rpag",
+          "voice_name": "Tisha K",
+          "voice_accent": "Standard Hindi"
+        }
+      ],
+      "english_voice_listed": true,
+      "char_ratio": 1.1,
+      "narration_length": [
+        0.7,
+        1.6
+      ],
+      "say_voice": "Lekha",
+      "pronunciation": []
+    },
+    "ar": {
+      "tts_language_code": "ar",
+      "voice_id": "EUojVLG1QfxaqqH4ce6s",
+      "voice_name": "Razan - Academic & Cultural Narration",
+      "voice_accent": "Modern Standard Arabic",
+      "alternates": [
+        {
+          "voice_id": "w4LX7bK479eHGM1k15Em",
+          "voice_name": "Habibah",
+          "voice_accent": "Modern Standard Arabic"
+        }
+      ],
+      "english_voice_listed": true,
+      "char_ratio": 0.9,
+      "narration_length": [
+        0.55,
+        1.4
+      ],
+      "say_voice": "Majed",
+      "pronunciation": []
+    },
+    "pl": {
+      "tts_language_code": "pl",
+      "voice_id": "F9eb9uZYeJuHuO7Uvs1R",
+      "voice_name": "Arleta - Calm Instructor, Clear Voice",
+      "voice_accent": "Standard Polish",
+      "alternates": [
+        {
+          "voice_id": "74Aolxyv6bUq7ZAIooY5",
+          "voice_name": "IwonaKowalska",
+          "voice_accent": "Standard Polish"
+        }
+      ],
+      "english_voice_listed": true,
+      "char_ratio": 1.2,
+      "narration_length": [
+        0.85,
+        1.6
+      ],
+      "say_voice": "Zosia",
+      "pronunciation": [
+        {
+          "term": "AI",
+          "write": "SI",
+          "why": "Sztuczna inteligencja."
+        }
+      ]
+    },
+    "tr": {
+      "tts_language_code": "tr",
+      "voice_id": "ZgndNiUCwSn9oAFrs6rJ",
+      "voice_name": "Burcu - Confident Narrator",
+      "voice_accent": "Istanbul Turkish",
+      "alternates": [
+        {
+          "voice_id": "I8PntRGWO35zIGM4lnWO",
+          "voice_name": "Nazlı",
+          "voice_accent": "Istanbul Turkish"
+        }
+      ],
+      "english_voice_listed": true,
+      "char_ratio": 1.15,
+      "narration_length": [
+        0.8,
+        1.6
+      ],
+      "say_voice": "Yelda",
+      "pronunciation": [
+        {
+          "term": "AI",
+          "write": "YZ",
+          "why": "Yapay zekâ."
+        }
+      ]
+    },
+    "fa": {
+      "tts_language_code": "fa",
+      "voice_id": "RBEKbcQ62sKk2tsmPsAU",
+      "voice_name": "Sara - Neutral Persian Female",
+      "voice_accent": "Standard Persian (Tehran)",
+      "alternates": [
+        {
+          "voice_id": "01Hje9fLgarTAqnLKNEK",
+          "voice_name": "Mitra",
+          "voice_accent": "Standard Persian"
+        }
+      ],
+      "english_voice_listed": false,
+      "char_ratio": 0.95,
+      "narration_length": [
+        0.6,
+        1.5
+      ],
+      "say_voice": "",
+      "pronunciation": []
+    },
+    "bn": {
+      "tts_language_code": "bn",
+      "voice_id": "bAflOx3qWJ0dSskWpOUH",
+      "voice_name": "Israt - Female Bangla Storyteller",
+      "voice_accent": "Standard Bengali",
+      "alternates": [
+        {
+          "voice_id": "qnyWNS4pVQMSNsNO73mH",
+          "voice_name": "Snigdha",
+          "voice_accent": "Bangladeshi Bengali"
+        }
+      ],
+      "english_voice_listed": false,
+      "char_ratio": 1.1,
+      "narration_length": [
+        0.7,
+        1.6
+      ],
+      "say_voice": "",
+      "pronunciation": [],
+      "voice_note": "No female Bengali library voice is labelled for educational use; this one is young and storytelling-oriented. Listen before use."
+    },
+    "vi": {
+      "tts_language_code": "vi",
+      "voice_id": "A5w1fw5x0uXded1LDvZp",
+      "voice_name": "Nhu - calm and confident",
+      "voice_accent": "Hanoi Vietnamese",
+      "alternates": [
+        {
+          "voice_id": "Hq7udsaTAvCBrAg8DSP2",
+          "voice_name": "Mai Anh - News Anchor",
+          "voice_accent": "Hanoi Vietnamese"
+        }
+      ],
+      "english_voice_listed": false,
+      "char_ratio": 1.1,
+      "narration_length": [
+        0.8,
+        1.6
+      ],
+      "say_voice": "Linh",
+      "pronunciation": []
+    },
+    "yue": {
+      "tts_language_code": "yue",
+      "voice_id": "pyCpQJNpFBywhVAwOzn6",
+      "voice_name": "Cathy - Natural Hong Kong Cantonese",
+      "voice_accent": "Hong Kong Cantonese",
+      "alternates": [
+        {
+          "voice_id": "zkYOlpu35Uz1kmuazAAC",
+          "voice_name": "Stardust",
+          "voice_accent": "Cantonese"
+        },
+        {
+          "voice_id": "n4xdXKggn5lFcXFYE4TA",
+          "voice_name": "Chloe Chan",
+          "voice_accent": "Hong Kong Cantonese"
+        }
+      ],
+      "english_voice_listed": false,
+      "char_ratio": 0.35,
+      "narration_length": [
+        0.18,
+        0.7
+      ],
+      "say_voice": "Sinji",
+      "pronunciation": []
+    }
+  }
+}

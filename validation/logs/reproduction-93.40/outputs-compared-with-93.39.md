@@ -1,0 +1,149 @@
+# Generated outputs of the paper package: 93.40 against 93.39
+
+138 files: 12 differs, 111 identical, 15 version-only.
+
+Classes: identical (same bytes); same-text (same text, images, drawings and pages; other bytes differ, such as dates or compression); pixels-identical (images with the same pixels in every channel); version-only (identical once the version, release number and archive DOI are replaced by placeholders); differs (listed below with the differing lines, version tokens replaced).
+
+| File | Class | Changed lines | Notes |
+|:--|:--|--:|:--|
+| `manuscript/out/manuscript.assembled.md` | differs | 2 |  |
+| `manuscript/out/manuscript.citation-map.csv` | version-only | 1 |  |
+| `manuscript/out/manuscript.docx` | differs | 2 |  |
+| `manuscript/out/manuscript.html` | differs | 2 |  |
+| `manuscript/out/manuscript.md` | differs | 2 |  |
+| `manuscript/out/manuscript.pdf` | differs | 2 |  |
+| `manuscript/out/manuscript.tex` | differs | 2 |  |
+| `supplement/out/supp-numbering-used.json` | identical |  |  |
+| `supplement/out/supplement.assembled.md` | version-only | 3 |  |
+| `supplement/out/supplement.citation-map.csv` | identical |  |  |
+| `supplement/out/supplement.docx` | version-only | 3 |  |
+| `supplement/out/supplement.html` | version-only | 4 |  |
+| `supplement/out/supplement.md` | version-only | 3 |  |
+| `supplement/out/supplement.pdf` | version-only | 4 |  |
+| `supplement/out/supplement.tex` | version-only | 4 |  |
+| `cover-letter/out/cover-letter.assembled.md` | version-only | 2 |  |
+| `cover-letter/out/cover-letter.docx` | version-only | 2 |  |
+| `cover-letter/out/cover-letter.html` | version-only | 2 |  |
+| `cover-letter/out/cover-letter.md` | version-only | 2 |  |
+| `cover-letter/out/cover-letter.pdf` | version-only | 2 |  |
+| `cover-letter/out/cover-letter.tex` | version-only | 2 |  |
+| `cover-letter/out/supp-numbering-used.json` | identical |  |  |
+| `manuscript/out-figures-in-text/manuscript.assembled.md` | differs | 2 |  |
+| `manuscript/out-figures-in-text/manuscript.docx` | differs | 2 |  |
+| `manuscript/out-figures-in-text/manuscript.html` | differs | 2 |  |
+| `manuscript/out-figures-in-text/manuscript.md` | differs | 2 |  |
+| `manuscript/out-figures-in-text/manuscript.pdf` | differs | 2 |  |
+| `manuscript/out-figures-in-text/manuscript.tex` | differs | 2 |  |
+| `figures/main/figure-1.pdf` | identical |  |  |
+| `figures/main/figure-1.png` | identical |  |  |
+| `figures/main/figure-1.svg` | identical |  |  |
+| `figures/main/figure-2.pdf` | identical |  |  |
+| `figures/main/figure-2.png` | identical |  |  |
+| `figures/main/figure-2.svg` | identical |  |  |
+| `figures/main/figure-3.pdf` | identical |  |  |
+| `figures/main/figure-3.png` | identical |  |  |
+| `figures/main/figure-3.svg` | identical |  |  |
+| `figures/main/figure-4.pdf` | identical |  |  |
+| `figures/main/figure-4.png` | identical |  |  |
+| `figures/main/figure-4.svg` | identical |  |  |
+| `figures/main/figure-5.pdf` | identical |  |  |
+| `figures/main/figure-5.png` | identical |  |  |
+| `figures/main/figure-5.svg` | identical |  |  |
+| `figures/figure-s1-calibration-slope.pdf` | identical |  |  |
+| `figures/figure-s1-calibration-slope.png` | identical |  |  |
+| `figures/figure-s1-calibration-slope.svg` | identical |  |  |
+| `figures/figure-s2-budget-allocator.pdf` | identical |  |  |
+| `figures/figure-s2-budget-allocator.png` | identical |  |  |
+| `figures/figure-s2-budget-allocator.svg` | identical |  |  |
+| `figures/figure-s3-multiplicity.pdf` | identical |  |  |
+| `figures/figure-s3-multiplicity.png` | identical |  |  |
+| `figures/figure-s3-multiplicity.svg` | identical |  |  |
+| `figures/figure-s4-reader-models.pdf` | identical |  |  |
+| `figures/figure-s4-reader-models.png` | identical |  |  |
+| `figures/figure-s4-reader-models.svg` | identical |  |  |
+| `figures/figure-s5-continuous-calibration.pdf` | identical |  |  |
+| `figures/figure-s5-continuous-calibration.png` | identical |  |  |
+| `figures/figure-s5-continuous-calibration.svg` | identical |  |  |
+| `figures/figure-s6-few-readers.pdf` | identical |  |  |
+| `figures/figure-s6-few-readers.png` | identical |  |  |
+| `figures/figure-s6-few-readers.svg` | identical |  |  |
+| `figures/main-figure-1.md` | identical |  |  |
+| `figures/main-figure-2.md` | identical |  |  |
+| `figures/main-figure-3.md` | identical |  |  |
+| `figures/main-figure-4.md` | identical |  |  |
+| `figures/main-figure-5.md` | identical |  |  |
+| `figures/sup-budget-allocator.md` | identical |  |  |
+| `figures/sup-calibration-slope.md` | identical |  |  |
+| `figures/sup-continuous-calibration.md` | identical |  |  |
+| `figures/sup-few-readers.md` | identical |  |  |
+| `figures/sup-multiplicity.md` | identical |  |  |
+| `figures/sup-reader-models.md` | identical |  |  |
+| `tables/README.md` | identical |  |  |
+| `tables/main-table-1.md` | identical |  |  |
+| `tables/main-table-2.md` | identical |  |  |
+| `tables/main-table-3.md` | identical |  |  |
+| `tables/sup-auprc-robustness.md` | identical |  |  |
+| `tables/sup-auroc-forms.md` | identical |  |  |
+| `tables/sup-auroc-robustness.md` | identical |  |  |
+| `tables/sup-binned-nested.md` | identical |  |  |
+| `tables/sup-concordance.md` | identical |  |  |
+| `tables/sup-conventions.md` | identical |  |  |
+| `tables/sup-cstat-censoring.md` | identical |  |  |
+| `tables/sup-engines.md` | identical |  |  |
+| `tables/sup-estimator.md` | identical |  |  |
+| `tables/sup-exact-power.md` | identical |  |  |
+| `tables/sup-exact-simulation.md` | identical |  |  |
+| `tables/sup-examples.md` | version-only | 1 |  |
+| `tables/sup-hybrid-identities.md` | identical |  |  |
+| `tables/sup-imperfect-intervals.md` | identical |  |  |
+| `tables/sup-imperfect-sensitivity.md` | identical |  |  |
+| `tables/sup-imperfect-tests.md` | identical |  |  |
+| `tables/sup-interval-stability.md` | identical |  |  |
+| `tables/sup-kappa-robustness.md` | identical |  |  |
+| `tables/sup-kappa.md` | identical |  |  |
+| `tables/sup-metrics-intervals.md` | identical |  |  |
+| `tables/sup-metrics.md` | identical |  |  |
+| `tables/sup-multiplicity.md` | identical |  |  |
+| `tables/sup-not-sized.md` | identical |  |  |
+| `tables/sup-novel-methods.md` | identical |  |  |
+| `tables/sup-other-pathways.md` | identical |  |  |
+| `tables/sup-part-charts.md` | identical |  |  |
+| `tables/sup-phase-contrasts.md` | identical |  |  |
+| `tables/sup-phase-defaults.md` | identical |  |  |
+| `tables/sup-priors.md` | identical |  |  |
+| `tables/sup-protocols.md` | identical |  |  |
+| `tables/sup-published.md` | identical |  |  |
+| `tables/sup-reader-nested.md` | identical |  |  |
+| `tables/sup-reader-simulation-fixed.md` | identical |  |  |
+| `tables/sup-reader-simulation.md` | identical |  |  |
+| `tables/sup-related-tools.md` | identical |  |  |
+| `tables/sup-riley-part1.md` | identical |  |  |
+| `tables/sup-roles.md` | identical |  |  |
+| `tables/sup-software.md` | identical |  |  |
+| `tables/sup-training-sensitivity.md` | identical |  |  |
+| `tables/sup-training.md` | identical |  |  |
+| `tables/sup-units-estimated.md` | identical |  |  |
+| `tables/sup-units-exact.md` | identical |  |  |
+| `tables/sup-units-joint.md` | identical |  |  |
+| `tables/sup-wilson-oc.md` | identical |  |  |
+| `tables/fragments/plan-table-1.md` | identical |  |  |
+| `tables/fragments/plan-table-2.md` | identical |  |  |
+| `tables/fragments/plan-table-S1.md` | identical |  |  |
+| `tables/fragments/plan-table-S10.md` | identical |  |  |
+| `tables/fragments/plan-table-S11.md` | identical |  |  |
+| `tables/fragments/plan-table-S12.md` | identical |  |  |
+| `tables/fragments/plan-table-S13.md` | identical |  |  |
+| `tables/fragments/plan-table-S14.md` | identical |  |  |
+| `tables/fragments/plan-table-S15.md` | identical |  |  |
+| `tables/fragments/plan-table-S2.md` | identical |  |  |
+| `tables/fragments/plan-table-S3.md` | identical |  |  |
+| `tables/fragments/plan-table-S4.md` | identical |  |  |
+| `tables/fragments/plan-table-S5.md` | identical |  |  |
+| `tables/fragments/plan-table-S6.md` | identical |  |  |
+| `tables/fragments/plan-table-S7.md` | identical |  |  |
+| `tables/fragments/plan-table-S8.md` | identical |  |  |
+| `tables/fragments/plan-table-S9.md` | identical |  |  |
+| `logs/number-trace-93.40.md` | version-only | 1 |  |
+
+
+The differing lines are not reproduced here: they quote the manuscript under review. In the manuscript the one line that differs gives the number of test scripts of the release (751 for 93.39, 766 for 93.40: 657 regression and 109 comprehensive tests); the release named and the archive DOI differ as on every release (version-only). The supplement and the cover letter differ only in the release named and the archive DOI (10.5281/zenodo.25314243 for 93.39, 10.5281/zenodo.25439442 for 93.40); reference SCOPE2026 names this release's archive. Every figure has the same pixels as in the paper regenerated on 93.39, and every table fragment the same values. (An earlier version of this note, copied from the 93.39 package, described the comparison of 93.39 with 93.38.)

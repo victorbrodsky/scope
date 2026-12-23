@@ -1,6 +1,6 @@
 {
  "pathology-ai-sample-size-calculator.html": {
-  "version": "93.390",
+  "version": "93.400",
   "z975": 1.959963986120195,
   "imrmcInputs": {
    "sigma2_TR": 0.000207758800709586,
@@ -1296,11 +1296,11 @@
     }
    ]
   },
-  "sha256": "044fe4f6d7929f35a5ba61f3862c9800e7e26d73dfcf1aeb85828489755807bb",
+  "sha256": "b77d285ae6145ce55568170495ff8763d279cc8f1be1e015f41f0c22757eb583",
   "errors": []
  },
  "index.html": {
-  "version": "93.390",
+  "version": "93.400",
   "z975": 1.959963986120195,
   "imrmcInputs": {
    "sigma2_TR": 0.000207758800709586,
@@ -2596,7 +2596,7 @@
     }
    ]
   },
-  "sha256": "5a7b82285ed274b0a667dc87f6f254562cbca97cd9da4d9281fe521b612ba6a1",
+  "sha256": "b1cb4222f259e3b81551f8b63c946bf82273334a8087b5735505afb432b558b9",
   "errors": []
  }
 }

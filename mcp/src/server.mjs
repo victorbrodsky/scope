@@ -9,6 +9,7 @@ import { fileURLToPath } from 'node:url';
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { createTools, wrapHandler, SERVER_INSTRUCTIONS, VIEW_URI } from './tools.mjs';
 import { loadSkills, attachSkills, skillsInstructions } from './skills.mjs';
+import { siteLanguages } from './languages.mjs';   // #748
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 export const SERVER_VERSION = JSON.parse(fs.readFileSync(path.join(HERE, '..', 'package.json'), 'utf8')).version;
@@ -52,9 +53,9 @@ export function createMcpServer({ cfg, engine, catalog, log, flavor = 'claude' }
   const skills = serverSkills(cfg, log);
   const server = new McpServer(
     { name: 'scope', title: 'S.C.O.P.E. sample-size calculator', version: SERVER_VERSION },
-    { instructions: [SERVER_INSTRUCTIONS, skillsInstructions(skills)].filter(Boolean).join('\n') },
+    { instructions: [SERVER_INSTRUCTIONS, siteLanguages(cfg, log).instructions(), skillsInstructions(skills)].filter(Boolean).join('\n') },
   );
-  for (const t of createTools({ cfg, engine, catalog, log })) server.registerTool(t.name, t.config, wrapHandler(t.name, t.handler, log));
+  for (const t of createTools({ cfg, engine, catalog, log })) server.registerTool(t.name, t.config, wrapHandler(t.name, t.handler, log, { flavor, scopeVersion: catalog && catalog.version }));
   if (viewHtml == null) viewHtml = fs.readFileSync(path.join(HERE, 'view.html'), 'utf8');
   const meta = viewResourceMeta(cfg, flavor);
   server.registerResource('scope-calculator-view', VIEW_URI, {

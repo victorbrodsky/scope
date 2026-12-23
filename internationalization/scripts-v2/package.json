@@ -1,0 +1,14 @@
+{
+  "name": "scope-i18n-scripts-v1",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Prototype tooling to localize the S.C.O.P.E. calculator (extract, translate, review, build, update). Working copies only.",
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "dependencies": {
+    "acorn": "8.14.0",
+    "acorn-walk": "8.3.4",
+    "parse5": "7.2.1",
+    "html-minifier-terser": "7.2.0"
+  }
+}

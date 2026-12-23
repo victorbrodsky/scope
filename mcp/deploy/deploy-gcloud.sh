@@ -19,6 +19,20 @@
 #                          /legacy/scope/: each version's exact files, its notice pages and the Legacy Archive page; #691)
 #        [--stage-only]    (stage everything and write firebase.json, then stop before any sign-in or deployment: preview the site
 #                          with "firebase emulators:start --only hosting" in the staged hosting folder)
+#        [--analytics FILE]  (#725: the site's consent banner and Google Analytics, added to the hosted pages only; FILE, kept outside
+#                          the repositories, holds the ids: { "ga4": "G-...", "gtm": "GTM-..." }; without it the site has neither)
+#        [--analytics-tag ga4|gtm] [--analytics-events features|design|inputs] [--analytics-audience everyone|eu-optin]
+#                          (the choices of #725; defaults in mcp/deploy/site-analytics/site-config.json or FILE; inputs also records
+#                          the values a person enters and the names given to table rows, through the free-text guard)
+#        [--allow-contact-email]  (#725: let the privacy policy and the terms publish the e-mail address they were rendered with,
+#                          render_texts.py --contact-email; without it the analytics step refuses a page that holds one)
+#        [--mcp-analytics off|calls|full-claude|full-both]  (#725: the MCP server's usage events, sent to GA4 by the Measurement
+#                          Protocol: off (default), tool calls (with the Study-design options of a computed plan, identifiers only,
+#                          and the package named by the X-Scope-Channel header), full detail on <base>/mcp with calls only on /mcp/chatgpt,
+#                          or full detail on both; full detail is the Study design, the numeric and choice inputs that differ from the
+#                          defaults, and the result cards, never free text)
+#        [--mcp-analytics-secret NAME]  (the Secret Manager secret that holds the Measurement Protocol API secret; default
+#                          scope-ga-mp-secret; the measurement id is FILE's "mcp" value, else its "ga4" value)
 #        --public DIR | --from-dev
 #                          where the calculator's files come from. --public DIR (#691 Q4): the public repository's tree of this release
 #                          (its clone at the release tag, for example ~/Agent/scope, or the folder make_public_repo.py build wrote),
@@ -35,6 +49,7 @@
 set -euo pipefail
 
 DRY=0; YES=0; CREATE=0; ALLOW_DIRTY=0; NO_WWW=0; HOSTING_ONLY=0; FROM_DEV=0; PUBLIC_TREE="${SCOPE_PUBLIC_TREE:-}"; WITH_LEGACY=0; STAGE_ONLY=0
+ANALYTICS="${SCOPE_ANALYTICS_CONFIG:-}"; A_TAG=""; A_EVENTS=""; A_AUDIENCE=""; A_ALLOW_EMAIL=0; MCP_ANALYTICS="${SCOPE_MCP_ANALYTICS:-off}"; MCP_SECRET="${SCOPE_MCP_ANALYTICS_SECRET:-scope-ga-mp-secret}"
 PROJECT="${SCOPE_PROJECT:-}"; REGION="${SCOPE_REGION:-}"; DOMAIN="${SCOPE_DOMAIN:-}"; BASE_PATH="${SCOPE_BASE_PATH:-}"; SERVICE="${SCOPE_SERVICE:-}"
 BILLING_MODE="${SCOPE_BILLING:-instance}"; MAX_INSTANCES="${SCOPE_MAX_INSTANCES:-1}"; MIN_INSTANCES="${SCOPE_MIN_INSTANCES:-0}"; BUDGET_USD="${SCOPE_BUDGET_USD:-}"
 MEMORY="${SCOPE_MEMORY:-2Gi}"
@@ -55,6 +70,13 @@ while [ $# -gt 0 ]; do
     --from-dev) FROM_DEV=1 ;;
     --with-legacy) WITH_LEGACY=1 ;;
     --stage-only) STAGE_ONLY=1; HOSTING_ONLY=1 ;;
+    --analytics) ANALYTICS="$2"; shift ;;
+    --analytics-tag) A_TAG="$2"; shift ;;
+    --analytics-events) A_EVENTS="$2"; shift ;;
+    --analytics-audience) A_AUDIENCE="$2"; shift ;;
+    --allow-contact-email) A_ALLOW_EMAIL=1 ;;
+    --mcp-analytics) MCP_ANALYTICS="$2"; shift ;;
+    --mcp-analytics-secret) MCP_SECRET="$2"; shift ;;
     --billing) BILLING_MODE="$2"; shift ;;
     --max-instances) MAX_INSTANCES="$2"; shift ;;
     --min-instances) MIN_INSTANCES="$2"; shift ;;
@@ -75,6 +97,10 @@ case "$BILLING_MODE" in instance|request) ;; *) echo "--billing takes instance o
 case "$MAX_INSTANCES" in ''|*[!0-9]*) echo "--max-instances takes a whole number" >&2; exit 1 ;; esac
 case "$MIN_INSTANCES" in ''|*[!0-9]*) echo "--min-instances takes a whole number" >&2; exit 1 ;; esac
 case "$BUDGET_USD" in ''|*[!0-9]*) [ -z "$BUDGET_USD" ] || { echo "--budget-usd takes a whole number of US dollars" >&2; exit 1; } ;; esac
+case "$MCP_ANALYTICS" in off|calls|full-claude|full-both) ;; *) echo "--mcp-analytics takes off, calls, full-claude or full-both" >&2; exit 1 ;; esac
+if [ -n "$ANALYTICS" ]; then [ -f "$ANALYTICS" ] || { echo "--analytics $ANALYTICS: no such file" >&2; exit 1; }; ANALYTICS="$(cd "$(dirname "$ANALYTICS")" && pwd)/$(basename "$ANALYTICS")"; fi
+if [ -z "$ANALYTICS" ] && { [ -n "$A_TAG" ] || [ -n "$A_EVENTS" ] || [ -n "$A_AUDIENCE" ]; }; then echo "--analytics-tag, --analytics-events and --analytics-audience need --analytics FILE" >&2; exit 1; fi
+if [ "$MCP_ANALYTICS" != off ] && [ -z "$ANALYTICS" ]; then echo "--mcp-analytics needs --analytics FILE (its measurement id)" >&2; exit 1; fi
 
 say()  { printf '\n== %s\n' "$*"; }
 note() { printf '   %s\n' "$*"; }
@@ -281,6 +307,11 @@ run cp -R "$SERVER_DIR/src" "$SERVER_DIR/scripts" "$IMG/"
 run mkdir -p "$IMG/skills"
 run cp -R "$REPO_ROOT/integrations/skills/scope-sample-size-planning" "$IMG/skills/"
 # the calculator files from the repository root; the page interface is inserted into this copy when the build lacks it
+# 93.40: a page that names language versions (hreflang alternates) is deployed with them: an English-only staging would serve links to
+# pages that do not exist (prepare_static.mjs lists them as not checked when it stages English only, as a fresh checkout's tests do)
+if grep -q 'rel="alternate" hreflang=' "$CALC_SRC/index.html" 2>/dev/null && [ -z "${SCOPE_LANGUAGES_DIR:-}" ] && [ ! -f "$CALC_SRC/languages.json" ]; then
+  die "the calculator names its language versions (hreflang), but no language tree is given: set SCOPE_LANGUAGES_DIR to the built site folder (internationalization/build-languages-93.40.mjs, <out>/site/scope)"
+fi
 run node "$SERVER_DIR/scripts/prepare_static.mjs" --repo "$CALC_SRC" --assets "$REPO_ROOT" --out "$IMG/static"
 run cp -R "$IMG/static/." "$SITE/"
 if [ "$DRY" -eq 1 ]; then
@@ -308,15 +339,49 @@ if [ "$WITH_LEGACY" -eq 1 ]; then run python3 "$HERE/release_versions.py" --root
 # itself as canonical (none on a mirror or a test on *.web.app). robots.txt disallows only <base>/mcp and <base>/healthz: /legacy/ stays
 # crawlable, because its noindex (the header rule below and its robots meta tag) is read only on a page a search engine may fetch.
 run node "$SERVER_DIR/scripts/site_index.mjs" --pub "$PUB" --site "https://$DOMAIN" --base "$BASE_PATH" --repo "$CALC_SRC"
+# #725: the consent banner and Google Analytics, added to the hosted pages only (the MCP image's copy and the exact files of the legacy
+# versions stay as published): two files under <base>/site/ named by their content hash, one inline snippet per served page, and, for
+# the audience eu-optin, one small country file per country for Firebase Hosting's i18n rewrites
+I18N_JSON=""; A_HEADERS=""
+if [ -n "$ANALYTICS" ]; then
+  [ -f "$SERVER_DIR/scripts/site_analytics.mjs" ] && [ -d "$SERVER_DIR/deploy/site-analytics" ] \
+    || die "--analytics: the site's consent banner code (mcp/scripts/site_analytics.mjs, mcp/deploy/site-analytics/) is not in this checkout; it is kept in the development repository (#725)"
+  A_ARGS=(--pub "$PUB" --base "${BASE_PATH:-/}" --config "$ANALYTICS" --assets "$REPO_ROOT" --json)
+  # the privacy policy must describe the MCP level deployed with it (a hosting-only deployment leaves the server as it is)
+  [ "$HOSTING_ONLY" -eq 1 ] || A_ARGS+=(--mcp "$MCP_ANALYTICS")
+  [ -z "$A_TAG" ] || A_ARGS+=(--tag "$A_TAG"); [ -z "$A_EVENTS" ] || A_ARGS+=(--events "$A_EVENTS"); [ -z "$A_AUDIENCE" ] || A_ARGS+=(--audience "$A_AUDIENCE")
+  [ "$A_ALLOW_EMAIL" -eq 0 ] || A_ARGS+=(--allow-contact-email)
+  if [ "$DRY" -eq 1 ]; then run node "$SERVER_DIR/scripts/site_analytics.mjs" "${A_ARGS[@]}"; A_OUT='{"i18nRoot":null}'
+  else printf '+ node %s' "$SERVER_DIR/scripts/site_analytics.mjs"; printf ' %q' "${A_ARGS[@]}"; printf '\n'; A_OUT="$(node "$SERVER_DIR/scripts/site_analytics.mjs" "${A_ARGS[@]}")" || die "the site analytics step failed"; fi
+  I18N_ROOT="$(printf '%s' "$A_OUT" | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{const j=JSON.parse(s);process.stdout.write(j.i18nRoot||"")})')"
+  [ -z "$I18N_ROOT" ] || I18N_JSON="\"i18n\": { \"root\": \"/$I18N_ROOT\" },"
+  A_HEADERS=",
+      { \"source\": \"$BASE_PATH/site/consent.*\", \"headers\": [ { \"key\": \"Cache-Control\", \"value\": \"public, max-age=31536000, immutable\" } ] },
+      { \"source\": \"$BASE_PATH/site/region.json\", \"headers\": [ { \"key\": \"Cache-Control\", \"value\": \"private, no-store\" } ] }"
+fi
 
 # ---- 5. Cloud Run -----------------------------------------------------------------------------------------------------------
 RUN_URL=""
 if [ "$HOSTING_ONLY" -eq 0 ]; then
 say "Deploying the MCP server to Cloud Run (Cloud Build builds the image; the first build takes several minutes)"
+# #725: the server's usage events (Measurement Protocol): the level and the measurement id as variables, the API secret from Secret Manager
+MCP_A_ENV=""; MCP_A_SECRET_ARGS=()
+if [ "$MCP_ANALYTICS" != off ]; then
+  MP_ID="$(node -e 'const j=require(process.argv[1]);process.stdout.write(String(j.mcp||j.ga4||""))' "$ANALYTICS")"
+  case "$MP_ID" in G-*) ;; *) die "--mcp-analytics: $ANALYTICS gives no measurement id (\"mcp\" or \"ga4\": G-...)" ;; esac
+  run gcloud services enable secretmanager.googleapis.com --project "$PROJECT"
+  if [ "$DRY" -eq 0 ] && ! gcloud secrets describe "$MCP_SECRET" --project "$PROJECT" >/dev/null 2>&1; then
+    die "the secret $MCP_SECRET does not exist: create the API secret in GA4 (Admin > Data streams > the stream > Measurement Protocol API secrets) and store it with:  printf %s 'THE-SECRET' | gcloud secrets create $MCP_SECRET --data-file=- --project $PROJECT"
+  fi
+  run gcloud secrets add-iam-policy-binding "$MCP_SECRET" --project "$PROJECT" --member="serviceAccount:$PNUM-compute@$SA_DOMAIN" --role=roles/secretmanager.secretAccessor --condition=None --quiet --format='value(etag)'
+  MCP_A_ENV=",MCP_ANALYTICS=$MCP_ANALYTICS,GA_MP_MEASUREMENT_ID=$MP_ID"
+  MCP_A_SECRET_ARGS=(--set-secrets "GA_MP_API_SECRET=$MCP_SECRET:latest")
+  note "MCP analytics: $MCP_ANALYTICS, measurement id $MP_ID, API secret from Secret Manager ($MCP_SECRET)"
+fi
 run gcloud run deploy "$SERVICE" --source "$IMG" --region "$REGION" --project "$PROJECT" \
   --memory "$MEMORY" --cpu 2 --concurrency 4 --timeout 120 --min-instances "$MIN_INSTANCES" --max-instances "$MAX_INSTANCES" \
   --execution-environment gen2 --cpu-boost "$CPU_FLAG" --allow-unauthenticated --quiet \
-  --set-env-vars "PUBLIC_BASE_URL=$PUBLIC_BASE_URL,POOL_SIZE=2,BACKGROUND_MAX_JOBS=1,CALL_TIMEOUT_MS=50000,LOG_LEVEL=info"
+  --set-env-vars "PUBLIC_BASE_URL=$PUBLIC_BASE_URL,POOL_SIZE=2,BACKGROUND_MAX_JOBS=1,CALL_TIMEOUT_MS=50000,LOG_LEVEL=info$MCP_A_ENV" ${MCP_A_SECRET_ARGS[@]+"${MCP_A_SECRET_ARGS[@]}"}
 if [ "$DRY" -eq 1 ]; then RUN_URL="https://$SERVICE-<hash>-$REGION.a.run.app"; run gcloud run services describe "$SERVICE" --region "$REGION" --format='value(status.url)';
 else RUN_URL="$(gcloud run services describe "$SERVICE" --region "$REGION" --project "$PROJECT" --format='value(status.url)')"; fi
 note "Cloud Run address: $RUN_URL"
@@ -353,11 +418,18 @@ else REDIRECTS="[]"; fi
 # /legacy (and /legacy/) lead to the Legacy Archive page while legacy copies are served (#691); a 302, so that the address can later
 # serve something else (Hosting matches a source with or without its trailing slash; the destination is another path, so no loop)
 if [ "$WITH_LEGACY" -eq 1 ]; then REDIRECTS="${REDIRECTS%]}, { \"source\": \"/legacy\", \"destination\": \"/legacy/scope/\", \"type\": 302 } ]"; REDIRECTS="${REDIRECTS/\[, /[ }"; fi
+# #785 (option D): the frozen copies 093.37 to 093.39 probe the archive at the relative address <version>/legacy/scope/index.html, a 404
+# on every visit; this 301 sends any address under a version folder's legacy/scope/ to the archive itself. It can never hide a real file
+# (no version folder holds a legacy/ folder), and copies from 93.40 on ask the root address. RE2 named group (an empty group is not
+# substituted, so the folder itself has its own rule); written single-quoted.
+LEGACY_PROBE_RX='{ "regex": "^/legacy/scope/0\\d\\d\\.\\d\\d/legacy/scope/?$", "destination": "/legacy/scope/", "type": 301 }, { "regex": "^/legacy/scope/0\\d\\d\\.\\d\\d/legacy/scope/(?P<rest>.+)$", "destination": "/legacy/scope/:rest", "type": 301 }'
+if [ "$WITH_LEGACY" -eq 1 ]; then REDIRECTS="${REDIRECTS%]}, $LEGACY_PROBE_RX ]"; fi
 write_file "$STAGE/hosting/firebase.json" <<EOF
 {
   "hosting": {
     "public": "public",
     "ignore": ["**/.*"],
+    $I18N_JSON
     "redirects": $REDIRECTS,
     "rewrites": [
       { "source": "$BASE_PATH/mcp", "run": $RW },
@@ -371,7 +443,7 @@ write_file "$STAGE/hosting/firebase.json" <<EOF
       { "source": "$BASE_PATH/icons/site.webmanifest", "headers": [ { "key": "Access-Control-Allow-Origin", "value": "*" } ] },
       { "source": "/legacy/**", "headers": [ { "key": "X-Robots-Tag", "value": "noindex" } ] },
       { "source": "/legacy/scope/*/app/**", "headers": [ { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" },
-        { "key": "Content-Security-Policy", "value": "frame-ancestors 'self'" } ] }
+        { "key": "Content-Security-Policy", "value": "frame-ancestors 'self'" } ] }$A_HEADERS
     ]
   }
 }
@@ -478,6 +550,10 @@ if ! run node "$SERVER_DIR/scripts/site_index.mjs" --live "https://$DOMAIN" --pu
 # "Check for a newer version?" dialog and its version file read from the same host (#727)
 if ! run node "$HERE/site_hosts.mjs" "$PUBLIC_BASE_URL" "https://$PROJECT.web.app$BASE_PATH/" "https://$PROJECT.firebaseapp.com$BASE_PATH/" \
   $([ "$WITH_LEGACY" -eq 1 ] && echo --legacy); then SITE_CHECK=1; fi
+# #725: each served page is the public file plus the consent snippet, nothing else; the two files are served and cached for a year
+if [ -n "$ANALYTICS" ]; then
+  if ! run node "$SERVER_DIR/scripts/site_analytics.mjs" --check-live "https://$DOMAIN" --public "$CALC_SRC" --base "$BASE_PATH"; then SITE_CHECK=1; fi
+fi
 # the legacy copies, file by file against their manifests, the notice pages, the cards, the archive page, and in three browsers
 if [ "$WITH_LEGACY" -eq 1 ]; then
   if ! run python3 "$HERE/release_versions.py" --root "$REPO_ROOT" verify --site "https://$DOMAIN" --browser; then SITE_CHECK=1; fi
