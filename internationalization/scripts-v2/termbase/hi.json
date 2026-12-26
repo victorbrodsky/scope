@@ -1,0 +1,1886 @@
+{
+ "lang": "hi",
+ "status": "draft: researched with Government of India terminology (CSTT glossaries and principles), Hindi software style guides (Microsoft, Mozilla) and Indian Hindi statistics and health texts; for expert review: terms marked DOUBT need a native biostatistician or pathologist. The Shabd portal, CDSCO, MoHFW and NCERT servers were unreachable from the research machine (2026-12-23): entries without a reachable source follow the CSTT principles (S2) and should be checked in Shabd.",
+ "keep": [
+  "S.C.O.P.E.",
+  "SCOPE",
+  "Sample, Cadence, and Offset Parameter Estimator",
+  "FDA",
+  "CAP",
+  "CLSI",
+  "EP12",
+  "EP15",
+  "EP09",
+  "PCCP",
+  "MCP",
+  "AI-assistant names",
+  "AUROC",
+  "AUPRC",
+  "MCC",
+  "F1",
+  "Se",
+  "Sp",
+  "PPV",
+  "NPV",
+  "BA",
+  "DEFF",
+  "ICC",
+  "MRMC",
+  "OR",
+  "EPV",
+  "ARL",
+  "CUSUM",
+  "EWMA",
+  "WSI",
+  "TOST",
+  "IVD",
+  "SaMD",
+  "IHC",
+  "biomarker and disease abbreviations (ER, PR, HER2, Ki-67, PD-L1, EGFR, H-score, NSCLC, Gleason)",
+  "CNN",
+  "ImageNet",
+  "Bonferroni",
+  "Holm",
+  "Benjamini-Hochberg (BH)",
+  "Benjamini-Yekutieli (BY)",
+  "Wilson",
+  "Clopper-Pearson",
+  "Bland-Altman",
+  "Obuchowski-Rockette",
+  "Hillis",
+  "DeLong",
+  "Hanley-McNeil",
+  "Farrington-Manning",
+  "Kaplan-Meier",
+  "author-year citations (Riley 2019, Lu 2016)",
+  "mathematical symbols and variable names (α, β, κ_w, n_TP, N, π_T, Δ_drift)",
+  "R and Python code",
+  "CSS class names, element ids and other identifiers",
+  "bibliographic references in reference lists (authors, titles, journal abbreviations such as Stat Med., Pharm Stat.)",
+  "IVDR",
+  "MDR",
+  "AI (kept in Latin letters in labels and running text; कृत्रिम बुद्धिमत्ता where the English writes the words out)",
+  "CDSCO",
+  "ICMR",
+  "Cohen",
+  "Fleiss",
+  "Fisher",
+  "C-index",
+  "tdAUC",
+  "IDI",
+  "NRI",
+  "O/E",
+  "IPW",
+  "FCR",
+  "FDR",
+  "FWER",
+  "Web Worker",
+  "JSON",
+  "URL",
+  "units and their symbols (%, μm, mL)",
+  "Boyd-Eng-Page"
+ ],
+ "terms": [
+  [
+   "sample size",
+   "प्रतिदर्श आकार",
+   true,
+   "CSTT gives sample = प्रतिदर्श, नमूना (S1); university texts use प्रतिदर्श/न्यादर्श (S5); Hindi Wikipedia prose uses नमूना आकार (20 hits vs 0). Recommend प्रतिदर्श आकार because नमूना must stay free for the laboratory sample/specimen; give (sample size) at first use. Alternative: नमूना आकार. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>, Uttarakhand Open University, MAED-507 (Hindi-medium educational statistics and measurement) <https://uou.ac.in/sites/default/files/slm/MAED-507.pdf>, Hindi Wikipedia full-text search (usage counts, secondary) <https://hi.wikipedia.org/w/api.php?action=query&list=search> DOUBT: review."
+  ],
+  [
+   "sample-size justification",
+   "प्रतिदर्श आकार का औचित्य",
+   true,
+   "Compound of प्रतिदर्श आकार + औचित्य (justification); section heading. Alternative: प्रतिदर्श आकार का आधार. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>"
+  ],
+  [
+   "sample (statistical)",
+   "प्रतिदर्श",
+   false,
+   "Statistical sample = प्रतिदर्श (CSTT); keep नमूना for the laboratory sample. Alternative: नमूना. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>, Uttarakhand Open University, MAED-507 (Hindi-medium educational statistics and measurement) <https://uou.ac.in/sites/default/files/slm/MAED-507.pdf> DOUBT: review."
+  ],
+  [
+   "power",
+   "शक्ति",
+   true,
+   "CSTT power = घात, क्षमता, शक्ति (S1); UOU writes सामर्थ्य परीक्षण for 'Power Test' (S5). Use शक्ति (test power), with सांख्यिकीय शक्ति (power) at first use; never घात (exponent). Alternative: सांख्यिकीय शक्ति; सामर्थ्य. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>, Uttarakhand Open University, MAED-507 (Hindi-medium educational statistics and measurement) <https://uou.ac.in/sites/default/files/slm/MAED-507.pdf> DOUBT: review."
+  ],
+  [
+   "significance level",
+   "सार्थकता स्तर",
+   true,
+   "UOU: सार्थकता स्तर (Level of Significance); Hindi Wikipedia null-hypothesis article: सार्थकता स्तर. CSTT significant value = सार्थक मान (S1). Alternative: महत्व स्तर. Sources: Uttarakhand Open University, MAED-507 (Hindi-medium educational statistics and measurement) <https://uou.ac.in/sites/default/files/slm/MAED-507.pdf>, Hindi Wikipedia full-text search (usage counts, secondary) <https://hi.wikipedia.org/w/api.php?action=query&list=search>"
+  ],
+  [
+   "one-sided",
+   "एकपक्षीय",
+   true,
+   "CSTT one sided limits = एकपक्षीय सीमा (S1); UOU uses एक पार्श्व परीक्षण for one-tailed (S5). एकपक्षीय is clearer and matches the CSTT form. Alternative: एक-पार्श्व. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>, Uttarakhand Open University, MAED-507 (Hindi-medium educational statistics and measurement) <https://uou.ac.in/sites/default/files/slm/MAED-507.pdf>"
+  ],
+  [
+   "two-sided",
+   "द्विपक्षीय",
+   true,
+   "Pair of एकपक्षीय; UOU: द्वि-पार्श्व परीक्षण (two-tailed). Alternative: द्वि-पार्श्व. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>, Uttarakhand Open University, MAED-507 (Hindi-medium educational statistics and measurement) <https://uou.ac.in/sites/default/files/slm/MAED-507.pdf>"
+  ],
+  [
+   "null hypothesis",
+   "शून्य परिकल्पना",
+   true,
+   "CSTT: hypothesis = परिकल्पना, null = शून्य (S1). Hindi Wikipedia prose uses शून्य परिकल्पना (5 hits), though its article title is रिक्त परिकल्पना (S6); UOU has नल प्राक्कल्पना (S5). शून्य परिकल्पना is the common textbook form. Alternative: रिक्त परिकल्पना; नल परिकल्पना. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>, Uttarakhand Open University, MAED-507 (Hindi-medium educational statistics and measurement) <https://uou.ac.in/sites/default/files/slm/MAED-507.pdf>, Wikidata Hindi labels and Hindi Wikipedia article titles (secondary) <https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&languages=hi>, Hindi Wikipedia full-text search (usage counts, secondary) <https://hi.wikipedia.org/w/api.php?action=query&list=search>"
+  ],
+  [
+   "critical value",
+   "क्रांतिक मान",
+   true,
+   "UOU: क्रांतिक मान (Critical Value), क्रांतिक क्षेत्र (critical region); CSTT critical point = क्रांतिक बिंदु. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>, Uttarakhand Open University, MAED-507 (Hindi-medium educational statistics and measurement) <https://uou.ac.in/sites/default/files/slm/MAED-507.pdf>"
+  ],
+  [
+   "standard deviation",
+   "मानक विचलन",
+   true,
+   "CSTT (S1) and every Hindi source agree. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>, Uttarakhand Open University, MAED-507 (Hindi-medium educational statistics and measurement) <https://uou.ac.in/sites/default/files/slm/MAED-507.pdf>, Wikidata Hindi labels and Hindi Wikipedia article titles (secondary) <https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&languages=hi>"
+  ],
+  [
+   "standard error",
+   "मानक त्रुटि",
+   true,
+   "UOU: मानक त्रुटि (Standard Error); Hindi Wikipedia article title. Sources: Uttarakhand Open University, MAED-507 (Hindi-medium educational statistics and measurement) <https://uou.ac.in/sites/default/files/slm/MAED-507.pdf>, Wikidata Hindi labels and Hindi Wikipedia article titles (secondary) <https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&languages=hi>"
+  ],
+  [
+   "mean square",
+   "माध्य वर्ग",
+   false,
+   "ANOVA mean square; CSTT mean = माध्य; UOU uses प्रसरण विश्लेषण for ANOVA. No direct source for 'mean square': composed by CSTT rule 4 (S2). Alternative: माध्य वर्ग योग. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>, Uttarakhand Open University, MAED-507 (Hindi-medium educational statistics and measurement) <https://uou.ac.in/sites/default/files/slm/MAED-507.pdf> DOUBT: review."
+  ],
+  [
+   "noncentral",
+   "अकेंद्रीय",
+   false,
+   "Negation of CSTT केंद्रीय (S1: central limit theorem = केंद्रीय सीमा प्रमेय). Write अकेंद्रीय F-बंटन, अकेंद्रीय t-बंटन, with F and t in Latin (S2 rules 1 and 3). No direct source. Alternative: नॉन-सेंट्रल. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>, CSTT, Principles for Evolution of Terminology <https://cstt.education.gov.in/en/principles-terminology-evolution> DOUBT: review."
+  ],
+  [
+   "score test",
+   "स्कोर परीक्षण",
+   false,
+   "CSTT test = परीक्षण; 'score' transliterated as an international term (S2). Give (score test) at first use. Alternative: score test. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>, CSTT, Principles for Evolution of Terminology <https://cstt.education.gov.in/en/principles-terminology-evolution>"
+  ],
+  [
+   "large-sample",
+   "बृहत्-प्रतिदर्श",
+   false,
+   "large-sample approximation = बृहत्-प्रतिदर्श सन्निकटन (CSTT approximation = सन्निकटन, asymptotic = उपगामी, S1). Alternative: उपगामी (asymptotic). Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf> DOUBT: review."
+  ],
+  [
+   "closed form",
+   "संवृत रूप",
+   false,
+   "CSTT closed set = संवृत समुच्चय (S1); closed-form formula = संवृत-रूप सूत्र. No direct source for the phrase. Alternative: क्लोज़्ड-फ़ॉर्म. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf> DOUBT: review."
+  ],
+  [
+   "confidence interval",
+   "विश्वास अंतराल",
+   true,
+   "Research recommendation (the common form of Indian Hindi statistics teaching and Hindi Wikipedia); CSTT writes विश्वास्यता सीमाएँ for confidence limits (S1), so विश्वास्यता अंतराल is the purist alternative. A biostatistician may review it. DECIDED by the coordinator for the owner, 2026-12-23 (#790), on the termbase evidence; recorded for the later human reviewer. (research: विश्वास अंतराल; alt विश्वास्यता अंतराल) Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>, Uttarakhand Open University, MAED-507 (Hindi-medium educational statistics and measurement) <https://uou.ac.in/sites/default/files/slm/MAED-507.pdf>, Hindi Wikipedia full-text search (usage counts, secondary) <https://hi.wikipedia.org/w/api.php?action=query&list=search>"
+  ],
+  [
+   "95% CI",
+   "95% CI",
+   false,
+   "Keep the Latin abbreviation in compact displays (Hindi Wikipedia writes 95% सीआई (CI)); in prose write 95% विश्वास अंतराल (CI) at first use. No space before % (S3). Alternative: 95% विश्वास अंतराल. Sources: Microsoft Hindi (hin-IND) Localization Style Guide <https://download.microsoft.com/download/2/b/5/2b543b85-0ed4-49a7-8b3a-98ffa7addcfb/hin-ind-StyleGuide.pdf>, Hindi Wikipedia full-text search (usage counts, secondary) <https://hi.wikipedia.org/w/api.php?action=query&list=search>"
+  ],
+  [
+   "uncertainty interval",
+   "अनिश्चितता अंतराल",
+   true,
+   "CSTT interval = अंतराल (S1); अनिश्चितता = uncertainty (general Hindi). Spell out with (UI) at first use. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>"
+  ],
+  [
+   "95% UI",
+   "95% UI",
+   false,
+   "Parallel to 95% CI; keep UI in Latin. Alternative: 95% अनिश्चितता अंतराल. Sources: Microsoft Hindi (hin-IND) Localization Style Guide <https://download.microsoft.com/download/2/b/5/2b543b85-0ed4-49a7-8b3a-98ffa7addcfb/hin-ind-StyleGuide.pdf>"
+  ],
+  [
+   "planning interval",
+   "नियोजन अंतराल",
+   true,
+   "नियोजन = planning (formal Hindi); interval = अंतराल. Alternative: योजना अंतराल. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf> DOUBT: review."
+  ],
+  [
+   "half-width",
+   "अर्ध-चौड़ाई",
+   true,
+   "Composed term; define once as विश्वास अंतराल की आधी चौड़ाई (±). No source found. Alternative: अंतराल की आधी चौड़ाई. DOUBT: review."
+  ],
+  [
+   "Monte-Carlo",
+   "मोंटे कार्लो",
+   false,
+   "Treated like an eponym, an international term to transliterate (S2 rule 1). Wikidata label मोन्टे कार्लो विधि, Hindi Wikipedia title मान्टे-कार्लो सिमुलेशन (S6). Use मोंटे कार्लो अनुकरण / सिमुलेशन. Alternative: Monte Carlo. Sources: CSTT, Principles for Evolution of Terminology <https://cstt.education.gov.in/en/principles-terminology-evolution>, Wikidata Hindi labels and Hindi Wikipedia article titles (secondary) <https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&languages=hi>"
+  ],
+  [
+   "draw (Monte-Carlo)",
+   "आहरण",
+   false,
+   "A Monte Carlo draw = आहरण (drawing of a random value). No source found; give (draw) at first use. Alternative: यादृच्छिक आहरण; ड्रॉ. Sources: CSTT, Principles for Evolution of Terminology <https://cstt.education.gov.in/en/principles-terminology-evolution> DOUBT: review."
+  ],
+  [
+   "prior (distribution)",
+   "पूर्व बंटन",
+   false,
+   "CSTT distribution = बंटन, probability distribution = प्रायिकता बंटन (S1); prior = पूर्व. Give (prior) at first use. No direct CSTT entry found. Alternative: प्रायर. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf> DOUBT: review."
+  ],
+  [
+   "assurance (probability of success)",
+   "सफलता प्रायिकता",
+   false,
+   "Bayesian assurance = the probability of success: प्रायिकता (CSTT probability, S1); never a word for guarantee (आश्वासन, गारंटी). DOUBT: review (the English word may be added in parentheses in the glossary). (research: सफलता की प्रायिकता (assurance); alt एश्योरेंस) Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>, Microsoft Hindi (hin-IND) Localization Style Guide <https://download.microsoft.com/download/2/b/5/2b543b85-0ed4-49a7-8b3a-98ffa7addcfb/hin-ind-StyleGuide.pdf>"
+  ],
+  [
+   "non-inferiority",
+   "अहीनता",
+   true,
+   "Calque used in Hindi trial literature; no authoritative source reached (CDSCO Hindi rules unreachable). Give (non-inferiority) at first use. Alternative: नॉन-इनफ़ीरियोरिटी; गैर-हीनता. DOUBT: review."
+  ],
+  [
+   "non-inferiority margin",
+   "अहीनता मार्जिन",
+   true,
+   "CSTT marginal = सीमांत, उपांत (S1), but सीमांत reads as 'marginal'. Indian trial usage keeps 'margin' (S2 rule 8, loanwords in wide currency). Recommend मार्जिन. Alternative: अहीनता सीमांत. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>, CSTT, Principles for Evolution of Terminology <https://cstt.education.gov.in/en/principles-terminology-evolution> DOUBT: review."
+  ],
+  [
+   "margin",
+   "मार्जिन",
+   false,
+   "Non-inferiority margin = मार्जिन; where the English means an allowed deviation in a precision claim, use सहनसीमा. Alternative: सहनसीमा (tolerance). Sources: CSTT, Principles for Evolution of Terminology <https://cstt.education.gov.in/en/principles-terminology-evolution> DOUBT: review."
+  ],
+  [
+   "superiority",
+   "श्रेष्ठता",
+   false,
+   "Standard Hindi for superiority (superiority test = श्रेष्ठता परीक्षण). No source reached."
+  ],
+  [
+   "primary endpoint",
+   "प्राथमिक एंडपॉइंट",
+   true,
+   "Indian clinical-trial usage keeps 'endpoint'; Hindi calques vary. No authoritative Hindi source reached. Alternative: प्राथमिक अंतिम-बिंदु; प्राथमिक समापन बिंदु. Sources: CSTT, Principles for Evolution of Terminology <https://cstt.education.gov.in/en/principles-terminology-evolution> DOUBT: review."
+  ],
+  [
+   "co-primary endpoints",
+   "सह-प्राथमिक एंडपॉइंट",
+   false,
+   "Follows primary endpoint. Alternative: सह-प्राथमिक अंतिम-बिंदु. Sources: CSTT, Principles for Evolution of Terminology <https://cstt.education.gov.in/en/principles-terminology-evolution> DOUBT: review."
+  ],
+  [
+   "claim (performance claim)",
+   "दावा",
+   true,
+   "A performance claim the study tests = (निष्पादन) दावा; natural Hindi, no source reached. Alternative: निष्पादन दावा. DOUBT: review."
+  ],
+  [
+   "multiple testing",
+   "बहु-परीक्षण",
+   true,
+   "CSTT test = परीक्षण; multiple testing problem = बहु-परीक्षण समस्या. Alternative: बहुविध परीक्षण. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf> DOUBT: review."
+  ],
+  [
+   "Multiple-testing correction",
+   "बहु-परीक्षण संशोधन",
+   false,
+   "Heading of the Multiple-testing panel; संशोधन = correction. Alternative: बहु-परीक्षण सुधार. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>"
+  ],
+  [
+   "multiplicity",
+   "बहुलता",
+   false,
+   "Multiplicity = बहुलता (standard Hindi). No source reached."
+  ],
+  [
+   "family-wise error rate",
+   "परिवारवार त्रुटि दर",
+   false,
+   "Abbreviation kept in Latin: FWER (in parentheses at first use where Indian texts give it). CSTT error = त्रुटि (S1); keep the acronym FWER in Latin (S3). Alternative: समूहवार त्रुटि दर. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>, Microsoft Hindi (hin-IND) Localization Style Guide <https://download.microsoft.com/download/2/b/5/2b543b85-0ed4-49a7-8b3a-98ffa7addcfb/hin-ind-StyleGuide.pdf> DOUBT: review."
+  ],
+  [
+   "false discovery rate",
+   "मिथ्या खोज दर",
+   true,
+   "Abbreviation kept in Latin: FDR (in parentheses at first use where Indian texts give it). Keep FDR in Latin; मिथ्या = false. No source reached for the Hindi expansion. Sources: Microsoft Hindi (hin-IND) Localization Style Guide <https://download.microsoft.com/download/2/b/5/2b543b85-0ed4-49a7-8b3a-98ffa7addcfb/hin-ind-StyleGuide.pdf> DOUBT: review."
+  ],
+  [
+   "false-coverage rate",
+   "मिथ्या कवरेज दर",
+   false,
+   "Abbreviation kept in Latin: FCR (in parentheses at first use where Indian texts give it). Keep FCR in Latin; कवरेज as for coverage. Alternative: मिथ्या आवरण दर. Sources: Microsoft Hindi (hin-IND) Localization Style Guide <https://download.microsoft.com/download/2/b/5/2b543b85-0ed4-49a7-8b3a-98ffa7addcfb/hin-ind-StyleGuide.pdf> DOUBT: review."
+  ],
+  [
+   "step-up / step-down procedure",
+   "स्टेप-अप / स्टेप-डाउन प्रक्रिया",
+   false,
+   "Procedure names (Holm, Hochberg, BH) are international. Keep step-up/step-down transliterated, with the Hindi gloss at first use. Alternative: आरोही / अवरोही चरणबद्ध प्रक्रिया. Sources: CSTT, Principles for Evolution of Terminology <https://cstt.education.gov.in/en/principles-terminology-evolution> DOUBT: review."
+  ],
+  [
+   "sensitivity",
+   "संवेदनशीलता",
+   true,
+   "DOUBT. Hindi medical prose uses संवेदनशीलता (Hindi Wikipedia HIV-test and mammography articles, 17 hits; Drishti IAS note on the ICMR-approved self-test kit). सुग्राहिता appears only in non-diagnostic senses (S7). The CSTT medical glossary was not reachable. Recommend संवेदनशीलता (sensitivity). Alternative: सुग्राहिता. Sources: Hindi Wikipedia full-text search (usage counts, secondary) <https://hi.wikipedia.org/w/api.php?action=query&list=search>, Drishti IAS (Hindi), CoviSelf self-testing kit note <https://www.drishtiias.com/hindi/pdf/1621675313-coviself-self-testing-kit.pdf>"
+  ],
+  [
+   "specificity",
+   "विशिष्टता",
+   true,
+   "Hindi Wikipedia HIV-test article: संवेदनशीलता ... विशिष्टता. Sources agree. Sources: Hindi Wikipedia full-text search (usage counts, secondary) <https://hi.wikipedia.org/w/api.php?action=query&list=search>"
+  ],
+  [
+   "balanced accuracy",
+   "संतुलित यथार्थता",
+   true,
+   "CSTT accuracy = यथार्थता, शुद्धता (S1). Hindi ML prose often writes सटीकता; keep (balanced accuracy) at first use. Alternative: संतुलित सटीकता; balanced accuracy. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf> DOUBT: review."
+  ],
+  [
+   "accuracy",
+   "यथार्थता",
+   false,
+   "CSTT accuracy = यथार्थता (S1); diagnostic accuracy = नैदानिक यथार्थता. Alternative: सटीकता. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf> DOUBT: review."
+  ],
+  [
+   "precision (positive predictive value, precision-recall)",
+   "precision",
+   false,
+   "The classifier metric keeps its English name in Latin (Indian ML usage); its definition gives धनात्मक पूर्वानुमान मान (PPV). परिशुद्धता is the precision of an estimate. (research: precision (धनात्मक पूर्वानुमान मान); alt प्रिसिज़न) Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>, Microsoft Hindi (hin-IND) Localization Style Guide <https://download.microsoft.com/download/2/b/5/2b543b85-0ed4-49a7-8b3a-98ffa7addcfb/hin-ind-StyleGuide.pdf>"
+  ],
+  [
+   "recall",
+   "recall (= संवेदनशीलता)",
+   false,
+   "ML metric kept in Latin; equals संवेदनशीलता. Alternative: रिकॉल. Sources: Microsoft Hindi (hin-IND) Localization Style Guide <https://download.microsoft.com/download/2/b/5/2b543b85-0ed4-49a7-8b3a-98ffa7addcfb/hin-ind-StyleGuide.pdf> DOUBT: review."
+  ],
+  [
+   "precision-recall curve",
+   "precision-recall वक्र",
+   false,
+   "CSTT curve = वक्र (S1); metric names stay Latin. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>"
+  ],
+  [
+   "positive predictive value",
+   "धनात्मक पूर्वानुमान मान",
+   true,
+   "Abbreviation kept in Latin: PPV (in parentheses at first use where Indian texts give it). CSTT uses धनात्मक/ऋणात्मक for positive/negative in mathematics; popular Hindi writes सकारात्मक/नकारात्मक. Keep PPV in Latin. Alternative: सकारात्मक पूर्वानुमान मूल्य. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>, Microsoft Hindi (hin-IND) Localization Style Guide <https://download.microsoft.com/download/2/b/5/2b543b85-0ed4-49a7-8b3a-98ffa7addcfb/hin-ind-StyleGuide.pdf> DOUBT: review."
+  ],
+  [
+   "negative predictive value",
+   "ऋणात्मक पूर्वानुमान मान",
+   true,
+   "Abbreviation kept in Latin: NPV (in parentheses at first use where Indian texts give it). Pair of PPV. Alternative: नकारात्मक पूर्वानुमान मूल्य. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>, Microsoft Hindi (hin-IND) Localization Style Guide <https://download.microsoft.com/download/2/b/5/2b543b85-0ed4-49a7-8b3a-98ffa7addcfb/hin-ind-StyleGuide.pdf> DOUBT: review."
+  ],
+  [
+   "area under the ROC curve",
+   "ROC वक्र के अंतर्गत क्षेत्रफल (AUROC)",
+   true,
+   "CSTT area = क्षेत्रफल, curve = वक्र (S1); keep ROC/AUROC in Latin (S3). Alternative: AUC. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>, Microsoft Hindi (hin-IND) Localization Style Guide <https://download.microsoft.com/download/2/b/5/2b543b85-0ed4-49a7-8b3a-98ffa7addcfb/hin-ind-StyleGuide.pdf>"
+  ],
+  [
+   "weighted kappa",
+   "भारित कप्पा",
+   true,
+   "Kappa is a Greek-letter name (S2 rule 1): कप्पा; the symbol κ_w stays Greek. Alternative: weighted kappa. Sources: CSTT, Principles for Evolution of Terminology <https://cstt.education.gov.in/en/principles-terminology-evolution>"
+  ],
+  [
+   "inter-rater",
+   "अंतर-मूल्यांकक",
+   false,
+   "inter-rater agreement = अंतर-मूल्यांकक सहमति; CSTT observer = प्रेक्षक (S1). Alternative: अंतर-प्रेक्षक. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf> DOUBT: review."
+  ],
+  [
+   "agreement",
+   "सहमति",
+   false,
+   "Agreement between raters or methods = सहमति. No source reached. Alternative: अनुरूपता. DOUBT: review."
+  ],
+  [
+   "limits of agreement",
+   "सहमति सीमाएँ",
+   false,
+   "Bland-Altman limits of agreement; CSTT limit = सीमा (S1). Keep Bland-Altman in Latin or write ब्लैंड-ऑल्टमैन. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>"
+  ],
+  [
+   "mean absolute error",
+   "माध्य निरपेक्ष त्रुटि",
+   true,
+   "Abbreviation kept in Latin: MAE (in parentheses at first use where Indian texts give it). CSTT mean = माध्य, absolute deviation = निरपेक्ष विचलन, error = त्रुटि (S1). Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>"
+  ],
+  [
+   "signed error",
+   "चिह्नयुक्त त्रुटि",
+   false,
+   "Signed error (sign kept); composed from CSTT error = त्रुटि. Alternative: सचिह्न त्रुटि. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf> DOUBT: review."
+  ],
+  [
+   "mean bias",
+   "माध्य अभिनति",
+   false,
+   "CSTT bias = अभिनति (S1); Hindi Wikipedia prose uses पक्षपात (bias). अभिनति is the statistical term. Alternative: औसत पूर्वाग्रह. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>, Hindi Wikipedia full-text search (usage counts, secondary) <https://hi.wikipedia.org/w/api.php?action=query&list=search> DOUBT: review."
+  ],
+  [
+   "reference standard",
+   "संदर्भ मानक",
+   true,
+   "Reference standard = संदर्भ मानक (मानक = standard, as in मानक विचलन)."
+  ],
+  [
+   "imperfect reference",
+   "अपूर्ण संदर्भ मानक",
+   true,
+   "Imperfect reference = अपूर्ण संदर्भ मानक. Alternative: त्रुटिपूर्ण संदर्भ. DOUBT: review."
+  ],
+  [
+   "gold-standard reference",
+   "स्वर्ण मानक संदर्भ",
+   false,
+   "Hindi medical prose also writes गोल्ड स्टैंडर्ड; give स्वर्ण मानक (gold standard) at first use. Alternative: गोल्ड स्टैंडर्ड. Sources: Hindi Wikipedia full-text search (usage counts, secondary) <https://hi.wikipedia.org/w/api.php?action=query&list=search> DOUBT: review."
+  ],
+  [
+   "ground truth",
+   "ग्राउंड ट्रुथ",
+   false,
+   "AI loan term kept, transliterated (S2 rule 8); explain once as संदर्भ मानक से प्राप्त वास्तविक लेबल. Alternative: वास्तविक लेबल. Sources: CSTT, Principles for Evolution of Terminology <https://cstt.education.gov.in/en/principles-terminology-evolution> DOUBT: review."
+  ],
+  [
+   "prevalence",
+   "व्यापकता",
+   true,
+   "MoHFW Lok Sabha answers write व्यापकता दर (prevalence rate) (S8, search snippet), and the Hindi Wikipedia TB article quotes 'व्यापकता'. प्रसार also means spread (dispersion), so avoid it. Alternative: प्रसार; प्रचलन. Sources: Lok Sabha unstarred question answer (Ministry of Health and Family Welfare, Hindi), leprosy <https://eparlib.sansad.in/bitstream/123456789/3003240/2/AU765_lJvpTe_hindi.pdf>, Hindi Wikipedia full-text search (usage counts, secondary) <https://hi.wikipedia.org/w/api.php?action=query&list=search> DOUBT: review."
+  ],
+  [
+   "enriched sampling",
+   "समृद्ध प्रतिचयन",
+   true,
+   "Sampling = प्रतिचयन (Hindi Wikipedia title, S6); enriched = समृद्ध. No source for the compound. Alternative: संवर्धित प्रतिचयन; enriched sampling. Sources: Wikidata Hindi labels and Hindi Wikipedia article titles (secondary) <https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&languages=hi> DOUBT: review."
+  ],
+  [
+   "natural sampling",
+   "प्राकृतिक प्रतिचयन",
+   true,
+   "Natural (consecutive) sampling; pair of समृद्ध प्रतिचयन. Sources: Wikidata Hindi labels and Hindi Wikipedia article titles (secondary) <https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&languages=hi> DOUBT: review."
+  ],
+  [
+   "case mix",
+   "केस-मिश्रण",
+   false,
+   "Indian pathology speech keeps 'case' (केस); case mix = केस-मिश्रण. Alternative: मामलों का मिश्रण. Sources: CSTT, Principles for Evolution of Terminology <https://cstt.education.gov.in/en/principles-terminology-evolution> DOUBT: review."
+  ],
+  [
+   "evaluable cases",
+   "मूल्यांकन-योग्य केस",
+   true,
+   "केस (masculine, invariant plural: 1 केस, 3 केस, केसों में) as Indian clinical Hindi says it (S7, S11); मामला is the formal alternative. One word for 'case' everywhere keeps the agreement simple in count phrases. A pathologist may review it. DECIDED by the coordinator for the owner, 2026-12-23 (#790), on the termbase evidence; recorded for the later human reviewer. (research: मूल्यांकन-योग्य केस; alt मूल्यांकन-योग्य मामले) Sources: CSTT, Principles for Evolution of Terminology <https://cstt.education.gov.in/en/principles-terminology-evolution>"
+  ],
+  [
+   "dropout",
+   "ड्रॉपआउट",
+   true,
+   "Loanword in Indian trial usage; explain once. Alternative: अध्ययन छोड़ना. Sources: CSTT, Principles for Evolution of Terminology <https://cstt.education.gov.in/en/principles-terminology-evolution> DOUBT: review."
+  ],
+  [
+   "cohort",
+   "कोहोर्ट",
+   true,
+   "Hindi Wikipedia prose: कोहोर्ट अध्ययन (3 articles). समूह is too general on this page (arms, groups). Alternative: समूह. Sources: Hindi Wikipedia full-text search (usage counts, secondary) <https://hi.wikipedia.org/w/api.php?action=query&list=search> DOUBT: review."
+  ],
+  [
+   "Total cohort",
+   "कुल कोहोर्ट",
+   true,
+   "Results card title. Sources: Hindi Wikipedia full-text search (usage counts, secondary) <https://hi.wikipedia.org/w/api.php?action=query&list=search>"
+  ],
+  [
+   "per-class minimum",
+   "प्रति-वर्ग न्यूनतम",
+   true,
+   "CSTT class = वर्ग (classification = वर्गीकरण, S1). Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>"
+  ],
+  [
+   "collection target",
+   "संग्रह लक्ष्य",
+   true,
+   "Collection target = संग्रह लक्ष्य."
+  ],
+  [
+   "floor (minimum count)",
+   "न्यूनतम संख्या",
+   false,
+   "A minimum count set by a source; avoid सीमा alone (= limit). Alternative: फ़्लोर. DOUBT: review."
+  ],
+  [
+   "binding (the claim or row that sets the cohort)",
+   "निर्धारक",
+   false,
+   "The claim or row that sets the cohort = निर्धारक दावा / पंक्ति; बाध्यकारी reads as legally binding. Alternative: बाध्यकारी. DOUBT: review."
+  ],
+  [
+   "Required (count)",
+   "आवश्यक",
+   false,
+   "Label of the Required (count) column. Alternative: आवश्यक संख्या."
+  ],
+  [
+   "stratum",
+   "स्तर",
+   true,
+   "CSTT and Indian statistics teaching: stratified sampling = स्तरित प्रतिचयन, strata = स्तर (S1, S5). To keep 'level' distinct, an ordinal level is क्रमसूचक श्रेणी; स्तर otherwise stays only in सार्थकता स्तर and विश्वास स्तर. The research proposed the loan स्ट्रेटम to avoid the double sense. DECIDED by the coordinator for the owner, 2026-12-23 (#790), on the termbase evidence; recorded for the later human reviewer. (research: स्ट्रेटम; alt स्तर) Sources: Wikidata Hindi labels and Hindi Wikipedia article titles (secondary) <https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&languages=hi>"
+  ],
+  [
+   "strata",
+   "स्तर",
+   false,
+   "Invariant plural (स्तर, oblique स्तरों). See stratum. (research: स्ट्रेटा; alt स्तर) Sources: Wikidata Hindi labels and Hindi Wikipedia article titles (secondary) <https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&languages=hi>"
+  ],
+  [
+   "bin",
+   "खंड",
+   true,
+   "A range of a continuous output's values; CSTT range = परास (S1). Not वर्ग (class) and not अंतराल (interval). Alternative: मान-परास; बिन. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf> DOUBT: review."
+  ],
+  [
+   "binned continuous",
+   "खंडित संतत",
+   false,
+   "CSTT continuous = संतत, सतत (S1). Alternative: खंडों में विभाजित संतत आउटपुट. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf> DOUBT: review."
+  ],
+  [
+   "class",
+   "वर्ग",
+   true,
+   "CSTT class interval = वर्ग-अंतराल, classification = वर्गीकरण (S1). Alternative: क्लास. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>"
+  ],
+  [
+   "multi-label",
+   "बहु-लेबल",
+   true,
+   "ML term; label kept as a loanword (S2 rule 8). Alternative: multi-label. Sources: CSTT, Principles for Evolution of Terminology <https://cstt.education.gov.in/en/principles-terminology-evolution>"
+  ],
+  [
+   "single-label",
+   "एकल-लेबल",
+   true,
+   "Pair of बहु-लेबल. Sources: CSTT, Principles for Evolution of Terminology <https://cstt.education.gov.in/en/principles-terminology-evolution>"
+  ],
+  [
+   "label (multi-label)",
+   "लेबल",
+   false,
+   "Loanword in wide use. Sources: CSTT, Principles for Evolution of Terminology <https://cstt.education.gov.in/en/principles-terminology-evolution>"
+  ],
+  [
+   "ordinal",
+   "क्रमसूचक",
+   true,
+   "Ordinal (as in क्रमसूचक संख्या); no statistics source reached. Alternative: क्रमिक. DOUBT: review."
+  ],
+  [
+   "prognostic",
+   "पूर्वानुमानात्मक",
+   true,
+   "Hindi Wikipedia medicine article: रोग का निदान, पूर्वानुमान ... (prognosis = पूर्वानुमान). Alternative: प्रॉग्नॉस्टिक. Sources: Hindi Wikipedia full-text search (usage counts, secondary) <https://hi.wikipedia.org/w/api.php?action=query&list=search> DOUBT: review."
+  ],
+  [
+   "design effect",
+   "डिज़ाइन प्रभाव",
+   true,
+   "Abbreviation kept in Latin: DEFF (in parentheses at first use where Indian texts give it). See Study design (अभिकल्प प्रभाव is the CSTT form). DEFF kept in Latin. (research: अभिकल्प प्रभाव (DEFF); alt डिज़ाइन प्रभाव)"
+  ],
+  [
+   "intraclass correlation",
+   "अंतःवर्ग सहसंबंध",
+   true,
+   "Abbreviation kept in Latin: ICC (in parentheses at first use where Indian texts give it). CSTT correlation = सहसंबंध (S1); keep ICC. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>"
+  ],
+  [
+   "Study design",
+   "अध्ययन डिज़ाइन",
+   true,
+   "CSTT writes अभिकल्प for design (S1); Indian clinical and research Hindi writes डिज़ाइन (अध्ययन डिज़ाइन), which the page uses everywhere for the plain reading level the owner asks for. DOUBT: अध्ययन अभिकल्प is the purist alternative. (research: अध्ययन अभिकल्प; alt अध्ययन डिज़ाइन)"
+  ],
+  [
+   "Sampling design",
+   "प्रतिचयन डिज़ाइन",
+   true,
+   "See Study design; प्रतिचयन = sampling (CSTT). (research: प्रतिचयन अभिकल्प; alt प्रतिचयन डिज़ाइन) Sources: Wikidata Hindi labels and Hindi Wikipedia article titles (secondary) <https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&languages=hi>"
+  ],
+  [
+   "Input parameters",
+   "इनपुट पैरामीटर",
+   true,
+   "UI heading: the loan पैरामीटर is what Indian software Hindi writes (S3); प्राचल (CSTT) for a statistical parameter in running text. (research: इनपुट प्राचल; alt इनपुट पैरामीटर) Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>"
+  ],
+  [
+   "Results",
+   "परिणाम",
+   true,
+   "CSTT outcome = परिणाम (S1); natural UI heading. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>"
+  ],
+  [
+   "A note for patients",
+   "रोगियों के लिए एक टिप्पणी",
+   false,
+   "Section heading; रोगी is the formal register. Alternative: मरीज़ों के लिए."
+  ],
+  [
+   "Safety notice",
+   "सुरक्षा सूचना",
+   true,
+   "Section heading."
+  ],
+  [
+   "References",
+   "संदर्भ",
+   true,
+   "Heading of a reference list. Alternative: संदर्भ सूची."
+  ],
+  [
+   "Statistical style",
+   "सांख्यिकीय शैली",
+   true,
+   "Statistical style option group."
+  ],
+  [
+   "Testing route",
+   "परीक्षण मार्ग",
+   true,
+   "Route of the FDA-style option."
+  ],
+  [
+   "Estimation route",
+   "आकलन मार्ग",
+   true,
+   "CSTT estimate = आकलन (S1). Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>"
+  ],
+  [
+   "CAP-style",
+   "CAP-शैली",
+   true,
+   "Keep CAP in Latin (S3: acronyms are not localized); never a bare CAP for the style. Sources: Microsoft Hindi (hin-IND) Localization Style Guide <https://download.microsoft.com/download/2/b/5/2b543b85-0ed4-49a7-8b3a-98ffa7addcfb/hin-ind-StyleGuide.pdf>"
+  ],
+  [
+   "FDA-style",
+   "FDA-शैली",
+   true,
+   "Keep FDA in Latin; never a bare FDA for the style. Sources: Microsoft Hindi (hin-IND) Localization Style Guide <https://download.microsoft.com/download/2/b/5/2b543b85-0ed4-49a7-8b3a-98ffa7addcfb/hin-ind-StyleGuide.pdf>"
+  ],
+  [
+   "Limited-sample scenario",
+   "सीमित प्रतिदर्श परिदृश्य",
+   true,
+   "Section heading. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>"
+  ],
+  [
+   "Available sample budget",
+   "उपलब्ध प्रतिदर्श बजट",
+   true,
+   "Budget kept as a loanword. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>"
+  ],
+  [
+   "Timing (initial, periodic, continuous)",
+   "समय-निर्धारण (प्रारंभिक, आवधिक, सतत)",
+   false,
+   "CSTT continuous = सतत (S1); आवधिक = periodic. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>"
+  ],
+  [
+   "preset",
+   "प्रीसेट",
+   true,
+   "Software loanword; explain once as तैयार डिज़ाइन सेटिंग. Alternative: पूर्व-निर्धारित डिज़ाइन. Sources: CSTT, Principles for Evolution of Terminology <https://cstt.education.gov.in/en/principles-terminology-evolution>, Microsoft Hindi (hin-IND) Localization Style Guide <https://download.microsoft.com/download/2/b/5/2b543b85-0ed4-49a7-8b3a-98ffa7addcfb/hin-ind-StyleGuide.pdf> DOUBT: review."
+  ],
+  [
+   "glossary",
+   "शब्दावली",
+   true,
+   "CSTT itself calls its glossaries शब्दावली. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>"
+  ],
+  [
+   "share link",
+   "शेयर लिंक",
+   true,
+   "Hindi software usage (शेयर करें, लिंक); साझा लिंक reads as \"a shared link\". DOUBT: review. (research: साझा लिंक; alt शेयर लिंक) Sources: Microsoft Hindi (hin-IND) Localization Style Guide <https://download.microsoft.com/download/2/b/5/2b543b85-0ed4-49a7-8b3a-98ffa7addcfb/hin-ind-StyleGuide.pdf>"
+  ],
+  [
+   "Readability mode",
+   "पठनीयता मोड",
+   true,
+   "Mode kept as a loanword."
+  ],
+  [
+   "guided tour",
+   "गाइडेड टूर",
+   false,
+   "The page and the narration say टूर; गाइडेड टूर is the common loan form. (research: निर्देशित टूर; alt गाइडेड टूर)"
+  ],
+  [
+   "trade-off slider",
+   "ट्रेड-ऑफ़ स्लाइडर",
+   false,
+   "Slider kept as a UI loanword. Alternative: संतुलन स्लाइडर. DOUBT: review."
+  ],
+  [
+   "shortfall",
+   "कमी",
+   false,
+   "Shortfall = कमी (आवश्यक से कम संख्या)."
+  ],
+  [
+   "card (a Results tile)",
+   "कार्ड",
+   false,
+   "Results tile."
+  ],
+  [
+   "diagnostic unit",
+   "नैदानिक इकाई",
+   true,
+   "Diagnostic unit; नैदानिक = diagnostic."
+  ],
+  [
+   "validation",
+   "मान्यकरण",
+   true,
+   "DOUBT. Hindi Wikipedia QA articles pair सत्यापन और मान्यकरण for verification and validation (S7); वैधीकरण is also used. Never सत्यापन, which is reserved for verification. Alternative: वैधीकरण. Sources: Hindi Wikipedia full-text search (usage counts, secondary) <https://hi.wikipedia.org/w/api.php?action=query&list=search>"
+  ],
+  [
+   "verification",
+   "सत्यापन",
+   true,
+   "Verification (ISO 15189 sense) = सत्यापन; distinct from मान्यकरण. Sources: Hindi Wikipedia full-text search (usage counts, secondary) <https://hi.wikipedia.org/w/api.php?action=query&list=search>"
+  ],
+  [
+   "monitoring",
+   "निगरानी",
+   true,
+   "Monitoring = निगरानी (post-market surveillance = विपणन-पश्चात निगरानी)."
+  ],
+  [
+   "ongoing performance monitoring",
+   "चालू निष्पादन निगरानी",
+   false,
+   "ongoing = चालू, so that it never collides with the Continuous timing option (सतत): 'Periodic ongoing performance monitoring' = आवधिक चालू निष्पादन निगरानी, 'Continuous ongoing performance monitoring' = सतत चालू निष्पादन निगरानी. निष्पादन = performance (CSTT). (research: सतत निष्पादन निगरानी) Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>"
+  ],
+  [
+   "drift",
+   "ड्रिफ़्ट",
+   true,
+   "Performance drift of a deployed AI; avoid विचलन (= deviation, as in मानक विचलन). Explain once. Alternative: निष्पादन में बदलाव. Sources: CSTT, Principles for Evolution of Terminology <https://cstt.education.gov.in/en/principles-terminology-evolution> DOUBT: review."
+  ],
+  [
+   "control chart",
+   "नियंत्रण चार्ट",
+   true,
+   "SPC control chart; chart kept as a loanword. Alternative: नियंत्रण आरेख. DOUBT: review."
+  ],
+  [
+   "average run length",
+   "औसत रन लंबाई",
+   false,
+   "Abbreviation kept in Latin: ARL (in parentheses at first use where Indian texts give it). CSTT average = औसत (S1); keep ARL. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>, Microsoft Hindi (hin-IND) Localization Style Guide <https://download.microsoft.com/download/2/b/5/2b543b85-0ed4-49a7-8b3a-98ffa7addcfb/hin-ind-StyleGuide.pdf> DOUBT: review."
+  ],
+  [
+   "false alarm",
+   "मिथ्या अलार्म",
+   false,
+   "Alternative: झूठी चेतावनी. DOUBT: review."
+  ],
+  [
+   "deployment",
+   "परिनियोजन",
+   true,
+   "Software Hindi uses परिनियोजन for deployment; for a clinical AI, 'उपयोग में लाना' reads naturally in prose. Alternative: डिप्लॉयमेंट. DOUBT: review."
+  ],
+  [
+   "throughput",
+   "थ्रूपुट",
+   false,
+   "Loanword; explain once. Alternative: प्रति अवधि केस संख्या. Sources: CSTT, Principles for Evolution of Terminology <https://cstt.education.gov.in/en/principles-terminology-evolution> DOUBT: review."
+  ],
+  [
+   "re-test",
+   "पुनःपरीक्षण",
+   false,
+   "CSTT test = परीक्षण. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>"
+  ],
+  [
+   "training",
+   "प्रशिक्षण",
+   true,
+   "Hindi Wikipedia AI articles: प्रशिक्षण डेटा. Sources: Hindi Wikipedia full-text search (usage counts, secondary) <https://hi.wikipedia.org/w/api.php?action=query&list=search>"
+  ],
+  [
+   "training set",
+   "प्रशिक्षण सेट",
+   true,
+   "Alternative: प्रशिक्षण डेटासेट. Sources: Hindi Wikipedia full-text search (usage counts, secondary) <https://hi.wikipedia.org/w/api.php?action=query&list=search>"
+  ],
+  [
+   "fine-tuning",
+   "फ़ाइन-ट्यूनिंग",
+   true,
+   "ML loanword; Hindi calque in parentheses at first use. Alternative: सूक्ष्म-समायोजन. Sources: CSTT, Principles for Evolution of Terminology <https://cstt.education.gov.in/en/principles-terminology-evolution> DOUBT: review."
+  ],
+  [
+   "pretraining",
+   "पूर्व-प्रशिक्षण",
+   true,
+   "The calque is transparent. Alternative: प्री-ट्रेनिंग."
+  ],
+  [
+   "pre-trained model",
+   "पूर्व-प्रशिक्षित मॉडल",
+   true,
+   ""
+  ],
+  [
+   "foundation model",
+   "फ़ाउंडेशन मॉडल",
+   false,
+   "Indian AI texts keep the English term. Alternative: आधार मॉडल. Sources: CSTT, Principles for Evolution of Terminology <https://cstt.education.gov.in/en/principles-terminology-evolution> DOUBT: review."
+  ],
+  [
+   "transfer learning",
+   "ट्रांसफ़र लर्निंग",
+   false,
+   "Follows the मशीन लर्निंग usage. Alternative: स्थानांतरण अधिगम. Sources: CSTT, Principles for Evolution of Terminology <https://cstt.education.gov.in/en/principles-terminology-evolution>, Wikidata Hindi labels and Hindi Wikipedia article titles (secondary) <https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&languages=hi> DOUBT: review."
+  ],
+  [
+   "machine learning",
+   "मशीन लर्निंग",
+   true,
+   "Hindi Wikipedia biographies write मशीन लर्निंग (यंत्र अधिगम); Wikidata label यंत्र अधिगम (S6). Alternative: यंत्र अधिगम. Sources: Wikidata Hindi labels and Hindi Wikipedia article titles (secondary) <https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&languages=hi>, Hindi Wikipedia full-text search (usage counts, secondary) <https://hi.wikipedia.org/w/api.php?action=query&list=search> DOUBT: review."
+  ],
+  [
+   "deep learning",
+   "डीप लर्निंग",
+   true,
+   "Hindi Wikipedia title and Wikidata label. Sources: Wikidata Hindi labels and Hindi Wikipedia article titles (secondary) <https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&languages=hi>, Hindi Wikipedia full-text search (usage counts, secondary) <https://hi.wikipedia.org/w/api.php?action=query&list=search>"
+  ],
+  [
+   "learning curve",
+   "अधिगम वक्र",
+   true,
+   "CSTT curve = वक्र (S1). Alternative: लर्निंग कर्व. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf> DOUBT: review."
+  ],
+  [
+   "data augmentation",
+   "डेटा संवर्धन",
+   false,
+   "CSTT data = डेटा, आँकड़ा (S1). Alternative: डेटा ऑग्मेंटेशन. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf> DOUBT: review."
+  ],
+  [
+   "artificial intelligence (AI)",
+   "कृत्रिम बुद्धिमत्ता",
+   false,
+   "Abbreviation kept in Latin: AI (in parentheses at first use where Indian texts give it). Wikidata label कृत्रिम बुद्धिमत्ता, alias एआई; keep AI in Latin after first use (S3). Alternative: एआई. Sources: Wikidata Hindi labels and Hindi Wikipedia article titles (secondary) <https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&languages=hi>, Microsoft Hindi (hin-IND) Localization Style Guide <https://download.microsoft.com/download/2/b/5/2b543b85-0ed4-49a7-8b3a-98ffa7addcfb/hin-ind-StyleGuide.pdf>"
+  ],
+  [
+   "Autonomous (mode)",
+   "स्वायत्त",
+   false,
+   "Autonomous mode."
+  ],
+  [
+   "Assistive (mode)",
+   "सहायक",
+   false,
+   "Assistive mode (AI-assisted reading = AI-सहायता प्राप्त पठन). Alternative: सहायक (असिस्टिव). DOUBT: review."
+  ],
+  [
+   "Hybrid (mode)",
+   "हाइब्रिड",
+   false,
+   "Loanword in wide use. Alternative: मिश्रित. Sources: CSTT, Principles for Evolution of Terminology <https://cstt.education.gov.in/en/principles-terminology-evolution> DOUBT: review."
+  ],
+  [
+   "concurrent read",
+   "समवर्ती पठन",
+   false,
+   "Concurrent read (AI output shown while reading). Alternative: समवर्ती रीडिंग. DOUBT: review."
+  ],
+  [
+   "reader study",
+   "रीडर अध्ययन",
+   true,
+   "DOUBT. No Hindi term exists for a reader in a reader study; पाठक means a reader of text. Keep रीडर and explain it once as मामलों को पढ़ने वाले पैथोलॉजिस्ट. Alternative: रीडर स्टडी. Sources: CSTT, Principles for Evolution of Terminology <https://cstt.education.gov.in/en/principles-terminology-evolution>"
+  ],
+  [
+   "reader",
+   "रीडर",
+   false,
+   "Reader studies in Indian radiology and pathology keep \"reader\" (S7); a reader is a pathologist who reads cases. DOUBT: पाठक would read as a reader of text. (research: रीडर; alt मूल्यांकनकर्ता पैथोलॉजिस्ट) Sources: CSTT, Principles for Evolution of Terminology <https://cstt.education.gov.in/en/principles-terminology-evolution>"
+  ],
+  [
+   "aided / unaided reading",
+   "AI-सहायता सहित / रहित पठन",
+   false,
+   "aided / unaided reading. Sources: Microsoft Hindi (hin-IND) Localization Style Guide <https://download.microsoft.com/download/2/b/5/2b543b85-0ed4-49a7-8b3a-98ffa7addcfb/hin-ind-StyleGuide.pdf> DOUBT: review."
+  ],
+  [
+   "random readers / fixed readers",
+   "यादृच्छिक रीडर / नियत रीडर",
+   false,
+   "CSTT random = यादृच्छिक (S1). Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf> DOUBT: review."
+  ],
+  [
+   "fully crossed design",
+   "पूर्णतः क्रॉस्ड डिज़ाइन",
+   false,
+   "See Study design. (research: पूर्णतः क्रॉस्ड अभिकल्प; alt पूर्ण संकरित अभिकल्प) Sources: CSTT, Principles for Evolution of Terminology <https://cstt.education.gov.in/en/principles-terminology-evolution>"
+  ],
+  [
+   "split-plot design",
+   "स्प्लिट-प्लॉट डिज़ाइन",
+   false,
+   "See Study design. (research: स्प्लिट-प्लॉट अभिकल्प; alt विभक्त-भूखंड अभिकल्प) Sources: CSTT, Principles for Evolution of Terminology <https://cstt.education.gov.in/en/principles-terminology-evolution>"
+  ],
+  [
+   "nested",
+   "नीडित",
+   false,
+   "Nested design = नीडित अभिकल्प. Alternative: नेस्टेड. DOUBT: review."
+  ],
+  [
+   "selective prediction",
+   "चयनात्मक पूर्वानुमान",
+   true,
+   "Selective prediction (the AI defers uncertain cases). DOUBT: review."
+  ],
+  [
+   "coverage",
+   "कवरेज",
+   true,
+   "Share of cases the AI decides; the loanword is clearer than आवरण. Alternative: आवरण. Sources: CSTT, Principles for Evolution of Terminology <https://cstt.education.gov.in/en/principles-terminology-evolution> DOUBT: review."
+  ],
+  [
+   "conformal prediction",
+   "कॉन्फ़ॉर्मल प्रेडिक्शन",
+   true,
+   "ML method name kept. Alternative: अनुरूप पूर्वानुमान. Sources: CSTT, Principles for Evolution of Terminology <https://cstt.education.gov.in/en/principles-terminology-evolution> DOUBT: review."
+  ],
+  [
+   "pathology (the specialty)",
+   "पैथोलॉजी",
+   false,
+   "DOUBT. The formal Hindi names are विकृति विज्ञान (AMU Hindi department pages, S10) and विकृतिविज्ञान / रोगशास्त्र (Wikidata, S6). Indian clinical speech and the MP Hindi MBBS books keep English terms in Devanagari (S11). Recommend पैथोलॉजी, with विकृति विज्ञान in the glossary. Alternative: विकृति विज्ञान. Sources: Wikidata Hindi labels and Hindi Wikipedia article titles (secondary) <https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&languages=hi>, Aligarh Muslim University, Hindi department pages: 'विकृति विज्ञान का विभाग' <https://amu.ac.in/hi/department/pathology/important-laboratories>, Careers360 news reports on the Madhya Pradesh Hindi MBBS textbooks and on CSTT's computer glossary <https://news.careers360.com/stepping-stone-degradation-of-quality-hindi-mbbs-textbooks-draw-mixed-reactions-from-doctors-students/amp>"
+  ],
+  [
+   "digital pathology",
+   "डिजिटल पैथोलॉजी",
+   false,
+   "Sources: Careers360 news reports on the Madhya Pradesh Hindi MBBS textbooks and on CSTT's computer glossary <https://news.careers360.com/stepping-stone-degradation-of-quality-hindi-mbbs-textbooks-draw-mixed-reactions-from-doctors-students/amp> DOUBT: review."
+  ],
+  [
+   "pathologist",
+   "पैथोलॉजिस्ट",
+   true,
+   "Alternative: विकृति विज्ञानी. Sources: Careers360 news reports on the Madhya Pradesh Hindi MBBS textbooks and on CSTT's computer glossary <https://news.careers360.com/stepping-stone-degradation-of-quality-hindi-mbbs-textbooks-draw-mixed-reactions-from-doctors-students/amp> DOUBT: review."
+  ],
+  [
+   "part (specimen)",
+   "भाग",
+   false,
+   "A specimen part (A, B, C of one case) = भाग; at first use write नमूने का भाग (part). Alternative: नमूना-भाग. DOUBT: review."
+  ],
+  [
+   "tissue block",
+   "ऊतक ब्लॉक",
+   true,
+   "Alternative: पैराफ़िन ब्लॉक. DOUBT: review."
+  ],
+  [
+   "slide",
+   "स्लाइड",
+   true,
+   "Wikidata: सूक्ष्मदर्शी स्लाइड. Sources: Wikidata Hindi labels and Hindi Wikipedia article titles (secondary) <https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&languages=hi>"
+  ],
+  [
+   "whole-slide image",
+   "संपूर्ण-स्लाइड छवि",
+   true,
+   "Abbreviation kept in Latin: WSI (in parentheses at first use where Indian texts give it). Keep WSI in Latin. Alternative: होल-स्लाइड इमेज. Sources: Microsoft Hindi (hin-IND) Localization Style Guide <https://download.microsoft.com/download/2/b/5/2b543b85-0ed4-49a7-8b3a-98ffa7addcfb/hin-ind-StyleGuide.pdf> DOUBT: review."
+  ],
+  [
+   "tile",
+   "टाइल",
+   false,
+   "Sources: CSTT, Principles for Evolution of Terminology <https://cstt.education.gov.in/en/principles-terminology-evolution>"
+  ],
+  [
+   "patch",
+   "पैच",
+   false,
+   "Sources: CSTT, Principles for Evolution of Terminology <https://cstt.education.gov.in/en/principles-terminology-evolution>"
+  ],
+  [
+   "calibration",
+   "अंशांकन",
+   true,
+   "Hindi Wikipedia (National Physical Laboratory article): अंशांकन (कैलीब्रेशन). Prediction-model texts often write कैलिब्रेशन. Alternative: कैलिब्रेशन. Sources: Hindi Wikipedia full-text search (usage counts, secondary) <https://hi.wikipedia.org/w/api.php?action=query&list=search> DOUBT: review."
+  ],
+  [
+   "calibration slope",
+   "अंशांकन ढलान",
+   true,
+   "Alternative: कैलिब्रेशन स्लोप. Sources: Hindi Wikipedia full-text search (usage counts, secondary) <https://hi.wikipedia.org/w/api.php?action=query&list=search> DOUBT: review."
+  ],
+  [
+   "calibration-in-the-large",
+   "समग्र अंशांकन",
+   true,
+   "Keep the English in parentheses at first use. Alternative: calibration-in-the-large. Sources: Hindi Wikipedia full-text search (usage counts, secondary) <https://hi.wikipedia.org/w/api.php?action=query&list=search> DOUBT: review."
+  ],
+  [
+   "C-statistic",
+   "C-सांख्यिकी",
+   true,
+   "CSTT statistics = सांख्यिकी (S1); the letter C stays Latin (S2 rule 3). Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>"
+  ],
+  [
+   "net benefit",
+   "शुद्ध लाभ",
+   true,
+   "Decision-curve net benefit. Alternative: नेट बेनिफ़िट. DOUBT: review."
+  ],
+  [
+   "time-to-event",
+   "घटना-तक-समय",
+   true,
+   "CSTT event = घटना (S1). Survival analysis = उत्तरजीविता विश्लेषण. Alternative: time-to-event. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf> DOUBT: review."
+  ],
+  [
+   "censoring",
+   "सेंसरिंग",
+   true,
+   "Hindi texts keep censoring; give (censoring) at first use. Sources: CSTT, Principles for Evolution of Terminology <https://cstt.education.gov.in/en/principles-terminology-evolution> DOUBT: review."
+  ],
+  [
+   "horizon",
+   "समय-क्षितिज",
+   false,
+   "Prediction horizon. Alternative: होराइज़न. DOUBT: review."
+  ],
+  [
+   "events per variable",
+   "प्रति चर घटनाएँ",
+   true,
+   "Abbreviation kept in Latin: EPV (in parentheses at first use where Indian texts give it). CSTT event = घटना; keep EPV. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>"
+  ],
+  [
+   "event / non-event",
+   "घटना / गैर-घटना",
+   false,
+   "Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>"
+  ],
+  [
+   "observed/expected ratio",
+   "प्रेक्षित/प्रत्याशित अनुपात",
+   false,
+   "Abbreviation kept in Latin: O/E (in parentheses at first use where Indian texts give it). CSTT observation = प्रेक्षण, expected value = प्रत्याशित मान, ratio = अनुपात (S1). Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>"
+  ],
+  [
+   "hazard ratio",
+   "हैज़र्ड अनुपात",
+   false,
+   "Abbreviation kept in Latin: HR (in parentheses at first use where Indian texts give it). जोखिम अनुपात means risk ratio in Hindi prose (S7: 'उच्च जोखिम अनुपात'), so keep hazard transliterated. Alternative: जोखिम अनुपात. Sources: Hindi Wikipedia full-text search (usage counts, secondary) <https://hi.wikipedia.org/w/api.php?action=query&list=search> DOUBT: review."
+  ],
+  [
+   "net reclassification improvement",
+   "शुद्ध पुनर्वर्गीकरण सुधार",
+   false,
+   "Abbreviation kept in Latin: NRI (in parentheses at first use where Indian texts give it). CSTT classification = वर्गीकरण (S1). Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf> DOUBT: review."
+  ],
+  [
+   "manual (user manual)",
+   "उपयोगकर्ता मैनुअल",
+   false,
+   "Indian software usage; the menu says मैनुअल. (research: उपयोगकर्ता मैनुअल; alt उपयोगकर्ता पुस्तिका)"
+  ],
+  [
+   "What it is. (glossary heading)",
+   "यह क्या है।",
+   false,
+   "Glossary heading; Hindi full stop । (S4). Sources: Mozilla l10n style guide, Hindi (hi-IN) <https://github.com/mozilla-l10n/styleguides/blob/main/docs/hi-IN/README.md>"
+  ],
+  [
+   "Read more: (glossary heading)",
+   "और पढ़ें:",
+   false,
+   ""
+  ],
+  [
+   "Why the default works. (glossary heading)",
+   "डिफ़ॉल्ट मान क्यों उपयुक्त है।",
+   false,
+   ""
+  ],
+  [
+   "Why it must be included. (glossary heading)",
+   "इसे शामिल करना क्यों आवश्यक है।",
+   false,
+   ""
+  ],
+  [
+   "Where it applies. (glossary heading)",
+   "यह कहाँ लागू होता है।",
+   false,
+   "Chandrabindu in कहाँ (S3). Sources: Microsoft Hindi (hin-IND) Localization Style Guide <https://download.microsoft.com/download/2/b/5/2b543b85-0ed4-49a7-8b3a-98ffa7addcfb/hin-ind-StyleGuide.pdf>"
+  ],
+  [
+   "Why it matters. (glossary heading)",
+   "यह क्यों महत्वपूर्ण है।",
+   false,
+   ""
+  ],
+  [
+   "How it is used. (glossary heading)",
+   "इसका उपयोग कैसे होता है।",
+   false,
+   ""
+  ],
+  [
+   "How to pick a value. (glossary heading)",
+   "मान कैसे चुनें।",
+   false,
+   ""
+  ],
+  [
+   "Plain-language analogy. (glossary heading)",
+   "सरल भाषा में उपमा।",
+   false,
+   ""
+  ],
+  [
+   "Plain-English explanation. (glossary heading)",
+   "सरल भाषा में व्याख्या।",
+   false,
+   "Do not write अंग्रेज़ी: the explanation is in plain Hindi."
+  ],
+  [
+   "Bottom line:",
+   "निष्कर्ष:",
+   false,
+   "Alternative: सार:."
+  ],
+  [
+   "sample size calculation",
+   "प्रतिदर्श आकार की गणना",
+   false,
+   "Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>"
+  ],
+  [
+   "type I error",
+   "प्रथम प्रकार की त्रुटि",
+   false,
+   "UOU: प्रथम प्रकार की त्रुटि (Type-I error). Alternative: टाइप I त्रुटि. Sources: Uttarakhand Open University, MAED-507 (Hindi-medium educational statistics and measurement) <https://uou.ac.in/sites/default/files/slm/MAED-507.pdf>"
+  ],
+  [
+   "type II error",
+   "द्वितीय प्रकार की त्रुटि",
+   false,
+   "UOU glosses it as 'Type two error'. Alternative: टाइप II त्रुटि. Sources: Uttarakhand Open University, MAED-507 (Hindi-medium educational statistics and measurement) <https://uou.ac.in/sites/default/files/slm/MAED-507.pdf>"
+  ],
+  [
+   "alternative hypothesis",
+   "वैकल्पिक परिकल्पना",
+   false,
+   "Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>, Hindi Wikipedia full-text search (usage counts, secondary) <https://hi.wikipedia.org/w/api.php?action=query&list=search>"
+  ],
+  [
+   "confidence level",
+   "विश्वास स्तर",
+   false,
+   "Follows confidence interval = विश्वास अंतराल. (research: विश्वास स्तर; alt विश्वास्यता स्तर) Sources: Uttarakhand Open University, MAED-507 (Hindi-medium educational statistics and measurement) <https://uou.ac.in/sites/default/files/slm/MAED-507.pdf>"
+  ],
+  [
+   "lower confidence limit",
+   "निम्न विश्वास सीमा",
+   false,
+   "CSTT confidence limits = विश्वास्यता सीमाएँ (S1); with the विश्वास choice this becomes निम्न विश्वास सीमा. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf> DOUBT: review."
+  ],
+  [
+   "upper confidence limit",
+   "उच्च विश्वास सीमा",
+   false,
+   "Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf> DOUBT: review."
+  ],
+  [
+   "exact test",
+   "सटीक परीक्षण",
+   false,
+   "CSTT exact = यथार्थ (S1) collides with यथार्थता (accuracy), so use सटीक for exact. Alternative: यथार्थ परीक्षण. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf> DOUBT: review."
+  ],
+  [
+   "degrees of freedom",
+   "स्वातंत्र्य कोटि",
+   true,
+   "UOU: स्वातंत्र्य कोटियाँ (Degrees of Freedom); Hindi Wikipedia title. Sources: Uttarakhand Open University, MAED-507 (Hindi-medium educational statistics and measurement) <https://uou.ac.in/sites/default/files/slm/MAED-507.pdf>, Wikidata Hindi labels and Hindi Wikipedia article titles (secondary) <https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&languages=hi>"
+  ],
+  [
+   "equivalence",
+   "तुल्यता",
+   false,
+   "CSTT equivalence = तुल्यता (S1). Equivalence test = तुल्यता परीक्षण. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>"
+  ],
+  [
+   "two one-sided tests",
+   "दो एकपक्षीय परीक्षण",
+   false,
+   "Abbreviation kept in Latin: TOST (in parentheses at first use where Indian texts give it). Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>"
+  ],
+  [
+   "false coverage rate",
+   "मिथ्या कवरेज दर",
+   false,
+   "Abbreviation kept in Latin: FCR (in parentheses at first use where Indian texts give it). Same as false-coverage rate. Sources: Microsoft Hindi (hin-IND) Localization Style Guide <https://download.microsoft.com/download/2/b/5/2b543b85-0ed4-49a7-8b3a-98ffa7addcfb/hin-ind-StyleGuide.pdf> DOUBT: review."
+  ],
+  [
+   "prior distribution",
+   "पूर्व बंटन",
+   true,
+   "Same as prior. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf> DOUBT: review."
+  ],
+  [
+   "assurance",
+   "सफलता प्रायिकता",
+   false,
+   "See assurance (probability of success). (research: सफलता की प्रायिकता (assurance)) Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>"
+  ],
+  [
+   "unattainable",
+   "अप्राप्य",
+   false,
+   "Unattainable."
+  ],
+  [
+   "integrated power",
+   "समाकलित शक्ति",
+   false,
+   "Integrated (model-based) power = समाकलित (मॉडल-आधारित) शक्ति. DOUBT: review."
+  ],
+  [
+   "inverse probability weighting",
+   "व्युत्क्रम प्रायिकता भारण",
+   false,
+   "Abbreviation kept in Latin: IPW (in parentheses at first use where Indian texts give it). CSTT inverse = प्रतिलोम, व्युत्क्रम; probability = प्रायिकता (S1). Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf> DOUBT: review."
+  ],
+  [
+   "diagnostic accuracy",
+   "नैदानिक यथार्थता",
+   false,
+   "Alternative: नैदानिक सटीकता. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf> DOUBT: review."
+  ],
+  [
+   "accuracy (the metric)",
+   "यथार्थता",
+   false,
+   "The metric; give (accuracy) at first use. Alternative: accuracy. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf> DOUBT: review."
+  ],
+  [
+   "precision (of an estimate)",
+   "परिशुद्धता",
+   false,
+   "Precision of an estimate (interval width), distinct from the metric precision (kept in Latin). DOUBT: review."
+  ],
+  [
+   "precision and recall (the metrics)",
+   "precision और recall",
+   false,
+   "Metric names kept in Latin. Sources: Microsoft Hindi (hin-IND) Localization Style Guide <https://download.microsoft.com/download/2/b/5/2b543b85-0ed4-49a7-8b3a-98ffa7addcfb/hin-ind-StyleGuide.pdf> DOUBT: review."
+  ],
+  [
+   "F1 score",
+   "F1 स्कोर",
+   false,
+   "Sources: CSTT, Principles for Evolution of Terminology <https://cstt.education.gov.in/en/principles-terminology-evolution>"
+  ],
+  [
+   "Matthews correlation coefficient",
+   "मैथ्यूज़ सहसंबंध गुणांक",
+   false,
+   "Abbreviation kept in Latin: MCC (in parentheses at first use where Indian texts give it). Eponym transliterated (S2 rule 1); CSTT correlation coefficient = सहसंबंध गुणांक (S1). Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>, CSTT, Principles for Evolution of Terminology <https://cstt.education.gov.in/en/principles-terminology-evolution>"
+  ],
+  [
+   "area under the precision-recall curve",
+   "precision-recall वक्र के अंतर्गत क्षेत्रफल (AUPRC)",
+   false,
+   "Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>"
+  ],
+  [
+   "inter-observer agreement",
+   "अंतर-प्रेक्षक सहमति",
+   false,
+   "CSTT observer = प्रेक्षक (S1). Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf> DOUBT: review."
+  ],
+  [
+   "concordance index (C-index)",
+   "सामंजस्य सूचकांक",
+   false,
+   "Abbreviation kept in Latin: C-index (in parentheses at first use where Indian texts give it). Avoid सहमति (agreement). Alternative: कॉनकॉर्डेंस सूचकांक. DOUBT: review."
+  ],
+  [
+   "time-dependent AUC",
+   "समय-आश्रित AUC",
+   false,
+   "Sources: Microsoft Hindi (hin-IND) Localization Style Guide <https://download.microsoft.com/download/2/b/5/2b543b85-0ed4-49a7-8b3a-98ffa7addcfb/hin-ind-StyleGuide.pdf>"
+  ],
+  [
+   "index test",
+   "मूल्यांकनाधीन परीक्षण",
+   false,
+   "Abbreviation kept in Latin: index test (in parentheses at first use where Indian texts give it). STARD index test; सूचकांक परीक्षण would read as an 'index (numerical) test'. Alternative: सूचकांक परीक्षण. DOUBT: review."
+  ],
+  [
+   "binding (the requirement that sets the cohort)",
+   "निर्धारक आवश्यकता",
+   false,
+   " DOUBT: review."
+  ],
+  [
+   "stratum (strata)",
+   "स्तर",
+   false,
+   "See stratum. (research: स्ट्रेटम (स्ट्रेटा); alt स्तर) Sources: Wikidata Hindi labels and Hindi Wikipedia article titles (secondary) <https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&languages=hi>"
+  ],
+  [
+   "bin (of a continuous measurement)",
+   "खंड",
+   false,
+   "Never अंतराल (interval) or वर्ग (class). Alternative: मान-परास. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf> DOUBT: review."
+  ],
+  [
+   "ordinal level",
+   "क्रमसूचक श्रेणी",
+   false,
+   "Keeps स्तर for strata; श्रेणी = grade, category. (research: क्रमसूचक श्रेणी; alt ग्रेड)"
+  ],
+  [
+   "multi-reader multi-case",
+   "बहु-रीडर बहु-केस",
+   false,
+   "Abbreviation kept in Latin: MRMC (in parentheses at first use where Indian texts give it). Sources: Microsoft Hindi (hin-IND) Localization Style Guide <https://download.microsoft.com/download/2/b/5/2b543b85-0ed4-49a7-8b3a-98ffa7addcfb/hin-ind-StyleGuide.pdf>"
+  ],
+  [
+   "aided (reading with AI)",
+   "AI-सहायता सहित",
+   false,
+   "Sources: Microsoft Hindi (hin-IND) Localization Style Guide <https://download.microsoft.com/download/2/b/5/2b543b85-0ed4-49a7-8b3a-98ffa7addcfb/hin-ind-StyleGuide.pdf>"
+  ],
+  [
+   "unaided (reading without AI)",
+   "AI-सहायता रहित",
+   false,
+   "Sources: Microsoft Hindi (hin-IND) Localization Style Guide <https://download.microsoft.com/download/2/b/5/2b543b85-0ed4-49a7-8b3a-98ffa7addcfb/hin-ind-StyleGuide.pdf>"
+  ],
+  [
+   "random readers",
+   "यादृच्छिक रीडर",
+   false,
+   "Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>"
+  ],
+  [
+   "fixed readers",
+   "नियत रीडर",
+   false,
+   "Alternative: स्थिर रीडर. DOUBT: review."
+  ],
+  [
+   "paired split-plot",
+   "युग्मित स्प्लिट-प्लॉट",
+   false,
+   " DOUBT: review."
+  ],
+  [
+   "case-nested within test",
+   "परीक्षण-अंतर्गत केस-नीडित",
+   false,
+   " DOUBT: review."
+  ],
+  [
+   "case-nested within reader",
+   "रीडर-अंतर्गत केस-नीडित",
+   false,
+   " DOUBT: review."
+  ],
+  [
+   "figure of merit",
+   "गुणता मापक",
+   false,
+   "Abbreviation kept in Latin: figure of merit (in parentheses at first use where Indian texts give it). Keep the English in parentheses. DOUBT: review."
+  ],
+  [
+   "sequential probability ratio test",
+   "अनुक्रमिक प्रायिकता अनुपात परीक्षण",
+   false,
+   "Abbreviation kept in Latin: SPRT (in parentheses at first use where Indian texts give it). CSTT probability = प्रायिकता, ratio = अनुपात (S1). Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>"
+  ],
+  [
+   "held-out",
+   "पृथक रखा गया",
+   false,
+   "held-out data = पृथक रखा गया डेटा. Alternative: held-out. DOUBT: review."
+  ],
+  [
+   "convolutional neural network",
+   "कन्वोल्यूशनल न्यूरल नेटवर्क",
+   false,
+   "Abbreviation kept in Latin: CNN (in parentheses at first use where Indian texts give it). Hindi Wikipedia title: कन्वोलुशनल न्यूरल नेटवर्क. Sources: Wikidata Hindi labels and Hindi Wikipedia article titles (secondary) <https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&languages=hi>"
+  ],
+  [
+   "Autonomous",
+   "स्वायत्त",
+   true,
+   ""
+  ],
+  [
+   "Assistive",
+   "सहायक",
+   true,
+   " DOUBT: review."
+  ],
+  [
+   "Hybrid",
+   "हाइब्रिड",
+   true,
+   "Sources: CSTT, Principles for Evolution of Terminology <https://cstt.education.gov.in/en/principles-terminology-evolution> DOUBT: review."
+  ],
+  [
+   "AI-only",
+   "केवल-AI",
+   false,
+   "Sources: Microsoft Hindi (hin-IND) Localization Style Guide <https://download.microsoft.com/download/2/b/5/2b543b85-0ed4-49a7-8b3a-98ffa7addcfb/hin-ind-StyleGuide.pdf>"
+  ],
+  [
+   "routed (to a pathologist)",
+   "पैथोलॉजिस्ट को भेजा गया",
+   false,
+   "Alternative: रूट किया गया. DOUBT: review."
+  ],
+  [
+   "arm (of a Hybrid workflow or a trial)",
+   "आर्म",
+   false,
+   "Indian clinical trial usage keeps \"arm\" (आर्म); समूह would merge with group and cohort. DOUBT: review (समूह, शाखा are alternatives). (research: समूह; alt आर्म)"
+  ],
+  [
+   "error control (type I error)",
+   "त्रुटि नियंत्रण",
+   false,
+   "Hindi has one word, त्रुटि, for error rates and measurement error alike. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>"
+  ],
+  [
+   "interval (between checks)",
+   "जाँचों के बीच की अवधि",
+   false,
+   "Keep अंतराल for statistical intervals. DOUBT: review."
+  ],
+  [
+   "coverage (selective prediction)",
+   "कवरेज",
+   false,
+   "Sources: CSTT, Principles for Evolution of Terminology <https://cstt.education.gov.in/en/principles-terminology-evolution> DOUBT: review."
+  ],
+  [
+   "specimen (clinical pathology)",
+   "नमूना",
+   false,
+   "Clinical specimen; नमूना is kept for laboratory material (the statistical sample is प्रतिदर्श). Alternative: स्पेसिमेन. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf> DOUBT: review."
+  ],
+  [
+   "sample (laboratory portion)",
+   "नमूना",
+   false,
+   "Laboratory sample. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf> DOUBT: review."
+  ],
+  [
+   "aliquot",
+   "एलिकॉट",
+   false,
+   "Alternative: अंश. DOUBT: review."
+  ],
+  [
+   "glass slide",
+   "काँच की स्लाइड",
+   false,
+   "Sources: Wikidata Hindi labels and Hindi Wikipedia article titles (secondary) <https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&languages=hi>"
+  ],
+  [
+   "object (a unit inside a part)",
+   "ऑब्जेक्ट",
+   false,
+   "A unit inside a part (cell, gland). Alternative: वस्तु. DOUBT: review."
+  ],
+  [
+   "computational pathology",
+   "कम्प्यूटेशनल पैथोलॉजी",
+   false,
+   "Alternative: अभिकलनात्मक पैथोलॉजी. Sources: Careers360 news reports on the Madhya Pradesh Hindi MBBS textbooks and on CSTT's computer glossary <https://news.careers360.com/stepping-stone-degradation-of-quality-hindi-mbbs-textbooks-draw-mixed-reactions-from-doctors-students/amp> DOUBT: review."
+  ],
+  [
+   "immunohistochemistry",
+   "इम्यूनोहिस्टोकेमिस्ट्री",
+   false,
+   "Abbreviation kept in Latin: IHC (in parentheses at first use where Indian texts give it). Hindi Wikipedia: इम्यूनोहिस्टोकेमिस्ट्री; keep IHC. Sources: Hindi Wikipedia full-text search (usage counts, secondary) <https://hi.wikipedia.org/w/api.php?action=query&list=search>"
+  ],
+  [
+   "Software as a Medical Device",
+   "चिकित्सा उपकरण के रूप में सॉफ़्टवेयर",
+   false,
+   "Abbreviation kept in Latin: SaMD (in parentheses at first use where Indian texts give it). CDSCO Hindi texts were unreachable. Sources: Microsoft Hindi (hin-IND) Localization Style Guide <https://download.microsoft.com/download/2/b/5/2b543b85-0ed4-49a7-8b3a-98ffa7addcfb/hin-ind-StyleGuide.pdf> DOUBT: review."
+  ],
+  [
+   "In Vitro Diagnostic",
+   "इन विट्रो डायग्नोस्टिक",
+   false,
+   "Abbreviation kept in Latin: IVD (in parentheses at first use where Indian texts give it). Keep IVD in Latin. Alternative: इन विट्रो नैदानिक. Sources: Microsoft Hindi (hin-IND) Localization Style Guide <https://download.microsoft.com/download/2/b/5/2b543b85-0ed4-49a7-8b3a-98ffa7addcfb/hin-ind-StyleGuide.pdf> DOUBT: review."
+  ],
+  [
+   "package insert",
+   "पैकेज इंसर्ट",
+   false,
+   "Alternative: उपयोग हेतु निर्देश-पत्र. DOUBT: review."
+  ],
+  [
+   "horizon (time-to-event)",
+   "समय-क्षितिज",
+   false,
+   " DOUBT: review."
+  ],
+  [
+   "value set",
+   "मान-समुच्चय",
+   false,
+   "CSTT set = समुच्चय (S1). Alternative: मान-सेट. Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf> DOUBT: review."
+  ],
+  [
+   "default (value)",
+   "डिफ़ॉल्ट",
+   false,
+   "Hindi software uses डिफ़ॉल्ट. Alternative: पूर्वनिर्धारित. DOUBT: review."
+  ],
+  [
+   "calculator (this tool)",
+   "कैलकुलेटर",
+   false,
+   "Loanword in wide use. Alternative: परिकलक. Sources: CSTT, Principles for Evolution of Terminology <https://cstt.education.gov.in/en/principles-terminology-evolution> DOUBT: review."
+  ],
+  [
+   "Uncertainty Interval Configuration",
+   "अनिश्चितता अंतराल विन्यास",
+   false,
+   "Section heading; विन्यास = configuration. DOUBT: review."
+  ],
+  [
+   "Timing (Initial, Periodic, Continuous)",
+   "समय-निर्धारण (प्रारंभिक, आवधिक, सतत)",
+   false,
+   "Sources: CSTT, Learner's Glossary of Mathematics (English-Hindi) <https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf>"
+  ],
+  [
+   "binding",
+   "निर्धारक",
+   false,
+   " DOUBT: review."
+  ],
+  [
+   "case (a diagnostic unit counted in a study)",
+   "केस",
+   true,
+   "Masculine, invariant plural (1 केस, 120 केस; oblique केसों). Indian clinical Hindi (S7, S11). मामला is the formal alternative. DECIDED by the coordinator for the owner, 2026-12-23 (#790), on the termbase evidence; recorded for the later human reviewer."
+  ],
+  [
+   "section (of the page, the manual or a paper)",
+   "अनुभाग",
+   true,
+   "Microsoft Hindi terminology (S3: section = अनुभाग). Never खंड, which is the termbase word for a bin (a range of a continuous output): परिणाम अनुभाग, सीमित प्रतिदर्श अनुभाग, अनुभाग 7.4."
+  ],
+  [
+   "patient",
+   "रोगी",
+   false,
+   "Standard Hindi medical usage (मरीज़ in speech)."
+  ],
+  [
+   "row (of a table)",
+   "पंक्ति",
+   false,
+   "Microsoft Hindi terminology (S3)."
+  ],
+  [
+   "field (an input box)",
+   "फ़ील्ड",
+   false,
+   "Microsoft Hindi terminology (S3)."
+  ],
+  [
+   "download / upload",
+   "डाउनलोड / अपलोड",
+   false,
+   "Microsoft Hindi terminology (S3)."
+  ],
+  [
+   "parameter (statistical)",
+   "प्राचल",
+   false,
+   "CSTT (S1); the UI heading says इनपुट पैरामीटर."
+  ],
+  [
+   "aided (reading with AI)",
+   "AI-सहायता सहित",
+   false,
+   "See research."
+  ]
+ ],
+ "style": [
+  "Variant: modern standard written Hindi (मानक हिन्दी) in Devanagari, as in Government of India scientific and health texts (CSTT glossaries, ICMR and MoHFW Hindi publications, NCERT statistics textbooks). Spelling follows the Central Hindi Directorate's standard (देवनागरी लिपि तथा हिंदी वर्तनी का मानकीकरण, 2016): anusvara for a nasal before a consonant of its class in ordinary words (अंतराल, संबंधित, अंक, सीमांत), chandrabindu where the vowel is nasalized without a top stroke (हैं, में, यहाँ, जाँच: write ँ where no matra stands above the stroke), nukta only in words of English or Perso-Arabic origin where Indian texts write it (फ़ाइल, डिज़ाइन, ज़रूरी). The language's own name stays हिन्दी, as the language menu writes it.",
+  "Register: formal and polite. Address the reader as आप (आपका, आपके, आपकी), never तुम or तू. Instructions in running text use the polite imperative in -एँ / -ें ('मान दर्ज करें', 'प्रीसेट चुनें', 'देखें'), as Indian government and software texts do; never the -ओ forms. Buttons and menu items use the same short verb form ('डाउनलोड करें', 'रीसेट करें', 'कॉपी करें') or a noun where the English is a noun. Labels, headings, options, card titles and table headers are short noun phrases without a final पूर्ण विराम.",
+  "Reading level: plain, clear Hindi about as long and as easy as the English: use the CSTT term for each technical concept (the termbase), but everyday words for everything else; avoid heavily Sanskritized phrasing where a common word exists (प्रयोग or उपयोग, not विनियोग; जाँच, not परीक्षण where the English means an ordinary check; बदलें, not परिवर्तित करें in short UI text). Do not add words the English does not have, and do not split one English sentence into several.",
+  "Word order: Hindi is subject-object-verb, with postpositions after the noun. Rebuild each English sentence in natural Hindi order; do not keep the English order word by word. Keep every inline code (<g1>…</g1>) around the words it marks, even when they move.",
+  "Punctuation: end every full sentence of prose with the पूर्ण विराम । (U+0964) directly after the last word, then one space before the next sentence; question mark ? and exclamation mark ! as in English. Commas, colons, semicolons, parentheses and brackets are the Latin ones. Keep the full stop . (not ।) inside numbers, formulas, codes, abbreviations with points (S.C.O.P.E., e.g.), URLs, file names, version numbers, references and English expressions, and after a heading or label that is not a sentence in the English. Quotation marks in Hindi prose are the curly “ ” (‘ ’ inside them); straight quotes stay only in code, formulas, attribute values and URLs. A leading '! ' warning mark, a leading '?' and a lone ? inside a code (the help and glossary icons) stay unchanged.",
+  "Spacing (CHD standard): a space between words; postpositions are written apart from a noun (मॉडल का, नमूने के लिए, वर्ग में) and joined to a pronoun (उसका, इसके, आपकी, इनमें). No space before । ? ! : ; or a closing parenthesis. A Latin abbreviation, a symbol or a number keeps a space before a Hindi word (95% विश्वास्यता अंतराल, AUROC का मान, 3 पाठक), except the percent sign, which stays attached to its number. Keep each piece's leading and trailing spaces exactly as in the English (the program joins the pieces).",
+  "Numbers: copy every number exactly as the English writes it, with Latin (international) digits, the decimal point and comma grouping in threes (1,775; 0.95; 12,345; 4,500 – 5,400; 10^9; 95%). Never Devanagari digits (०-९), never lakh or crore grouping (1,00,000) and never the words लाख, करोड़ for a number the English writes in digits: the page prints and reads only this format and a validator rejects any change. A count the English writes as a word (one to twelve) may become a digit; otherwise do not add numbers the English does not have.",
+  "Count phrases and plurals: Hindi has two plural categories, 'one' and 'other', and the 'one' form also serves the count 0 (CLDR: i = 0 or n = 1). Write the one form so that it reads correctly for both 0 and 1 (the singular noun: '⟦0⟧ मामला', '⟦0⟧ वर्ग', '⟦0⟧ पाठक'), and the other form with the direct plural ('⟦0⟧ मामले', '⟦0⟧ कक्षाएँ'). A count phrase takes the case its slot needs in the sentence it is shown with (the item's sentence): direct case where nothing follows it ('3 वर्ग हैं'), the oblique plural where the host writes a postposition after the slot ('3 स्तरों में', '5 प्राचलों वाले', '2 दावों के लिए'; the oblique singular of a masculine -ा noun is -े: '1 दावे के लिए'). A phrase shown in several sentences with different needs takes the form most of them need.",
+  "Gender and agreement: Hindi verbs and adjectives agree with the noun's gender. Where the program inserts a word through ⟦n⟧ (a class, label, stratum or bin name, a unit noun), prefer wording that needs no agreement with it: put a fixed noun beside the slot ('वर्ग ⟦0⟧ के लिए', 'पंक्ति ⟦0⟧ में'), use a postposition phrase or a colon, and make the verb agree with a fixed noun of the sentence, not with the slot.",
+  "Technical vocabulary: use the termbase's term for every headword (CSTT standard terms, as Indian statistics and medical Hindi write them). At the first mention in a glossary entry or a definition, a Hindi technical term may carry the English term in parentheses where Indian texts do so ('विश्वास्यता अंतराल (confidence interval)'); elsewhere write the Hindi term alone. Abbreviations, eponyms, symbols and names stay in Latin letters exactly (AUROC, PPV, WSI, HER2, FDA, CAP, CLSI, Wilson, Clopper-Pearson, Bonferroni, Bland-Altman, Cohen κ, Riley 2019), followed by a Hindi noun or postposition ('Wilson विधि', 'Bonferroni संशोधन', 'AUROC का'). 'AI' stays AI in labels and running text (AI मॉडल, केवल AI, AI-सहायित); 'artificial intelligence' written out is कृत्रिम बुद्धिमत्ता. English loanwords that Indian software and clinical Hindi use (डाउनलोड, अपलोड, लिंक, फ़ाइल, ब्राउज़र, प्रीसेट, कार्ड, स्लाइडर, टूर, मॉडल, डिज़ाइन, स्लाइड) are written in Devanagari.",
+  "The 'Sample-size justification and methods' paragraph and other text written for a protocol or a paper use the formal written style of Hindi research texts: impersonal and passive ('प्रतिदर्श आकार की गणना ... के आधार पर की गई', 'शक्ति 0.80 निर्धारित की गई'), never आप or हम where the English has no person.",
+  "Inequalities and directions exactly: at least N = कम से कम N; at most N = अधिकतम N; more than N = N से अधिक; fewer than N or below N = N से कम; lower limit = निचली सीमा, upper limit = ऊपरी सीमा; one-sided = एकपक्षीय, two-sided = द्विपक्षीय. Never swap them.",
+  "Never write गारंटी or 'सुनिश्चित करता है' (guarantees, ensures) for a statistical result; say what the design achieves (प्राप्त करता है, पूरा करता है). 'assurance' is the termbase's term, never a word for guarantee. No hedges (शायद, संभवतः, लगता है) unless the English hedges; 'anticipated' is अपेक्षित, 'modelled as' is '... के रूप में मॉडल किया गया', never मान लिया गया ('assumed').",
+  "No em-dash (—), no en-dash between words, no horizontal bar as sentence punctuation: use a comma, colon, semicolon, parentheses, । or a new sentence. Keep a dash only where the English has one inside a name or a numeric range (4,500 – 5,400).",
+  "Statistical style names never imply endorsement: 'FDA-शैली', 'CAP-शैली' (with the hyphen, as the termbase writes them), never a bare FDA or CAP for the style; the FDA and the CAP did not review or endorse SCOPE.",
+  "'validation' (the study phase) and 'verification' are two distinct terms throughout (the termbase), so the two phases never merge; 'precision' of an estimate (the width of its interval) is परिशुद्धता, the classifier metric precision is the termbase's metric term; 'bin' (a range of a continuous output) is the termbase's term, never वर्ग, which is a diagnostic class.",
+  "In prose, write 'और' for an English '&' or '&amp;'; keep '&' in names, formulas and author citations (H&E, Rogan & Gladen 1978).",
+  "Bibliographic references in reference lists (authors, titles, journal names such as Stat Med.) stay exactly as in the source; a cited paper's English title is not translated."
+ ],
+ "sources": [
+  {
+   "title": "CSTT, Learner's Glossary of Mathematics (English-Hindi)",
+   "url": "https://cstt.education.gov.in/sites/default/files/learners-glossary-mathematics-eng-hindi.pdf",
+   "settled": "Downloaded and text-extracted. The font garbles conjuncts, so each entry was read by hand. sample = प्रतिदर्श, नमूना; confidence limits = विश्वास्यता सीमाएँ; confidence region = विश्वास्यता क्षेत्र; hypothesis = परिकल्पना; null = शून्य; mean = माध्य; standard deviation = मानक विचलन; analysis of variance = प्रसरण-विश्लेषण; covariance = सहप्रसरण; power = घात, क्षमता, शक्ति; accuracy = यथार्थता, शुद्धता; bias = अभिनति; estimate = आकलन; probability (distribution) = प्रायिकता (बंटन); random variable = यादृच्छिक चर; parameter = प्राचल; error = त्रुटि; one sided limits = एकपक्षीय सीमा; critical point = क्रांतिक बिंदु; approximation = सन्निकटन; asymptotic = उपगामी; expected value = प्रत्याशित मान; observation = प्रेक्षण; observer = प्रेक्षक; equivalence = तुल्यता; exact = यथार्थ; inverse = प्रतिलोम, व्युत्क्रम; continuous = संतत, सतत; class interval = वर्ग-अंतराल; classification = वर्गीकरण; range = परास; curve = वक्र; area = क्षेत्रफल; set = समुच्चय; closed set = संवृत समुच्चय; central limit theorem = केंद्रीय सीमा प्रमेय; marginal = सीमांत, उपांत; correlation coefficient = सहसंबंध गुणांक; event = घटना; data = डेटा, आँकड़ा; statistics = सांख्यिकी."
+  },
+  {
+   "title": "CSTT, Principles for Evolution of Terminology",
+   "url": "https://cstt.education.gov.in/en/principles-terminology-evolution",
+   "settled": "International terms and terms based on proper names are adopted and transliterated (Bonferroni, Wilson, Monte Carlo, Matthews). Symbols and letters in formulas stay in Roman or Greek script (F, t, C, κ, α). Conceptual terms are translated. Simplicity and intelligibility come before purism. Loan words in wide currency are retained. International terms take masculine gender."
+  },
+  {
+   "title": "Microsoft Hindi (hin-IND) Localization Style Guide",
+   "url": "https://download.microsoft.com/download/2/b/5/2b543b85-0ed4-49a7-8b3a-98ffa7addcfb/hin-ind-StyleGuide.pdf",
+   "settled": "Acronyms are generally not localized: spell out at the first occurrence with the acronym in parentheses. The English period ends a sentence. No space between a number and %. No space inside parentheses. Avoid the em dash (use commas, parentheses or a new sentence). आप register. Chandrabindu. Nuqta only where needed (its table writes फाइल, फोटो, ब्राउज़र)."
+  },
+  {
+   "title": "Mozilla l10n style guide, Hindi (hi-IN)",
+   "url": "https://github.com/mozilla-l10n/styleguides/blob/main/docs/hi-IN/README.md",
+   "settled": "International numerals 0-9, not Devanagari digits. The dot becomes the purnaviram । (not a pipe). Honorific आप. Brand names are not transliterated. Difficult concepts may be transliterated. Dates as 28 अगस्त 2010; time as 10:30 बजे."
+  },
+  {
+   "title": "Uttarakhand Open University, MAED-507 (Hindi-medium educational statistics and measurement)",
+   "url": "https://uou.ac.in/sites/default/files/slm/MAED-507.pdf",
+   "settled": "Hindi statistics terms with English glosses in parentheses: सार्थकता स्तर (Level of Significance), विश्वास के स्तर (level of confidence), प्रथम प्रकार की त्रुटि (Type-I error), द्वितीय प्रकार की त्रुटि, एक पार्श्व / द्वि-पार्श्व परीक्षण (one/two-tailed), क्रांतिक मान, क्रांतिक क्षेत्र, स्वातंत्र्य कोटियाँ (Degrees of Freedom), प्रसरण, प्रसरण विश्लेषण, मानक त्रुटि, प्रतिदर्श / न्यादर्श (sample), प्रतिचयन (sampling), नल प्राक्कल्पना. Sentences end with ।."
+  },
+  {
+   "title": "Wikidata Hindi labels and Hindi Wikipedia article titles (secondary)",
+   "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&languages=hi",
+   "settled": "Null hypothesis = रिक्त परिकल्पना (title); स्वातंत्र्य कोटि (सांख्यिकी); मानक त्रुटि; sampling = प्रतिचयन / नमूनाकरण; pathology = विकृतिविज्ञान (alias रोगशास्त्र); histopathology = ऊतक विकृतिविज्ञान; microscope slide = सूक्ष्मदर्शी स्लाइड; artificial intelligence = कृत्रिम बुद्धिमत्ता (alias एआई); machine learning = यंत्र अधिगम (title यंत्र शिक्षण); deep learning = डीप लर्निंग; कन्वोलुशनल न्यूरल नेटवर्क; मोन्टे कार्लो विधि; biostatistics = जैवसांख्यिकी. No Hindi article exists for sensitivity/specificity, confidence interval, power, prevalence, ROC, hazard ratio, censoring or kappa."
+  },
+  {
+   "title": "Hindi Wikipedia full-text search (usage counts, secondary)",
+   "url": "https://hi.wikipedia.org/w/api.php?action=query&list=search",
+   "settled": "Usage in Hindi prose. संवेदनशीलता ... विशिष्टता appear in diagnostic articles (HIV test, mammography, pulmonary embolism; 17 hits); सुग्राहिता appears only in non-diagnostic senses. विश्वास अंतराल 7 hits vs विश्वास्यता अंतराल 1. नमूना आकार 20 vs प्रतिदर्श आकार 0. शून्य परिकल्पना 5. Also attested: सार्थकता स्तर; कोहोर्ट अध्ययन; बायोप्सी (104 hits); इम्यूनोहिस्टोकेमिस्ट्री; सत्यापन और मान्यकरण (verification and validation); अंशांकन (कैलीब्रेशन); प्रशिक्षण डेटा; मशीन लर्निंग (यंत्र अधिगम); 'उच्च जोखिम अनुपात' for risk ratio with '95% सीआई (CI)'; व्यापकता for TB prevalence."
+  },
+  {
+   "title": "Lok Sabha unstarred question answer (Ministry of Health and Family Welfare, Hindi), leprosy",
+   "url": "https://eparlib.sansad.in/bitstream/123456789/3003240/2/AU765_lJvpTe_hindi.pdf",
+   "settled": "Seen in search results only, not opened: 'कुष्ठ रोग की व्यापकता दर' for prevalence rate in a MoHFW reply."
+  },
+  {
+   "title": "Drishti IAS (Hindi), CoviSelf self-testing kit note",
+   "url": "https://www.drishtiias.com/hindi/pdf/1621675313-coviself-self-testing-kit.pdf",
+   "settled": "Downloaded. Test sensitivity is 'संवेदनशीलता'. Style: 'भारतीय आयुर्विज्ञान अनुसंधान परिषद (ICMR)' (Hindi name, Latin acronym in parentheses) and 'स्व-परीक्षण (सेल्फ-टेस्टिंग)' (Hindi term, transliterated English in parentheses)."
+  },
+  {
+   "title": "Aligarh Muslim University, Hindi department pages: 'विकृति विज्ञान का विभाग'",
+   "url": "https://amu.ac.in/hi/department/pathology/important-laboratories",
+   "settled": "Seen in search results (page title): the formal Hindi name of a pathology department is विकृति विज्ञान. The AIIMS Hindi page was also opened, but it has Hindi only in its menus."
+  },
+  {
+   "title": "Careers360 news reports on the Madhya Pradesh Hindi MBBS textbooks and on CSTT's computer glossary",
+   "url": "https://news.careers360.com/stepping-stone-degradation-of-quality-hindi-mbbs-textbooks-draw-mixed-reactions-from-doctors-students/amp",
+   "settled": "Seen in search results. The Hindi MBBS books write technical terms as pronounced in English, in Devanagari (e.g. kidney), instead of coining Hindi words. A related report (https://news.careers360.com/cstt-aicte-btech-engineering-technical-term-hindi-regional-language-ncert-isro-barc-ai-school-textbook-education-ministry) says CSTT deleted hard Hindi coinages for computer (संगणक, अभिकलित्र) and mobile phone. This supports keeping loanwords such as पैथोलॉजी, स्लाइड, बायोप्सी."
+  },
+  {
+   "title": "Sources tried but unreachable from this machine",
+   "url": "https://shabd.education.gov.in/",
+   "settled": "Nothing. The CSTT Shabd portal refused connections. CDSCO (Medical Devices Rules 2017 Hindi gazette), MoHFW, NCERT PDFs and IGNOU eGyanKosh were unreachable or blocked. The archive.org scans of CSTT's Brihat Paribhashik Shabd Sangrah (Vigyan Khand, 1963) have unusable OCR. Terms marked doubt that cite no source should be checked in Shabd before release."
+  }
+ ],
+ "resources": {
+  "offer": "यह पृष्ठ हिन्दी में भी उपलब्ध है।",
+  "go": "हिन्दी में देखें",
+  "no": "नहीं, धन्यवाद",
+  "pctUnitWords": [
+   "प्रतिशत अंक",
+   "प्रतिशत अंकों",
+   "प्रतिशत बिंदु",
+   "प्रतिशत बिंदुओं"
+  ],
+  "labels": {
+   "95% UI": "95% UI",
+   "95% CI": "95% CI"
+  },
+  "numberFormatNote": "Hindi prints numbers as the English page does (owner, #790: Latin digits, en format: 0.95 and 1,775), never lakh or crore grouping; numLocale en-US (hi-IN would print 1,23,456: NEEDS N1), so no numberFormat is set."
+ },
+ "expert_flags": [
+  "sample size = प्रतिदर्श आकार: CSTT gives sample = प्रतिदर्श, नमूना (S1); university texts use प्रतिदर्श/न्यादर्श (S5); Hindi Wikipedia prose uses नमूना आकार (20 hits vs 0). Recommend प्रतिदर्श आकार because नमूना must stay free for the laboratory samp",
+  "sample (statistical) = प्रतिदर्श: Statistical sample = प्रतिदर्श (CSTT); keep नमूना for the laboratory sample. Alternative: नमूना.",
+  "power = शक्ति: CSTT power = घात, क्षमता, शक्ति (S1); UOU writes सामर्थ्य परीक्षण for 'Power Test' (S5). Use शक्ति (test power), with सांख्यिकीय शक्ति (power) at first use; never घात (exponent). Alternative: सांख्यिकीय शक्ति; सामर्थ्य.",
+  "mean square = माध्य वर्ग: ANOVA mean square; CSTT mean = माध्य; UOU uses प्रसरण विश्लेषण for ANOVA. No direct source for 'mean square': composed by CSTT rule 4 (S2). Alternative: माध्य वर्ग योग.",
+  "noncentral = अकेंद्रीय: Negation of CSTT केंद्रीय (S1: central limit theorem = केंद्रीय सीमा प्रमेय). Write अकेंद्रीय F-बंटन, अकेंद्रीय t-बंटन, with F and t in Latin (S2 rules 1 and 3). No direct source. Alternative: नॉन-सेंट्रल.",
+  "large-sample = बृहत्-प्रतिदर्श: large-sample approximation = बृहत्-प्रतिदर्श सन्निकटन (CSTT approximation = सन्निकटन, asymptotic = उपगामी, S1). Alternative: उपगामी (asymptotic).",
+  "closed form = संवृत रूप: CSTT closed set = संवृत समुच्चय (S1); closed-form formula = संवृत-रूप सूत्र. No direct source for the phrase. Alternative: क्लोज़्ड-फ़ॉर्म.",
+  "planning interval = नियोजन अंतराल: नियोजन = planning (formal Hindi); interval = अंतराल. Alternative: योजना अंतराल.",
+  "half-width = अर्ध-चौड़ाई: Composed term; define once as विश्वास अंतराल की आधी चौड़ाई (±). No source found. Alternative: अंतराल की आधी चौड़ाई.",
+  "draw (Monte-Carlo) = आहरण: A Monte Carlo draw = आहरण (drawing of a random value). No source found; give (draw) at first use. Alternative: यादृच्छिक आहरण; ड्रॉ.",
+  "prior (distribution) = पूर्व बंटन: CSTT distribution = बंटन, probability distribution = प्रायिकता बंटन (S1); prior = पूर्व. Give (prior) at first use. No direct CSTT entry found. Alternative: प्रायर.",
+  "assurance (probability of success) = सफलता प्रायिकता: Bayesian assurance = the probability of success: प्रायिकता (CSTT probability, S1); never a word for guarantee (आश्वासन, गारंटी). DOUBT: review (the English word may be added in parentheses in the glossary). (research: सफ",
+  "non-inferiority = अहीनता: Calque used in Hindi trial literature; no authoritative source reached (CDSCO Hindi rules unreachable). Give (non-inferiority) at first use. Alternative: नॉन-इनफ़ीरियोरिटी; गैर-हीनता.",
+  "non-inferiority margin = अहीनता मार्जिन: CSTT marginal = सीमांत, उपांत (S1), but सीमांत reads as 'marginal'. Indian trial usage keeps 'margin' (S2 rule 8, loanwords in wide currency). Recommend मार्जिन. Alternative: अहीनता सीमांत.",
+  "margin = मार्जिन: Non-inferiority margin = मार्जिन; where the English means an allowed deviation in a precision claim, use सहनसीमा. Alternative: सहनसीमा (tolerance).",
+  "primary endpoint = प्राथमिक एंडपॉइंट: Indian clinical-trial usage keeps 'endpoint'; Hindi calques vary. No authoritative Hindi source reached. Alternative: प्राथमिक अंतिम-बिंदु; प्राथमिक समापन बिंदु.",
+  "co-primary endpoints = सह-प्राथमिक एंडपॉइंट: Follows primary endpoint. Alternative: सह-प्राथमिक अंतिम-बिंदु.",
+  "claim (performance claim) = दावा: A performance claim the study tests = (निष्पादन) दावा; natural Hindi, no source reached. Alternative: निष्पादन दावा.",
+  "multiple testing = बहु-परीक्षण: CSTT test = परीक्षण; multiple testing problem = बहु-परीक्षण समस्या. Alternative: बहुविध परीक्षण.",
+  "family-wise error rate = परिवारवार त्रुटि दर: CSTT error = त्रुटि (S1); keep the acronym FWER in Latin (S3). Alternative: समूहवार त्रुटि दर.",
+  "false discovery rate = मिथ्या खोज दर: Keep FDR in Latin; मिथ्या = false. No source reached for the Hindi expansion.",
+  "false-coverage rate = मिथ्या कवरेज दर: Keep FCR in Latin; कवरेज as for coverage. Alternative: मिथ्या आवरण दर.",
+  "step-up / step-down procedure = स्टेप-अप / स्टेप-डाउन प्रक्रिया: Procedure names (Holm, Hochberg, BH) are international. Keep step-up/step-down transliterated, with the Hindi gloss at first use. Alternative: आरोही / अवरोही चरणबद्ध प्रक्रिया.",
+  "sensitivity = संवेदनशीलता: DOUBT. Hindi medical prose uses संवेदनशीलता (Hindi Wikipedia HIV-test and mammography articles, 17 hits; Drishti IAS note on the ICMR-approved self-test kit). सुग्राहिता appears only in non-diagnostic senses (S7). The CS",
+  "balanced accuracy = संतुलित यथार्थता: CSTT accuracy = यथार्थता, शुद्धता (S1). Hindi ML prose often writes सटीकता; keep (balanced accuracy) at first use. Alternative: संतुलित सटीकता; balanced accuracy.",
+  "accuracy = यथार्थता: CSTT accuracy = यथार्थता (S1); diagnostic accuracy = नैदानिक यथार्थता. Alternative: सटीकता.",
+  "recall = recall (= संवेदनशीलता): ML metric kept in Latin; equals संवेदनशीलता. Alternative: रिकॉल.",
+  "positive predictive value = धनात्मक पूर्वानुमान मान: CSTT uses धनात्मक/ऋणात्मक for positive/negative in mathematics; popular Hindi writes सकारात्मक/नकारात्मक. Keep PPV in Latin. Alternative: सकारात्मक पूर्वानुमान मूल्य.",
+  "negative predictive value = ऋणात्मक पूर्वानुमान मान: Pair of PPV. Alternative: नकारात्मक पूर्वानुमान मूल्य.",
+  "inter-rater = अंतर-मूल्यांकक: inter-rater agreement = अंतर-मूल्यांकक सहमति; CSTT observer = प्रेक्षक (S1). Alternative: अंतर-प्रेक्षक.",
+  "agreement = सहमति: Agreement between raters or methods = सहमति. No source reached. Alternative: अनुरूपता.",
+  "signed error = चिह्नयुक्त त्रुटि: Signed error (sign kept); composed from CSTT error = त्रुटि. Alternative: सचिह्न त्रुटि.",
+  "mean bias = माध्य अभिनति: CSTT bias = अभिनति (S1); Hindi Wikipedia prose uses पक्षपात (bias). अभिनति is the statistical term. Alternative: औसत पूर्वाग्रह.",
+  "imperfect reference = अपूर्ण संदर्भ मानक: Imperfect reference = अपूर्ण संदर्भ मानक. Alternative: त्रुटिपूर्ण संदर्भ.",
+  "gold-standard reference = स्वर्ण मानक संदर्भ: Hindi medical prose also writes गोल्ड स्टैंडर्ड; give स्वर्ण मानक (gold standard) at first use. Alternative: गोल्ड स्टैंडर्ड.",
+  "ground truth = ग्राउंड ट्रुथ: AI loan term kept, transliterated (S2 rule 8); explain once as संदर्भ मानक से प्राप्त वास्तविक लेबल. Alternative: वास्तविक लेबल.",
+  "prevalence = व्यापकता: MoHFW Lok Sabha answers write व्यापकता दर (prevalence rate) (S8, search snippet), and the Hindi Wikipedia TB article quotes 'व्यापकता'. प्रसार also means spread (dispersion), so avoid it. Alternative: प्रसार; प्रचलन.",
+  "enriched sampling = समृद्ध प्रतिचयन: Sampling = प्रतिचयन (Hindi Wikipedia title, S6); enriched = समृद्ध. No source for the compound. Alternative: संवर्धित प्रतिचयन; enriched sampling.",
+  "natural sampling = प्राकृतिक प्रतिचयन: Natural (consecutive) sampling; pair of समृद्ध प्रतिचयन.",
+  "case mix = केस-मिश्रण: Indian pathology speech keeps 'case' (केस); case mix = केस-मिश्रण. Alternative: मामलों का मिश्रण.",
+  "dropout = ड्रॉपआउट: Loanword in Indian trial usage; explain once. Alternative: अध्ययन छोड़ना.",
+  "cohort = कोहोर्ट: Hindi Wikipedia prose: कोहोर्ट अध्ययन (3 articles). समूह is too general on this page (arms, groups). Alternative: समूह.",
+  "floor (minimum count) = न्यूनतम संख्या: A minimum count set by a source; avoid सीमा alone (= limit). Alternative: फ़्लोर.",
+  "binding (the claim or row that sets the cohort) = निर्धारक: The claim or row that sets the cohort = निर्धारक दावा / पंक्ति; बाध्यकारी reads as legally binding. Alternative: बाध्यकारी.",
+  "bin = खंड: A range of a continuous output's values; CSTT range = परास (S1). Not वर्ग (class) and not अंतराल (interval). Alternative: मान-परास; बिन.",
+  "binned continuous = खंडित संतत: CSTT continuous = संतत, सतत (S1). Alternative: खंडों में विभाजित संतत आउटपुट.",
+  "ordinal = क्रमसूचक: Ordinal (as in क्रमसूचक संख्या); no statistics source reached. Alternative: क्रमिक.",
+  "prognostic = पूर्वानुमानात्मक: Hindi Wikipedia medicine article: रोग का निदान, पूर्वानुमान ... (prognosis = पूर्वानुमान). Alternative: प्रॉग्नॉस्टिक.",
+  "Study design = अध्ययन डिज़ाइन: CSTT writes अभिकल्प for design (S1); Indian clinical and research Hindi writes डिज़ाइन (अध्ययन डिज़ाइन), which the page uses everywhere for the plain reading level the owner asks for. DOUBT: अध्ययन अभिकल्प is the purist ",
+  "preset = प्रीसेट: Software loanword; explain once as तैयार डिज़ाइन सेटिंग. Alternative: पूर्व-निर्धारित डिज़ाइन.",
+  "share link = शेयर लिंक: Hindi software usage (शेयर करें, लिंक); साझा लिंक reads as \"a shared link\". DOUBT: review. (research: साझा लिंक; alt शेयर लिंक)",
+  "trade-off slider = ट्रेड-ऑफ़ स्लाइडर: Slider kept as a UI loanword. Alternative: संतुलन स्लाइडर.",
+  "validation = मान्यकरण: DOUBT. Hindi Wikipedia QA articles pair सत्यापन और मान्यकरण for verification and validation (S7); वैधीकरण is also used. Never सत्यापन, which is reserved for verification. Alternative: वैधीकरण.",
+  "drift = ड्रिफ़्ट: Performance drift of a deployed AI; avoid विचलन (= deviation, as in मानक विचलन). Explain once. Alternative: निष्पादन में बदलाव.",
+  "control chart = नियंत्रण चार्ट: SPC control chart; chart kept as a loanword. Alternative: नियंत्रण आरेख.",
+  "average run length = औसत रन लंबाई: CSTT average = औसत (S1); keep ARL.",
+  "false alarm = मिथ्या अलार्म:  Alternative: झूठी चेतावनी.",
+  "deployment = परिनियोजन: Software Hindi uses परिनियोजन for deployment; for a clinical AI, 'उपयोग में लाना' reads naturally in prose. Alternative: डिप्लॉयमेंट.",
+  "throughput = थ्रूपुट: Loanword; explain once. Alternative: प्रति अवधि केस संख्या.",
+  "fine-tuning = फ़ाइन-ट्यूनिंग: ML loanword; Hindi calque in parentheses at first use. Alternative: सूक्ष्म-समायोजन.",
+  "foundation model = फ़ाउंडेशन मॉडल: Indian AI texts keep the English term. Alternative: आधार मॉडल.",
+  "transfer learning = ट्रांसफ़र लर्निंग: Follows the मशीन लर्निंग usage. Alternative: स्थानांतरण अधिगम.",
+  "machine learning = मशीन लर्निंग: Hindi Wikipedia biographies write मशीन लर्निंग (यंत्र अधिगम); Wikidata label यंत्र अधिगम (S6). Alternative: यंत्र अधिगम.",
+  "learning curve = अधिगम वक्र: CSTT curve = वक्र (S1). Alternative: लर्निंग कर्व.",
+  "data augmentation = डेटा संवर्धन: CSTT data = डेटा, आँकड़ा (S1). Alternative: डेटा ऑग्मेंटेशन.",
+  "Assistive (mode) = सहायक: Assistive mode (AI-assisted reading = AI-सहायता प्राप्त पठन). Alternative: सहायक (असिस्टिव).",
+  "Hybrid (mode) = हाइब्रिड: Loanword in wide use. Alternative: मिश्रित.",
+  "concurrent read = समवर्ती पठन: Concurrent read (AI output shown while reading). Alternative: समवर्ती रीडिंग.",
+  "reader study = रीडर अध्ययन: DOUBT. No Hindi term exists for a reader in a reader study; पाठक means a reader of text. Keep रीडर and explain it once as मामलों को पढ़ने वाले पैथोलॉजिस्ट. Alternative: रीडर स्टडी.",
+  "reader = रीडर: Reader studies in Indian radiology and pathology keep \"reader\" (S7); a reader is a pathologist who reads cases. DOUBT: पाठक would read as a reader of text. (research: रीडर; alt मूल्यांकनकर्ता पैथोलॉजिस्ट)",
+  "aided / unaided reading = AI-सहायता सहित / रहित पठन: aided / unaided reading.",
+  "random readers / fixed readers = यादृच्छिक रीडर / नियत रीडर: CSTT random = यादृच्छिक (S1).",
+  "nested = नीडित: Nested design = नीडित अभिकल्प. Alternative: नेस्टेड.",
+  "selective prediction = चयनात्मक पूर्वानुमान: Selective prediction (the AI defers uncertain cases).",
+  "coverage = कवरेज: Share of cases the AI decides; the loanword is clearer than आवरण. Alternative: आवरण.",
+  "conformal prediction = कॉन्फ़ॉर्मल प्रेडिक्शन: ML method name kept. Alternative: अनुरूप पूर्वानुमान.",
+  "pathology (the specialty) = पैथोलॉजी: DOUBT. The formal Hindi names are विकृति विज्ञान (AMU Hindi department pages, S10) and विकृतिविज्ञान / रोगशास्त्र (Wikidata, S6). Indian clinical speech and the MP Hindi MBBS books keep English terms in Devanagari (S11).",
+  "digital pathology = डिजिटल पैथोलॉजी: ",
+  "pathologist = पैथोलॉजिस्ट:  Alternative: विकृति विज्ञानी.",
+  "part (specimen) = भाग: A specimen part (A, B, C of one case) = भाग; at first use write नमूने का भाग (part). Alternative: नमूना-भाग.",
+  "tissue block = ऊतक ब्लॉक:  Alternative: पैराफ़िन ब्लॉक.",
+  "whole-slide image = संपूर्ण-स्लाइड छवि: Keep WSI in Latin. Alternative: होल-स्लाइड इमेज.",
+  "calibration = अंशांकन: Hindi Wikipedia (National Physical Laboratory article): अंशांकन (कैलीब्रेशन). Prediction-model texts often write कैलिब्रेशन. Alternative: कैलिब्रेशन.",
+  "calibration slope = अंशांकन ढलान:  Alternative: कैलिब्रेशन स्लोप.",
+  "calibration-in-the-large = समग्र अंशांकन: Keep the English in parentheses at first use. Alternative: calibration-in-the-large.",
+  "net benefit = शुद्ध लाभ: Decision-curve net benefit. Alternative: नेट बेनिफ़िट.",
+  "time-to-event = घटना-तक-समय: CSTT event = घटना (S1). Survival analysis = उत्तरजीविता विश्लेषण. Alternative: time-to-event.",
+  "censoring = सेंसरिंग: Hindi texts keep censoring; give (censoring) at first use.",
+  "horizon = समय-क्षितिज: Prediction horizon. Alternative: होराइज़न.",
+  "hazard ratio = हैज़र्ड अनुपात: जोखिम अनुपात means risk ratio in Hindi prose (S7: 'उच्च जोखिम अनुपात'), so keep hazard transliterated. Alternative: जोखिम अनुपात.",
+  "net reclassification improvement = शुद्ध पुनर्वर्गीकरण सुधार: CSTT classification = वर्गीकरण (S1).",
+  "lower confidence limit = निम्न विश्वास सीमा: CSTT confidence limits = विश्वास्यता सीमाएँ (S1); with the विश्वास choice this becomes निम्न विश्वास सीमा.",
+  "upper confidence limit = उच्च विश्वास सीमा: ",
+  "exact test = सटीक परीक्षण: CSTT exact = यथार्थ (S1) collides with यथार्थता (accuracy), so use सटीक for exact. Alternative: यथार्थ परीक्षण.",
+  "false coverage rate = मिथ्या कवरेज दर: Same as false-coverage rate.",
+  "prior distribution = पूर्व बंटन: Same as prior.",
+  "integrated power = समाकलित शक्ति: Integrated (model-based) power = समाकलित (मॉडल-आधारित) शक्ति.",
+  "inverse probability weighting = व्युत्क्रम प्रायिकता भारण: CSTT inverse = प्रतिलोम, व्युत्क्रम; probability = प्रायिकता (S1).",
+  "diagnostic accuracy = नैदानिक यथार्थता:  Alternative: नैदानिक सटीकता.",
+  "accuracy (the metric) = यथार्थता: The metric; give (accuracy) at first use. Alternative: accuracy.",
+  "precision (of an estimate) = परिशुद्धता: Precision of an estimate (interval width), distinct from the metric precision (kept in Latin).",
+  "precision and recall (the metrics) = precision और recall: Metric names kept in Latin.",
+  "inter-observer agreement = अंतर-प्रेक्षक सहमति: CSTT observer = प्रेक्षक (S1).",
+  "concordance index (C-index) = सामंजस्य सूचकांक: Avoid सहमति (agreement). Alternative: कॉनकॉर्डेंस सूचकांक.",
+  "index test = मूल्यांकनाधीन परीक्षण: STARD index test; सूचकांक परीक्षण would read as an 'index (numerical) test'. Alternative: सूचकांक परीक्षण.",
+  "binding (the requirement that sets the cohort) = निर्धारक आवश्यकता: ",
+  "bin (of a continuous measurement) = खंड: Never अंतराल (interval) or वर्ग (class). Alternative: मान-परास.",
+  "fixed readers = नियत रीडर:  Alternative: स्थिर रीडर.",
+  "paired split-plot = युग्मित स्प्लिट-प्लॉट: ",
+  "case-nested within test = परीक्षण-अंतर्गत केस-नीडित: ",
+  "case-nested within reader = रीडर-अंतर्गत केस-नीडित: ",
+  "figure of merit = गुणता मापक: Keep the English in parentheses.",
+  "held-out = पृथक रखा गया: held-out data = पृथक रखा गया डेटा. Alternative: held-out.",
+  "Assistive = सहायक: ",
+  "Hybrid = हाइब्रिड: ",
+  "routed (to a pathologist) = पैथोलॉजिस्ट को भेजा गया:  Alternative: रूट किया गया.",
+  "arm (of a Hybrid workflow or a trial) = आर्म: Indian clinical trial usage keeps \"arm\" (आर्म); समूह would merge with group and cohort. DOUBT: review (समूह, शाखा are alternatives). (research: समूह; alt आर्म)",
+  "interval (between checks) = जाँचों के बीच की अवधि: Keep अंतराल for statistical intervals.",
+  "coverage (selective prediction) = कवरेज: ",
+  "specimen (clinical pathology) = नमूना: Clinical specimen; नमूना is kept for laboratory material (the statistical sample is प्रतिदर्श). Alternative: स्पेसिमेन.",
+  "sample (laboratory portion) = नमूना: Laboratory sample.",
+  "aliquot = एलिकॉट:  Alternative: अंश.",
+  "object (a unit inside a part) = ऑब्जेक्ट: A unit inside a part (cell, gland). Alternative: वस्तु.",
+  "computational pathology = कम्प्यूटेशनल पैथोलॉजी:  Alternative: अभिकलनात्मक पैथोलॉजी.",
+  "Software as a Medical Device = चिकित्सा उपकरण के रूप में सॉफ़्टवेयर: CDSCO Hindi texts were unreachable.",
+  "In Vitro Diagnostic = इन विट्रो डायग्नोस्टिक: Keep IVD in Latin. Alternative: इन विट्रो नैदानिक.",
+  "package insert = पैकेज इंसर्ट:  Alternative: उपयोग हेतु निर्देश-पत्र.",
+  "horizon (time-to-event) = समय-क्षितिज: ",
+  "value set = मान-समुच्चय: CSTT set = समुच्चय (S1). Alternative: मान-सेट.",
+  "default (value) = डिफ़ॉल्ट: Hindi software uses डिफ़ॉल्ट. Alternative: पूर्वनिर्धारित.",
+  "calculator (this tool) = कैलकुलेटर: Loanword in wide use. Alternative: परिकलक.",
+  "Uncertainty Interval Configuration = अनिश्चितता अंतराल विन्यास: Section heading; विन्यास = configuration.",
+  "binding = निर्धारक: ",
+  "Register of the methods paragraph: the register set 'methods' (impersonal, passive; no आप or कृपया), as Hindi research texts write.",
+  "Case word: केस (invariant) rather than मामला: DECIDED by the coordinator for the owner, 2026-12-23 (#790).",
+  "Endonym spelling: हिन्दी everywhere (the table row and the 404 row); the Central Hindi Directorate standard would write हिंदी. DECIDED by the coordinator for the owner, 2026-12-23 (#790)."
+ ],
+ "registers": {
+  "methods": {
+   "style": [
+    "Register: the formal written style of Hindi research papers and protocols, because researchers paste this paragraph into a paper or a protocol: impersonal and passive sentences ('प्रतिदर्श आकार की गणना की गई', 'शक्ति 0.80 निर्धारित की गई', '... का उपयोग किया गया'). Never address the reader: no आप, आपका, आपके, आपकी, आपको, no कृपया; the English 'we' becomes a passive or 'इस अध्ययन में'.",
+    "Instructions inside this paragraph (correct the inputs, recalculate, add parts, enter a higher power) are written impersonally: '... किया जाना चाहिए', '... आवश्यक है', never as a polite imperative (-ें) to the reader.",
+    "Keep the tense meaning of the English: what was done in the past passive (निर्धारित किया गया, गणना की गई, संयोजित किया गया), what holds in the present (है, होता है, देता है).",
+    "Everything else in the Style section still applies: terminology, numbers, codes, punctuation (। at the end of a sentence), spacing and no em-dash."
+   ],
+   "forbid": "(?<![\\u0900-\\u097F])आप(?:का|के|की|को|ने|से|में)?(?![\\u0900-\\u097F])|कृपया"
+  }
+ }
+}

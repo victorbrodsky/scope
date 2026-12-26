@@ -38,7 +38,7 @@ const cats = new Intl.PluralRules(L.htmlLang).resolvedOptions().pluralCategories
 const rich = cats.some((c) => ['two', 'few', 'many', 'zero'].includes(c));
 R.checks.plural = { categories: cats, rich };
 // 2. numbers: build.mjs accepts a locale that prints exactly as en-US; otherwise the termbase sets resources.numberFormat (point-space)
-const f = (l) => { try { return new Intl.NumberFormat(l, { maximumFractionDigits: 3 }).format(-12345.678) + '|' + new Intl.NumberFormat(l).format(0.05) + '|' + (0.5).toLocaleString(l, { style: 'percent' }); } catch (e) { return 'unavailable'; } };
+const f = (l) => { try { return new Intl.NumberFormat(l, { maximumFractionDigits: 3 }).format(-12345.678) + '|' + new Intl.NumberFormat(l, { maximumFractionDigits: 3 }).format(1234567.891) + '|' + new Intl.NumberFormat(l).format(0.05) + '|' + (0.5).toLocaleString(l, { style: 'percent' }); } catch (e) { return 'unavailable'; } };
 const parts = new Intl.NumberFormat(L.numLocale).formatToParts(-12345.6);
 const dec = (parts.find((p) => p.type === 'decimal') || {}).value, grp = (parts.find((p) => p.type === 'group') || {}).value;
 const latin = parts.filter((p) => p.type === 'integer' || p.type === 'fraction').every((p) => /^[0-9]+$/.test(p.value));
@@ -68,8 +68,13 @@ R.checks.termbase = fs.existsSync(termbase) ? 'exists' : 'missing (research it f
 if (CAT && fs.existsSync(CAT)) {
   const units = JSON.parse(fs.readFileSync(CAT, 'utf8')).units;
   const chars = units.reduce((a, u) => a + u.text.length, 0);
-  // a count printed before a noun outside a plural unit ("⟦0⟧ cases", "N = ⟦0⟧ patients"): count-neutral in English, wrong in ru/uk/pl/ar/he
-  const cbn = units.filter((u) => u.kind !== 'plural' && /⟦\d+⟧\s+(?:[a-z-]+\s+)?(?:cases|patients|parts|readers|events|labels|classes|bins|strata|units|samples|slides|cells|objects|reads|checks|draws|months|weeks|days)\b/.test(u.text)).length;
+  // a count printed before a noun outside a plural unit ("⟦0⟧ cases", "N = ⟦0⟧ patients", "⟦0⟧ tissue blocks"): count-neutral in English, wrong
+  // in ru/uk/pl/ar/he. #798 item 3: the nouns Russian found (new5/ru/NEEDS.md N1) and up to two modifiers; a unit reviewed as printing no count
+  // before its noun (a name, a symbol, a row number, a verb, a quantile, or a #782 unit-text row kept count-neutral by design) is listed in
+  // scripts-v2/lib/cbn-reviewed.json and not counted (a changed English text has a new key and is counted again)
+  const CBN = new RegExp('⟦\\d+⟧\\s+(?:[a-z-]+\\s+){0,2}(?:cases|patients|parts|readers|events|labels|classes|bins|strata|units|samples|slides|cells|objects|reads|checks|draws|months|weeks|days|blocks|patches|claims|subjects|positives|negatives|charts|points|degrees|sites|predictors|images|pairs|rows|endpoints|levels|iterations|values|statistics|looks|categories|tiles|participants|raters|items|grades|components|years|hours|minutes|seconds|variables|parameters|windows|specimens|shapes|tables|calls|ranges|groups|arms|routes|tests|counts)\\b');
+  let reviewed = new Set(); try { reviewed = new Set(JSON.parse(fs.readFileSync(path.join(V2, 'lib', 'cbn-reviewed.json'), 'utf8')).units.map((x) => x.key)); } catch (e) { /* no reviewed list: every match counts */ }
+  const cbn = units.filter((u) => u.kind !== 'plural' && CBN.test(u.text) && !reviewed.has(u.key)).length;
   R.work = { catalog: CAT, units: units.length, characters: chars, pluralUnits: units.filter((u) => u.kind === 'plural').length, countBeforeNoun: cbn,
     costEstimateUsd: { model: 'about 100 (measured: it 99, fr 100, ja 123 for the page, manual, review and tour text in 93.39; CJK and right-to-left languages at the upper end)', speech: 'ElevenLabs credits for about 51 clips (about 1,500 to 1,800 credits per language at the 93.39 length, plus about 20% re-takes)' } };
   if (rich) R.decisions.push(`plurals: ${LANG} has ${cats.join(', ')}; ${cbn} texts print a count before a noun outside a plural unit: convert the visible ones to plural phrases (#752 count-before-noun) before translating, or accept count-neutral wording`);

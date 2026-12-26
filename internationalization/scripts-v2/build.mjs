@@ -65,7 +65,7 @@ const L = LANGS[lang]; if (!L) { console.error('unknown language ' + lang); proc
 // it (a decimal comma: fr, it, de, ...) sets resources.numberFormat instead (lib/numfmt.mjs, ../i18n-number-format/): the page then
 // prints point-space or the native format, and its number fields read a decimal comma (the browsers' own number fields do not: Chrome
 // with an English interface reads "0,05" as 5).
-const sameAsEnUS = (loc) => { try { const f = (l) => new Intl.NumberFormat(l, { maximumFractionDigits: 3 }).format(-12345.678) + '|' + new Intl.NumberFormat(l).format(0.05) + '|' + (0.5).toLocaleString(l, { style: 'percent' }); return f(loc) === f('en-US'); } catch (e) { return false; } };
+const sameAsEnUS = (loc) => { try { const f = (l) => new Intl.NumberFormat(l, { maximumFractionDigits: 3 }).format(-12345.678) + '|' + new Intl.NumberFormat(l, { maximumFractionDigits: 3 }).format(1234567.891) + '|' + new Intl.NumberFormat(l).format(0.05) + '|' + (0.5).toLocaleString(l, { style: 'percent' }); return f(loc) === f('en-US'); } catch (e) { return false; } };
 const numLocale = args['num-locale'] || (sameAsEnUS(L.numLocale) ? L.numLocale : 'en-US');
 if (!sameAsEnUS(numLocale)) throw new Error(`Number locale ${numLocale} prints numbers differently from en-US; the code formats in English: set the language's format with resources.numberFormat (point-space or native) instead`);
 // the language's number format (lib/numfmt.mjs): null keeps the English format; it needs the English source patched by patch-number-format.mjs

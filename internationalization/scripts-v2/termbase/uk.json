@@ -56,7 +56,8 @@
   "ImageNet",
   "biomarker and disease abbreviations (ER, PR, HER2, Ki-67, PD-L1, EGFR, H-score, NSCLC, Gleason)",
   "CSS class names, element ids and other identifiers",
-  "bibliographic references in reference lists (authors, titles, journal abbreviations such as Stat Med., Pharm Stat.)"
+  "bibliographic references in reference lists (authors, titles, journal abbreviations such as Stat Med., Pharm Stat.)",
+  "Boyd-Eng-Page"
  ],
  "terms": [
   [

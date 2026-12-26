@@ -1,0 +1,31 @@
+{
+ "lang": "ru",
+ "doc": "manual",
+ "note": "Owner decisions: re-apply after any re-translation or review of the manual (PROJECT_RULES, Languages). Apply with scripts-v2/merge-tm.mjs --edits; check with owner-edits/check-owner-edits.mjs.",
+ "edits": [
+  {
+   "key": "a4d9ecd075e1",
+   "en": "<g1>The one-sentence version</g1>\n  You pick a few study-design options (what the AI does, what it predicts, where you are in its lifecycle, and how you will sample cases), you adjust a handful of numbers (target performance, error rates, prevalences), and the calculator returns a model-based planning cohort, with a planning uncertainty interval, a plain-language methods paragraph you can paste into a protocol, and a full audit trail of how it got there.",
+   "before": "<g1>Коротко, в одном предложении</g1>\n  Вы выбираете несколько параметров дизайна исследования (что делает ИИ, что он предсказывает, на каком этапе жизненного цикла вы находитесь и как будете отбирать случаи), настраиваете несколько чисел (целевые характеристики, вероятности ошибок, распространённости), а калькулятор возвращает модельную когорту для планирования с интервалом неопределённости планирования, абзац о методах простым языком, который можно вставить в протокол, и полный журнал того, как получен результат.",
+   "after": "<g1>Коротко, в одном предложении</g1>\n  Вы выбираете несколько параметров дизайна исследования (что делает ИИ, что он предсказывает, на каком этапе жизненного цикла вы находитесь и как будете отбирать случаи), настраиваете несколько чисел (целевые характеристики, вероятности ошибок, распространённости), а калькулятор возвращает модельную когорту для планирования с интервалом неопределённости планирования, абзац о методах простым языком, который можно вставить в протокол, и полное описание того, как получен результат.",
+   "why": "the owner’s wording (2026-12-23): a more natural way of saying \"a full audit trail of how it got there\"",
+   "by": "owner (chat, 2026-12-23, 93.40 re-release)"
+  },
+  {
+   "key": "a3eacf419234",
+   "en": "<g1>1. What the calculator is</g1>",
+   "before": "<g1>1. Что такое калькулятор</g1>",
+   "after": "<g1>1. Для чего создан этот калькулятор?</g1>",
+   "why": "the owner’s section title (2026-12-23), the heading in the body",
+   "by": "owner (chat, 2026-12-23, 93.40 re-release)"
+  },
+  {
+   "key": "ecc0104b44a5",
+   "en": "1. What the calculator is",
+   "before": "1. Что такое калькулятор",
+   "after": "1. Для чего создан этот калькулятор?",
+   "why": "the owner’s section title (2026-12-23), the entry in the table of contents",
+   "by": "owner (chat, 2026-12-23, 93.40 re-release)"
+  }
+ ]
+}

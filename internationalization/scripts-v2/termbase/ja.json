@@ -74,7 +74,8 @@
   "JSON",
   "URL",
   "units and their symbols (%, years in formulas, person-years in formulas)",
-  "Latin-letter abbreviations and eponyms stay in Latin letters inside Japanese text (Wilson法, Bonferroni補正, Cohenのκ)"
+  "Latin-letter abbreviations and eponyms stay in Latin letters inside Japanese text (Wilson法, Bonferroni補正, Cohenのκ)",
+  "Boyd-Eng-Page"
  ],
  "terms": [
   ["sample size", "サンプルサイズ", true],

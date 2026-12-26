@@ -20,8 +20,8 @@ const tmp = () => { const d = fs.mkdtempSync(path.join(os.tmpdir(), 'scope-404-'
 after(() => { for (const t of tmps) fs.rmSync(t, { recursive: true, force: true }); });
 const quiet = () => {};
 // the 27 languages of the site plan (#748) with their <html lang>; the page carries English and any of the others
-const PLAN = { en: 'en', es: 'es', de: 'de', ja: 'ja', fr: 'fr', pt: 'pt', it: 'it', sv: 'sv', no: 'no', nl: 'nl', da: 'da', he: 'he', zh: 'zh-Hans-CN',
-  ms: 'ms', id: 'id', th: 'th', ru: 'ru', uk: 'uk', ko: 'ko', hi: 'hi', ar: 'ar', pl: 'pl', tr: 'tr', fa: 'fa', bn: 'bn', vi: 'vi', yue: 'yue-Hant-HK' };
+const PLAN = { en: 'en', es: 'es', de: 'de', ja: 'ja', fr: 'fr', pt: 'pt-BR', it: 'it', sv: 'sv', no: 'no', nl: 'nl', da: 'da', he: 'he', zh: 'zh-Hans-CN',
+  ms: 'ms', id: 'id', th: 'th', ru: 'ru', uk: 'uk', ko: 'ko', hi: 'hi', ar: 'ar', pl: 'pl', tr: 'tr', fa: 'fa', bn: 'bn', vi: 'vi', yue: 'zh-Hant-HK' };
 const RTL = ['he', 'ar', 'fa'];
 const PAGE = renderNotFoundPage({ base: '/scope' });
 const LANGS = pageLanguages(PAGE);

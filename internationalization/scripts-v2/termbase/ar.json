@@ -1,0 +1,1230 @@
+{
+ "lang": "ar",
+ "status": "researched 2026-12-23 (agent, from the sources below); not yet read by a native reviewer",
+ "keep": [
+  "S.C.O.P.E.",
+  "SCOPE",
+  "Sample, Cadence, and Offset Parameter Estimator",
+  "FDA",
+  "CAP",
+  "CLSI",
+  "EP12",
+  "EP15",
+  "EP09",
+  "MCP",
+  "AI-assistant names",
+  "AUROC",
+  "AUPRC",
+  "MCC",
+  "F1",
+  "Se",
+  "Sp",
+  "PPV",
+  "NPV",
+  "BA",
+  "DEFF",
+  "ICC",
+  "MRMC",
+  "OR",
+  "EPV",
+  "ARL",
+  "CUSUM",
+  "EWMA",
+  "WSI",
+  "TOST",
+  "Bonferroni",
+  "Holm",
+  "Benjamini-Hochberg (BH)",
+  "Benjamini-Yekutieli (BY)",
+  "Wilson",
+  "Clopper-Pearson",
+  "Bland-Altman",
+  "Obuchowski-Rockette",
+  "Hillis",
+  "author-year citations (Riley 2019, Lu 2016)",
+  "mathematical symbols and variable names (α, β, κ_w, n_TP, N, π_T)",
+  "R and Python code",
+  "Boyd-Eng-Page"
+ ],
+ "terms": [
+  [
+   "sample size",
+   "حجم العينة",
+   true,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: sample size = حَجْم العَيِّنَة"
+  ],
+  [
+   "sample-size justification",
+   "تبرير حجم العينة",
+   true,
+   "the usual phrase of Arabic research protocols (ethics-committee submissions); built on the UMD term"
+  ],
+  [
+   "power",
+   "قوة إحصائية",
+   true,
+   "UMD gives قُدْرَة for \"power\"; Arabic statistics texts say القوة الإحصائية / قوة الاختبار (usage of Arabic medical and statistics texts (Eastern Mediterranean Health Journal Arabic abstracts, Arab university biostatistics courses)). DOUBT: native biostatistician to confirm"
+  ],
+  [
+   "significance level",
+   "مستوى الدلالة",
+   true,
+   "UMD gives مستوى الاعتداد and مستوى الأهمية; Arabic Wikipedia \"دلالة إحصائية\" (Arabic Wikipedia article title (interlanguage link of the English article), https://ar.wikipedia.org/) and Arab medical journals say مستوى الدلالة (الإحصائية). DOUBT"
+  ],
+  [
+   "type I error",
+   "خطأ من النوع الأول",
+   false,
+   "Arabic Wikipedia article title (interlanguage link of the English article), https://ar.wikipedia.org/: \"خطأ النوع الأول وخطأ النوع الثاني\"; UMD: خطأ من النمط 1"
+  ],
+  [
+   "type II error",
+   "خطأ من النوع الثاني",
+   false,
+   "as type I"
+  ],
+  [
+   "one-sided",
+   "أحادي الجانب",
+   true,
+   "UMD: اختبار أحادي الذيل (one-tailed); the page says one-sided: أحادي الجانب (أحادي الذيل in a test name is also correct)"
+  ],
+  [
+   "two-sided",
+   "ثنائي الجانب",
+   true,
+   "UMD: اختبار ثنائي الذيل (two-tailed); ثنائي الجانب for two-sided"
+  ],
+  [
+   "null hypothesis",
+   "فرضية العدم",
+   true,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: فَرَضِيَّةُ البُطْلاَن / نظرية العدم; فرضية العدم is the usual statistics form"
+  ],
+  [
+   "critical value",
+   "القيمة الحرجة",
+   false,
+   "usage of Arabic medical and statistics texts (Eastern Mediterranean Health Journal Arabic abstracts, Arab university biostatistics courses)"
+  ],
+  [
+   "standard deviation",
+   "انحراف معياري",
+   true,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: انْحِرافٌ مِعْيارِيّ"
+  ],
+  [
+   "standard error",
+   "خطأ معياري",
+   true,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: خَطَأٌ مِعْيارِيّ"
+  ],
+  [
+   "mean square",
+   "متوسط المربعات",
+   false,
+   "usage of Arabic medical and statistics texts (Eastern Mediterranean Health Journal Arabic abstracts, Arab university biostatistics courses) (ANOVA tables)"
+  ],
+  [
+   "noncentral",
+   "غير مركزي",
+   false,
+   "توزيع F غير المركزي, as in Arabic statistics textbooks"
+  ],
+  [
+   "score test",
+   "اختبار score",
+   false,
+   "no settled Arabic term (اختبار الدرجة is a calque); keep the English name, as Arabic texts do"
+  ],
+  [
+   "large-sample",
+   "العينة الكبيرة (التقريب المقارب)",
+   false,
+   "usage of Arabic medical and statistics texts (Eastern Mediterranean Health Journal Arabic abstracts, Arab university biostatistics courses)"
+  ],
+  [
+   "closed form",
+   "صيغة مغلقة",
+   false,
+   "usage of Arabic medical and statistics texts (Eastern Mediterranean Health Journal Arabic abstracts, Arab university biostatistics courses)"
+  ],
+  [
+   "confidence interval",
+   "فاصل الثقة",
+   true,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: فاصلة الثقة, حدا الثقة (confidence limits); Arabic Wikipedia: مجال ثقة; Arab medical journals: فاصل الثقة / فترة الثقة. Chosen فاصل الثقة (closest to the UMD and widely used). DOUBT"
+  ],
+  [
+   "confidence level",
+   "مستوى الثقة",
+   false,
+   "usage of Arabic medical and statistics texts (Eastern Mediterranean Health Journal Arabic abstracts, Arab university biostatistics courses)"
+  ],
+  [
+   "95% CI",
+   "فاصل الثقة 95%",
+   false,
+   "running text; the card label stays Latin like 95% UI (resources.labels empty)"
+  ],
+  [
+   "uncertainty interval",
+   "فاصل عدم اليقين",
+   true,
+   "formed like فاصل الثقة; WHO Arabic reports say \"فاصل عدم اليقين\" for uncertainty interval (UMD gives ارتياب for uncertainty). DOUBT"
+  ],
+  [
+   "95% UI",
+   "فاصل عدم اليقين 95%",
+   true,
+   "running text says فاصل عدم اليقين 95%; the Results card and the sticky-bar label stay \"95% UI\" in Latin letters (as Hebrew: a longer label breaks the narrow tiles)"
+  ],
+  [
+   "planning interval",
+   "فاصل التخطيط",
+   false
+  ],
+  [
+   "half-width",
+   "نصف العرض",
+   true,
+   "نصف عرض الفاصل; W is half the width"
+  ],
+  [
+   "Monte-Carlo",
+   "مونت كارلو",
+   true,
+   "Arabic Wikipedia article title (interlanguage link of the English article), https://ar.wikipedia.org/: طريقة مونت كارلو"
+  ],
+  [
+   "draw (Monte-Carlo)",
+   "سحبة",
+   false,
+   "one Monte-Carlo draw = سحبة (سحبات)"
+  ],
+  [
+   "prior (distribution)",
+   "التوزيع القبلي",
+   false,
+   "Bayesian prior = التوزيع القبلي; Arabic Wikipedia \"احتمال مسبق\" (prior probability)"
+  ],
+  [
+   "simulation",
+   "محاكاة",
+   true,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: مُحاكاة; Arabic Wikipedia article title (interlanguage link of the English article), https://ar.wikipedia.org/: محاكاة"
+  ],
+  [
+   "non-inferiority",
+   "عدم الدونية",
+   true,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: دراسة اللادونية (non-inferiority trial); Arab clinical-trial texts write عدم الدونية. DOUBT"
+  ],
+  [
+   "non-inferiority margin",
+   "هامش عدم الدونية",
+   true,
+   "built on the term above"
+  ],
+  [
+   "margin",
+   "هامش",
+   true,
+   "the non-inferiority margin"
+  ],
+  [
+   "superiority",
+   "التفوق",
+   false,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: دراسة التفوق"
+  ],
+  [
+   "primary endpoint",
+   "نقطة النهاية الأولية",
+   true,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: نقطة النهاية (endpoint); Arabic Wikipedia article title (interlanguage link of the English article), https://ar.wikipedia.org/: نقطة نهاية سريرية"
+  ],
+  [
+   "claim (performance claim)",
+   "ادعاء",
+   true,
+   "a regulatory performance claim = ادعاء أداء (SFDA Arabic usage ادعاءات); DOUBT"
+  ],
+  [
+   "multiple testing",
+   "اختبارات متعددة",
+   true,
+   "usage of Arabic medical and statistics texts (Eastern Mediterranean Health Journal Arabic abstracts, Arab university biostatistics courses)"
+  ],
+  [
+   "Multiple-testing correction",
+   "تصحيح الاختبارات المتعددة",
+   true,
+   "usage of Arabic medical and statistics texts (Eastern Mediterranean Health Journal Arabic abstracts, Arab university biostatistics courses)"
+  ],
+  [
+   "multiplicity",
+   "التعددية",
+   false,
+   "usage of Arabic medical and statistics texts (Eastern Mediterranean Health Journal Arabic abstracts, Arab university biostatistics courses)"
+  ],
+  [
+   "family-wise error rate",
+   "معدل الخطأ العائلي",
+   false,
+   "usage of Arabic medical and statistics texts (Eastern Mediterranean Health Journal Arabic abstracts, Arab university biostatistics courses) (FWER kept in parentheses)"
+  ],
+  [
+   "false discovery rate",
+   "معدل الاكتشاف الكاذب",
+   false,
+   "usage of Arabic medical and statistics texts (Eastern Mediterranean Health Journal Arabic abstracts, Arab university biostatistics courses) (FDR)"
+  ],
+  [
+   "false-coverage rate",
+   "معدل التغطية الكاذبة",
+   false,
+   "formed like the false discovery rate (FCR)"
+  ],
+  [
+   "step-up / step-down procedure",
+   "إجراء تصاعدي / تنازلي",
+   false,
+   "usage of Arabic medical and statistics texts (Eastern Mediterranean Health Journal Arabic abstracts, Arab university biostatistics courses)"
+  ],
+  [
+   "sensitivity",
+   "حساسية",
+   true,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: حَسَاسِيَّة; Arabic Wikipedia article title (interlanguage link of the English article), https://ar.wikipedia.org/: حساسية ونوعية"
+  ],
+  [
+   "specificity",
+   "نوعية",
+   true,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: نَوْعِيَّة; Arabic Wikipedia article title (interlanguage link of the English article), https://ar.wikipedia.org/: حساسية ونوعية (never الخصوصية)"
+  ],
+  [
+   "balanced accuracy",
+   "دقة متوازنة",
+   true,
+   "built on UMD دقة"
+  ],
+  [
+   "accuracy",
+   "دقة",
+   true,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: precision/accuracy دِقَّة; UMD also gives مَضْبوطِيَّة"
+  ],
+  [
+   "precision (of an estimate)",
+   "ضبط",
+   true,
+   "Arabic Wikipedia article title (interlanguage link of the English article), https://ar.wikipedia.org/: \"الدقة والضباطة\" (accuracy and precision); the precision of an estimate (its interval width) = ضبط التقدير"
+  ],
+  [
+   "precision (positive predictive value, precision-recall)",
+   "الدقة الإيجابية (precision)",
+   false,
+   "classifier metric; = القيمة التنبؤية الإيجابية"
+  ],
+  [
+   "recall",
+   "الاستدعاء (recall)",
+   false,
+   "classifier metric recall = sensitivity; Arabic Wikipedia article title (interlanguage link of the English article), https://ar.wikipedia.org/: دقة ومراجعة"
+  ],
+  [
+   "positive predictive value",
+   "قيمة تنبؤية إيجابية",
+   true,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: القِيمَة التَنَبُّؤِيَّة الإيجابِيَّة"
+  ],
+  [
+   "negative predictive value",
+   "قيمة تنبؤية سلبية",
+   true,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: قيمة تنبؤية سلبية"
+  ],
+  [
+   "false positive",
+   "إيجابي كاذب",
+   true,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: إيجابي كاذب"
+  ],
+  [
+   "area under the ROC curve",
+   "مساحة تحت منحنى ROC",
+   true,
+   "usage of Arabic medical and statistics texts (Eastern Mediterranean Health Journal Arabic abstracts, Arab university biostatistics courses) (AUROC kept)"
+  ],
+  [
+   "weighted kappa",
+   "معامل كابا الموزون",
+   true,
+   "Arabic Wikipedia article title (interlanguage link of the English article), https://ar.wikipedia.org/: معامل كوهين كابا; UMD: مَنْسَب كابّا"
+  ],
+  [
+   "inter-rater",
+   "بين المقيّمين",
+   false,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: مُعَوَّلِيَّة بين المُقَيِّمين (inter-rater reliability)"
+  ],
+  [
+   "agreement",
+   "اتفاق",
+   true,
+   "usage of Arabic medical and statistics texts (Eastern Mediterranean Health Journal Arabic abstracts, Arab university biostatistics courses) (limits of agreement = حدود الاتفاق)"
+  ],
+  [
+   "limits of agreement",
+   "حدود الاتفاق",
+   true,
+   "Bland-Altman limits of agreement"
+  ],
+  [
+   "mean absolute error",
+   "متوسط الخطأ المطلق",
+   true,
+   "usage of Arabic medical and statistics texts (Eastern Mediterranean Health Journal Arabic abstracts, Arab university biostatistics courses) (MAE)"
+  ],
+  [
+   "signed error",
+   "الخطأ ذو الإشارة",
+   false,
+   "usage of Arabic medical and statistics texts (Eastern Mediterranean Health Journal Arabic abstracts, Arab university biostatistics courses)"
+  ],
+  [
+   "mean bias",
+   "متوسط التحيز",
+   false,
+   "built on UMD تَحَيُّز"
+  ],
+  [
+   "bias",
+   "تحيز",
+   true,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: تَحَيُّز"
+  ],
+  [
+   "reference standard",
+   "معيار مرجعي",
+   true,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: مِعْيارٌ مَرْجِعِيّ"
+  ],
+  [
+   "imperfect reference",
+   "مرجع غير مثالي",
+   true,
+   "a reference standard with errors; built on UMD معيار مرجعي"
+  ],
+  [
+   "gold-standard reference",
+   "معيار ذهبي",
+   true,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: معيار ذهبي"
+  ],
+  [
+   "ground truth",
+   "الحقيقة المرجعية",
+   false,
+   "usage of Arabic medical and statistics texts (Eastern Mediterranean Health Journal Arabic abstracts, Arab university biostatistics courses)"
+  ],
+  [
+   "prevalence",
+   "معدل الانتشار",
+   true,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: الانْتِشار; Arabic Wikipedia article title (interlanguage link of the English article), https://ar.wikipedia.org/: انتشار (وبائيات)"
+  ],
+  [
+   "incidence",
+   "معدل الوقوع",
+   false,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: الوقوع / وُقوع"
+  ],
+  [
+   "enriched sampling",
+   "معاينة مُثراة",
+   true,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: اعْتِيان / أَخْذُ العَيِّنَة (sampling), إِغْناء (enrichment); المعاينة is the sampling term of Arabic statistics texts. DOUBT (alternative الاعتيان المُغنى)"
+  ],
+  [
+   "natural sampling",
+   "معاينة طبيعية",
+   true,
+   "as above"
+  ],
+  [
+   "case mix",
+   "مزيج الحالات",
+   false,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: تَجَمُّعاتُ الحالاَت; مزيج الحالات reads more plainly"
+  ],
+  [
+   "evaluable cases",
+   "حالات قابلة للتقييم",
+   true,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: حالة (case)"
+  ],
+  [
+   "dropout",
+   "الانسحاب",
+   false,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: انسحاب/تخلِّي"
+  ],
+  [
+   "cohort",
+   "أتراب",
+   true,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: أَتْرَابِيَّة (cohort), دراسة أتراب (cohort study). DOUBT: some texts say المجموعة or الفوج"
+  ],
+  [
+   "Total cohort",
+   "إجمالي الأتراب",
+   true,
+   "the Results card that every number of the design leads to; built on the UMD term. DOUBT (alternative: المجموعة الكلية)"
+  ],
+  [
+   "per-class minimum",
+   "حد أدنى لكل فئة",
+   true,
+   "class = فئة (diagnostic class)"
+  ],
+  [
+   "collection target",
+   "هدف الجمع",
+   true,
+   "the number of cases to collect"
+  ],
+  [
+   "procurement total",
+   "إجمالي الجمع",
+   false,
+   "the cohort to collect after every inflation; as هدف الجمع (not الشراء, purchase)"
+  ],
+  [
+   "floor (minimum count)",
+   "الحد الأدنى المفروض",
+   false,
+   "a user-selected minimum count; avoid حد أرضي (calque)"
+  ],
+  [
+   "binding (the claim or row that sets the cohort)",
+   "الحاسم",
+   false,
+   "the claim or row that sets the cohort: الادعاء الحاسم, الصف الحاسم"
+  ],
+  [
+   "Required (count)",
+   "المطلوب",
+   false
+  ],
+  [
+   "stratum",
+   "طبقة",
+   true,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: طَبَقَة; stratification = تَطَبُّق, stratified sampling = اعتيان طبقاتي"
+  ],
+  [
+   "strata",
+   "طبقات",
+   true,
+   "plural of طبقة"
+  ],
+  [
+   "bin",
+   "نطاق",
+   true,
+   "a range of a continuous output; never فئة, which is kept for a diagnostic class"
+  ],
+  [
+   "binned continuous",
+   "مستمر مقسَّم إلى نطاقات",
+   false
+  ],
+  [
+   "class",
+   "فئة",
+   false,
+   "diagnostic class (classification); UMD has صنف for taxonomic class; فئة is the usual ML Arabic word (تصنيف إلى فئات)"
+  ],
+  [
+   "multi-label",
+   "متعدد التسميات",
+   true,
+   "multi-label classification = التصنيف متعدد التسميات (Arabic ML texts)"
+  ],
+  [
+   "single-label",
+   "أحادي التسمية",
+   true,
+   "as above"
+  ],
+  [
+   "label (multi-label)",
+   "تسمية",
+   false
+  ],
+  [
+   "ordinal",
+   "ترتيبي",
+   false,
+   "ordinal data = بيانات ترتيبية"
+  ],
+  [
+   "prognostic",
+   "إنذاري",
+   false,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: الإِنْذَار / المَآل (prognosis)"
+  ],
+  [
+   "design effect",
+   "تأثير التصميم",
+   true,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: تَأْثِيرُ التَّصْمِيم; Arabic Wikipedia article title (interlanguage link of the English article), https://ar.wikipedia.org/: تأثير تصميم"
+  ],
+  [
+   "intraclass correlation",
+   "ارتباط داخل الطبقة",
+   true,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: ارتباط داخل الطبقة (ICC kept in parentheses)"
+  ],
+  [
+   "correlation",
+   "الارتباط",
+   false,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: ارتباط/ترابط"
+  ],
+  [
+   "Study design",
+   "تصميم الدراسة",
+   true,
+   "usage of Arabic medical and statistics texts (Eastern Mediterranean Health Journal Arabic abstracts, Arab university biostatistics courses)"
+  ],
+  [
+   "Sampling design",
+   "تصميم المعاينة",
+   true,
+   "built on المعاينة"
+  ],
+  [
+   "Input parameters",
+   "معلمات الإدخال",
+   true,
+   "parameter = معلمة (Arabic statistics: معلمات المجتمع); input = إدخال"
+  ],
+  [
+   "Results",
+   "النتائج",
+   true,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: نَتِيْجَة"
+  ],
+  [
+   "A note for patients",
+   "ملاحظة للمرضى",
+   false
+  ],
+  [
+   "Safety notice",
+   "تنبيه السلامة",
+   true
+  ],
+  [
+   "References",
+   "المراجع",
+   true
+  ],
+  [
+   "Statistical style",
+   "أسلوب إحصائي",
+   true
+  ],
+  [
+   "Testing route",
+   "مسار اختبار الفرضيات",
+   true
+  ],
+  [
+   "Estimation route",
+   "مسار التقدير",
+   true,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: التقدير (estimation)"
+  ],
+  [
+   "CAP-style",
+   "أسلوب CAP",
+   true,
+   "the style names imply no endorsement"
+  ],
+  [
+   "FDA-style",
+   "أسلوب FDA",
+   true,
+   "as above"
+  ],
+  [
+   "Limited-sample scenario",
+   "سيناريو العينة المحدودة",
+   true
+  ],
+  [
+   "Available sample budget",
+   "ميزانية العينة المتاحة",
+   true
+  ],
+  [
+   "Timing (initial, periodic, continuous)",
+   "التوقيت",
+   false,
+   "initial = أولي, periodic = دوري, continuous = مستمر"
+  ],
+  [
+   "preset",
+   "إعداد مسبق",
+   true,
+   "a ready-made configuration; plural إعدادات مسبقة. DOUBT (alternative: قالب جاهز)"
+  ],
+  [
+   "glossary",
+   "مسرد المصطلحات",
+   true,
+   "Arabic Wikipedia article title (interlanguage link of the English article), https://ar.wikipedia.org/: مسرد"
+  ],
+  [
+   "share link",
+   "رابط المشاركة",
+   true
+  ],
+  [
+   "Readability mode",
+   "وضع سهولة القراءة",
+   true
+  ],
+  [
+   "guided tour",
+   "الجولة الإرشادية",
+   false
+  ],
+  [
+   "trade-off slider",
+   "شريط الموازنة",
+   false,
+   "the slider that trades margin against power"
+  ],
+  [
+   "shortfall",
+   "العجز",
+   false
+  ],
+  [
+   "card (a Results tile)",
+   "بطاقة",
+   false
+  ],
+  [
+   "diagnostic unit",
+   "وحدة تشخيصية",
+   true
+  ],
+  [
+   "validation",
+   "التحقق من الصلاحية",
+   true,
+   "WHO Laboratory Quality Stepwise Implementation tool, Arabic edition: \"التحقق من الفحوص والمعدات\" (verification) and \"المبادئ التوجيهية بشأن التحقق من صلاحية المختبر\" (validation), https://extranet.who.int/lqsi/ar/node/1676. validation and verification must stay distinct: التحقق من الصلاحية / التحقق من الأداء. DOUBT (alternatives: المصادقة; Arabic Wikipedia \"التحقق والتثبت\")"
+  ],
+  [
+   "verification",
+   "التحقق من الأداء",
+   true,
+   "WHO Laboratory Quality Stepwise Implementation tool, Arabic edition: \"التحقق من الفحوص والمعدات\" (verification) and \"المبادئ التوجيهية بشأن التحقق من صلاحية المختبر\" (validation), https://extranet.who.int/lqsi/ar/node/1676 (التحقق من الفحوص); CLSI verification of performance = التحقق من الأداء; the short form التحقق is used only where the phase is already named"
+  ],
+  [
+   "monitoring",
+   "رصد",
+   true,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: رصد، مراقبة"
+  ],
+  [
+   "ongoing performance monitoring",
+   "الرصد المستمر للأداء",
+   false
+  ],
+  [
+   "drift",
+   "انجراف",
+   true,
+   "Arabic Wikipedia article title (interlanguage link of the English article), https://ar.wikipedia.org/: انجراف المفهوم (concept drift); UMD: انسياق / انزياح"
+  ],
+  [
+   "control chart",
+   "مخطط الضبط",
+   true,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: ضبط الجودة (quality control); control chart = مخطط ضبط الجودة"
+  ],
+  [
+   "average run length",
+   "متوسط طول التشغيل (ARL)",
+   false,
+   "usage of Arabic medical and statistics texts (Eastern Mediterranean Health Journal Arabic abstracts, Arab university biostatistics courses)"
+  ],
+  [
+   "false alarm",
+   "إنذار كاذب",
+   false
+  ],
+  [
+   "deployment",
+   "النشر",
+   false,
+   "deployment of the AI in the laboratory = نشر النظام / تشغيله"
+  ],
+  [
+   "throughput",
+   "حجم الحالات",
+   false,
+   "cases per period"
+  ],
+  [
+   "re-test",
+   "إعادة الاختبار",
+   false
+  ],
+  [
+   "training",
+   "تدريب",
+   true,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: تَدْريب; Arabic Wikipedia article title (interlanguage link of the English article), https://ar.wikipedia.org/: بيانات التدريب والتحقق والاختبار"
+  ],
+  [
+   "training set",
+   "مجموعة التدريب",
+   true
+  ],
+  [
+   "fine-tuning",
+   "ضبط دقيق",
+   true,
+   "Arabic ML usage الضبط الدقيق; Arabic Wikipedia title صقل (تعلم الآلة)"
+  ],
+  [
+   "pretraining",
+   "تدريب مسبق",
+   true
+  ],
+  [
+   "pre-trained model",
+   "نموذج مدرَّب مسبقًا",
+   true
+  ],
+  [
+   "foundation model",
+   "نموذج أساسي",
+   false
+  ],
+  [
+   "transfer learning",
+   "تعلم بالنقل",
+   true
+  ],
+  [
+   "machine learning",
+   "تعلم الآلة",
+   true,
+   "Arabic Wikipedia article title (interlanguage link of the English article), https://ar.wikipedia.org/: تعلم الآلة; UMD: التعليم الآلي; SFDA: تعلم الآلة"
+  ],
+  [
+   "deep learning",
+   "تعلم عميق",
+   true
+  ],
+  [
+   "learning curve",
+   "منحنى التعلم",
+   true
+  ],
+  [
+   "data augmentation",
+   "زيادة البيانات",
+   false
+  ],
+  [
+   "AI (artificial intelligence)",
+   "الذكاء الاصطناعي",
+   false,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: ذَكاءٌ اِصْطِنَاعِيّ"
+  ],
+  [
+   "user manual",
+   "دليل المستخدم",
+   false
+  ],
+  [
+   "Show me! (the tour button)",
+   "أرني!",
+   false,
+   "the button that starts the tour (imperative to the page, as app buttons do); alternative عرض توضيحي"
+  ],
+  [
+   "algorithm",
+   "خوارزمية",
+   false,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: خُوارِزْمِيَّة"
+  ],
+  [
+   "Autonomous (mode)",
+   "مستقل",
+   false
+  ],
+  [
+   "Assistive (mode)",
+   "مساعد",
+   false
+  ],
+  [
+   "Hybrid (mode)",
+   "هجين",
+   false
+  ],
+  [
+   "reader study",
+   "دراسة القرّاء",
+   true,
+   "MRMC reader study; UMD: قارِئ (reader). DOUBT (alternative: دراسة المقيّمين)"
+  ],
+  [
+   "reader",
+   "القارئ",
+   false,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: قارِئ"
+  ],
+  [
+   "aided / unaided reading",
+   "القراءة بمساعدة / دون مساعدة",
+   false
+  ],
+  [
+   "random readers / fixed readers",
+   "قرّاء عشوائيون / قرّاء ثابتون",
+   false
+  ],
+  [
+   "fully crossed design",
+   "تصميم متقاطع كليًا",
+   false
+  ],
+  [
+   "split-plot design",
+   "تصميم split-plot",
+   false,
+   "no settled Arabic term; keep the English name"
+  ],
+  [
+   "nested",
+   "متداخل",
+   false
+  ],
+  [
+   "selective prediction",
+   "تنبؤ انتقائي",
+   true
+  ],
+  [
+   "coverage",
+   "التغطية",
+   false
+  ],
+  [
+   "conformal prediction",
+   "تنبؤ مطابق",
+   true,
+   "no settled Arabic term (التنبؤ التوافقي also used). DOUBT"
+  ],
+  [
+   "pathology (the specialty)",
+   "علم الأمراض",
+   false,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: الباثولوجيا; Arabic Wikipedia article title (interlanguage link of the English article), https://ar.wikipedia.org/: علم الأمراض"
+  ],
+  [
+   "digital pathology",
+   "علم الأمراض الرقمي",
+   true,
+   "Arabic Wikipedia article title (interlanguage link of the English article), https://ar.wikipedia.org/: علم أمراض رقمي"
+  ],
+  [
+   "pathologist",
+   "اختصاصي علم الأمراض",
+   true,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: اِخْتِصَاصِيُّ الباثولوجيا"
+  ],
+  [
+   "part (specimen)",
+   "جزء",
+   false,
+   "a part of an accession (a container); DOUBT: pathologist to confirm"
+  ],
+  [
+   "specimen",
+   "العيّنة النسيجية",
+   false,
+   "UMD: نَمُوْذَج; the statistical sample is العيّنة, so the tissue specimen is العيّنة النسيجية"
+  ],
+  [
+   "tissue block",
+   "قالب نسيجي",
+   false,
+   "paraffin block = قالب البارافين"
+  ],
+  [
+   "slide",
+   "شريحة",
+   true,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: شَريحَة"
+  ],
+  [
+   "whole-slide image",
+   "صورة الشريحة الكاملة",
+   true,
+   "WSI kept in parentheses where the English has it"
+  ],
+  [
+   "tile",
+   "بلاطة",
+   false
+  ],
+  [
+   "patch",
+   "رقعة",
+   false
+  ],
+  [
+   "object (a unit inside a part)",
+   "جسم",
+   false,
+   "an object counted inside a part (a nucleus, a gland)"
+  ],
+  [
+   "biopsy",
+   "خزعة",
+   false,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: خَزْعَة"
+  ],
+  [
+   "immunohistochemistry",
+   "الكيمياء النسيجية المناعية",
+   false,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: الكِيمْياءُ الهيستولوجيةُ المَناعِيَّة; IHC kept"
+  ],
+  [
+   "calibration",
+   "معايرة",
+   true,
+   "UMD gives تَعْيير; Arabic prediction-model texts say المعايرة. DOUBT"
+  ],
+  [
+   "calibration slope",
+   "ميل المعايرة",
+   true
+  ],
+  [
+   "calibration-in-the-large",
+   "المعايرة الإجمالية",
+   false
+  ],
+  [
+   "C-statistic",
+   "إحصائية C",
+   true
+  ],
+  [
+   "net benefit",
+   "فائدة صافية",
+   true
+  ],
+  [
+   "time-to-event",
+   "الزمن حتى الحدث",
+   true
+  ],
+  [
+   "censoring",
+   "رقابة",
+   true,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: رقابة (censoring); censored data = بيانات مراقَبة"
+  ],
+  [
+   "horizon",
+   "الأفق الزمني",
+   false
+  ],
+  [
+   "events per variable",
+   "أحداث لكل متغير",
+   true,
+   "EPV kept"
+  ],
+  [
+   "event / non-event",
+   "حدث / عدم حدوث",
+   false
+  ],
+  [
+   "observed/expected ratio",
+   "نسبة المرصود إلى المتوقع",
+   false
+  ],
+  [
+   "hazard ratio",
+   "نسبة الخطر",
+   false,
+   "Arabic Wikipedia article title (interlanguage link of the English article), https://ar.wikipedia.org/: نسبة الخطر"
+  ],
+  [
+   "net reclassification improvement",
+   "صافي تحسن إعادة التصنيف",
+   false,
+   "NRI kept"
+  ],
+  [
+   "follow-up",
+   "المتابعة",
+   false,
+   "WHO EMRO Unified Medical Dictionary (UMD, المعجم الطبي الموحد), entry marked موحد (standardized), https://umd.emro.who.int/whodictionary: مُتابَعَة"
+  ],
+  [
+   "assurance",
+   "احتمال بلوغ الهدف",
+   true,
+   "assurance (the probability that the study meets its target); no settled Arabic term. DOUBT"
+  ],
+  [
+   "What it is. (glossary heading)",
+   "ما هو.",
+   false
+  ],
+  [
+   "Read more: (glossary heading)",
+   "للاستزادة:",
+   false
+  ],
+  [
+   "Why the default works. (glossary heading)",
+   "لماذا تصلح القيمة الافتراضية.",
+   false
+  ],
+  [
+   "Why it must be included. (glossary heading)",
+   "لماذا يجب تضمينه.",
+   false
+  ],
+  [
+   "Where it applies. (glossary heading)",
+   "أين ينطبق.",
+   false
+  ],
+  [
+   "Why it matters. (glossary heading)",
+   "لماذا يهم.",
+   false
+  ],
+  [
+   "How it is used. (glossary heading)",
+   "كيف يُستخدم.",
+   false
+  ],
+  [
+   "How to pick a value. (glossary heading)",
+   "كيف تُختار القيمة.",
+   false
+  ],
+  [
+   "Plain-language analogy. (glossary heading)",
+   "تشبيه بلغة بسيطة.",
+   false
+  ],
+  [
+   "Plain-English explanation. (glossary heading)",
+   "شرح بلغة بسيطة.",
+   false
+  ],
+  [
+   "Bottom line:",
+   "الخلاصة:",
+   false
+  ]
+ ],
+ "style": [
+  "Modern Standard Arabic (الفصحى) as in Arabic medical and statistics publications (WHO EMRO, the Eastern Mediterranean Health Journal, Arab regulators' Arabic texts). Use the terms of this termbase; where it gives a UMD term, it is the WHO's standardized Arabic. No colloquial forms, no Gulf, Egyptian or Levantine dialect words.",
+  "Terms are given in their indefinite or headword form: add the definite article ال, attached prepositions (بـ، لـ، كـ) and the dual and plural as Arabic grammar requires (حجم العينة، بفاصل الثقة، الطبقتان، الطبقات).",
+  "Register: formal and impersonal. Never address the reader with a gendered singular imperative or pronoun (no أدخل / أدخلي, no أنت / لك). Instructions use يُرجى + masdar (يُرجى إدخال قيمة), an impersonal passive (تُدخَل القيمة، يمكن اختيار ...) or a noun phrase. Buttons, menu items and toggles are masdars (تنزيل، مشاركة، إعادة الضبط، حساب، رفع ملف); labels, headings, options and preset names are noun phrases.",
+  "Reading level: plain, direct sentences of about the length and level of the English; never more ornate than the source. Prefer a verbal sentence where natural; avoid stacked construct chains of more than three nouns.",
+  "Right to left: write the sentence in natural Arabic order; leave every Latin abbreviation, symbol, formula, code and number exactly as in the English and in the same position relative to its words (the page isolates them). Do not add direction marks (LRM, RLM, ALM) or reverse anything.",
+  "Never attach ال, و, ب, ل, ك or ف to a Latin token, a number, a symbol or a code ⟦n⟧/<gN>: write a word before it instead (اختبار AUROC، أسلوب FDA، بنسبة 95%، عند 0.80، في ⟦0⟧). The conjunction و before such a token is written as a separate word followed by a space (Se و Sp).",
+  "Numbers: Western (Latin) digits only, copied exactly as the English writes them (1,775; 0.95; 4,500 – 5,400; 95%; 10^9): decimal point, comma grouping, percent sign after the number. Never Eastern Arabic-Indic digits (٠١٢٣), never the Arabic decimal separator ٫ or thousands separator ٬ or the Arabic percent sign ٪. A count the English writes as a word (one to twelve) may stay an Arabic word or become a digit; do not add other numbers.",
+  "Plural units (#752) give six forms: zero (0), one (1), two (2), few (3 to 10), many (11 to 99) and other (100 and above, and decimals). With digits: zero ⟦0⟧ + singular noun (0 حالة) or a natural phrase without the count where it reads better; one: the singular noun, usually with واحد/واحدة and no digit (حالة واحدة); two: the dual (حالتان in the nominative, حالتين after a preposition or as an object) with no digit; few: ⟦0⟧ + plural noun (⟦0⟧ حالات); many: ⟦0⟧ + singular noun (⟦0⟧ حالة); other: ⟦0⟧ + singular noun (⟦0⟧ حالة). Adjectives agree: few takes the plural adjective, many and other a singular one (⟦0⟧ حالات قابلة للتقييم، ⟦0⟧ حالة قابلة للتقييم). Write each form so that it fits the sentence around the unit.",
+  "Outside a plural unit, where a count stands before a noun, put the noun first and the count after it (عدد الحالات: ⟦0⟧، الحالات المطلوبة ⟦0⟧) or use a construction that needs no agreement (⟦0⟧ من الحالات is acceptable for any count above 2).",
+  "Punctuation: Arabic comma ، semicolon ؛ and question mark ؟ in Arabic prose; a period, colon and exclamation mark as usual, with no space before them. Inside formulas, codes, numbers, ranges, Latin-only expressions and lists of symbols keep the Latin comma and semicolon exactly as the English ((Se, Sp)، 1,775). Quotations in Arabic prose take « »; keep straight quotes inside code-like text and around values a person types.",
+  "No letter-spacing tricks, no kashida (tatweel ـ) for justification or emphasis, no italics in Arabic words (the page renders emphasis by weight). Write hamza, ta marbuta (ة) and alif maqsura (ى) correctly; add short vowels (tashkeel) only where a word would otherwise be misread (مُدخَل, قُرّاء).",
+  "No em-dash (—) or horizontal bar as sentence punctuation; use a comma, colon, parentheses or a new sentence. Keep a dash only where the English has one in a name or a range.",
+  "Never write يضمن، ضمان، مضمون or مؤكد for a statistical result; say what the design achieves. No hedges (ربما، على الأرجح، قد يكون) unless the English hedges; 'anticipated' is متوقَّع, 'modelled as' is مُنمذَج على أنه.",
+  "Statistical style names never imply endorsement: أسلوب FDA، أسلوب CAP; the FDA and the CAP did not review or endorse SCOPE.",
+  "Eponyms, proper names and abbreviations stay in Latin letters: Wilson, Clopper-Pearson, Bonferroni, Holm, Bland-Altman, Obuchowski-Rockette, Hillis, Fisher, Cohen, AUROC, AUPRC, MCC, F1, PPV, NPV, WSI, MRMC, EPV, CUSUM, EWMA, ICC, DEFF. Where the English spells a term out, use the Arabic term, and keep an abbreviation in parentheses where the English has it: صورة الشريحة الكاملة (WSI)، الارتباط داخل الطبقة (ICC). Author-year citations and bibliographic references stay exactly as in the source.",
+  "'validation' is التحقق من الصلاحية and 'verification' is التحقق من الأداء throughout (short التحقق only where the phase is already named), so that the two phases stay distinct; 'training' is التدريب; 'monitoring' is الرصد; 'drift' is الانجراف.",
+  "'accuracy' (the metric) is الدقة; 'precision' of an estimate (the width of its interval) is الضبط or ضبط التقدير; the classifier metric precision is القيمة التنبؤية الإيجابية (precision).",
+  "A 'bin' (a range of a continuous output) is نطاق, never فئة, which is kept for a diagnostic class; a 'stratum' is طبقة; a 'level' of an ordinal output is مستوى, while the significance and confidence levels are مستوى الدلالة and مستوى الثقة; a 'label' of a multi-label output is تسمية.",
+  "Gender and number agreement: where the program inserts a word through ⟦n⟧ (class, label, stratum, bin), prefer wording that needs no agreement with it (لكل ⟦0⟧، عدد ⟦0⟧، or the noun followed by a colon and the value). Do not add an adjective, pronoun or demonstrative that must agree in gender with an inserted word.",
+  "Sentence pieces: where items with the same context are pieces of one sentence, or one piece is inserted into another (⟦0⟧), write each piece so that the joined Arabic sentence is grammatical; keep each item's leading and trailing spaces exactly as in the English.",
+  "Icons are not punctuation: a leading '! ' (warning mark), a leading '?' and a lone ? inside a code (<g4>?</g4>, the help and glossary icons) stay unchanged (never ؟ there).",
+  "An &amp; that joins words in prose is the conjunction 'and': write و attached to the next Arabic word; keep &amp; only inside a name or formula (H&amp;E, Se &amp; Sp) and in author citations.",
+  "SCOPE and S.C.O.P.E. stay in Latin letters; the guided tour and the page say SCOPE."
+ ],
+ "resources": {
+  "offer": "هذه الصفحة متاحة أيضًا باللغة العربية.",
+  "go": "العرض باللغة العربية",
+  "no": "لا، شكرًا",
+  "pctUnitWords": [
+   "نقطة مئوية",
+   "نقاط مئوية",
+   "نقطتان مئويتان",
+   "نقطتين مئويتين",
+   "النقاط المئوية",
+   "نقطة",
+   "نقاط"
+  ],
+  "labels": {}
+ },
+ "sources": [
+  {
+   "title": "WHO Regional Office for the Eastern Mediterranean, Unified Medical Dictionary (المعجم الطبي الموحد)",
+   "url": "https://umd.emro.who.int/whodictionary",
+   "settled": "حجم العينة، حساسية، نوعية، دقة، معيار مرجعي، معيار ذهبي، انتشار، أتراب/دراسة أتراب، تأثير التصميم، ارتباط داخل الطبقة، رصد، تدريب، شريحة، رقابة (censoring)، اختصاصي الباثولوجيا، خزعة، طبقة، نقطة النهاية، فرضية العدم، تحيز، خطأ معياري، انحراف معياري، نسبة الأرجحية، إيجابي/سلبي كاذب، القيمة التنبؤية الإيجابية/السلبية، اعتيان، محاكاة، عتبة، متابعة، دراسة اللادونية، دراسة التفوق، فاصلة الثقة، حدا الثقة، اختبار أحادي/ثنائي الذيل، قارئ، خوارزمية، ذكاء اصطناعي (queried 2026-12-23 through its search service)"
+  },
+  {
+   "title": "WHO Laboratory Quality Stepwise Implementation tool, Arabic edition",
+   "url": "https://extranet.who.int/lqsi/ar/node/1676",
+   "settled": "التحقق (verification of examinations), التحقق من الصلاحية (validation)"
+  },
+  {
+   "title": "Arabic Wikipedia, interlanguage titles of the English statistics and ML articles",
+   "url": "https://ar.wikipedia.org/",
+   "settled": "حساسية ونوعية، دلالة إحصائية، مجال ثقة، تأثير تصميم، انجراف المفهوم، التحقق والتثبت، صقل (تعلم الآلة)، علم أمراض رقمي، مسرد، طريقة مونت كارلو، معامل كوهين كابا، نسبة الخطر، تعلم الآلة، بيانات التدريب والتحقق والاختبار (corroborating, not authoritative)"
+  },
+  {
+   "title": "Saudi Food and Drug Authority, medical-device regulations and AI/ML guidance (MDS-G010)",
+   "url": "https://www.sfda.gov.sa/en/regulations",
+   "settled": "جهاز طبي، الذكاء الاصطناعي، تعلم الآلة (Arabic regulator usage; the guidance itself is in English)"
+  }
+ ],
+ "expert_flags": [
+  "95% UI: the card and sticky-bar label stays 95% UI in Latin letters (as Hebrew; a longer Arabic label risks breaking the narrow tiles); running text says فاصل عدم اليقين 95%. Biostatistician reviewer to confirm.",
+  "فاصل الثقة for confidence interval: UMD has فاصلة الثقة; فترة الثقة and مجال الثقة are also common. Reviewer to pick one for all Arabic texts.",
+  "القوة الإحصائية for power (UMD: قدرة); مستوى الدلالة for significance level (UMD: مستوى الاعتداد).",
+  "التحقق من الصلاحية (validation) / التحقق من الأداء (verification): WHO LQSI usage; alternatives المصادقة / التثبت. Must keep the two phases distinct.",
+  "الأتراب for cohort and إجمالي الأتراب for Total cohort (UMD أترابية, دراسة أتراب); alternative المجموعة / المجموعة الكلية.",
+  "المعاينة المُثراة / الطبيعية for enriched / natural sampling (UMD: اعتيان, إغناء).",
+  "دراسة القرّاء for reader study (MRMC); alternative دراسة المقيّمين.",
+  "احتمال بلوغ الهدف for assurance: descriptive, no settled term.",
+  "إعداد مسبق for preset; التنبؤ المطابق for conformal prediction; الرقابة for censoring (UMD); المعايرة for calibration (UMD: تعيير).",
+  "جزء (part of an accession), العيّنة النسيجية (specimen), قالب نسيجي (tissue block): pathologist to confirm."
+ ]
+}

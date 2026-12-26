@@ -1,0 +1,749 @@
+{
+ "note": "#798 item 3: catalog units that the add-language.mjs count-before-noun rule matches but that print no count before the noun (a name, a symbol, a row number, a verb, a quantile, a preposition before the noun), or the #782 unit-text rows that stay count-neutral by design. Reviewed on the 93.40 source after fix-798b.mjs --with-s06; a unit whose English text changes gets a new key and is counted again.",
+ "units": [
+  {
+   "key": "a1171dc83664",
+   "ctx": "js test",
+   "match": "⟦1⟧ denominator degrees",
+   "text": "random readers and fixed cases (Hillis-Schartz 2018 model M3⟦0⟧): noncentral-F power with ⟦1⟧ denominator degrees of freedom"
+  },
+  {
+   "key": "b707318a96d4",
+   "ctx": "js prop monitor",
+   "match": "⟦0⟧ charts",
+   "text": " Each case feeds ⟦0⟧ charts (one per label), so false alarms add up across labels."
+  },
+  {
+   "key": "78d0aac3fc84",
+   "ctx": "js prop parts",
+   "match": "⟦1⟧ positives",
+   "text": "of ⟦0⟧, ⟦1⟧ positives expected (natural prevalence; F1 ignores true negatives)"
+  },
+  {
+   "key": "bf732391d110",
+   "ctx": "js prop patch",
+   "match": "⟦0⟧ evaluable image patches",
+   "text": "of ⟦0⟧ evaluable image patches, ⟦1⟧ positives expected (natural prevalence; F1 ignores true negatives)"
+  },
+  {
+   "key": "8460a2b62dca",
+   "ctx": "js prop wsi",
+   "match": "⟦1⟧ positives",
+   "text": "of ⟦0⟧ evaluable whole slide images, ⟦1⟧ positives expected (natural prevalence; F1 ignores true negatives)"
+  },
+  {
+   "key": "f4c67e312221",
+   "ctx": "js prop tissueblock",
+   "match": "⟦0⟧ evaluable tissue blocks",
+   "text": "of ⟦0⟧ evaluable tissue blocks, ⟦1⟧ positives expected (natural prevalence; F1 ignores true negatives)"
+  },
+  {
+   "key": "f0da45e03694",
+   "ctx": "js prop parts",
+   "match": "⟦1⟧ positives",
+   "text": "of ⟦0⟧, ⟦1⟧ positives & ⟦2⟧ negatives expected (natural prevalence)"
+  },
+  {
+   "key": "2b100710d1f3",
+   "ctx": "js prop patch",
+   "match": "⟦0⟧ evaluable image patches",
+   "text": "of ⟦0⟧ evaluable image patches, ⟦1⟧ positives & ⟦2⟧ negatives expected (natural prevalence)"
+  },
+  {
+   "key": "0621a8f57c55",
+   "ctx": "js prop wsi",
+   "match": "⟦1⟧ positives",
+   "text": "of ⟦0⟧ evaluable whole slide images, ⟦1⟧ positives & ⟦2⟧ negatives expected (natural prevalence)"
+  },
+  {
+   "key": "586c7d30dc87",
+   "ctx": "js prop tissueblock",
+   "match": "⟦0⟧ evaluable tissue blocks",
+   "text": "of ⟦0⟧ evaluable tissue blocks, ⟦1⟧ positives & ⟦2⟧ negatives expected (natural prevalence)"
+  },
+  {
+   "key": "e77b158dfe74",
+   "ctx": "js prop object",
+   "match": "⟦1⟧ for objects",
+   "text": "<g1>Why does the binding bin drive the per-bin minimum, while the per-bin collection target is lower?</g1> The <g2>per-bin minimum</g2> is the number of evaluab"
+  },
+  {
+   "key": "464e958eb556",
+   "ctx": "js prop cell",
+   "match": "⟦1⟧ for cells",
+   "text": "<g1>Why does the binding bin drive the per-bin minimum, while the per-bin collection target is lower?</g1> The <g2>per-bin minimum</g2> is the number of evaluab"
+  },
+  {
+   "key": "230c7d99773b",
+   "ctx": "js prop patch",
+   "match": "⟦1⟧ for image patches",
+   "text": "<g1>Why does the binding bin drive the per-bin minimum, while the per-bin collection target is lower?</g1> The <g2>per-bin minimum</g2> is the number of evaluab"
+  },
+  {
+   "key": "c89235fd5940",
+   "ctx": "js prop slide",
+   "match": "⟦1⟧ for slides",
+   "text": "<g1>Why does the binding bin drive the per-bin minimum, while the per-bin collection target is lower?</g1> The <g2>per-bin minimum</g2> is the number of evaluab"
+  },
+  {
+   "key": "2466077d3562",
+   "ctx": "js prop tissueblock",
+   "match": "⟦1⟧ for tissue blocks",
+   "text": "<g1>Why does the binding bin drive the per-bin minimum, while the per-bin collection target is lower?</g1> The <g2>per-bin minimum</g2> is the number of evaluab"
+  },
+  {
+   "key": "6b95dda64277",
+   "ctx": "js prop object",
+   "match": "⟦1⟧ for objects",
+   "text": "<g1>Why is total cohort &gt; per-bin minimum × K?</g1> The <g2>per-bin minimum</g2> is the number of evaluable paired measurements (AI and reference on the same"
+  },
+  {
+   "key": "9b8f9ea0da92",
+   "ctx": "js prop cell",
+   "match": "⟦1⟧ for cells",
+   "text": "<g1>Why is total cohort &gt; per-bin minimum × K?</g1> The <g2>per-bin minimum</g2> is the number of evaluable paired measurements (AI and reference on the same"
+  },
+  {
+   "key": "9cb8675a27ee",
+   "ctx": "js prop patch",
+   "match": "⟦1⟧ for image patches",
+   "text": "<g1>Why is total cohort &gt; per-bin minimum × K?</g1> The <g2>per-bin minimum</g2> is the number of evaluable paired measurements (AI and reference on the same"
+  },
+  {
+   "key": "38e9c1607d39",
+   "ctx": "js prop slide",
+   "match": "⟦1⟧ for slides",
+   "text": "<g1>Why is total cohort &gt; per-bin minimum × K?</g1> The <g2>per-bin minimum</g2> is the number of evaluable paired measurements (AI and reference on the same"
+  },
+  {
+   "key": "3d688d8955ad",
+   "ctx": "js prop tissueblock",
+   "match": "⟦1⟧ for tissue blocks",
+   "text": "<g1>Why is total cohort &gt; per-bin minimum × K?</g1> The <g2>per-bin minimum</g2> is the number of evaluable paired measurements (AI and reference on the same"
+  },
+  {
+   "key": "f17f3ba77042",
+   "ctx": "js prop object",
+   "match": "⟦1⟧ for objects",
+   "text": "<g1>Why is total cohort &gt; largest per-bin minimum?</g1> The <g2>per-bin minimum</g2> is the number of evaluable paired measurements (AI and reference on the "
+  },
+  {
+   "key": "ed50a22aa792",
+   "ctx": "js prop cell",
+   "match": "⟦1⟧ for cells",
+   "text": "<g1>Why is total cohort &gt; largest per-bin minimum?</g1> The <g2>per-bin minimum</g2> is the number of evaluable paired measurements (AI and reference on the "
+  },
+  {
+   "key": "d869cfd3ab4d",
+   "ctx": "js prop patch",
+   "match": "⟦1⟧ for image patches",
+   "text": "<g1>Why is total cohort &gt; largest per-bin minimum?</g1> The <g2>per-bin minimum</g2> is the number of evaluable paired measurements (AI and reference on the "
+  },
+  {
+   "key": "60d4640a5e35",
+   "ctx": "js prop slide",
+   "match": "⟦1⟧ for slides",
+   "text": "<g1>Why is total cohort &gt; largest per-bin minimum?</g1> The <g2>per-bin minimum</g2> is the number of evaluable paired measurements (AI and reference on the "
+  },
+  {
+   "key": "4e87cfc66a2d",
+   "ctx": "js prop tissueblock",
+   "match": "⟦1⟧ for tissue blocks",
+   "text": "<g1>Why is total cohort &gt; largest per-bin minimum?</g1> The <g2>per-bin minimum</g2> is the number of evaluable paired measurements (AI and reference on the "
+  },
+  {
+   "key": "7c5750a99727",
+   "ctx": "js prop object",
+   "match": "⟦1⟧ for objects",
+   "text": "<g1>Why does the binding bin drive the per-bin window minimum, while the per-bin window target is lower?</g1> The <g2>per-bin window minimum</g2> is the number "
+  },
+  {
+   "key": "d9d6f9fbdb35",
+   "ctx": "js prop cell",
+   "match": "⟦1⟧ for cells",
+   "text": "<g1>Why does the binding bin drive the per-bin window minimum, while the per-bin window target is lower?</g1> The <g2>per-bin window minimum</g2> is the number "
+  },
+  {
+   "key": "11da5a489910",
+   "ctx": "js prop patch",
+   "match": "⟦1⟧ for image patches",
+   "text": "<g1>Why does the binding bin drive the per-bin window minimum, while the per-bin window target is lower?</g1> The <g2>per-bin window minimum</g2> is the number "
+  },
+  {
+   "key": "9049f034b843",
+   "ctx": "js prop slide",
+   "match": "⟦1⟧ for slides",
+   "text": "<g1>Why does the binding bin drive the per-bin window minimum, while the per-bin window target is lower?</g1> The <g2>per-bin window minimum</g2> is the number "
+  },
+  {
+   "key": "8227a7a683e8",
+   "ctx": "js prop tissueblock",
+   "match": "⟦1⟧ for tissue blocks",
+   "text": "<g1>Why does the binding bin drive the per-bin window minimum, while the per-bin window target is lower?</g1> The <g2>per-bin window minimum</g2> is the number "
+  },
+  {
+   "key": "90cab65067f5",
+   "ctx": "js prop object",
+   "match": "⟦1⟧ for objects",
+   "text": "<g1>Why is window W &gt; per-bin window minimum × K?</g1> The <g2>per-bin window minimum</g2> is the number of evaluable paired measurements (AI and reference o"
+  },
+  {
+   "key": "446a45924408",
+   "ctx": "js prop cell",
+   "match": "⟦1⟧ for cells",
+   "text": "<g1>Why is window W &gt; per-bin window minimum × K?</g1> The <g2>per-bin window minimum</g2> is the number of evaluable paired measurements (AI and reference o"
+  },
+  {
+   "key": "fa67d785678e",
+   "ctx": "js prop patch",
+   "match": "⟦1⟧ for image patches",
+   "text": "<g1>Why is window W &gt; per-bin window minimum × K?</g1> The <g2>per-bin window minimum</g2> is the number of evaluable paired measurements (AI and reference o"
+  },
+  {
+   "key": "aad4b38e1b1b",
+   "ctx": "js prop slide",
+   "match": "⟦1⟧ for slides",
+   "text": "<g1>Why is window W &gt; per-bin window minimum × K?</g1> The <g2>per-bin window minimum</g2> is the number of evaluable paired measurements (AI and reference o"
+  },
+  {
+   "key": "f15ef9c3e2dc",
+   "ctx": "js prop tissueblock",
+   "match": "⟦1⟧ for tissue blocks",
+   "text": "<g1>Why is window W &gt; per-bin window minimum × K?</g1> The <g2>per-bin window minimum</g2> is the number of evaluable paired measurements (AI and reference o"
+  },
+  {
+   "key": "6662feeb8af3",
+   "ctx": "js prop object",
+   "match": "⟦1⟧ for objects",
+   "text": "<g1>Why is window W &gt; largest per-bin window minimum?</g1> The <g2>per-bin window minimum</g2> is the number of evaluable paired measurements (AI and referen"
+  },
+  {
+   "key": "c101ac4d1516",
+   "ctx": "js prop cell",
+   "match": "⟦1⟧ for cells",
+   "text": "<g1>Why is window W &gt; largest per-bin window minimum?</g1> The <g2>per-bin window minimum</g2> is the number of evaluable paired measurements (AI and referen"
+  },
+  {
+   "key": "4d51aa19aac1",
+   "ctx": "js prop patch",
+   "match": "⟦1⟧ for image patches",
+   "text": "<g1>Why is window W &gt; largest per-bin window minimum?</g1> The <g2>per-bin window minimum</g2> is the number of evaluable paired measurements (AI and referen"
+  },
+  {
+   "key": "bd3f46ff0e63",
+   "ctx": "js prop slide",
+   "match": "⟦1⟧ for slides",
+   "text": "<g1>Why is window W &gt; largest per-bin window minimum?</g1> The <g2>per-bin window minimum</g2> is the number of evaluable paired measurements (AI and referen"
+  },
+  {
+   "key": "a33a9c110c67",
+   "ctx": "js prop tissueblock",
+   "match": "⟦1⟧ for tissue blocks",
+   "text": "<g1>Why is window W &gt; largest per-bin window minimum?</g1> The <g2>per-bin window minimum</g2> is the number of evaluable paired measurements (AI and referen"
+  },
+  {
+   "key": "d8fb7b348b74",
+   "ctx": "js prop object",
+   "match": "⟦1⟧ for objects",
+   "text": "<g1>How do the two arms make up the total cohort?</g1> Each enrolled object belongs to one arm: the <g2>Assistive-arm objects</g2> are read by pathologists with"
+  },
+  {
+   "key": "9b8959cb2c17",
+   "ctx": "js prop cell",
+   "match": "⟦1⟧ for cells",
+   "text": "<g1>How do the two arms make up the total cohort?</g1> Each enrolled cell belongs to one arm: the <g2>Assistive-arm cells</g2> are read by pathologists with the"
+  },
+  {
+   "key": "293820aaf40b",
+   "ctx": "js prop patch",
+   "match": "⟦1⟧ for image patches",
+   "text": "<g1>How do the two arms make up the total cohort?</g1> Each enrolled image patch belongs to one arm: the <g2>Assistive-arm image patches</g2> are read by pathol"
+  },
+  {
+   "key": "bcd81fb84346",
+   "ctx": "js prop slide",
+   "match": "⟦1⟧ for slides",
+   "text": "<g1>How do the two arms make up the total cohort?</g1> Each enrolled slide belongs to one arm: the <g2>Assistive-arm slides</g2> are read by pathologists with t"
+  },
+  {
+   "key": "f7cc7db60c49",
+   "ctx": "js prop tissueblock",
+   "match": "⟦1⟧ for tissue blocks",
+   "text": "<g1>How do the two arms make up the total cohort?</g1> Each enrolled tissue block belongs to one arm: the <g2>Assistive-arm tissue blocks</g2> are read by patho"
+  },
+  {
+   "key": "c3f2723da7e2",
+   "ctx": "js prop object",
+   "match": "⟦1⟧ for objects",
+   "text": "<g1>How do the two arms make up window W?</g1> Each enrolled object belongs to one arm: the <g2>Assistive-arm objects</g2> are read by pathologists with the AI "
+  },
+  {
+   "key": "c0ecda427b85",
+   "ctx": "js prop cell",
+   "match": "⟦1⟧ for cells",
+   "text": "<g1>How do the two arms make up window W?</g1> Each enrolled cell belongs to one arm: the <g2>Assistive-arm cells</g2> are read by pathologists with the AI and "
+  },
+  {
+   "key": "f937c755bdca",
+   "ctx": "js prop patch",
+   "match": "⟦1⟧ for image patches",
+   "text": "<g1>How do the two arms make up window W?</g1> Each enrolled image patch belongs to one arm: the <g2>Assistive-arm image patches</g2> are read by pathologists w"
+  },
+  {
+   "key": "e8d1614fb7f1",
+   "ctx": "js prop slide",
+   "match": "⟦1⟧ for slides",
+   "text": "<g1>How do the two arms make up window W?</g1> Each enrolled slide belongs to one arm: the <g2>Assistive-arm slides</g2> are read by pathologists with the AI an"
+  },
+  {
+   "key": "c9438e5aa15d",
+   "ctx": "js prop tissueblock",
+   "match": "⟦1⟧ for tissue blocks",
+   "text": "<g1>How do the two arms make up window W?</g1> Each enrolled tissue block belongs to one arm: the <g2>Assistive-arm tissue blocks</g2> are read by pathologists "
+  },
+  {
+   "key": "035e479bfb06",
+   "ctx": "js prop reason",
+   "match": "⟦1⟧ pairs",
+   "text": "no conditional discordant excess up to 1 is detectable at N = ⟦0⟧ (minimum requirement ⟦1⟧ pairs-worth); raise N or p_discordant."
+  },
+  {
+   "key": "e857a863cb64",
+   "ctx": "js ptStepper",
+   "match": "⟦0⟧ annotated patches",
+   "text": "Row ⟦0⟧ annotated patches per part"
+  },
+  {
+   "key": "8ed932ce7bd6",
+   "ctx": "js _v9336_aucChainMML",
+   "match": "⟦0⟧ draws",
+   "text": "; expected: each simulated study of ⟦0⟧ draws its number of positive cases from Binomial(⟦1⟧, ⟦2⟧)"
+  },
+  {
+   "key": "8fcf2fb5ff81",
+   "ctx": "js samplingNote",
+   "match": "⟦0⟧ draws",
+   "text": "Row totals reflect pooled-negatives natural sampling where each ⟦0⟧ draws from the full cohort. These are expected class counts at the anticipated prevalences; "
+  },
+  {
+   "key": "78c385aa1bfe",
+   "ctx": "js _v9335_unitExplainer",
+   "match": "⟦2⟧ within parts",
+   "text": "clustering (the unit design effect ⟦0⟧⟦1⟧ for ⟦2⟧ within parts, and DEFF for parts within patients)"
+  },
+  {
+   "key": "c8f3c9fcc6ea",
+   "ctx": "js _v9335_unitCheckFormula",
+   "match": "⟦1⟧ over the endpoints",
+   "text": "the lowest ⟦0⟧ and the largest ⟦1⟧ over the endpoints"
+  },
+  {
+   "key": "19d8cf577735",
+   "ctx": "js _v9335_unitCheckSentence",
+   "match": "⟦0⟧ of both classes",
+   "text": "every part holds ⟦0⟧ of both classes, and ⟦1⟧ in the parts were given the yields expected under the class-count model of the design effect (a beta-binomial coun"
+  },
+  {
+   "key": "0042d508ffca",
+   "ctx": "js _v9335_rbDriftFormulaHtml",
+   "match": "⟦0⟧ reads",
+   "text": "Each check: every one of the J = ⟦0⟧ reads the n check cases with AI. Reader-averaged signed error of one case: σ<g1>case</g1> = √(c·σ²<g2>ε,b</g2>·[1 + (J − 1)"
+  },
+  {
+   "key": "a6166fbc6dab",
+   "ctx": "js _v9306_hybProgFamilyText",
+   "match": "⟦0⟧ step-up levels",
+   "text": " · ⟦0⟧ step-up levels for the strata, ranks ⟦1⟧..⟦2⟧"
+  },
+  {
+   "key": "a6e12fbb9ddf",
+   "ctx": "js _v9303_hybridClassificationAligned",
+   "match": "⟦0⟧ has no cases",
+   "text": "Class ⟦0⟧ has no cases in the reader arm (prevalence 0), so its sensitivity cannot be estimated; enter a prevalence for every class"
+  },
+  {
+   "key": "1e5f4bc79b8a",
+   "ctx": "js head",
+   "match": "⟦0⟧ the workflow routes",
+   "text": "<g1>Backward:</g1> at N<g2>total</g2> = ⟦0⟧ the workflow routes ⟦1⟧ to ⟦2⟧⟦3⟧; "
+  },
+  {
+   "key": "78252b9e7392",
+   "ctx": "js bwTxt",
+   "match": "⟦0⟧ routed to readers",
+   "text": "At ⟦0⟧ routed to readers, achievable Δ_disc = <g1>⟦1⟧</g1>"
+  },
+  {
+   "key": "5c3b57e4542d",
+   "ctx": "js prop formula_source",
+   "match": "⟦1⟧ x per-stratum events",
+   "text": "⟦0⟧ with per-stratum decomposition (⟦1⟧ x per-stratum events floor⟦2⟧⟦3⟧⟦4⟧)"
+  },
+  {
+   "key": "d0c90cf5c71f",
+   "ctx": "js auprcCaveat",
+   "match": "⟦2⟧ values",
+   "text": "<x1/><x2/><g3>Caveat:</g3> AUPRC depends strongly on prevalence (whereas AUROC does not). The ⟦0⟧ card displays p_pos = ⟦1⟧% inline because the same Se/Sp opera"
+  },
+  {
+   "key": "0e724214ab85",
+   "ctx": "js _v9327_renderOpPoint",
+   "match": "⟦0⟧ charts",
+   "text": "per-⟦0⟧ charts"
+  },
+  {
+   "key": "6974fa7c86cd",
+   "ctx": "js prop message",
+   "match": "⟦1⟧ without both endpoints",
+   "text": "The final ⟦0⟧ allocation search reached the budget of ⟦1⟧ without both endpoints of every class reaching the target power at their actual counts; the candidate "
+  },
+  {
+   "key": "2b2ae2949fef",
+   "ctx": "js prop text",
+   "match": "⟦0⟧ cases",
+   "text": "Small expected cell: the anticipated table gives fewer than 5 expected ⟦0⟧ cases at the planned N; the large-sample delta-method approximation may be unreliable"
+  },
+  {
+   "key": "b827364ba715",
+   "ctx": "js prop text",
+   "match": "⟦0⟧ reads",
+   "text": "Reader study (CAP-style, precision): the four Archer 2021 criteria are applied to each aided reader's values; every one of the ⟦0⟧ reads all ⟦1⟧ with and withou"
+  },
+  {
+   "key": "d76c1faf8a98",
+   "ctx": "js =formula",
+   "match": "⟦1⟧ reads",
+   "text": "; per aided reader (R²_R = ⟦0⟧): each of the J = ⟦1⟧ reads every case, so each reader's criteria are met at N_eval = ⟦2⟧; reader cases N = ⌈N_eval / (1 − ⟦3⟧)⌉ "
+  },
+  {
+   "key": "a070f2cbfaec",
+   "ctx": "js _k01_9302",
+   "match": "⟦0⟧ among reference positives",
+   "text": " (the same score test on the two agreement rates, u = ⟦0⟧ among reference positives and v = ⟦1⟧ among reference negatives, against the null difference (w₊ − w₋)"
+  },
+  {
+   "key": "3d5bef014692",
+   "ctx": "js _v9319_cadence",
+   "match": "⟦2⟧ between monitoring events",
+   "text": "interval_parts = n_event / f_s = ⟦0⟧ / ⟦1⟧ = ⟦2⟧ between monitoring events"
+  },
+  {
+   "key": "5e2fefcb1bcd",
+   "ctx": "js _html",
+   "match": "⟦8⟧ tests",
+   "text": "<g1><g2>Periodic interval maximum binds: the checks run every ⟦0⟧ at f<g3>s</g3> = ⟦1⟧.</g2></g1>\n          <g4>At your sampling fraction f<g5>s</g5> = ⟦2⟧ the "
+  },
+  {
+   "key": "919c81475daa",
+   "ctx": "js _switchNote",
+   "match": "⟦1⟧ of iterations",
+   "text": "<g1>Output-ordering sensitivity under the specified log-normal perturbation⟦0⟧: the stratum ordering changed in ⟦1⟧ of iterations. This is not a multiplicity re"
+  },
+  {
+   "key": "cbfbc3131e74",
+   "ctx": "js _switchNote",
+   "match": "⟦0⟧ of iterations",
+   "text": "Output-ordering sensitivity: the stratum ordering changed in ⟦0⟧ of iterations under the specified log-normal perturbation."
+  },
+  {
+   "key": "79d59c59dac6",
+   "ctx": "js prop message",
+   "match": "⟦0⟧ anticipated covered cases",
+   "text": "The whole-design search for the claims on covered cases reached the budget of ⟦0⟧ anticipated covered cases without every claim reaching the target probability;"
+  },
+  {
+   "key": "e387841423a1",
+   "ctx": "js prop value",
+   "match": "⟦11⟧ among discordant pairs",
+   "text": "<g1>McNemar 1947 paired test; sample size from the normal approximation of its conditional binomial test (two-sided):<x2/>N_patients = (z<g3>α/2</g3> + z<g4>β</"
+  },
+  {
+   "key": "014ecc9c4356",
+   "ctx": "js _v9298_rpoResultText",
+   "match": "⟦1⟧ expected observed events",
+   "text": "Simulation check of the horizon calibration slope (Riley 2022 pseudo-observation complementary-log-log estimator): at the closed-form requirement of ⟦0⟧ (⟦1⟧ ex"
+  },
+  {
+   "key": "f4eda8d23e37",
+   "ctx": "js _v9298_rpoResultText",
+   "match": "⟦1⟧ expected observed events",
+   "text": "Horizon calibration slope, model-based simulation (Riley 2022 pseudo-observation complementary-log-log estimator): ⟦0⟧ (⟦1⟧ expected observed events) for a ⟦2⟧%"
+  },
+  {
+   "key": "4d875194a55b",
+   "ctx": "js _v9336_jointCardHtml",
+   "match": "⟦4⟧ on separate cases",
+   "text": "⟦0⟧: ⟦1⟧ (⟦2⟧ × ⟦3⟧, sensitivity and specificity ⟦4⟧ on separate cases)"
+  },
+  {
+   "key": "ac817eb741ca",
+   "ctx": "js _v9336_jointMethods",
+   "match": "⟦4⟧ on separate cases",
+   "text": "; ⟦0⟧⟦1⟧ with probability ⟦2⟧, the product of the two endpoint ⟦3⟧, because sensitivity and specificity are ⟦4⟧ on separate cases"
+  },
+  {
+   "key": "955bcd16e33b",
+   "ctx": "js why",
+   "match": "⟦0⟧ on separate cases",
+   "text": "sensitivity and specificity ⟦0⟧ on separate cases"
+  },
+  {
+   "key": "07bcba84a095",
+   "ctx": "js why",
+   "match": "⟦0⟧ on separate cases",
+   "text": "Because sensitivity and specificity are ⟦0⟧ on separate cases, "
+  },
+  {
+   "key": "7c82f9275085",
+   "ctx": "js prop crit",
+   "match": "⟦2⟧ degrees",
+   "text": "t(0.975; ⟦0⟧) = ⟦1⟧ (random readers, fixed cases: ⟦2⟧ degrees of freedom)"
+  },
+  {
+   "key": "3c45c0e7b1dc",
+   "ctx": "js _claimScope9323",
+   "match": "⟦2⟧ of the strata",
+   "text": "⟦0⟧ (⟦1⟧⟦2⟧ of the strata routed to readers)"
+  },
+  {
+   "key": "144cf1d5e62e",
+   "ctx": "js _v9322_impactText",
+   "match": "⟦1⟧ between the readers",
+   "text": "with the recommended ⟦0⟧ the study would detect a real difference of ⟦1⟧ between the readers' average signed errors without and with the AI (with ⟦2⟧% power); w"
+  },
+  {
+   "key": "b47766911655",
+   "ctx": "js _v9322_impactText",
+   "match": "⟦1⟧ in the readers",
+   "text": "with the recommended ⟦0⟧ each check would detect a drift of ⟦1⟧ in the readers' performance with the AI (with ⟦2⟧% power); with your ⟦3⟧ the drift must be at le"
+  },
+  {
+   "key": "c5864c7ba035",
+   "ctx": "js _v9322_impactText",
+   "match": "⟦1⟧ in the readers",
+   "text": "with the recommended ⟦0⟧ the study would detect a real improvement of ⟦1⟧ in the readers' performance with the AI (with ⟦2⟧% power); with your ⟦3⟧ the improveme"
+  },
+  {
+   "key": "90222debe66f",
+   "ctx": "js gridHtml",
+   "match": "⟦5⟧ available patients",
+   "text": "<g1>\n      <g2><g3>Available patients</g3><g4><g5>−</g5><input type=\"number\" class=\"strata-shortage-input\" id=\"strataShortage_⟦2⟧\" data-strata-shortage-idx=\"⟦3⟧"
+  },
+  {
+   "key": "c440f25099b2",
+   "ctx": "js recalculateShortagesPrognostic",
+   "match": "⟦8⟧ over all strata",
+   "text": "<g1><g2>Short by ⟦0⟧ (⟦1⟧).</g2> Available ⟦2⟧ × ⟦3⟧ (⟦4⟧)⟦5⟧ = ⟦6⟧ &lt; per-stratum floor of ⟦7⟧. The pooled training set at the available counts (⟦8⟧ over all"
+  },
+  {
+   "key": "21886983317d",
+   "ctx": "js recalculateShortagesPrognostic",
+   "match": "⟦3⟧ patients",
+   "text": "<g1><g2>⟦0⟧</g2> meet the stratum's own requirement of ⟦1⟧ (the Results breakdown). At ⟦2⟧ evaluable⟦3⟧ patients, ⟦4⟧ expects ⟦5⟧ and has achievable ⟦6⟧ <g3>⟦7⟧"
+  },
+  {
+   "key": "eb3c21e56613",
+   "ctx": "js recalculateShortagesPrognostic",
+   "match": "⟦4⟧ patients",
+   "text": "<div class=\"shortage-card-interp\"⟦0⟧><g1>Short by ⟦1⟧</g1> of the stratum's own requirement (⟦2⟧, the Results breakdown). At ⟦3⟧ evaluable⟦4⟧ patients, ⟦5⟧ expe"
+  },
+  {
+   "key": "7d82337a68ed",
+   "ctx": "js _v9231_metricLead",
+   "match": "⟦2⟧ points",
+   "text": "estimation of the area under the receiver operating characteristic curve (AUROC) centered at ⟦0⟧⟦1⟧, the half-width (half the width) its interval has at the ant"
+  },
+  {
+   "key": "ef448216ac71",
+   "ctx": "js _v9231_metricLead",
+   "match": "⟦5⟧ points",
+   "text": "estimation of the area under the precision-recall curve (AUPRC) centered at ⟦0⟧⟦1⟧, the half-width (half the width) its interval has at the anticipated AUPRC (t"
+  },
+  {
+   "key": "315a5144d9c7",
+   "ctx": "js _v9231_metricLead",
+   "match": "⟦1⟧ reference-negative evaluable cases",
+   "text": ". The minimum counts stated below raise the allocation to ⟦0⟧ reference-positive and ⟦1⟧ reference-negative evaluable cases, where the exact power is ⟦2⟧⟦3⟧"
+  },
+  {
+   "key": "e33bb2071535",
+   "ctx": "js _v9304_readerClaim",
+   "match": "⟦2⟧ cases",
+   "text": "; with ⟦0⟧⟦1⟧ each class is its own claim of two one-vs-rest endpoints, its sensitivity on its own⟦2⟧ cases and its specificity on all the other⟦3⟧ cases, each "
+  },
+  {
+   "key": "74ed654244ea",
+   "ctx": "js _v9304_readerClaim",
+   "match": "⟦0⟧ and calls",
+   "text": "; sensitivity and specificity were planned against the true condition: the reference misses a truly positive case with probability ε_Se = ⟦0⟧ and calls a truly "
+  },
+  {
+   "key": "7c17504dc85c",
+   "ctx": "js lift",
+   "match": "⟦3⟧ at the cases",
+   "text": "⟦0⟧ At the final workflow total of N = ⟦1⟧, the ⟦2⟧ of the ⟦3⟧ at the cases routed to readers is ⟦4⟧ (target ⟦5⟧)."
+  },
+  {
+   "key": "89c20747fc9b",
+   "ctx": "js _v9335_readerTestText",
+   "match": "⟦0⟧ degrees",
+   "text": " Power was calculated from the noncentral F distribution with 1 and ⟦0⟧ degrees of freedom (the fixed-case test, Hillis & Schartz 2018 model M3; its denominator"
+  },
+  {
+   "key": "d95566de0f67",
+   "ctx": "js prop split-plot",
+   "match": "⟦2⟧ cases",
+   "text": "paired split-plot (⟦0⟧ of ⟦1⟧, each block reading its own N/⟦2⟧ cases with and without AI; Obuchowski, Gallas & Hillis 2012; Chen, Gong & Gallas 2018)"
+  },
+  {
+   "key": "7ba1545d8759",
+   "ctx": "js _v9231_mrmcPreamble",
+   "match": "⟦2⟧ denominator degrees",
+   "text": " Cases were treated as fixed, so the conclusions apply to readers like these reading these N cases (Hillis & Schartz 2018, model M3): the case-sampling covarian"
+  },
+  {
+   "key": "3874960d4848",
+   "ctx": "js _v9231_ordinalFleiss",
+   "match": "⟦0⟧ nominal categories",
+   "text": "A separate inter-rater agreement sample size was computed for the ⟦0⟧ nominal categories rated by J = ⟦1⟧ under the subject-level goodness-of-fit chi-square met"
+  },
+  {
+   "key": "01a648724351",
+   "ctx": "js _v9231_contSeg",
+   "match": "⟦0⟧ tests",
+   "text": "Each ⟦0⟧ tests, in each of the ⟦1⟧ (⟦2⟧), whether the mean AI-minus-reference difference has moved from the validated bias: it raises an alarm when either one-s"
+  },
+  {
+   "key": "a2814bf7218d",
+   "ctx": "js r",
+   "match": "⟦2⟧ squared measurement units",
+   "text": " Each bin's unaided MAE is √(2/π) × λ_R × σ_d,k (λ_R = ⟦0⟧). The variance components were taken from a pilot reader study on the MAE scale (σ²_TR = ⟦1⟧ and σ²_ε"
+  },
+  {
+   "key": "d6eb508ead71",
+   "ctx": "js _v9334_readerMethods",
+   "match": "⟦0⟧ reads",
+   "text": "In this CAP-style reader study each of the J = ⟦0⟧ reads every case without and with AI assistance, and the precision criteria below were applied to each aided "
+  },
+  {
+   "key": "3041715bc589",
+   "ctx": "js _v9304_unoClaim",
+   "match": "⟦1⟧ among discordant pairs",
+   "text": ", tested with the two-sided McNemar paired test under its conditional-binomial normal approximation (McNemar 1947), with an anticipated discordant-pair proporti"
+  },
+  {
+   "key": "5d36b900157b",
+   "ctx": "js _v9304_unoClaim",
+   "match": "⟦0⟧ step-up critical values",
+   "text": ": the claims were planned rank-wise at the ⟦0⟧ step-up critical values in a design-stage order, the autonomous claim at the first level ⟦1⟧ = ⟦2⟧ and ⟦3⟧⟦4⟧⟦5⟧⟦"
+  },
+  {
+   "key": "89fc19e32d46",
+   "ctx": "js _v9231_trainMods",
+   "match": "⟦0⟧ for parts",
+   "text": "the design effect DEFF = ⟦0⟧ for parts clustered within patients"
+  },
+  {
+   "key": "61138dd4b09a",
+   "ctx": "js _v9231_training",
+   "match": "⟦0⟧ exceeds the events",
+   "text": " The learning-curve requirement n_LC = ⟦0⟧ exceeds the events floor n_EPV = ⟦1⟧ and sets the training set."
+  },
+  {
+   "key": "2c661f31a953",
+   "ctx": "js _v9231_training",
+   "match": "⟦0⟧ contribute more patients",
+   "text": " Under enriched sampling the training set is planned with the same number of events observed after censoring in every stratum (n<g1>g</g1> ∝ 1/(π<g2>T,g</g2>(1 "
+  },
+  {
+   "key": "509a768da68c",
+   "ctx": "js _v9231_modePreamble",
+   "match": "⟦0⟧ changes the readers",
+   "text": "To verify, in a local verification study, whether assistance from ⟦0⟧ changes the readers' mean signed error in a continuous measurement, we sized a multi-reade"
+  },
+  {
+   "key": "31bb6ea67a86",
+   "ctx": "js _v9231_modePreamble",
+   "match": "⟦0⟧ changes the readers",
+   "text": "To evaluate whether assistance from ⟦0⟧ changes the readers' mean signed error in a continuous measurement, we sized a multi-reader multi-case (MRMC) reader stu"
+  },
+  {
+   "key": "52e78f34e798",
+   "ctx": "js _v9231_modePreamble",
+   "match": "⟦0⟧ routes",
+   "text": "To verify, in a local verification study, a hybrid deferral workflow in which ⟦0⟧ routes every patient to an AI-assisted assessment (Q = 1 in every stratum), we"
+  },
+  {
+   "key": "462a73a2abfc",
+   "ctx": "js _v9231_modePreamble",
+   "match": "⟦0⟧ routes",
+   "text": "To size a hybrid deferral workflow in which ⟦0⟧ routes every patient to an AI-assisted assessment (Q = 1 in every stratum), we sized its assisted arm, which is "
+  },
+  {
+   "key": "32910abd22f8",
+   "ctx": "js dpTxt",
+   "match": "⟦0⟧ for parts",
+   "text": ", and by DEFF = ⟦0⟧ for parts within patients, the product form of the three-level design effect (Teerenstra et al. 2010)"
+  },
+  {
+   "key": "9415063c65e7",
+   "ctx": "js _v9332_methodsSentence",
+   "match": "⟦2⟧ of several classes",
+   "text": " This common design effect counts ⟦0⟧ for every endpoint⟦1⟧; when a part holds ⟦2⟧ of several classes it is an upper bound, not the smallest count."
+  },
+  {
+   "key": "d600d540738e",
+   "ctx": "js t",
+   "match": "⟦0⟧ and calls",
+   "text": "it misses a truly positive case with probability ε_Se = ⟦0⟧ and calls a truly negative case positive with probability ε_Sp = ⟦1⟧"
+  },
+  {
+   "key": "dea1faedea70",
+   "ctx": "js _v9231_resultLine",
+   "match": "⟦0⟧ routed to readers",
+   "text": ", of which the ⟦0⟧ routed to readers are each read by all J = ⟦1⟧ with and without AI (⟦2⟧) and the other ⟦3⟧ are scored by the AI alone"
+  },
+  {
+   "key": "2ef5bfa77475",
+   "ctx": "js _v9231_timingOverlay",
+   "match": "⟦0⟧ inside parts",
+   "text": ". The claim is made on ⟦0⟧ inside parts, so ⟦1⟧ reads one observation per part: ⟦2⟧; the average run lengths are counted in parts and reported in ⟦3⟧ (× m_u = ⟦"
+  },
+  {
+   "key": "ff4fb91e3436",
+   "ctx": "js _v9320_renderIntervalWhatIf",
+   "match": "⟦0⟧ fewer cases",
+   "text": "At this interval ⟦0⟧ fewer cases than the per-check Required count (fewer cases arrive, or a smaller count was entered), so the cards below evaluate those count"
+  },
+  {
+   "key": "8fc300074668",
+   "ctx": "js toggleSentence",
+   "match": "⟦3⟧ cases",
+   "text": " Each row's Required is the reader-study cohort's per-⟦0⟧ case allocation (from the ⟦1⟧); the same specimens are read by every reader. Reduce a row's <g1>Availa"
+  },
+  {
+   "key": "66ab1e41d352",
+   "ctx": "js _v9309_evTxt",
+   "match": "⟦1⟧ positives",
+   "text": " (≈ ⟦0⟧ ⟦1⟧ positives of this label: each collected part carries ⟦2⟧ on average, after the planning allowances)"
+  },
+  {
+   "key": "81d60e6920e9",
+   "ctx": "js prop hint",
+   "match": "⟦1⟧ is the events",
+   "text": "⟦0⟧ × ⟦1⟧ is the events floor you entered (a model-development heuristic, <g1>Peduzzi 1996</g1>); in a validation K is fixed by the model, so this slider explor"
+  },
+  {
+   "key": "7af882a1244f",
+   "ctx": "js =innerHTML",
+   "match": "⟦1⟧ view reads",
+   "text": "this splits the total at the ⟦0⟧s' design shares, which are not the counts you entered; the binding-⟦1⟧ view reads ⟦2⟧ #⟦3⟧'s own Available"
+  },
+  {
+   "key": "5a076b616979",
+   "ctx": "js prop message",
+   "match": "⟦0⟧ annotated patches",
+   "text": "composition row ⟦0⟧ annotated patches per part must be a number from 1 to 1,000,000."
+  }
+ ]
+}

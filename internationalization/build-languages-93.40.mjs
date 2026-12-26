@@ -76,6 +76,10 @@ const O = (...p) => path.join(OUT, ...p), L = (l, ...p) => O(l, ...p);
 const EN = O('en', 'switch.html'), MEN = O('en', 'manual-switch.html'), CAT = O('work-en', 'catalog.en.json'), MCAT = O('work-manual', 'catalog.en.json');
 const TMG = (l) => L(l, `${l}.tm.json`), MTMG = (l) => L(l, `${l}.manual.tm.json`);
 const LANGARG = ['en', ...LANGS].join(',');
+// --site-langs / --site-tms (93.40 re-release): the published languages the English source names (its table and hreflang), when this run
+// translates only some of them; the english stage verifies the source against these, the other stages use --langs and --tms
+const SITE_LANGARG = one('site-langs') ? ['en', ...String(one('site-langs')).split(',').filter((x) => x && x !== 'en')].join(',') : LANGARG;
+const SITE_TMS = one('site-tms') || TMS;
 const STEPS = O('steps.jsonl');
 const stamp = () => new Date().toISOString().replace(/[:.]/g, '-');
 function log(o) { if (!DRY) fs.appendFileSync(STEPS, JSON.stringify(Object.assign({ at: new Date().toISOString() }, o)) + '\n'); }
@@ -126,7 +130,7 @@ for (const st of STAGES) {
     const carries = fs.readFileSync(SRC, 'utf8').includes('<!-- scope-fix:lang-links ');
     // the pilot-provenance defaults come from the input memories (the working ones are made from the page's catalog, below); a later
     // change of a default's translation makes the site's English page differ from the source, which the minify stage reports
-    const ea = ['english-languages.mjs', '--langs', LANGARG, '--tms', path.join(path.resolve(TMS), '{lang}', '{lang}.tm.json'), ...(BASE ? ['--base', BASE] : [])];
+    const ea = ['english-languages.mjs', '--langs', SITE_LANGARG, '--tms', path.join(path.resolve(SITE_TMS), '{lang}', '{lang}.tm.json'), ...(BASE ? ['--base', BASE] : [])];
     if (carries) {   // the source already carries D3: verify it, then use it as it is
       run('node', [...ea, '--verify', '--calculator', SRC, '--manual', MAN], { stage: st });
       if (!DRY) { fs.copyFileSync(SRC, EN); fs.copyFileSync(MAN, MEN); }

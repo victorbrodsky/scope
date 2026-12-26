@@ -74,6 +74,16 @@ Done on 2026-12-23 on the released commit `a6e18ed6` (tags `v93.400`, `v93.4`, `
 - **The test count** of the Methods is 766 for the released build (657 regression and 109 comprehensive tests; 758 at `4b859f3e`). `build/build.sh all` and `build/check.sh` (all checks passed) followed, and `tools/compare_outputs.py` (`reproduction-93.40/outputs-compared-with-93.39.md`): 138 files, 111 identical, 15 version-only, 12 differ, the manuscript in its two forms in the test count's line only.
 - **The text fixes** of the final build reach no stored text of the package: the English text of the page is unchanged by them.
 
+## After the re-release
+
+Release 93.40 was re-released on 2026-12-25 (tags `v93.400`, `v93.4` and `v93.40` moved to commit `edc3bf7a`): the readable calculator `0f4bab12454e3e88a19c3ea57f74d830c54f3e8578c0d12e76c6602b6999d50a`, the compressed build `2dd9a28d872c398e32f453ac43553c101b1cb9977d58b75c5ec5c0f58a55a6f0`. The re-release adds five languages and whole sentences for the language pages; it computes no value differently (the English text is unchanged apart from one sentence of the methods appendix for an available sample below the requirement, which names its row kind and occurs in no stored reading of this package).
+
+- **The freeze:** `make_manifest.sh v93.400` rewrote `freeze/manifest-v93.400.tsv` and `freeze/calculator-93.40/`; `verify_freeze.sh`: the files are the frozen release.
+- **Study 653** (`scripts/browser653.js`) on the re-released builds: the two builds return identical values on all 7 families, and only the two build SHA-256 fields of `results/scope653.json` changed; `scripts/compare653.R` passes and writes every result file unchanged.
+- **Figure 1** (`scripts/capture_interface.js`): the three captures on the frozen build are byte for byte the committed ones, so no figure was redrawn; `examples/figure-1-interface-capture.json` names the build and the time.
+- **The test count** at the tag: 772 (663 regression and 109 comprehensive tests).
+- **The paper** was rebuilt for the resubmission (`build/build.sh all`, `build/check.sh`: all checks passed); its comparison with the paper as submitted on 93.36 is `logs/resubmission-93.40/outputs-compared-with-93.36.md`.
+
 ## Notes
 
 1. **AUPRC simulations under load (census).** At load averages up to 930, three AUPRC verification pathways were read while their simulated count was pending: the CAP-style natural Autonomous verification of a SaMD showed 64 (the 93.39 reading 330), and two Hybrid periodic FDA-style designs showed a pending Active formula with their Total unchanged (1,264). The confirmation read of a fourth pathway (Autonomous periodic FDA-style AUPRC) read 64 first, then 342. The four were read again alone on both builds (`walk.js --targets`, 143 s and 130 s) and filed as layer `r940f` (`raw/r940f-refresh.json`): each equals its 93.39 row (330, 342, 1,264, 1,264; simulation finished).

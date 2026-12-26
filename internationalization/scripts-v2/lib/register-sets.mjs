@@ -24,8 +24,12 @@ import { extractUnits, ctxKeyOf } from './units.mjs';
 
 // include: functions whose texts only the set prints, although other code calls them (the end-to-end claim of a Hybrid workflow is
 // written by the kernel into the result, and only the paragraph reads its text)
+// ctx: a set chosen by the units' context instead of builder functions, for texts written in a data object that no builder function
+// encloses (the glossary entries' "body" texts, ctx "js prop body"), less the keys of the sets named in exclude (computed first). Korean
+// writes the glossary in 한다체 (owner, #790; ko NEEDS N6); a language applies a set only where its termbase has registers.<set>.
 export const SET_CONFIG = {
   methods: { roots: ['_v9231_buildMethodsParagraph'], include: ['_v9320_e2eClaim'], about: 'the §05 methods paragraph (#methodsParagraphText)' },
+  glossary: { ctx: 'js prop body', exclude: ['methods'], about: 'the glossary entries (section 07 and the "?" popups): definitions and explanations of statistical, clinical and pathology terms' },
 };
 
 function scriptsOf(src) {
@@ -64,7 +68,9 @@ export function callGraph(src) {
         }
         // a program-level function: declared outside every function but an immediately invoked one (a version's wrapper)
         const top = n.type === 'FunctionDeclaration' && !anc.slice(0, -1).some((a, i, arr) => /Function/.test(a.type) && !(arr[i - 1] && arr[i - 1].type === 'CallExpression' && arr[i - 1].callee === a));
-        if (name) add(String(name), B + n.start, B + n.end).top = top;
+        if (name) { const nd = add(String(name), B + n.start, B + n.end); nd.top = top;
+          // its parameters: a call of a parameter (fallback()) is no call of a program function of that name (93.40 re-release)
+          nd.params = new Set(); for (const p of n.params || []) { let q = p; if (q.type === 'AssignmentPattern') q = q.left; if (q.type === 'Identifier') nd.params.add(q.name); } }
       }
       if (n.type === 'VariableDeclarator' && n.id && n.id.name && n.init && !/Function/.test(n.init.type)) {
         // outside every function but an immediately invoked one (a version's wrapper)
@@ -97,6 +103,7 @@ export function callGraph(src) {
       while (k < ns.length && ns[k].start <= pos) { while (stack.length && stack[stack.length - 1].end <= ns[k].start) stack.pop(); stack.push(ns[k]); k++; }
       while (stack.length && stack[stack.length - 1].end <= pos) stack.pop();
       if (exportRefs.has(pos) || !byName.has(name)) continue;
+      if (stack.some((x) => x.params && x.params.has(name))) continue;   // a parameter of an enclosing function, not a program function
       let owner = stack[stack.length - 1];
       if (!owner) { if (tableWrites.some(([a, b]) => pos >= a && pos < b)) continue; owner = top; }
       owner.refs.add(name);
@@ -136,6 +143,12 @@ export function registerSets(src, config = SET_CONFIG) {
   const { units } = extractUnits(src);
   const out = {};
   for (const [name, cfg] of Object.entries(config)) {
+    if (cfg.ctx) {
+      const ex = new Set(); for (const e of cfg.exclude || []) for (const k of (out[e] || registerSets(src, { [e]: SET_CONFIG[e] })[e]).keys) ex.add(k);
+      const keys = [...new Set(units.filter((u) => u.ctx === cfg.ctx && !ex.has(u.key)).map((u) => u.key))];
+      out[name] = { about: cfg.about, ctx: cfg.ctx, roots: [], include: [], functions: [], frontier: [], keys, variants: [], conflicts: [], shared: [] };
+      continue;
+    }
     const M = setFunctions(g, cfg.roots, cfg.include || []);
     // the frontier: program-level functions outside the set that a set function references
     const F = new Set();

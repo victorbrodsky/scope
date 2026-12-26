@@ -27,6 +27,6 @@
   "fa": { "offer": "این صفحه به زبان فارسی نیز در دسترس است.", "go": "نمایش به فارسی", "no": "نه، متشکرم", "dir": "rtl", "review": "native review pending" },
   "bn": { "offer": "এই পৃষ্ঠাটি বাংলাতেও পাওয়া যায়।", "go": "বাংলায় দেখুন", "no": "না, ধন্যবাদ", "dir": "ltr", "review": "native review pending" },
   "vi": { "offer": "Trang này cũng có phiên bản tiếng Việt.", "go": "Xem bằng tiếng Việt", "no": "Không, cảm ơn", "dir": "ltr", "review": "native review pending" },
-  "yue": { "offer": "呢個網頁都有粵語版。", "go": "用粵語睇", "no": "唔使喇，唔該", "dir": "ltr", "review": "native review pending; written Cantonese, as lib/langs.mjs plans (the owner may choose standard written Chinese for Hong Kong readers instead)" }
+  "yue": { "offer": "本頁面亦提供中文（香港）版本。", "go": "以中文（香港）瀏覽", "no": "不用了，謝謝", "dir": "ltr", "review": "AI-reviewed (yue language agent, 2026-12-23); standard written Chinese for Hong Kong readers (owner, #790); native review pending" }
  }
 }

@@ -552,7 +552,7 @@ if ! run node "$HERE/site_hosts.mjs" "$PUBLIC_BASE_URL" "https://$PROJECT.web.ap
   $([ "$WITH_LEGACY" -eq 1 ] && echo --legacy); then SITE_CHECK=1; fi
 # #725: each served page is the public file plus the consent snippet, nothing else; the two files are served and cached for a year
 if [ -n "$ANALYTICS" ]; then
-  if ! run node "$SERVER_DIR/scripts/site_analytics.mjs" --check-live "https://$DOMAIN" --public "$CALC_SRC" --base "$BASE_PATH"; then SITE_CHECK=1; fi
+  if ! run node "$SERVER_DIR/scripts/site_analytics.mjs" --check-live "https://$DOMAIN" --public "$CALC_SRC" --staged "$STAGE/hosting/public$BASE_PATH" --base "$BASE_PATH"; then SITE_CHECK=1; fi
 fi
 # the legacy copies, file by file against their manifests, the notice pages, the cards, the archive page, and in three browsers
 if [ "$WITH_LEGACY" -eq 1 ]; then

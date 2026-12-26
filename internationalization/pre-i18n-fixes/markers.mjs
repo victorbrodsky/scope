@@ -51,9 +51,35 @@ export const FIXES = [
   // noun outside a plural phrase is one whole plural phrase (_i18n_pl(null, false, [value], one, other)); _i18n_plNum reads a printed
   // count; English byte-identical; the marker is a top-level /*! */ comment, kept by the minifier
   { id: 'plural-phrases', file: 'calculator', ticket: '#790 / #752 (fix-plural-phrases.mjs)', after: ['monitor-words', 'legacy-probe'], script: 'fix-plural-phrases.mjs' },
+  // #798 agent B (93.40 re-release), pre-i18n-fixes/fix-798b.mjs: the methods opening sentence one template per
+  // variant, the counts before the nouns the add-language rule did not list as plural phrases, "misses" in the drift formulas
+  // (_i18n_missP), the full stops written by code (_i18n_period) and the reader-study slider's axis arrows (_i18n_axisArrow); English
+  // byte-identical; the marker is a top-level /*! */ comment, kept by the minifier (per-site markers scope-fix:798b-<item> in the source)
+  { id: '798b', file: 'calculator', ticket: '#798 (fix-798b.mjs)', after: ['plural-phrases'], script: 'fix-798b.mjs' },
   // #775, applied by its own script (../site-icons/fix-site-icons.mjs): the calculator and the manual no longer link the site's icon files
   // (the deployment writes the five links into the pages it serves); the marker is in an HTML comment of each (not in the minified page)
-  { id: 'site-icons', file: 'calculator', also: ['manual'], ticket: '#775 (site-icons/fix-site-icons.mjs)', after: [], script: '../site-icons/fix-site-icons.mjs' }
+  { id: 'site-icons', file: 'calculator', also: ['manual'], ticket: '#775 (site-icons/fix-site-icons.mjs)', after: [], script: '../site-icons/fix-site-icons.mjs' },
+  // #798 agent A (93.40 re-release), pre-i18n-fixes/fix-798a.mjs: the Limited-sample (§06) sentences whole per row
+  // kind (_i18n_rowT), the count of a §06 sentence with the words of its grammatical slot (_i18n_lssAt, _i18n_belowHead, _i18n_rowsClaims,
+  // _i18n_countPerRow), the row names and sentences joined in the page language (_i18n_nameList, _i18n_nameSeq, _i18n_join); English
+  // byte-identical (item 15, the feasibility appendix per row kind, only with --with-item15: an English change for the owner); the marker is a
+  // top-level /*! */ comment, kept by the minifier
+  { id: '798a', file: 'calculator', ticket: '#798 agent A (fix-798a.mjs)', after: ['plural-phrases'], script: 'fix-798a.mjs' },
+  // #798 (coordinator, from the Korean agent's N8): the design and status words beside a reads total chosen by key (_i18n_readsDesign);
+  // English byte-identical; marker scope-fix:798c in a source comment (not in the minified page)
+  { id: '798c', file: 'calculator', ticket: '#798 (fix-798c-reads-design.py)', after: ['798b'], script: 'fix-798c-reads-design.py' },
+  // #798 agent A (fix-798e.mjs): the Limited-sample banner head one message per row kind and floor kind, its glossary-linked term inside
+  // the message (_i18n_glossWrap); English byte-identical; top-level /*! */ marker kept by the minifier
+  { id: '798e', file: 'calculator', ticket: '#798 agent A (fix-798e.mjs)', after: ['798a'], script: 'fix-798e.mjs' },
+  // #798 agent B (fix-798d.mjs): a row count with its slot words one plural message (_i18n_rowCountAt), the joiners written by code in
+  // the page language (_i18n_punct, _i18n_listSep); English byte-identical; top-level /*! */ marker kept by the minifier
+  { id: '798d', file: 'calculator', ticket: '#798 agent B (fix-798d.mjs)', after: ['798b'], script: 'fix-798d.mjs' },
+  // #798 (coordinator, fix-798f-alpha-and-danda.py): the reader-study level phrase whole (_i18n_alpha2, _i18n_ie); the Hindi danda in
+  // _i18n_period; English byte-identical; marker in a source comment (not in the minified page)
+  { id: '798f', file: 'calculator', ticket: '#798 (fix-798f-alpha-and-danda.py)', after: ['798b'], script: 'fix-798f-alpha-and-danda.py' },
+  // #798 agent B (fix-798g.mjs): possessives inside their count's message, the total-cohort note whole per claim (largerThan), a label
+  // lower-cased mid-sentence only where the page's language does so (_i18n_lcFirst); English byte-identical
+  { id: '798g', file: 'calculator', ticket: '#798 agent B (fix-798g.mjs)', after: ['798f'], script: 'fix-798g.mjs' }
 ];
 export const IDS = FIXES.map((f) => f.id);
 export const byId = (id) => FIXES.find((f) => f.id === id);

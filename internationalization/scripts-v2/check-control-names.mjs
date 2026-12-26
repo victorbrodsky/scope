@@ -3,7 +3,7 @@
 // names an option (a radio or checkbox of the calculator), it must use the option's translated name, as the control shows it.
 //
 //   node check-control-names.mjs --english <english page.html> --page <language page.html> --lang xx --tm <xx.tm.json>
-//        [--manual-tm <xx.manual.tm.json>] [--out <report.json>]
+//        [--manual-tm <xx.manual.tm.json>] [--termbase <xx.json>] [--out <report.json>]
 //
 // The options and their names come from the two built pages, paired by input name and value: the English label (".label-text" without
 // its <small> explanation, or the label's own text) and the language's label. An option's short name is its label's first word when that
@@ -38,6 +38,12 @@ function options(file) {
   return named;
 }
 const en = options(args.english), lg = options(args.page);
+// #798 item 7: a short name that is the proper name of a method the termbase keeps as it is (its "keep" list: Hillis, Holm, Wilson, EWMA,
+// Boyd-Eng-Page, ...) is no English word left in the translation: the explanations cite the method by its name in every language.
+// The termbase is scripts-v2/termbase/<lang>.json, or --termbase.
+const KEEP = (() => { try { const tbf = args.termbase && args.termbase !== true ? args.termbase : new URL('./termbase/' + String(args.lang).split('-')[0] + '.json', import.meta.url);
+  const k = new Set(); for (const e of JSON.parse(fs.readFileSync(tbf, 'utf8')).keep || []) { const x = String(e).trim(); k.add(x); for (const w of x.split(/[\s(),;/]+/)) if (/^\p{Lu}[\p{L}-]*$/u.test(w)) k.add(w); } return k; } catch (e) { return new Set(); } })();
+const keptName = (nm) => KEEP.has(nm) && /^\p{Lu}[\p{L}-]*$/u.test(nm);
 const opts = [];
 for (const [key, l] of en) { const t = lg.get(key); if (!t || t === l) continue; const w = l.split(' ')[0], tw = t.split(' ');
   opts.push({ key, en: l, tr: t, enShort: /^\p{L}[\p{L}-]{3,}$/u.test(w) ? w : null, trShort: tw[0], trShort2: tw.slice(0, 2).join(' ') }); }
@@ -56,6 +62,7 @@ for (const [which, file] of [['page', args.tm], ['manual', args['manual-tm']]]) 
     for (const o of opts) {
       // the option's English label, or its English short name used as a name in the English, left English in the translation
       for (const nm of [o.en, o.enShort].filter(Boolean)) {
+        if (keptName(nm)) continue;   // #798 item 7: a method's proper name the termbase keeps
         const q = nm.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
         const re = new RegExp('(^|[^\\p{L}-])' + q + '(?![\\p{L}-])', 'u');
         // a short name counts where the English uses it as a name: quoted, or before a word that names a choice ("the Detect objective",

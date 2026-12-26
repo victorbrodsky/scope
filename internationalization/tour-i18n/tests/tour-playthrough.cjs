@@ -15,7 +15,7 @@ const { chromium } = require('playwright');
 const arg = (k, d) => { const i = process.argv.indexOf('--' + k); return i > 0 ? process.argv[i + 1] : d; };
 const BASE = arg('base'); const OUT = path.resolve(arg('out', 'tour-playthrough'));
 const LANGS = arg('langs', 'en,de,es,fr,it,he,ja,ru,uk,zh').split(',');
-const CHANNEL = arg('channel', ''); const [VW, VH] = arg('viewport', '1440x900').split('x').map(Number); const MAXMS = +arg('max-min', 14) * 60000;
+const CHANNEL = arg('channel', ''); const RESHOOT = new Set(String(arg('reshoot', '')).split(',').filter(Boolean).map(Number));   /* --reshoot n,m: those stops shot again 1.5 s later (a long scroll may still be painting) */ const [VW, VH] = arg('viewport', '1440x900').split('x').map(Number); const MAXMS = +arg('max-min', 14) * 60000;
 const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
 if (!BASE) { console.error('usage: node tour-playthrough.cjs --base <url> --out <folder> [--langs ...]'); process.exit(2); }
 fs.mkdirSync(OUT, { recursive: true });
@@ -72,6 +72,7 @@ const readStop = () => {
           last = s.kicker; await page.waitForTimeout(450);
           const n = stops.length + 1;
           await page.screenshot({ path: path.join(dir, `stop-${String(n).padStart(2, '0')}.png`) });
+          if (RESHOOT.has(n)) { await page.waitForTimeout(1500); await page.screenshot({ path: path.join(dir, `stop-${String(n).padStart(2, '0')}-later.png`) }); }
           await page.waitForTimeout(1200); const s3 = await page.evaluate(readStop).catch(() => ({ au: [] }));
           const playingNow = (s3.au || []).some((x, i) => !x.paused && (!(s.au || [])[i] || x.t !== s.au[i].t));
           stops.push({ n, kicker: s.kicker, title: s.title, text: s.text.slice(0, 400), lang: s.lang, at: Math.round((Date.now() - t0) / 1000), audioPlaying: playingNow });

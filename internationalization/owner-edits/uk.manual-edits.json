@@ -1,0 +1,31 @@
+{
+ "lang": "uk",
+ "doc": "manual",
+ "note": "Owner decisions: re-apply after any re-translation or review of the manual (PROJECT_RULES, Languages). Apply with scripts-v2/merge-tm.mjs --edits; check with owner-edits/check-owner-edits.mjs.",
+ "edits": [
+  {
+   "key": "a4d9ecd075e1",
+   "en": "<g1>The one-sentence version</g1>\n  You pick a few study-design options (what the AI does, what it predicts, where you are in its lifecycle, and how you will sample cases), you adjust a handful of numbers (target performance, error rates, prevalences), and the calculator returns a model-based planning cohort, with a planning uncertainty interval, a plain-language methods paragraph you can paste into a protocol, and a full audit trail of how it got there.",
+   "before": "<g1>Коротко, одним реченням</g1>\n  Ви обираєте кілька параметрів дизайну дослідження (що робить ШІ, що він прогнозує, на якому етапі життєвого циклу він перебуває і як ви відбиратимете випадки), налаштовуєте кілька чисел (цільова ефективність, частоти помилок, поширеність), і калькулятор повертає модельну планову когорту з інтервалом невизначеності планування, абзац про методи простою мовою, який можна вставити в протокол, і повний журнал аудиту того, як отримано результат.",
+   "after": "<g1>Коротко, одним реченням</g1>\n  Ви обираєте кілька параметрів дизайну дослідження (що робить ШІ, що він прогнозує, на якому етапі життєвого циклу він перебуває і як ви відбиратимете випадки), налаштовуєте кілька чисел (цільова ефективність, частоти помилок, поширеність), і калькулятор повертає модельну планову когорту з інтервалом невизначеності планування, абзац про методи простою мовою, який можна вставити в протокол, та повний опис того, як отримано результат.",
+   "why": "the owner’s wording (2026-12-23): a more natural way of saying \"a full audit trail of how it got there\"",
+   "by": "owner (chat, 2026-12-23, 93.40 re-release)"
+  },
+  {
+   "key": "a3eacf419234",
+   "en": "<g1>1. What the calculator is</g1>",
+   "before": "<g1>1. Що таке калькулятор</g1>",
+   "after": "<g1>1. Яке призначення цього калькулятора?</g1>",
+   "why": "the owner’s section title (2026-12-23), the heading in the body",
+   "by": "owner (chat, 2026-12-23, 93.40 re-release)"
+  },
+  {
+   "key": "ecc0104b44a5",
+   "en": "1. What the calculator is",
+   "before": "1. Що таке калькулятор",
+   "after": "1. Яке призначення цього калькулятора?",
+   "why": "the owner’s section title (2026-12-23), the entry in the table of contents",
+   "by": "owner (chat, 2026-12-23, 93.40 re-release)"
+  }
+ ]
+}

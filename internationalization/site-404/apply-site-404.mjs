@@ -171,6 +171,8 @@ try {
   for (const rel of ['mcp/scripts/site_index.mjs', 'mcp/scripts/site_404.mjs', 'mcp/test/site_404.test.mjs', 'mcp/deploy/site/404.html']) {
     const p = path.join(tmp, rel); fs.mkdirSync(path.dirname(p), { recursive: true }); fs.writeFileSync(p, content(rel));
   }
+  // 93.40: site_404.mjs serves the page minified through the repository's own scripts/minify_docs.mjs (not one of the files above)
+  for (const rel of ['mcp/scripts/minify_docs.mjs']) if (fs.existsSync(path.join(repo, rel))) fs.copyFileSync(path.join(repo, rel), path.join(tmp, rel));
   for (const rel of ['mcp/scripts/site_index.mjs', 'mcp/scripts/site_404.mjs', 'mcp/test/site_404.test.mjs']) {
     const r = spawnSync(process.execPath, ['--check', path.join(tmp, rel)], { encoding: 'utf8' });
     if (r.status !== 0) fail(`${rel} does not parse:\n${r.stderr}`);

@@ -94,6 +94,18 @@ The English clips were generated in the Claude desktop app with the ElevenLabs c
    - Its files are labelled "OFFLINE STAND-IN" in `audio.voice`, in the narration spec and in the report.
    - They must be regenerated before anything is published.
 
+## Checking the speech: speech-to-text through the connector
+
+A narration is checked by a speech-to-text round trip: the clips are transcribed and each risky word (HER2, FDA, CAP, Q, JSON, SCOPE, κ, the assistants' names) is read back as it was meant (the language's `pronunciation` rules in `config/languages.json`).
+- **The API key cannot do it.** The machine's ElevenLabs key has no `speech_to_text` permission, so `work-93.40/tour/scripts/stt.mjs` (`POST /v1/speech-to-text`, scribe_v1) answers `401 missing_permissions`. Either grant the key that permission in the ElevenLabs account (then `stt.mjs --lang xx <clips>` works as written), or use the connector.
+- **The connector route** (what the 93.40 language runs used, de, uk, zh and the others):
+  1. In a Claude session with the ElevenLabs connector, put the clips on a flow: `creative_create_asset_upload` with each file's name, MIME type (`audio/mpeg`) and exact byte size, a PUT of the bytes to the returned `upload_url`, then `creative_finalize_asset_upload` with the `asset_id` and the `flow_id`, which gives a `node_id`. Never paste the audio into the chat.
+  2. `creative_transcribe_audio` with `connect_from` set to that node (model scribe; the language code of the tour), then poll `creative_get_flow_run_status` with the returned `flow_id` and session ids until `all_completed` (or `has_failures`). Do not repeat a transcription call to retry: each call is charged again.
+  3. To save credits, concatenate the clips of a language into one or a few files first (`ffmpeg -i "concat:a.mp3|b.mp3|…" -c copy all.mp3`, in stop order) and read the transcript stop by stop; 93.40 measured about 450 to 700 credits for a whole narration.
+  4. Keep the transcripts beside the language's work (for example `i18n-work/<lang>/stt/`) and note in the language's report which words were checked and how they were heard.
+- **Cost.** The connector's `estimate_only` underestimates: for a 163 s file it said 55 credits and the run charged 898, about 5.5 credits per second of audio (measured on 2026-12-23: 898 credits for 163 s, 324 for 59 s, 128 for 23 s, 51 for 9 s). Plan round trips on concatenated files or short excerpts. The 93.40 runs of hi, ko and pt also went through the connector.
+- **Cantonese.** Scribe returns `language_code` "zho" for Mandarin and Cantonese alike, so it cannot confirm that a take is Cantonese. The yue checks used a local Whisper large-v3 (faster-whisper on the CPU, a model download of about 3 GB, no credits), whose language identification separates yue from zh (`work-93.40/rr/new5b/yue/research/lid.py`, `lid2.py`).
+
 ## Parameters
 
 | Parameter | Meaning |
@@ -275,7 +287,7 @@ The voice is a parameter (`--voice <lang>=<voice_id>`). The defaults in `config/
 | de | [Carla Blum](https://elevenlabs.io/voices/rKiu7lQ4c5P3az3745s3) | Standard German | [Lea Brandt](https://elevenlabs.io/voices/pMrwpTuGOma7Nubxs5jo) |
 | ja | [Ayana](https://elevenlabs.io/voices/sMn4G4mQjSqzhvSaltjg) | Standard Japanese | [Saori](https://elevenlabs.io/voices/ozfS3gQtjFX3kQyJ12dX) |
 | fr | [Claire Estelle](https://elevenlabs.io/voices/6vTyAgAT8PncODBcLjRf) | French (France) | [Anaïs](https://elevenlabs.io/voices/5OnMHwgTFgvPVwE8jP6B) |
-| pt | [Luciana Cadar](https://elevenlabs.io/voices/fUAUU80st9SqdYx319Zk) | Brazilian | [Amanda](https://elevenlabs.io/voices/WlyexGXUZChMcXINS0SV) |
+| pt | [Amanda](https://elevenlabs.io/voices/WlyexGXUZChMcXINS0SV) | Brazilian | [Luciana Cadar](https://elevenlabs.io/voices/fUAUU80st9SqdYx319Zk), [Carla - Institutional](https://elevenlabs.io/voices/m151rjrbWXbBqyq56tly) |
 | it | [Sara](https://elevenlabs.io/voices/uV2Bhcm1HwmAqPqkbjfl) | Italian | [LUNA](https://elevenlabs.io/voices/BZc8d1MPTdZkyGbE9Sin) |
 | sv | [Malin](https://elevenlabs.io/voices/zyfJspwEDo0sxPeFmtsn) | Standard Swedish | [Annie Svensk](https://elevenlabs.io/voices/a2RZfOPKpyNO38vDv3DD) |
 | no | [Kristine](https://elevenlabs.io/voices/MULNGIATG7qUsJ0Sjuhy) | Oslo | [Mia Starset](https://elevenlabs.io/voices/uNsWM1StCcpydKYOjKyu) |
@@ -288,19 +300,20 @@ The voice is a parameter (`--voice <lang>=<voice_id>`). The defaults in `config/
 | th | [Nikita](https://elevenlabs.io/voices/8NwLQzLG93MiNxGxKyvC) | Standard Thai | [Mali](https://elevenlabs.io/voices/7XW5JhaNn90bnFojQ5DA) |
 | ru | [Viktoriya Voloshina](https://elevenlabs.io/voices/xcVbjGhhLIoKi3va6mAe) | Standard Russian | [Olga Orlova](https://elevenlabs.io/voices/d60rsXo2p0OwikDR5bS7) |
 | uk | [Solomiya Vitlitska](https://elevenlabs.io/voices/yMBZR4SLoc24wOJLWAB2) | Standard Ukrainian | [Yaroslava](https://elevenlabs.io/voices/0ZQZuw8Sn4cU0rN1Tm2K) |
-| ko | [Jini](https://elevenlabs.io/voices/0oqpliV6dVSr9XomngOW) | Standard Korean | [Jian](https://elevenlabs.io/voices/KNy9usSxeZXzNA3l10Jy) |
-| hi | [Riya Rao](https://elevenlabs.io/voices/ZI6I4a3UGgs1DXxqWjBV) | Standard Hindi | [Tisha K](https://elevenlabs.io/voices/wmIQDUiVl74MwMw9Rpag) |
-| ar | [Razan](https://elevenlabs.io/voices/EUojVLG1QfxaqqH4ce6s) | Modern Standard Arabic | [Habibah](https://elevenlabs.io/voices/w4LX7bK479eHGM1k15Em) |
+| ko | [Jini](https://elevenlabs.io/voices/0oqpliV6dVSr9XomngOW) | Standard Korean | [Jian](https://elevenlabs.io/voices/KNy9usSxeZXzNA3l10Jy), [Mina](https://elevenlabs.io/voices/aiUUgjHa4mpHf6UenZuf), [Sori](https://elevenlabs.io/voices/DlU3oDWG5pC5PBITbfga) |
+| hi | [Tisha K](https://elevenlabs.io/voices/wmIQDUiVl74MwMw9Rpag) | Standard Hindi | [Riya Rao](https://elevenlabs.io/voices/ZI6I4a3UGgs1DXxqWjBV) |
+| ar | [Razan](https://elevenlabs.io/voices/EUojVLG1QfxaqqH4ce6s) | Modern Standard Arabic | [Habibah](https://elevenlabs.io/voices/w4LX7bK479eHGM1k15Em), [Zagu](https://elevenlabs.io/voices/XqBsupHsDWDlQoYIcsuE) |
 | pl | [Arleta](https://elevenlabs.io/voices/F9eb9uZYeJuHuO7Uvs1R) | Standard Polish | [Iwona Kowalska](https://elevenlabs.io/voices/74Aolxyv6bUq7ZAIooY5) |
 | tr | [Burcu](https://elevenlabs.io/voices/ZgndNiUCwSn9oAFrs6rJ) | Istanbul | [Nazlı](https://elevenlabs.io/voices/I8PntRGWO35zIGM4lnWO) |
 | fa | [Sara](https://elevenlabs.io/voices/RBEKbcQ62sKk2tsmPsAU) | Tehran | [Mitra](https://elevenlabs.io/voices/01Hje9fLgarTAqnLKNEK) |
 | bn | [Israt](https://elevenlabs.io/voices/bAflOx3qWJ0dSskWpOUH) | Standard Bengali | [Snigdha](https://elevenlabs.io/voices/qnyWNS4pVQMSNsNO73mH) (Bangladesh) |
 | vi | [Nhu](https://elevenlabs.io/voices/A5w1fw5x0uXded1LDvZp) | Hanoi | [Mai Anh](https://elevenlabs.io/voices/Hq7udsaTAvCBrAg8DSP2) |
-| yue | [Cathy](https://elevenlabs.io/voices/pyCpQJNpFBywhVAwOzn6) | Hong Kong Cantonese | [Stardust](https://elevenlabs.io/voices/zkYOlpu35Uz1kmuazAAC), [Chloe Chan](https://elevenlabs.io/voices/n4xdXKggn5lFcXFYE4TA) |
+| yue | [Ella](https://elevenlabs.io/voices/zKFoYl8cbmNOV24Pd47z) | Hong Kong Cantonese | [Cathy](https://elevenlabs.io/voices/pyCpQJNpFBywhVAwOzn6), [Chloe Chan](https://elevenlabs.io/voices/n4xdXKggn5lFcXFYE4TA) |
 
 **Weak spots:**
 - **Bengali:** no female library voice is labelled for educational use; Israt is young and storytelling-oriented.
 - **Cantonese:** the API's `language_code` is ISO 639-1, which has no Cantonese code. `yue` is sent, and the API ignores a code it does not support, so the first take must be checked.
+- **Cantonese reading of written Chinese (measured 2026-12-23):** the Hong Kong page is standard written Chinese (owner, #790) and the tour is a Cantonese reading of it. eleven_v4 is the only model that speaks Cantonese here, and it reads written Chinese partly colloquially: it substitutes spoken function words (Ella: 它 -> 佢, 在 -> 喺, 和 -> 同, 很 -> 好; Cathy also 告訴您 -> 話你聽, 多少 -> 幾多, 一起 -> 一齊, 看看 -> 睇下). Ella gave the most literal reading of the eleven_v4 Cantonese voices tested and is the default. eleven_multilingual_v2 with the library's Hong Kong voices (Stephanie, Nina) reads Mandarin (二十一 heard as 而是一) and speaks audio tags as words; eleven_v3 refuses `language_code` yue. The test sentence was 二十一位學生在六月一日入學，肉類和日用品都很貴。 plus stops 1 and 22, with the macOS voices Sinji (Cantonese, a literal reading) and Ladaisy (Mandarin) as controls.
 
 **Choosing a voice:** generate three lines (stops 1, 22 and 50) with the default voice and every alternate of `config/languages.json` (for Spanish the alternates include the English voice). A native listener picks one. Run it with `generate-approved-audio.mjs --voice-test` (next section). It copies the state and the approval into each voice's folder and calls `tour-i18n.mjs --only-stops` there. The chosen voice is then passed to the full run (`--voice <lang>=<id>`) or written into `config/languages.json`.
 

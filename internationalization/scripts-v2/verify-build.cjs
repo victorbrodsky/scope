@@ -16,6 +16,9 @@ const [BASE, LANG, OUT, ...rest] = process.argv.slice(2);
 const QUICK = rest.includes('--quick');
 fs.mkdirSync(OUT, { recursive: true });
 const LURL = BASE.replace(/\/?$/, '/') + LANG + '/';
+// the page's <html lang> and its menu link carry the language table's htmlLang (lib/langs.mjs), which need not start with the folder
+// code (yue: zh-Hant-HK); read in the async main below (langs.mjs is an ES module); the folder code until then
+let HL = String(LANG).toLowerCase();
 const report = { lang: LANG, base: BASE, checks: [], designs: [], leftovers: null, overflow: [], switcher: null, titles: {} };
 const rec = (id, ok, detail) => { report.checks.push({ id, ok, detail }); console.log(`${ok ? 'PASS' : 'FAIL'} ${id}${detail ? ' — ' + detail : ''}`); };
 const DESIGNS = [
@@ -53,6 +56,7 @@ async function openPage(browser, url, ctxOpts = {}) {
   return { ctx, p, errs };
 }
 (async () => {
+  try { const { LANGS } = await import(require('url').pathToFileURL(path.join(__dirname, 'lib', 'langs.mjs')).href); HL = String((LANGS[LANG] && LANGS[LANG].htmlLang) || LANG).toLowerCase(); } catch (e) { console.log('note: lib/langs.mjs not read (' + e.message + '); <html lang> is compared with ' + HL); }
   const t0 = Date.now();
   const browser = await pw.chromium.launch();
   try {
@@ -79,7 +83,7 @@ async function openPage(browser, url, ctxOpts = {}) {
     rec('(1) the same numbers in every design', same === designs.length, `${same}/${designs.length}`);
     const errCount = report.designs.reduce((s, r) => s + r[LANG].errors.length, 0);
     rec('(2) no script error on the language page', errCount === 0, errCount ? report.designs.map((r) => r[LANG].errors[0]).filter(Boolean)[0] : '');
-    rec('(2) <html lang> stays the language after load', report.designs.every((r) => r[LANG].lang.toLowerCase().startsWith(LANG)), report.designs[0][LANG].lang);
+    rec('(2) <html lang> stays the language after load', report.designs.every((r) => r[LANG].lang.toLowerCase().startsWith(HL)), report.designs[0][LANG].lang);
     rec('(6) the tab title carries the Results numbers', titleNums === designs.length, `${titleNums}/${designs.length} (example: ${report.designs[0][LANG].title.slice(0, 140)})`);
 
     // (3) leftover English, (4) overflow and screenshots
@@ -142,7 +146,7 @@ async function openPage(browser, url, ctxOpts = {}) {
       await p.waitForSelector('html[data-scope-langs="on"] #langBtn', { state: 'visible', timeout: 30000 });
       await p.click('#langBtn'); await p.waitForTimeout(300);
       const panelVisible = await p.evaluate(() => !document.getElementById('langPanel').hidden);
-      await Promise.all([p.waitForURL(new RegExp('/' + LANG + '/'), { timeout: 60000 }), p.click(`#langList a[lang="${LANG}"], #langList a[lang^="${LANG}-"]`)]);
+      await Promise.all([p.waitForURL(new RegExp('/' + LANG + '/'), { timeout: 60000 }), p.click(`#langList a[lang="${LANG}"], #langList a[lang^="${LANG}-"], #langList a[lang="${HL}" i]`)]);
       await p.waitForFunction(() => window.SCOPE_API && window._publishedResult, null, { timeout: 180000 }); await settle(p);
       const there = await readNums(p);
       const modeThere = await p.evaluate(() => ({ mode: (document.querySelector('input[name="mode"]:checked') || {}).value, outcome: (document.querySelector('input[name="outcome"]:checked') || {}).value, url: location.href.slice(0, 120) }));
@@ -155,7 +159,7 @@ async function openPage(browser, url, ctxOpts = {}) {
       const modeBack = await p.evaluate(() => ({ mode: (document.querySelector('input[name="mode"]:checked') || {}).value, outcome: (document.querySelector('input[name="outcome"]:checked') || {}).value, url: location.href.slice(0, 120) }));
       report.switcher = { before, there, modeThere, back, modeBack, panelVisible };
       rec('(5) switcher: panel opens', panelVisible);
-      rec('(5) switcher: English -> ' + LANG + ' keeps the design and its numbers', modeThere.mode === 'assistive' && modeThere.outcome === 'multi' && there.total === before.total && there.lang.startsWith(LANG), `${before.total} -> ${there.total}, ${modeThere.mode}/${modeThere.outcome}, ${modeThere.url}`);
+      rec('(5) switcher: English -> ' + LANG + ' keeps the design and its numbers', modeThere.mode === 'assistive' && modeThere.outcome === 'multi' && there.total === before.total && there.lang.toLowerCase().startsWith(HL), `${before.total} -> ${there.total}, ${modeThere.mode}/${modeThere.outcome}, ${modeThere.url}`);
       rec('(5) switcher: ' + LANG + ' -> English keeps it too', modeBack.mode === 'assistive' && modeBack.outcome === 'multi' && back.total === before.total && back.lang === 'en', `${back.total}, ${modeBack.url}`);
       await ctx.close();
       // the offer, for a browser whose first language is the build's language (navigator.webdriver hidden, as for a person)

@@ -211,13 +211,18 @@
     },
     "pt": {
       "tts_language_code": "pt",
-      "voice_id": "fUAUU80st9SqdYx319Zk",
-      "voice_name": "Luciana Cadar",
+      "voice_id": "WlyexGXUZChMcXINS0SV",
+      "voice_name": "Amanda",
       "voice_accent": "Brazilian Portuguese",
       "alternates": [
         {
-          "voice_id": "WlyexGXUZChMcXINS0SV",
-          "voice_name": "Amanda",
+          "voice_id": "fUAUU80st9SqdYx319Zk",
+          "voice_name": "Luciana Cadar",
+          "voice_accent": "Brazilian Portuguese"
+        },
+        {
+          "voice_id": "m151rjrbWXbBqyq56tly",
+          "voice_name": "Carla - Institutional",
           "voice_accent": "Brazilian Portuguese"
         }
       ],
@@ -232,9 +237,45 @@
         {
           "term": "AI",
           "write": "IA",
-          "why": "Inteligência artificial."
+          "why": "Inteligência artificial, abbreviated IA and read letter by letter (i, a), as Brazilian speakers say it."
+        },
+        {
+          "term": "HER2",
+          "write": "rér dois",
+          "why": "Brazilian oncology and pathology speech says the marker as the English syllable 'her' plus the Portuguese number (her dois, 'HER2 positivo'); the Brazilian initial r is /h/, so 'rér dois' reads /hɛɾ/ dois (the full-tour speech-to-text heard the IPA spelling as 'ER2'). Native listener to confirm."
+        },
+        {
+          "term": "FDA, CAP",
+          "write": "FDA, CAP",
+          "why": "Read letter by letter with Portuguese letter names (efe-dê-á, cê-á-pê), as Brazilian clinicians say them."
+        },
+        {
+          "term": "JSON",
+          "write": "/ˈdʒejsõ/",
+          "why": "Said 'djêison' in Brazilian technical speech. Native listener to confirm."
+        },
+        {
+          "term": "Q",
+          "write": "quê",
+          "why": "The Portuguese letter name."
+        },
+        {
+          "term": "κ, kappa",
+          "write": "capa",
+          "why": "The Greek letter name as Brazilian statisticians say it ('coeficiente capa', SPE/ABE glossary 'estatística capa')."
+        },
+        {
+          "term": "AUROC",
+          "write": "AUROC said as 'a-u-roc'",
+          "why": "Letters A, U, then ROC as in 'curva ROC' (said 'róc'). Native listener to confirm."
+        },
+        {
+          "term": "você",
+          "write": "você forms, sparingly; impersonal where natural",
+          "why": "The tour addresses the listener as the Brazilian page does (formal-neutral você, imperatives of você)."
         }
-      ]
+      ],
+      "voice_note": "chosen 2026-12-23 by the pt language agent: Amanda read every risky word right in the voice test (with speech-to-text) and is about 7% faster than Luciana Cadar, which would put the welcome stop over the 1.35 length ratio"
     },
     "it": {
       "tts_language_code": "it",
@@ -557,8 +598,8 @@
         },
         {
           "term": "HER2",
-          "write": "хер два",
-          "why": "Так произносят маркер российские онкологи и патологоанатомы (HER2-положительный: «хер-два-положительный»). Носителю языка подтвердить."
+          "write": "эйч-и-ар два",
+          "why": "По буквам, английскими названиями букв, и число по-русски (решение владельца от 2026-12-24, #799): слог «хер» в русском просторечии грубое слово, поэтому так не читаем."
         },
         {
           "term": "FDA, CAP",
@@ -619,8 +660,8 @@
         },
         {
           "term": "HER2",
-          "write": "хер два",
-          "why": "Ukrainian clinical speech says the marker as the syllable 'хер' plus the number in Ukrainian. Native listener to confirm."
+          "write": "ейч-і-ар два",
+          "why": "Letter by letter with the English letter names, then the number in Ukrainian (owner's decision of 2026-12-24, #799): the syllable 'хер' is a vulgar word in Ukrainian slang, so it is never read that way."
         },
         {
           "term": "FDA, CAP",
@@ -659,6 +700,16 @@
           "voice_id": "KNy9usSxeZXzNA3l10Jy",
           "voice_name": "Jian - Calm Korean Narrator",
           "voice_accent": "Standard Korean"
+        },
+        {
+          "voice_id": "aiUUgjHa4mpHf6UenZuf",
+          "voice_name": "Mina - Clear, calm & Warm Female Voice",
+          "voice_accent": "Standard Korean (voice-test candidate, ko agent)"
+        },
+        {
+          "voice_id": "DlU3oDWG5pC5PBITbfga",
+          "voice_name": "Sori - E-Learning, Financial & Documentary Narration",
+          "voice_accent": "Standard Korean (voice-test candidate, ko agent)"
         }
       ],
       "english_voice_listed": true,
@@ -668,17 +719,78 @@
         0.9
       ],
       "say_voice": "Yuna",
-      "pronunciation": []
+      "pronunciation": [
+        {
+          "term": "AI",
+          "write": "AI",
+          "why": "Korean technical speech says the letters 에이아이; 인공지능 only where the tooltip writes it out."
+        },
+        {
+          "term": "FDA, CLSI, AUROC, WSI, MCP",
+          "write": "in Latin capitals as on the page (FDA 방식)",
+          "why": "Korean speakers name these letter by letter; a Korean voice reads Latin capitals as English letter names."
+        },
+        {
+          "term": "CAP",
+          "write": "캡",
+          "why": "Korean pathologists and laboratories say the College of American Pathologists as one word, 캡 (CAP 인증 = 캡 인증); the tooltip keeps CAP."
+        },
+        {
+          "term": "JSON",
+          "write": "제이슨",
+          "why": "said as one word in Korean software speech."
+        },
+        {
+          "term": "Q (the routed share)",
+          "write": "큐",
+          "why": "the letter name in Korean; a lone Latin letter may be skipped."
+        },
+        {
+          "term": "HER2",
+          "write": "허투",
+          "why": "Korean oncology and pathology say HER2 as 허투; no digits in the narration."
+        },
+        {
+          "term": "kappa (κ)",
+          "write": "카파",
+          "why": "the spoken Korean name of the Greek letter in statistics (가중 카파); no Greek letters in the narration."
+        },
+        {
+          "term": "Claude, ChatGPT",
+          "write": "클로드, 챗지피티",
+          "why": "the Korean spoken names of the two assistants (외래어 표기)."
+        },
+        {
+          "term": "95% UI, 95% CI",
+          "write": "구십오 퍼센트 불확실성 구간, 구십오 퍼센트 신뢰구간",
+          "why": "the narration says what the label means; no digits or % in the narration."
+        },
+        {
+          "term": "numbers",
+          "write": "Hangul number words, Sino-Korean or native as the counter needs: native before 명, 개, 장, 가지, 번 (판독자 세 명, 두 가지, 세 번), Sino-Korean before 건, 회, 퍼센트, 분, 초, 편 (사백오십 편의 참고문헌, 구십 퍼센트, 오 분)",
+          "why": "a digit before a counter is read unpredictably by a Korean voice; the counter decides the number system."
+        },
+        {
+          "term": "register",
+          "write": "하십시오체 (…합니다, …하십시오, …할 수 있습니다), warm and professional; no 해요체, no 반말",
+          "why": "the page's register for sentences addressed to the reader (owner, #790); a tour addresses the listener."
+        },
+        {
+          "term": "punctuation",
+          "write": "Western . , ? ! and the ellipsis … only for a deliberate pause; a comma where a speaker breathes",
+          "why": "Korean prose uses Western punctuation; the voice pauses on it."
+        }
+      ]
     },
     "hi": {
       "tts_language_code": "hi",
-      "voice_id": "ZI6I4a3UGgs1DXxqWjBV",
-      "voice_name": "Riya Rao - E-Learning Narration",
+      "voice_id": "wmIQDUiVl74MwMw9Rpag",
+      "voice_name": "Tisha K",
       "voice_accent": "Standard Hindi",
       "alternates": [
         {
-          "voice_id": "wmIQDUiVl74MwMw9Rpag",
-          "voice_name": "Tisha K",
+          "voice_id": "ZI6I4a3UGgs1DXxqWjBV",
+          "voice_name": "Riya Rao - E-Learning Narration",
           "voice_accent": "Standard Hindi"
         }
       ],
@@ -689,7 +801,59 @@
         1.6
       ],
       "say_voice": "Lekha",
-      "pronunciation": []
+      "pronunciation": [
+        {
+          "term": "AI",
+          "write": "एआई",
+          "why": "Indian speakers say the English letters A-I (एआई) in Hindi speech; the page writes AI in Latin letters."
+        },
+        {
+          "term": "HER2",
+          "write": "हर टू",
+          "why": "Indian oncologists and pathologists say 'her two' (हर टू). Native listener to confirm."
+        },
+        {
+          "term": "FDA, CAP",
+          "write": "एफ़-डी-ए, सी-ए-पी",
+          "why": "Read letter by letter with English letter names, as Indian clinicians say them."
+        },
+        {
+          "term": "JSON",
+          "write": "जेसन",
+          "why": "Said like 'Jason' in Indian technical speech."
+        },
+        {
+          "term": "Q",
+          "write": "क्यू",
+          "why": "The English letter name, as Indian speakers say it."
+        },
+        {
+          "term": "κ, kappa",
+          "write": "कप्पा",
+          "why": "The Greek letter name as Indian statisticians say it."
+        },
+        {
+          "term": "AUROC",
+          "write": "ए-यू-आर-ओ-सी",
+          "why": "Letters, as Indian statisticians say AUROC; native listener to confirm (also 'ए-यू-रॉक')."
+        },
+        {
+          "term": "Claude, ChatGPT",
+          "write": "क्लॉड, चैटजीपीटी",
+          "why": "The assistants' names as Hindi speakers say them; the tooltip keeps the Latin names."
+        },
+        {
+          "term": "numbers",
+          "write": "Hindi number words (अस्सी प्रतिशत, नब्बे, चार सौ पचास)",
+          "why": "Digits are read unpredictably inside Hindi text; Hindi number words are read naturally."
+        },
+        {
+          "term": "आप",
+          "write": "आप forms",
+          "why": "The tour addresses the listener formally, as the Hindi page does."
+        }
+      ],
+      "voice_note": "chosen 2026-12-23 by the hi language agent: Tisha K and Riya Rao were both word-perfect in the voice test (speech-to-text); Tisha K is faster and steadier"
     },
     "ar": {
       "tts_language_code": "ar",
@@ -701,6 +865,11 @@
           "voice_id": "w4LX7bK479eHGM1k15Em",
           "voice_name": "Habibah",
           "voice_accent": "Modern Standard Arabic"
+        },
+        {
+          "voice_id": "XqBsupHsDWDlQoYIcsuE",
+          "voice_name": "Zagu - Warm, Refined Professional Narrator",
+          "voice_accent": "Modern Standard Arabic"
         }
       ],
       "english_voice_listed": true,
@@ -710,7 +879,48 @@
         1.4
       ],
       "say_voice": "Majed",
-      "pronunciation": []
+      "pronunciation": [
+        {
+          "term": "AI",
+          "write": "الذكاء الاصطناعي",
+          "why": "Arab clinicians write and say الذكاء الاصطناعي; a Latin AI inside Arabic speech is read unpredictably."
+        },
+        {
+          "term": "HER2",
+          "write": "هِير تُو",
+          "why": "Arab oncologists and pathologists say the marker 'her two' in English; Arabic letters with short vowels make the voice say it so (check by speech-to-text)."
+        },
+        {
+          "term": "FDA, CAP",
+          "write": "FDA, CAP",
+          "why": "Kept in Latin letters, read letter by letter with English letter names as Arab clinicians say them (إف دي إيه، سي إيه بي); fall back to the Arabic letter spelling if the round trip mishears them."
+        },
+        {
+          "term": "JSON",
+          "write": "جيسون",
+          "why": "Said 'jay-son' in Arabic technical speech; a Latin JSON may be spelled out."
+        },
+        {
+          "term": "Q",
+          "write": "كيو",
+          "why": "The letter Q said with its English name; a bare Latin Q may be skipped."
+        },
+        {
+          "term": "SCOPE",
+          "write": "/skoʊp/",
+          "why": "The product name said as the English word scope (the pipeline's rule for every language)."
+        },
+        {
+          "term": "Claude, ChatGPT",
+          "write": "Claude, ChatGPT",
+          "why": "Product names kept in Latin letters as on the page; check the round trip (كلود، تشات جي بي تي are the spoken forms)."
+        },
+        {
+          "term": "numbers",
+          "write": "in words with Arabic agreement (ثمانين بالمئة، تسعين بالمئة، أكثر من أربعمئة وخمسين مرجعًا)",
+          "why": "Digits and percent signs are read unpredictably; numbers are written out in words, with the case and gender Arabic grammar requires."
+        }
+      ]
     },
     "pl": {
       "tts_language_code": "pl",
@@ -832,14 +1042,14 @@
     },
     "yue": {
       "tts_language_code": "yue",
-      "voice_id": "pyCpQJNpFBywhVAwOzn6",
-      "voice_name": "Cathy - Natural Hong Kong Cantonese",
+      "voice_id": "zKFoYl8cbmNOV24Pd47z",
+      "voice_name": "Ella - Warm, Clear Hong Kong Cantonese",
       "voice_accent": "Hong Kong Cantonese",
       "alternates": [
         {
-          "voice_id": "zkYOlpu35Uz1kmuazAAC",
-          "voice_name": "Stardust",
-          "voice_accent": "Cantonese"
+          "voice_id": "pyCpQJNpFBywhVAwOzn6",
+          "voice_name": "Cathy - Natural Hong Kong Cantonese",
+          "voice_accent": "Hong Kong Cantonese"
         },
         {
           "voice_id": "n4xdXKggn5lFcXFYE4TA",
@@ -854,7 +1064,49 @@
         0.7
       ],
       "say_voice": "Sinji",
-      "pronunciation": []
+      "pronunciation": [
+        {
+          "term": "register",
+          "write": "standard written Chinese (書面語) in Traditional characters, as the page writes it, read aloud in Cantonese; never colloquial written Cantonese (no 嘅, 咗, 係, 唔, 佢, 喺, 啲, 睇)",
+          "why": "owner, #790: the Hong Kong page is written standard Chinese and the tour is a Cantonese reading of it; the voice reads each character with its Cantonese reading"
+        },
+        {
+          "term": "AI",
+          "write": "AI",
+          "why": "Hong Kong speech says the English letters A-I; 人工智能 only where the tooltip writes it out"
+        },
+        {
+          "term": "FDA, CAP, CLSI, JSON, AUROC, Q, WSI",
+          "write": "in Latin capitals as on the page (FDA風格, CAP風格)",
+          "why": "Hong Kong speakers name these letter by letter in English (JSON as one English word); a Cantonese voice reads Latin capitals as English"
+        },
+        {
+          "term": "HER2",
+          "write": "HER two",
+          "why": "no digits in the narration; Hong Kong clinicians say the marker in English, her two"
+        },
+        {
+          "term": "kappa (κ)",
+          "write": "卡帕",
+          "why": "no Greek letters in the narration; 卡帕 (kaa1 paa3) sounds like the English kappa in Cantonese"
+        },
+        {
+          "term": "95% UI, 95% CI",
+          "write": "百分之九十五不確定性區間, 百分之九十五置信區間",
+          "why": "Chinese reads a percentage as 百分之 followed by the number; the page's labels are 95%UI and 95%CI"
+        },
+        {
+          "term": "numbers",
+          "write": "Chinese numerals in words (四百五十篇參考文獻, 百分之九十, 兩名閱片者)",
+          "why": "no digits or % in the narration; 兩 before a measure word, 二 in a number"
+        },
+        {
+          "term": "punctuation",
+          "write": "full-width ，。：？！ and the ellipsis …… only for a deliberate pause",
+          "why": "Cantonese voices pause on full-width punctuation; half-width marks between Chinese characters are read less reliably"
+        }
+      ],
+      "voice_note": "chosen 2026-12-23 by the yue language agent: the most literal Cantonese reading of the written text among the eleven_v4 Cantonese voices tested (Whisper large-v3 decoding: keeps 告訴, 多少, 一起, 看看; Cathy says 話你聽, 幾多, 一齊, 睇下); eleven_multilingual_v2 with Hong Kong voices reads Mandarin (二十一 heard as 而是一), so eleven_v4 is the only Cantonese model"
     }
   }
 }

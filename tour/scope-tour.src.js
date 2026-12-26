@@ -1540,6 +1540,7 @@ button.ic[aria-pressed="false"]{color:var(--ink-3,#807D72)}
 .toast.show{opacity:1;pointer-events:auto}
 .rm .toast{font-size:16px}
 @media (prefers-reduced-motion: reduce){.toast{transition:none}}
+.nols :is(.kicker,.aud b,.count,button.b,.opt .ol){letter-spacing:normal}.nols h2{font-style:normal}
 @media print{.layer{display:none}}
 `;
   const ICON = {
@@ -1570,6 +1571,7 @@ button.ic[aria-pressed="false"]{color:var(--ink-3,#807D72)}
     if (!layer) return;
     layer.classList.toggle('rm', doc.body.classList.contains('readability-mode'));
     layer.classList.toggle('tight', vh() < 560 || vw() < 380);
+    layer.classList.toggle('nols', /^(ar|he|fa|hi)(-|$)/i.test(String(doc.documentElement.getAttribute('lang') || '')));
   }
   function ensureOverlay() {
     if (svg) return;

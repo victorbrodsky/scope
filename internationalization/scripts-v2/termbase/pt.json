@@ -1,0 +1,1213 @@
+{
+ "lang": "pt",
+ "status": "draft: researched with authoritative Brazilian and Portuguese-language sources (SPE/ABE statistics glossary with its [BR] forms, DeCS/MeSH, ANVISA RDC 830/2023 and RDC 657/2022, Brazilian biostatistics papers in J Vasc Bras and Rev HCPA, Rev Saúde Pública, VOLP), for expert review; terms marked DOUBT in their notes need a native biostatistician or pathologist",
+ "keep": [
+  "S.C.O.P.E.",
+  "SCOPE",
+  "Sample, Cadence, and Offset Parameter Estimator",
+  "FDA",
+  "CAP",
+  "CLSI",
+  "EP12",
+  "EP15",
+  "EP09",
+  "PCCP",
+  "MCP",
+  "AI-assistant names",
+  "AUROC",
+  "AUPRC",
+  "MCC",
+  "F1",
+  "Se",
+  "Sp",
+  "PPV",
+  "NPV",
+  "BA",
+  "DEFF",
+  "ICC",
+  "MRMC",
+  "OR",
+  "EPV",
+  "ARL",
+  "CUSUM",
+  "EWMA",
+  "WSI",
+  "TOST",
+  "IVD",
+  "SaMD",
+  "IHC",
+  "biomarker and disease abbreviations (ER, PR, HER2, Ki-67, PD-L1, EGFR, H-score, NSCLC, Gleason)",
+  "CNN",
+  "ImageNet",
+  "Bonferroni",
+  "Holm",
+  "Benjamini-Hochberg (BH)",
+  "Benjamini-Yekutieli (BY)",
+  "Wilson",
+  "Clopper-Pearson",
+  "Bland-Altman",
+  "Obuchowski-Rockette",
+  "Hillis",
+  "DeLong",
+  "Hanley-McNeil",
+  "Farrington-Manning",
+  "Kaplan-Meier",
+  "author-year citations (Riley 2019, Lu 2016)",
+  "mathematical symbols and variable names (α, β, κ_w, n_TP, N, π_T, Δ_drift)",
+  "R and Python code",
+  "CSS class names, element ids and other identifiers",
+  "bibliographic references in reference lists (authors, titles, journal abbreviations such as Stat Med., Pharm Stat.)",
+  "IA (the Portuguese abbreviation of AI, used for AI)",
+  "ANVISA",
+  "LGPD",
+  "SUS",
+  "Boyd-Eng-Page"
+ ],
+ "terms": [
+  [
+   "sample size",
+   "tamanho da amostra",
+   true,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015): 'sample size = tamanho da amostra'; DeCS (BIREME/OPAS/OMS, the Portuguese MeSH) descriptor 'Tamanho da Amostra' (MeSH D018401, DeCS 32037). 'tamanho amostral' (Miot 2011, J Vasc Bras) is an accepted synonym in running text; the calculator is a 'calculadora de tamanho da amostra'."
+  ],
+  [
+   "sample-size justification",
+   "justificativa do tamanho da amostra",
+   true,
+   "Brazilian protocol usage ('justificativa', not the European 'justificação'); CEP/CONEP protocol templates ask for 'cálculo e justificativa do tamanho da amostra'."
+  ],
+  [
+   "sample (statistical)",
+   "amostra",
+   false,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015)."
+  ],
+  [
+   "power",
+   "poder",
+   true,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015): 'power = potência [PT]/poder [BR]'. Brazilian textbooks (Bussab and Morettin, Estatística Básica) write 'poder do teste'; 'poder estatístico' where the noun stands alone."
+  ],
+  [
+   "significance level",
+   "nível de significância",
+   true,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015); Miot 2011."
+  ],
+  [
+   "one-sided",
+   "unilateral",
+   true,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015): 'one-sided test = teste unilateral' (one-tailed = unicaudal)."
+  ],
+  [
+   "two-sided",
+   "bilateral",
+   true,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015): 'two-sided test = teste bilateral'; Miot 2011 ('5% (bilateralmente)')."
+  ],
+  [
+   "null hypothesis",
+   "hipótese nula",
+   true,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015)."
+  ],
+  [
+   "critical value",
+   "valor crítico",
+   false,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015)."
+  ],
+  [
+   "standard deviation",
+   "desvio padrão",
+   true,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015); Miot 2011 ('desvio padrão populacional'). No hyphen (VOLP/ABL writes 'desvio-padrão' too: either is accepted; the page uses 'desvio padrão')."
+  ],
+  [
+   "standard error",
+   "erro padrão",
+   true,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015)."
+  ],
+  [
+   "mean square",
+   "quadrado médio",
+   true,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015)."
+  ],
+  [
+   "noncentral",
+   "não central",
+   false,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015) ('distribuição não-central'; after the 2009 Orthographic Agreement written without a hyphen: 'não central')."
+  ],
+  [
+   "score test",
+   "teste escore",
+   false,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015): 'score test = teste de scores [PT]/escores [BR]'; Brazilian papers write 'teste escore' or 'teste de escore'."
+  ],
+  [
+   "large-sample",
+   "assintótico",
+   false,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015) ('teoria das grandes amostras', 'distribuição assintótica'): 'aproximação para grandes amostras' or 'aproximação assintótica'."
+  ],
+  [
+   "closed form",
+   "forma fechada",
+   false,
+   "standard (expressão em forma fechada)."
+  ],
+  [
+   "confidence interval",
+   "intervalo de confiança",
+   true,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015); DeCS (BIREME/OPAS/OMS, the Portuguese MeSH) 'Intervalos de Confiança' (MeSH D016001, DeCS 24584)."
+  ],
+  [
+   "95% CI",
+   "IC 95%",
+   false,
+   "Brazilian journals write 'IC 95%' or 'IC95%' (SciELO usage); the page keeps % attached to its number."
+  ],
+  [
+   "uncertainty interval",
+   "intervalo de incerteza",
+   true,
+   "Portuguese reports of the Global Burden of Disease (GBD Brasil, Rev Bras Epidemiol supplements) write 'intervalo de incerteza (II 95%)'."
+  ],
+  [
+   "95% UI",
+   "II 95%",
+   true,
+   "UI = intervalo de incerteza, parallel to IC 95% (GBD Brasil usage 'II 95%')."
+  ],
+  [
+   "planning interval",
+   "intervalo de planejamento",
+   false,
+   "[BR] planejamento (PT planeamento)."
+  ],
+  [
+   "half-width",
+   "semiamplitude",
+   true,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015): 'half-width = semiamplitude'."
+  ],
+  [
+   "Monte-Carlo",
+   "Monte Carlo",
+   false,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015): 'método de Monte Carlo' (no hyphen)."
+  ],
+  [
+   "draw (Monte-Carlo)",
+   "sorteio",
+   false,
+   "a simulated draw of the inputs ('cada sorteio de Monte Carlo')."
+  ],
+  [
+   "prior (distribution)",
+   "distribuição a priori",
+   false,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015) ('probabilidade a priori', 'eliciação da distribuição a priori')."
+  ],
+  [
+   "assurance (probability of success)",
+   "assurance",
+   true,
+   "Bayesian design term (O'Hagan and Stevens 2001) with no settled Portuguese form; 'probabilidade de sucesso' is its meaning, but the page also shows a separate 'joint probability of success' (probabilidade conjunta de sucesso), so the term is kept and explained in the glossary. Never 'garantia' (the style rule). DOUBT: review."
+  ],
+  [
+   "non-inferiority",
+   "não inferioridade",
+   true,
+   "Miot 2011 ('testes ... de não-inferioridade'); after the 2009 Orthographic Agreement 'não inferioridade' (no hyphen; ANVISA and CONITEC texts)."
+  ],
+  [
+   "non-inferiority margin",
+   "margem de não inferioridade",
+   true,
+   "CONITEC and ANVISA usage; Brazilian trials literature."
+  ],
+  [
+   "margin",
+   "margem",
+   false,
+   "the non-inferiority margin; in a precision claim 'tolerância' where the English means an allowed deviation."
+  ],
+  [
+   "superiority",
+   "superioridade",
+   false,
+   "standard."
+  ],
+  [
+   "primary endpoint",
+   "desfecho primário",
+   true,
+   "Brazilian clinical-research usage (SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015): 'surrogate endpoint = desfecho substituto'; ANVISA clinical-trial guidance 'desfecho primário')."
+  ],
+  [
+   "co-primary endpoints",
+   "desfechos coprimários",
+   false,
+   "Brazilian usage of the trials literature."
+  ],
+  [
+   "claim (performance claim)",
+   "alegação",
+   false,
+   "a performance claim the study tests ('alegação de desempenho'); ANVISA writes 'desempenho declarado' for a manufacturer's stated performance. DOUBT: review."
+  ],
+  [
+   "multiple testing",
+   "testes múltiplos",
+   true,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015): 'multiple comparisons = comparações múltiplas'; 'testes múltiplos' for the general multiple-testing problem (Brazilian biostatistics teaching). 'comparações múltiplas' where the English says multiple comparisons."
+  ],
+  [
+   "Multiple-testing correction",
+   "correção para testes múltiplos",
+   false,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015) ('ajustamento de multiplicidade de Bonferroni'; BR 'ajuste' or 'correção')."
+  ],
+  [
+   "multiplicity",
+   "multiplicidade",
+   false,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015)."
+  ],
+  [
+   "family-wise error rate",
+   "taxa de erro familiar (FWER)",
+   false,
+   "Brazilian multiple-comparisons texts ('taxa de erro por família' also seen)."
+  ],
+  [
+   "false discovery rate",
+   "taxa de falsas descobertas",
+   true,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015) lists FDR = False Discovery Rate; Brazilian usage 'taxa de falsas descobertas (FDR)'."
+  ],
+  [
+   "false-coverage rate",
+   "taxa de falsa cobertura",
+   false,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015) ('cobertura')."
+  ],
+  [
+   "step-up / step-down procedure",
+   "procedimento ascendente / descendente",
+   false,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015): 'step-down procedure = procedimento descendente'; the English name may follow in parentheses."
+  ],
+  [
+   "sensitivity",
+   "sensibilidade",
+   true,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015); DeCS (BIREME/OPAS/OMS, the Portuguese MeSH) 'Sensibilidade e Especificidade' (MeSH D012680, DeCS 29310); ANVISA RDC 830/2023 ('sensibilidade clínica ou diagnóstica')."
+  ],
+  [
+   "specificity",
+   "especificidade",
+   true,
+   "as above (RDC 830/2023 art. 2 XVI 'especificidade clínica ou diagnóstica')."
+  ],
+  [
+   "balanced accuracy",
+   "acurácia balanceada",
+   true,
+   "Brazilian machine-learning usage; SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015): 'accuracy = exatidão; acurácia', 'bootstrap balanceado [BR]'. DOUBT: review."
+  ],
+  [
+   "accuracy",
+   "acurácia",
+   false,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015) ('exatidão; acurácia'); Brazilian diagnostic-accuracy literature uses 'acurácia diagnóstica'."
+  ],
+  [
+   "precision (positive predictive value, precision-recall)",
+   "precisão",
+   false,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015)."
+  ],
+  [
+   "recall",
+   "revocação",
+   false,
+   "Brazilian information-retrieval and ML usage ('revocação (recall)'); equals sensitivity."
+  ],
+  [
+   "precision-recall curve",
+   "curva de precisão-revocação",
+   false,
+   "as above."
+  ],
+  [
+   "positive predictive value",
+   "valor preditivo positivo",
+   true,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015); DeCS (BIREME/OPAS/OMS, the Portuguese MeSH) 'Valor Preditivo dos Testes'."
+  ],
+  [
+   "negative predictive value",
+   "valor preditivo negativo",
+   true,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015)."
+  ],
+  [
+   "area under the ROC curve",
+   "área sob a curva ROC",
+   true,
+   "DeCS (BIREME/OPAS/OMS, the Portuguese MeSH) 'Curva ROC' (DeCS 28614); standard."
+  ],
+  [
+   "weighted kappa",
+   "kappa ponderado",
+   true,
+   "Miot 2016, Análise de concordância em estudos clínicos e experimentais (J Vasc Bras) ('kappa ponderado'); masculine 'o kappa'."
+  ],
+  [
+   "inter-rater",
+   "entre avaliadores",
+   false,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015): 'interrater agreement = concordância entre avaliadores'; DeCS (BIREME/OPAS/OMS, the Portuguese MeSH) 'Variações Dependentes do Observador' (D015588, DeCS 24807)."
+  ],
+  [
+   "agreement",
+   "concordância",
+   false,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015); Miot 2016."
+  ],
+  [
+   "limits of agreement",
+   "limites de concordância",
+   false,
+   "Hirakata and Camey 2009, Análise de concordância entre métodos de Bland-Altman (Rev HCPA); Miot 2016."
+  ],
+  [
+   "mean absolute error",
+   "erro absoluto médio",
+   true,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015)."
+  ],
+  [
+   "signed error",
+   "erro com sinal",
+   false,
+   "the difference AI minus reference with its sign."
+  ],
+  [
+   "mean bias",
+   "viés médio",
+   false,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015) ('viés'); Bland-Altman literature in Portuguese ('viés médio')."
+  ],
+  [
+   "reference standard",
+   "padrão de referência",
+   true,
+   "Brazilian diagnostic-accuracy usage (Ministério da Saúde, Diretrizes de revisão sistemática de acurácia diagnóstica 2014)."
+  ],
+  [
+   "imperfect reference",
+   "referência imperfeita",
+   true,
+   "'padrão de referência imperfeito' in Brazilian diagnostic-accuracy texts. DOUBT: review."
+  ],
+  [
+   "gold-standard reference",
+   "padrão-ouro",
+   false,
+   "Brazilian medical usage 'padrão-ouro' (SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015) gives the older 'padrão áureo')."
+  ],
+  [
+   "ground truth",
+   "verdade de referência",
+   false,
+   "Brazilian ML texts also keep 'ground truth'; write 'verdade de referência (ground truth)' at first use."
+  ],
+  [
+   "prevalence",
+   "prevalência",
+   true,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015); Miot 2011."
+  ],
+  [
+   "enriched sampling",
+   "amostragem enriquecida",
+   true,
+   "DOUBT: review."
+  ],
+  [
+   "natural sampling",
+   "amostragem natural",
+   true,
+   "consecutive or random sampling in the deployment mix."
+  ],
+  [
+   "case mix",
+   "composição de casos",
+   false,
+   "'case mix' is also kept in Brazilian health-services texts."
+  ],
+  [
+   "evaluable cases",
+   "casos avaliáveis",
+   true,
+   "Brazilian clinical-trial usage ('pacientes avaliáveis')."
+  ],
+  [
+   "dropout",
+   "perda",
+   false,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015): 'dropout = desistência/abandono'; Miot 2011 'pacientes perdidos (drop outs)'. 'taxa de perda' for a dropout rate."
+  ],
+  [
+   "cohort",
+   "coorte",
+   true,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015)."
+  ],
+  [
+   "Total cohort",
+   "Coorte total",
+   true
+  ],
+  [
+   "per-class minimum",
+   "mínimo por classe",
+   true
+  ],
+  [
+   "collection target",
+   "meta de coleta",
+   true
+  ],
+  [
+   "floor (minimum count)",
+   "piso",
+   false,
+   "a user-selected minimum count ('piso CLSI EP12 de 50/50/100'); 'piso' is the usual Brazilian word for a lower bound set by a rule. DOUBT: review."
+  ],
+  [
+   "binding (the claim or row that sets the cohort)",
+   "determinante",
+   false,
+   "the claim or row that sets the cohort ('a alegação determinante')."
+  ],
+  [
+   "Required (count)",
+   "Necessário",
+   false
+  ],
+  [
+   "stratum",
+   "estrato",
+   true,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015)."
+  ],
+  [
+   "strata",
+   "estratos",
+   true,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015)."
+  ],
+  [
+   "bin",
+   "faixa",
+   true,
+   "a range of a continuous output's values (faixa de valores); never 'classe', which is a diagnostic class."
+  ],
+  [
+   "binned continuous",
+   "contínuo em faixas",
+   false
+  ],
+  [
+   "class",
+   "classe",
+   false
+  ],
+  [
+   "multi-label",
+   "multirrótulo",
+   true,
+   "Brazilian ML usage ('classificação multirrótulo'); the 2009 Orthographic Agreement doubles r after the prefix."
+  ],
+  [
+   "single-label",
+   "rótulo único",
+   true,
+   "'classificação de rótulo único'."
+  ],
+  [
+   "label (multi-label)",
+   "rótulo",
+   false
+  ],
+  [
+   "ordinal",
+   "ordinal",
+   false
+  ],
+  [
+   "prognostic",
+   "prognóstico",
+   false
+  ],
+  [
+   "design effect",
+   "efeito do delineamento",
+   true,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015): 'design effect (deff) = efeito do delineamento/planeamento/planejamento'; Brazilian survey papers (Rev Saúde Pública) write 'efeito do delineamento (deff)'."
+  ],
+  [
+   "intraclass correlation",
+   "correlação intraclasse",
+   true,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015)."
+  ],
+  [
+   "Study design",
+   "Delineamento do estudo",
+   true,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015) ('delineamento' for design, BR); Brazilian epidemiology textbooks ('delineamento do estudo'; 'desenho do estudo' is a common synonym)."
+  ],
+  [
+   "Sampling design",
+   "Plano amostral",
+   true,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015): 'sampling design/plan = delineamento ... plano da amostragem'; IBGE usage 'plano amostral'."
+  ],
+  [
+   "Input parameters",
+   "Parâmetros de entrada",
+   true
+  ],
+  [
+   "Results",
+   "Resultados",
+   true
+  ],
+  [
+   "A note for patients",
+   "Uma nota para pacientes",
+   false
+  ],
+  [
+   "Safety notice",
+   "Aviso de segurança",
+   true
+  ],
+  [
+   "References",
+   "Referências",
+   true,
+   "Brazilian academic usage (ABNT NBR 6023 'Referências')."
+  ],
+  [
+   "Statistical style",
+   "Estilo estatístico",
+   true
+  ],
+  [
+   "Testing route",
+   "Abordagem por teste",
+   true,
+   "the hypothesis-testing route ('FDA-style'). DOUBT: review."
+  ],
+  [
+   "Estimation route",
+   "Abordagem por estimação",
+   true,
+   "the confidence-interval route ('CAP-style')."
+  ],
+  [
+   "CAP-style",
+   "estilo CAP",
+   true,
+   "never a bare 'CAP' for the style."
+  ],
+  [
+   "FDA-style",
+   "estilo FDA",
+   true,
+   "never a bare 'FDA' for the style."
+  ],
+  [
+   "Limited-sample scenario",
+   "Cenário de amostra limitada",
+   true
+  ],
+  [
+   "Available sample budget",
+   "Orçamento de amostra disponível",
+   true
+  ],
+  [
+   "Timing (initial, periodic, continuous)",
+   "Momento",
+   false,
+   "Momento: inicial, periódico, contínuo."
+  ],
+  [
+   "preset",
+   "predefinição",
+   true,
+   "Brazilian software usage (configuração predefinida). DOUBT: review."
+  ],
+  [
+   "glossary",
+   "glossário",
+   true
+  ],
+  [
+   "share link",
+   "link de compartilhamento",
+   true,
+   "[BR] compartilhar (PT partilhar)."
+  ],
+  [
+   "Readability mode",
+   "Modo de legibilidade",
+   true
+  ],
+  [
+   "guided tour",
+   "tour guiado",
+   false,
+   "Brazilian software usage ('tour guiado'; 'visita guiada' also seen)."
+  ],
+  [
+   "trade-off slider",
+   "controle deslizante de compensação",
+   false,
+   "[BR] 'controle deslizante' (slider)."
+  ],
+  [
+   "shortfall",
+   "déficit",
+   false
+  ],
+  [
+   "card (a Results tile)",
+   "cartão",
+   false
+  ],
+  [
+   "diagnostic unit",
+   "unidade diagnóstica",
+   true
+  ],
+  [
+   "validation",
+   "validação",
+   true,
+   "ANVISA (RDC 657/2022, RDC 166/2017 'validação de métodos'); ISO 9000 in Portuguese (ABNT NBR ISO 9000: 'validação', 'verificação')."
+  ],
+  [
+   "verification",
+   "verificação",
+   true,
+   "ABNT NBR ISO 9000 and ISO 15189 in Portuguese ('verificação' of a laboratory's examination procedure)."
+  ],
+  [
+   "monitoring",
+   "monitoramento",
+   true,
+   "[BR] monitoramento (PT monitorização); ANVISA 'monitoramento pós-mercado'."
+  ],
+  [
+   "ongoing performance monitoring",
+   "monitoramento contínuo do desempenho",
+   false
+  ],
+  [
+   "drift",
+   "deriva",
+   true,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015): 'drift = deriva'; 'deriva de desempenho' (performance drift)."
+  ],
+  [
+   "control chart",
+   "gráfico de controle",
+   true,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015): 'control chart = gráfico/carta de controlo [PT]/de controle [BR]'."
+  ],
+  [
+   "average run length",
+   "comprimento médio da série (ARL)",
+   false,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015): 'average run length (ARL) = comprimento médio da série'; Brazilian quality-control books also write 'número médio de amostras até o sinal (NMA)'. DOUBT: review."
+  ],
+  [
+   "false alarm",
+   "alarme falso",
+   false
+  ],
+  [
+   "deployment",
+   "implantação",
+   false,
+   "[BR] implantação (of the AI in routine use)."
+  ],
+  [
+   "throughput",
+   "volume de casos",
+   false
+  ],
+  [
+   "re-test",
+   "reteste",
+   false
+  ],
+  [
+   "training",
+   "treinamento",
+   true,
+   "[BR] treinamento (PT treino) of a model."
+  ],
+  [
+   "training set",
+   "conjunto de treinamento",
+   true
+  ],
+  [
+   "fine-tuning",
+   "ajuste fino",
+   true,
+   "Brazilian ML usage."
+  ],
+  [
+   "pretraining",
+   "pré-treinamento",
+   true
+  ],
+  [
+   "pre-trained model",
+   "modelo pré-treinado",
+   true
+  ],
+  [
+   "foundation model",
+   "modelo de fundação",
+   false,
+   "Brazilian ML usage ('modelos de fundação'); 'foundation model' is also kept. DOUBT: review."
+  ],
+  [
+   "transfer learning",
+   "aprendizado por transferência",
+   true,
+   "[BR] aprendizado (PT aprendizagem)."
+  ],
+  [
+   "machine learning",
+   "aprendizado de máquina",
+   true,
+   "DeCS (BIREME/OPAS/OMS, the Portuguese MeSH) 'Aprendizado de Máquina' (MeSH D000069550, DeCS 56143); SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015) gives the European 'aprendizagem automática'."
+  ],
+  [
+   "deep learning",
+   "aprendizado profundo",
+   true,
+   "DeCS (BIREME/OPAS/OMS, the Portuguese MeSH) 'Aprendizagem Profunda' (MeSH D000077321, DeCS 57608); Brazilian computing usage 'aprendizado profundo', chosen for consistency with 'aprendizado de máquina'. DOUBT: review."
+  ],
+  [
+   "learning curve",
+   "curva de aprendizado",
+   true
+  ],
+  [
+   "data augmentation",
+   "aumento de dados",
+   false,
+   "Brazilian ML usage ('aumento de dados (data augmentation)')."
+  ],
+  [
+   "artificial intelligence (AI)",
+   "inteligência artificial (IA)",
+   true,
+   "DeCS (BIREME/OPAS/OMS, the Portuguese MeSH) 'Inteligência Artificial'; ANVISA; PL 2338/2023 ('sistema de inteligência artificial'). AI = IA everywhere."
+  ],
+  [
+   "Autonomous (mode)",
+   "Autônomo",
+   false,
+   "[BR] autônomo (PT autónomo)."
+  ],
+  [
+   "Assistive (mode)",
+   "Assistivo",
+   false,
+   "'IA assistiva'. DOUBT: review."
+  ],
+  [
+   "Hybrid (mode)",
+   "Híbrido",
+   false
+  ],
+  [
+   "concurrent read",
+   "leitura concomitante",
+   false
+  ],
+  [
+   "reader study",
+   "estudo de leitores",
+   true,
+   "Brazilian radiology usage ('estudo com múltiplos leitores e múltiplos casos (MRMC)'; Portuguese summaries also write 'estudo multileitor/multicaso'). DOUBT: review."
+  ],
+  [
+   "reader",
+   "leitor",
+   false,
+   "the pathologist who reads the cases."
+  ],
+  [
+   "aided / unaided reading",
+   "leitura com / sem auxílio da IA",
+   false
+  ],
+  [
+   "random readers / fixed readers",
+   "leitores aleatórios / leitores fixos",
+   false,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015) ('efeitos aleatórios', 'efeitos fixos')."
+  ],
+  [
+   "fully crossed design",
+   "delineamento totalmente cruzado",
+   false,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015) ('fatores cruzados')."
+  ],
+  [
+   "split-plot design",
+   "delineamento em parcelas subdivididas",
+   false,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015) ('split plot design = delineamento ... em parcelas subdivididas'); 'split-plot' may follow in parentheses."
+  ],
+  [
+   "nested",
+   "aninhado",
+   false,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015) gives 'encaixado'; Brazilian mixed-models texts write 'aninhado' (hierárquico)."
+  ],
+  [
+   "selective prediction",
+   "predição seletiva",
+   true,
+   "Brazilian ML usage ('predição' in statistics and ML)."
+  ],
+  [
+   "coverage",
+   "cobertura",
+   false,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015)."
+  ],
+  [
+   "conformal prediction",
+   "predição conformal",
+   true,
+   "Brazilian ML usage ('predição conformal'). DOUBT: review."
+  ],
+  [
+   "pathology (the specialty)",
+   "patologia",
+   false,
+   "Sociedade Brasileira de Patologia; 'anatomia patológica' where the English names the specialty formally."
+  ],
+  [
+   "digital pathology",
+   "patologia digital",
+   true,
+   "Sociedade Brasileira de Patologia; UFMG dissertation on digital pathology (2021)."
+  ],
+  [
+   "pathologist",
+   "patologista",
+   true,
+   "DeCS 'Patologistas'; Sociedade Brasileira de Patologia."
+  ],
+  [
+   "part (specimen)",
+   "parte",
+   false,
+   "a uniquely identified portion of a surgical case in its own container (A, B, C), the page defines it; Brazilian reports say 'frasco' or 'material'. DOUBT: review."
+  ],
+  [
+   "tissue block",
+   "bloco de tecido",
+   false,
+   "'bloco de parafina' in routine histology."
+  ],
+  [
+   "slide",
+   "lâmina",
+   false,
+   "lâmina histológica."
+  ],
+  [
+   "whole-slide image",
+   "imagem de lâmina inteira",
+   true,
+   "Brazilian digital-pathology texts ('imagens de lâmina inteira (WSI)', microscopia virtual); keep the abbreviation WSI."
+  ],
+  [
+   "tile",
+   "tile",
+   false,
+   "Brazilian computational-pathology theses keep 'tile' and 'patch' ('extração de patches'). DOUBT: review."
+  ],
+  [
+   "patch",
+   "patch",
+   false,
+   "as above."
+  ],
+  [
+   "calibration",
+   "calibração",
+   true,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015); DeCS (BIREME/OPAS/OMS, the Portuguese MeSH) 'Calibração' (MeSH D002138, DeCS 2171)."
+  ],
+  [
+   "calibration slope",
+   "inclinação de calibração",
+   true,
+   "Portuguese prediction-model literature ('inclinação da calibração')."
+  ],
+  [
+   "calibration-in-the-large",
+   "calibração geral",
+   false,
+   "'calibration-in-the-large' may follow in parentheses. DOUBT: review."
+  ],
+  [
+   "C-statistic",
+   "estatística C",
+   true
+  ],
+  [
+   "net benefit",
+   "benefício líquido",
+   true,
+   "decision-curve analysis in Portuguese ('benefício líquido')."
+  ],
+  [
+   "time-to-event",
+   "tempo até o evento",
+   true,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015) ('análise de sobrevivência'); Brazilian usage 'tempo até o evento'."
+  ],
+  [
+   "censoring",
+   "censura",
+   true,
+   "SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015)."
+  ],
+  [
+   "horizon",
+   "horizonte temporal",
+   false
+  ],
+  [
+   "events per variable",
+   "eventos por variável",
+   true
+  ],
+  [
+   "event / non-event",
+   "evento / não evento",
+   false
+  ],
+  [
+   "observed/expected ratio",
+   "razão observado/esperado",
+   false
+  ],
+  [
+   "hazard ratio",
+   "hazard ratio",
+   false,
+   "Brazilian journals keep 'hazard ratio (HR)' (SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015): 'hazard = risco', but 'razão de riscos' is read as a risk ratio)."
+  ],
+  [
+   "net reclassification improvement",
+   "índice de reclassificação líquida",
+   false,
+   "Brazilian cardiology usage ('índice de reclassificação líquida (NRI)')."
+  ],
+  [
+   "manual (user manual)",
+   "manual",
+   false,
+   "'Manual do usuário' [BR]."
+  ],
+  [
+   "What it is. (glossary heading)",
+   "O que é.",
+   false
+  ],
+  [
+   "Read more: (glossary heading)",
+   "Saiba mais:",
+   false
+  ],
+  [
+   "Why the default works. (glossary heading)",
+   "Por que o valor padrão funciona.",
+   false
+  ],
+  [
+   "Why it must be included. (glossary heading)",
+   "Por que deve ser incluído.",
+   false
+  ],
+  [
+   "Where it applies. (glossary heading)",
+   "Onde se aplica.",
+   false
+  ],
+  [
+   "Why it matters. (glossary heading)",
+   "Por que é importante.",
+   false
+  ],
+  [
+   "How it is used. (glossary heading)",
+   "Como é usado.",
+   false
+  ],
+  [
+   "How to pick a value. (glossary heading)",
+   "Como escolher um valor.",
+   false
+  ],
+  [
+   "Plain-language analogy. (glossary heading)",
+   "Analogia em linguagem simples.",
+   false
+  ],
+  [
+   "Plain-English explanation. (glossary heading)",
+   "Explicação em linguagem simples.",
+   false
+  ],
+  [
+   "Bottom line:",
+   "Em resumo:",
+   false
+  ]
+ ],
+ "style": [
+  "Brazilian Portuguese (pt-BR), the formal-neutral register of Brazilian medical and regulatory texts (ANVISA, CONITEC, SciELO journals). Address the reader as 'você' sparingly and prefer impersonal constructions ('é possível', 'deve-se', 'recomenda-se', the passive with 'se'); never 'tu' or 'vós'. Buttons and commands use the infinitive ('Baixar', 'Redefinir', 'Calcular', 'Copiar link'); instructions in running text use the imperative of 'você' ('Insira o valor', 'Selecione', 'Consulte'); labels, titles and options are noun phrases ('Delineamento do estudo', 'Coorte total').",
+  "Brazilian spelling and vocabulary after the 2009 Orthographic Agreement (VOLP of the Academia Brasileira de Letras): 'treinamento', 'monitoramento', 'planejamento', 'compartilhar', 'arquivo', 'tela', 'usuário', 'registro', 'aprendizado', 'controle', 'econômico', 'autônomo'; never the European forms ('treino', 'monitorização', 'planeamento', 'partilhar', 'ficheiro', 'ecrã', 'utilizador', 'registo', 'aprendizagem automática', 'controlo').",
+  "Keep the tone and reading level of the English: plain, direct sentences, no more formal or complex than the source; keep the order of ideas; do not turn verbs into long nominal chains.",
+  "The 'Sample-size justification and methods' paragraph and other text written for a protocol or paper use the impersonal written style of Brazilian papers ('O tamanho da amostra foi calculado ...', 'foi utilizado', 'considerou-se'), never 'você' or 'nós' where the English has none.",
+  "Numbers stay exactly as in the English: decimal point and comma grouping (0.95, 1,775, 0.0001), and the percent sign attached (95%, 5%). Never write 0,95, 1.775, 1 775 or 95 %: a later pass formats grouped numbers, the page's fields read this format, and a validator rejects any change. Write 'pontos percentuais' for 'percentage points'.",
+  "Sentence case for titles, labels and options (only the first word and proper nouns capitalized: 'Delineamento do estudo', 'Cenário de amostra limitada'); keep accents on capitals.",
+  "Quotation marks in prose are the Brazilian curved double quotes “ ” (U+201C, U+201D), single ‘ ’ inside them; keep straight quotes only where they delimit code, a regular expression, an attribute value or a URL. The apostrophe is the straight ' as in the source.",
+  "No em-dash (travessão) and no spaced en-dash as sentence punctuation; use a comma, colon, semicolon, parentheses or a new sentence. Keep a dash only where the English has one in a name or a range.",
+  "Never write 'garantir', 'garante' or 'garantia' for a statistical result or a property of the study; avoid hedge words ('supostamente', 'presumivelmente', 'supõe-se', 'pressupõe-se'): write 'previsto', 'esperado', 'planejado' or 'modelado como'.",
+  "Statistical style names never imply endorsement: 'estilo FDA', 'estilo CAP', never a bare 'FDA' or 'CAP' for the style.",
+  "AI is 'IA' (inteligência artificial) everywhere, also 'modelo de IA', 'IA autônoma'; names of AI assistants stay as they are. A confidence interval is 'intervalo de confiança' in prose and 'IC 95%' only as the compact label of a number ('IC 95%: 0.91 a 0.97').",
+  "Keep English abbreviations used as symbols or names exactly (PPV, NPV, IVD, SaMD, IHC, ER, PR, HER2, NSCLC, WSI, AUROC, MRMC); where the English spells a term out, use the Portuguese term (valor preditivo positivo, receptor de estrogênio, dispositivo para diagnóstico in vitro, software como dispositivo médico). 'IVD' and 'SaMD' may be followed at first use by 'diagnóstico in vitro' and 'software como dispositivo médico' (ANVISA RDC 830/2023 and RDC 657/2022).",
+  "People: use the masculine generic plural as Brazilian medical texts do ('os pacientes', 'os patologistas', 'os leitores'); never 'x', '@' or 'e' gender markers.",
+  "Where the program inserts a word through ⟦n⟧ (a class, label, stratum or bin name, or a unit noun), prefer wording that needs no article, gender or number agreement with it (for example 'classe ⟦0⟧', 'para ⟦0⟧:' or a colon); never contract a preposition with an inserted word ('de ⟦0⟧', not 'do ⟦0⟧' unless the noun is fixed).",
+  "A 'bin' is a range of a continuous output's values: 'faixa' (faixa de valores), never 'classe', which is a diagnostic class. A 'label' of a multi-label output is a 'rótulo'.",
+  "Plural messages: Portuguese has the categories one (0 and 1: '⟦0⟧ caso'), many (whole millions such as 1 000 000, written with 'de' before the noun: '⟦0⟧ de casos', as in '1 milhão de casos') and other ('⟦0⟧ casos'); the many form is the other form with 'de' and nothing else changed.",
+  "Bibliographic references in reference lists (authors, titles, journal names such as Stat Med.) stay exactly as in the source.",
+  "In prose, write 'e' for an English '&' or '&amp;'; keep '&' in author citations and names (Rogan & Gladen 1978)."
+ ],
+ "sources": [
+  {
+   "title": "Paulino CD, Pestana D, Branco J, Singer J, Barroso L, Bussab W. Glossário Inglês-Português de Estatística. 3a ed. Sociedade Portuguesa de Estatística e Associação Brasileira de Estatística; 2015 (Comissão Especializada de Nomenclatura Estatística; CC BY-NC-ND 3.0)",
+   "url": "https://www.heliton.ufpa.br/arquivos/glossario_SPEABE.pdf",
+   "settled": "Read in full text (pdftotext): power = potência [PT]/poder [BR]; sample size = tamanho da amostra; significance level = nível de significância; one-sided/two-sided test = teste unilateral/bilateral; half-width = semiamplitude; design effect (deff) = efeito do delineamento/planejamento; intraclass correlation = correlação intraclasse; stratum = estrato; mean square = quadrado médio; score test = teste de escores [BR]; non-central = não-central; censoring = censura; control chart = gráfico de controle [BR]; ARL = comprimento médio da série; drift = deriva; dropout = desistência/abandono; coverage = cobertura; multiplicity = multiplicidade; step-down procedure = procedimento descendente; interrater agreement = concordância entre avaliadores; PPV/NPV = valor preditivo positivo/negativo; mean absolute error = erro absoluto médio; accuracy = exatidão; acurácia; gold standard = padrão áureo (Brazilian medicine: padrão-ouro); split plot design = delineamento em parcelas subdivididas."
+  },
+  {
+   "title": "DeCS/MeSH, Descritores em Ciências da Saúde (BIREME/OPAS/OMS)",
+   "url": "https://decs.bvsalud.org/",
+   "settled": "Portuguese descriptors read on the DeCS pages: Tamanho da Amostra (D018401, DeCS 32037), Sensibilidade e Especificidade (D012680, DeCS 29310), Intervalos de Confiança (D016001, DeCS 24584), Variações Dependentes do Observador (D015588, DeCS 24807), Aprendizado de Máquina (D000069550, DeCS 56143), Aprendizagem Profunda (D000077321, DeCS 57608), Calibração (D002138, DeCS 2171), Curva ROC (DeCS 28614)."
+  },
+  {
+   "title": "Miot HA. Tamanho da amostra em estudos clínicos e experimentais. J Vasc Bras. 2011;10(4):275-278. doi:10.1590/S1677-54492011000400001",
+   "url": "https://www.scielo.br/j/jvb/a/Dxg84WBMPnNrVcpKMXyVfHd/",
+   "settled": "tamanho amostral, nível de significância, intervalos de confiança, testes de equivalência, de não-inferioridade e de concordância, desvio padrão populacional, prevalência, 'pacientes perdidos (drop outs)', '5% (bilateralmente)', conglomerados."
+  },
+  {
+   "title": "Miot HA. Análise de concordância em estudos clínicos e experimentais. J Vasc Bras. 2016;15(2):89-92. doi:10.1590/1677-5449.004216",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5829700/",
+   "settled": "concordância, kappa, kappa ponderado (pesos quadráticos), coeficiente de correlação intraclasse, Bland-Altman."
+  },
+  {
+   "title": "Hirakata VN, Camey SA. Análise de concordância entre métodos de Bland-Altman. Rev HCPA. 2009;29(3):261-268",
+   "url": "https://seer.ufrgs.br/hcpa/article/view/11727",
+   "settled": "limites de concordância (Bland-Altman) and their confidence intervals."
+  },
+  {
+   "title": "ANVISA. Resolução RDC nº 830, de 6 de dezembro de 2023 (dispositivos médicos para diagnóstico in vitro) and its Perguntas e Respostas",
+   "url": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/produtos-para-a-saude/manuais/perguntas-respostas-rdc-830-de-2023",
+   "settled": "estudos de desempenho (sensibilidade, especificidade, repetibilidade, reprodutibilidade); 'especificidade clínica ou diagnóstica'; dispositivo médico para diagnóstico in vitro; software as a medical device for IVD is under RDC 657/2022."
+  },
+  {
+   "title": "ANVISA. Resolução RDC nº 657, de 24 de março de 2022 (Software como Dispositivo Médico, SaMD) and Perguntas e Respostas",
+   "url": "https://antigo.anvisa.gov.br/documents/10181/5141677/RDC_657_2022_COMP.pdf/d2da154d-bd76-40ba-87ee-3d9baadb5dd3",
+   "settled": "software como dispositivo médico (SaMD), validação, inteligência artificial; the form 'SaMD' kept."
+  },
+  {
+   "title": "Sousa MH, Silva NN. Estimativas obtidas de um levantamento complexo. Rev Saúde Pública. 2003;37(5):662-670",
+   "url": "https://scielosp.org/pdf/rsp/2003.v37n5/662-670/pt",
+   "settled": "efeito do delineamento (deff), intervalos de confiança, plano amostral por conglomerados in Brazilian survey usage."
+  },
+  {
+   "title": "Universidade Federal de Minas Gerais. Dissertação de mestrado sobre patologia digital (repositório UFMG, 2021)",
+   "url": "https://repositorio.ufmg.br/bitstream/1843/44035/7/Disserta%c3%a7%c3%a3o%20patologia%20digital.pdf",
+   "settled": "patologia digital, lâminas histológicas, digitalização de lâminas, imagens de lâmina inteira (WSI)."
+  },
+  {
+   "title": "Academia Brasileira de Letras. Vocabulário Ortográfico da Língua Portuguesa (VOLP) and the 2009 Orthographic Agreement",
+   "url": "https://www.academia.org.br/nossa-lingua/busca-no-vocabulario",
+   "settled": "Brazilian spellings: não inferioridade, não central, multirrótulo, pré-treinamento, autônomo, monitoramento."
+  }
+ ],
+ "resources": {
+  "offer": "Esta página também está disponível em português.",
+  "go": "Ver em português",
+  "no": "Não, obrigado",
+  "pctUnitWords": [
+   "ponto percentual",
+   "pontos percentuais"
+  ],
+  "labels": {
+   "95% UI": "II 95%",
+   "95% CI": "IC 95%"
+  },
+  "numberFormat": "point-space",
+  "numberInput": "parser",
+  "numberFormatNote": "D4 (owner, 2026-12-20; #790 and the 93.40 re-release brief): Portuguese prints a decimal point and a narrow no-break space between groups of three (0.95, 1 775), as es, fr, it, de, ru, uk; the SI brochure and INMETRO's Portuguese SI text accept the space as the group separator, so no Brazilian reader takes 1 775 for a decimal; the number fields read 0,95 and 0.95 (the field reader)."
+ },
+ "expert_flags": [
+  "assurance (probability of success) = assurance: Bayesian design term (O'Hagan and Stevens 2001) with no settled Portuguese form; 'probabilidade de sucesso' is its meaning, but the page also shows a separate 'joint probability of success' (probabilidade conjunta de sucesso), so the term is kept and explained in the glossary. Never 'garantia' (the style rule). DOUBT: review.",
+  "claim (performance claim) = alegação: a performance claim the study tests ('alegação de desempenho'); ANVISA writes 'desempenho declarado' for a manufacturer's stated performance. DOUBT: review.",
+  "balanced accuracy = acurácia balanceada: Brazilian machine-learning usage; SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015): 'accuracy = exatidão; acurácia', 'bootstrap balanceado [BR]'. DOUBT: review.",
+  "imperfect reference = referência imperfeita: 'padrão de referência imperfeito' in Brazilian diagnostic-accuracy texts. DOUBT: review.",
+  "enriched sampling = amostragem enriquecida: DOUBT: review.",
+  "floor (minimum count) = piso: a user-selected minimum count ('piso CLSI EP12 de 50/50/100'); 'piso' is the usual Brazilian word for a lower bound set by a rule. DOUBT: review.",
+  "Testing route = Abordagem por teste: the hypothesis-testing route ('FDA-style'). DOUBT: review.",
+  "preset = predefinição: Brazilian software usage (configuração predefinida). DOUBT: review.",
+  "average run length = comprimento médio da série (ARL): SPE/ABE Glossário Inglês-Português de Estatística (3a ed., 2015): 'average run length (ARL) = comprimento médio da série'; Brazilian quality-control books also write 'número médio de amostras até o sinal (NMA)'. DOUBT: review.",
+  "foundation model = modelo de fundação: Brazilian ML usage ('modelos de fundação'); 'foundation model' is also kept. DOUBT: review.",
+  "deep learning = aprendizado profundo: DeCS (BIREME/OPAS/OMS, the Portuguese MeSH) 'Aprendizagem Profunda' (MeSH D000077321, DeCS 57608); Brazilian computing usage 'aprendizado profundo', chosen for consistency with 'aprendizado de máquina'. DOUBT: review.",
+  "Assistive (mode) = Assistivo: 'IA assistiva'. DOUBT: review.",
+  "reader study = estudo de leitores: Brazilian radiology usage ('estudo com múltiplos leitores e múltiplos casos (MRMC)'; Portuguese summaries also write 'estudo multileitor/multicaso'). DOUBT: review.",
+  "conformal prediction = predição conformal: Brazilian ML usage ('predição conformal'). DOUBT: review.",
+  "part (specimen) = parte: a uniquely identified portion of a surgical case in its own container (A, B, C), the page defines it; Brazilian reports say 'frasco' or 'material'. DOUBT: review.",
+  "tile = tile: Brazilian computational-pathology theses keep 'tile' and 'patch' ('extração de patches'). DOUBT: review.",
+  "calibration-in-the-large = calibração geral: 'calibration-in-the-large' may follow in parentheses. DOUBT: review."
+ ]
+}

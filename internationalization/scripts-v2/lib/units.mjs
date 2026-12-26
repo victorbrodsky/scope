@@ -39,7 +39,13 @@ export const CONTEXT_TEXTS = new Map(Object.entries({
   _i18n_perUnit: [' per ⟦0⟧'],                     // " per class"
   _i18n_inRow: [' in ⟦0⟧'],                        // " in Class A": the row a value belongs to
   _i18n_floorOf: [' of ⟦0⟧'],                      // "the total-cohort floor of 60 evaluable cases"
-  _i18n_assurance: ['assurance ⟦0⟧'],              // a formula note: the assurance a count achieves
+  _i18n_assurance: ['assurance ⟦0⟧'],
+  _i18n_alpha2: ['two-sided α = ⟦0⟧'],                // #798 (fix-798f): the reader-study level phrase of the methods
+  _i18n_ie: ['⟦0⟧, i.e. ⟦1⟧'],                         // #798 (fix-798f): the level phrase and its one-sided reading              // a formula note: the assurance a count achieves
+  // #798 item 4: the drift check's probability of c or more misses, whole formula texts (each a unit: "misses" alone is one word)
+  // #798 (coordinator, Korean N8): the reader design and the read-count status beside a reads total ("N_reads_total = 5,364 (fully-crossed)")
+  _i18n_readsDesign: ['fully-crossed', 'split-plot', 'reader-nested', 'case-nested-reader', 'case-nested-test', 'unavailable'],
+  _i18n_missP: ['P(misses ≥ c | p0 = 1 − Se) ≤ α_eff', 'P(misses ≥ c | p0 = 1 − Sp) ≤ α_eff', 'P(misses ≥ c | 1 − Se + Δ_drift) ≥ 1 − β', 'P(misses ≥ c | 1 − Sp + Δ_drift) ≥ 1 − β', 'P(misses ≥ c | 1 − Se = ⟦0⟧) ≤ α_eff = ⟦1⟧', '(c = ⟦0⟧, false alarm = ⟦1⟧, detection = ⟦2⟧)'],
   _i18n_floorRowWord: ['class', 'label', 'ordinal-level', 'segment', 'stratum'],   // the row word of the floor-field labels
   // #767: the label after the last "≈ ⌈n⌉" of a chain that ends at the Total Cohort card; its writers and the #350 rewrite that finds it
   // call the same helper, so the translation of each label is one text (keep its leading space as the language needs it)
@@ -92,6 +98,8 @@ export const PROP_TEXT_CONTEXTS = new Map(Object.entries({
   _I18N_THIS_ROW_POSS: ['CLASS', 'LABEL', 'BIN', 'ORDINAL', 'STRATUM'],
   _I18N_RS_ACH_ROW: ['CLASS', 'LABEL', 'BIN', 'ORDINAL', 'STRATUM'],
   _I18N_THIS_ROWFORM_POSS: ['CLASS', 'LABEL', 'BIN', 'ORDINAL', 'STRATUM'],
+  // #798 (agent A, found on the pseudo page): the Limited-sample badge "✕ Underpowered" is a single word the word heuristic keeps English
+  _V9300_PILLS: ['bad', 'warn'],
 }).map(([v, keys]) => [v, new Set(keys)]));
 // Words a person reads that the code parses back, so they stay English wherever they are written as a word of their own: "unbounded",
 // the upper limit of an interval ("95% UI: 578 – unbounded"), read by the Download's interval parser and the typed records of #749.
@@ -298,7 +306,8 @@ const UI_FUNCS = /^(_setText|_setHtml|setText|setHtml|_scopeModal|_showToast|sho
 // "S.C.O.P.E. (SCOPE): AI Sample-Size Calculator", "Min. detectable drift (MCC)"), an equation ("interval = 3,940 parts"), a label colon
 // ("Split: N_pos"), a parenthesis opened after a space ("reader cases (incl. dropout)"). A selector token that only code writes (an id,
 // an attribute selector, an attribute value) keeps the string code even then.
-const NOT_SELECTOR = /\p{L}\.(?:\s|$)|\s=\s|:\s|\s\(|\[[^\]=]*\s[^\]=]*\]/u;   // ... or words in brackets ("[n_TN binds]")
+// scope-fix:selector-sentences-803: a selector never ends in a full stop ("Enter a value from 1 to 1,000,000." is a sentence)
+const NOT_SELECTOR = /\p{L}\.(?:\s|$)|\.$|\s=\s|:\s|\s\(|\[[^\]=]*\s[^\]=]*\]/u;   // ... or words in brackets ("[n_TN binds]")
 const SURE_SELECTOR = /#[A-Za-z_-]|\[[\w-]+(?:[~|^$*]?=|\])|\w=["']/;
 function looksLikeCode(s) {
   const t = s.trim();

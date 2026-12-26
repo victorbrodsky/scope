@@ -9,7 +9,12 @@
   "zh": "machine",
   "de": "machine",
   "uk": "machine",
-  "ru": "machine"
+  "ru": "machine",
+  "pt": "machine",
+  "hi": "machine",
+  "yue": "machine",
+  "ko": "machine",
+  "ar": "machine"
  },
  "en": {
   "title": "S.C.O.P.E. calculator",
@@ -140,5 +145,70 @@
   "linkLabel": "Ссылка на план (выделите и скопируйте её)",
   "frameTitle": "Калькулятор объёма выборки S.C.O.P.E.",
   "total": "Итого {total}"
+ },
+ "pt": {
+  "title": "Calculadora S.C.O.P.E.",
+  "fullScreen": "Tela cheia",
+  "exitFullScreen": "Sair da tela cheia",
+  "openTab": "Abrir em uma nova aba",
+  "loading": "Carregando a calculadora… Se ela não aparecer, {link}.",
+  "loadingLink": "abra-a em uma nova aba",
+  "fallback": "Não é possível exibir a calculadora dentro deste chat. Abra-a no seu navegador: o link contém o plano inteiro, de modo que a página abre com o mesmo delineamento do estudo, as mesmas entradas e os mesmos resultados.",
+  "openCalculator": "Abrir a calculadora",
+  "linkLabel": "Link do plano (selecione e copie)",
+  "frameTitle": "Calculadora de tamanho da amostra S.C.O.P.E.",
+  "total": "Total {total}"
+ },
+ "hi": {
+  "title": "S.C.O.P.E. कैलकुलेटर",
+  "fullScreen": "पूर्ण स्क्रीन",
+  "exitFullScreen": "पूर्ण स्क्रीन से बाहर निकलें",
+  "openTab": "नए टैब में खोलें",
+  "loading": "कैलकुलेटर लोड हो रहा है… यदि यह दिखाई न दे, तो {link}।",
+  "loadingLink": "इसे नए टैब में खोलें",
+  "fallback": "कैलकुलेटर इस चैट के भीतर नहीं दिखाया जा सकता। इसे अपने ब्राउज़र में खोलें: लिंक में पूरी योजना है, इसलिए पृष्ठ उसी डिज़ाइन, इनपुट और परिणामों के साथ खुलता है।",
+  "openCalculator": "कैलकुलेटर खोलें",
+  "linkLabel": "योजना का लिंक (इसे चुनकर कॉपी करें)",
+  "frameTitle": "S.C.O.P.E. प्रतिदर्श आकार कैलकुलेटर",
+  "total": "कुल कोहोर्ट {total}"
+ },
+ "yue": {
+  "title": "S.C.O.P.E.計算機",
+  "fullScreen": "全屏",
+  "exitFullScreen": "退出全屏",
+  "openTab": "在新分頁中開啟",
+  "loading": "正在載入計算機……如未顯示，請{link}。",
+  "loadingLink": "在新分頁中開啟",
+  "fallback": "此對話中無法顯示計算機。請在瀏覽器中開啟：連結包含完整方案，頁面會以相同的研究設計、輸入和結果開啟。",
+  "openCalculator": "開啟計算機",
+  "linkLabel": "方案連結（請選取並複製）",
+  "frameTitle": "S.C.O.P.E.樣本量計算機",
+  "total": "總隊列 {total}"
+ },
+ "ko": {
+  "title": "S.C.O.P.E. 계산기",
+  "fullScreen": "전체 화면",
+  "exitFullScreen": "전체 화면 종료",
+  "openTab": "새 탭에서 열기",
+  "loading": "계산기를 불러오는 중입니다… 표시되지 않으면 {link}.",
+  "loadingLink": "새 탭에서 여십시오",
+  "fallback": "이 채팅에서는 계산기를 표시할 수 없습니다. 브라우저에서 여십시오. 링크에 계획 전체가 담겨 있으므로 같은 설계, 입력값, 결과로 페이지가 열립니다.",
+  "openCalculator": "계산기 열기",
+  "linkLabel": "계획 링크(선택하여 복사하십시오)",
+  "frameTitle": "S.C.O.P.E. 표본 크기 계산기",
+  "total": "합계 {total}"
+ },
+ "ar": {
+  "title": "حاسبة S.C.O.P.E.",
+  "fullScreen": "ملء الشاشة",
+  "exitFullScreen": "الخروج من ملء الشاشة",
+  "openTab": "فتح في علامة تبويب جديدة",
+  "loading": "جارٍ تحميل الحاسبة… إن لم تظهر، {link}.",
+  "loadingLink": "يُرجى فتحها في علامة تبويب جديدة",
+  "fallback": "لا يمكن عرض الحاسبة داخل هذه المحادثة. يُرجى فتحها في المتصفح: يحمل الرابط الخطة كاملة، فتُفتح الصفحة بتصميم الدراسة نفسه وقيم الإدخال نفسها والنتائج نفسها.",
+  "openCalculator": "فتح الحاسبة",
+  "linkLabel": "رابط الخطة (يُرجى تحديده ونسخه)",
+  "frameTitle": "حاسبة حجم العينة S.C.O.P.E.",
+  "total": "الإجمالي {total}"
  }
 }

@@ -251,8 +251,8 @@ export function bodyClient(KIND, makeUi) {
     for (var i = 0; i < prefs.length && !want; i++) {
       var p = String(prefs[i]).toLowerCase(), primary = p.split('-')[0];
       if (primary === 'nb' || primary === 'nn') primary = 'no';
-      if (primary === 'zh' && /-(hk|mo)\b/.test(p)) primary = 'yue';
-      else if (primary === 'zh' && /-(hant|tw)\b/.test(p)) continue;   // Traditional Mandarin: no version yet
+      if (primary === 'zh' && /-hans\b/.test(p)) primary = 'zh';   // Simplified characters (zh-Hans, zh-Hans-HK): the Simplified page
+      else if (primary === 'zh' && /-(hk|mo|hant|tw)\b/.test(p)) primary = 'yue';   // Traditional characters (Hong Kong, Macau, Taiwan): offered the Hong Kong page (hreflang zh-Hant), never a redirect
       list.forEach(function (l) { if (!want && l.code === primary) want = l; });   // the first preferred language that has a version (this page's own: nothing to suggest)
     }
     if (!want || want.code === cur.code) return;

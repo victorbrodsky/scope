@@ -1,0 +1,1685 @@
+{
+ "lang": "yue",
+ "status": "draft: built from the reviewed zh termbase (93.40) with Hong Kong decisions and Hong Kong sources (read 2026-12-23), for expert review",
+ "keep": [
+  "S.C.O.P.E.",
+  "SCOPE",
+  "Sample, Cadence, and Offset Parameter Estimator",
+  "FDA",
+  "CAP",
+  "CLSI",
+  "EP12",
+  "EP15",
+  "EP09",
+  "MCP",
+  "AI-assistant names",
+  "AUROC",
+  "AUPRC",
+  "MCC",
+  "F1",
+  "Se",
+  "Sp",
+  "PPV",
+  "NPV",
+  "BA",
+  "DEFF",
+  "ICC",
+  "MRMC",
+  "OR",
+  "EPV",
+  "ARL",
+  "CUSUM",
+  "EWMA",
+  "SPRT",
+  "WSI",
+  "TOST",
+  "Bonferroni",
+  "Holm",
+  "Benjamini-Hochberg (BH)",
+  "Benjamini-Yekutieli (BY)",
+  "Wilson",
+  "Clopper-Pearson",
+  "Bland-Altman",
+  "Obuchowski-Rockette",
+  "Hillis",
+  "author-year citations (Riley 2019, Lu 2016)",
+  "mathematical symbols and variable names (α, β, κ_w, n_TP, N, π_T)",
+  "R and Python code",
+  "AI",
+  "IVD",
+  "SaMD",
+  "CNN",
+  "IHC",
+  "H&E",
+  "ER",
+  "PR",
+  "HER2",
+  "Ki-67",
+  "PD-L1",
+  "EGFR",
+  "H-score",
+  "Gleason",
+  "ImageNet",
+  "ROC",
+  "C-index",
+  "tdAUC",
+  "IDI",
+  "NRI",
+  "O/E",
+  "IPW",
+  "FCR",
+  "FDR",
+  "FWER",
+  "PCCP",
+  "Web Worker",
+  "JSON",
+  "URL",
+  "units and their symbols (%, μm, mL)",
+  "Latin-letter abbreviations and eponyms stay in Latin letters inside Chinese text (Wilson法, Bonferroni校正, Cohen κ, Fisher z變換)",
+  "Boyd-Eng-Page"
+ ],
+ "terms": [
+  [
+   "sample size",
+   "樣本量",
+   true,
+   "EDB 數學科常用英漢辭彙 (2020-07-08), edb.gov.hk/attachment/tc/curriculum-development/kla/ma/res/Glossary20200708.pdf: sample size 樣本大小，樣本數，樣本量"
+  ],
+  [
+   "sample-size justification",
+   "樣本量依據",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "sample size calculation",
+   "樣本量估算",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "power",
+   "檢驗效能",
+   true,
+   "EDB writes 假設檢驗 / 單側檢驗 (檢驗, not Taiwan 檢定), so 檢驗效能 (CDE 2016) reads naturally in Hong Kong; DOUBT: 統計檢定力 / 檢定力 also seen"
+  ],
+  [
+   "significance level",
+   "顯著性水平",
+   true,
+   "EDB 數學科常用英漢辭彙 (2020-07-08), edb.gov.hk/attachment/tc/curriculum-development/kla/ma/res/Glossary20200708.pdf: level of significance 顯著（性）水平"
+  ],
+  [
+   "type I error",
+   "第一類錯誤",
+   true,
+   "EDB: 第一類誤差; medical statistics writes 錯誤 (誤差 is kept for measurement error); DOUBT"
+  ],
+  [
+   "type II error",
+   "第二類錯誤",
+   true,
+   "as type I error"
+  ],
+  [
+   "null hypothesis",
+   "原假設",
+   true,
+   "EDB 數學科常用英漢辭彙 (2020-07-08), edb.gov.hk/attachment/tc/curriculum-development/kla/ma/res/Glossary20200708.pdf: 原假設，虛（無）假設，零假設"
+  ],
+  [
+   "alternative hypothesis",
+   "備擇假設",
+   true,
+   "EDB 數學科常用英漢辭彙 (2020-07-08), edb.gov.hk/attachment/tc/curriculum-development/kla/ma/res/Glossary20200708.pdf"
+  ],
+  [
+   "one-sided",
+   "單側",
+   true,
+   "EDB 數學科常用英漢辭彙 (2020-07-08), edb.gov.hk/attachment/tc/curriculum-development/kla/ma/res/Glossary20200708.pdf: one-tailed test 單尾檢驗（法），單側檢驗（法）"
+  ],
+  [
+   "two-sided",
+   "雙側",
+   true,
+   "EDB 數學科常用英漢辭彙 (2020-07-08), edb.gov.hk/attachment/tc/curriculum-development/kla/ma/res/Glossary20200708.pdf"
+  ],
+  [
+   "critical value",
+   "臨界值",
+   true,
+   "EDB 數學科常用英漢辭彙 (2020-07-08), edb.gov.hk/attachment/tc/curriculum-development/kla/ma/res/Glossary20200708.pdf"
+  ],
+  [
+   "standard deviation",
+   "標準差",
+   true,
+   "EDB 數學科常用英漢辭彙 (2020-07-08), edb.gov.hk/attachment/tc/curriculum-development/kla/ma/res/Glossary20200708.pdf"
+  ],
+  [
+   "standard error",
+   "標準誤",
+   true,
+   "EDB 數學科常用英漢辭彙 (2020-07-08), edb.gov.hk/attachment/tc/curriculum-development/kla/ma/res/Glossary20200708.pdf: 標準誤（差）"
+  ],
+  [
+   "confidence interval",
+   "置信區間",
+   true,
+   "EDB 數學科常用英漢辭彙 (2020-07-08), edb.gov.hk/attachment/tc/curriculum-development/kla/ma/res/Glossary20200708.pdf: 置信區間，信賴區間 (Hong Kong 置信區間; Taiwan 信賴區間)"
+  ],
+  [
+   "confidence level",
+   "置信水平",
+   false,
+   "EDB 數學科常用英漢辭彙 (2020-07-08), edb.gov.hk/attachment/tc/curriculum-development/kla/ma/res/Glossary20200708.pdf"
+  ],
+  [
+   "lower confidence limit",
+   "置信下限",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "upper confidence limit",
+   "置信上限",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "uncertainty interval",
+   "不確定性區間",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "95% UI",
+   "95%UI",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "95% CI",
+   "95%CI",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "planning interval",
+   "規劃區間",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "half-width",
+   "半寬",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "closed form",
+   "閉式解",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "large-sample",
+   "大樣本",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "exact test",
+   "精確檢驗",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "score test",
+   "得分檢驗",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "mean square",
+   "均方",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "noncentral",
+   "非中心",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "degrees of freedom",
+   "自由度",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "non-inferiority",
+   "非劣效",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "non-inferiority margin",
+   "非劣效界值",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "margin",
+   "界值",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "superiority",
+   "優效",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "equivalence",
+   "等效",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "two one-sided tests",
+   "雙單側檢驗",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "primary endpoint",
+   "主要終點",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "co-primary endpoints",
+   "共同主要終點",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "claim (performance claim)",
+   "聲稱",
+   false,
+   "from zh (OpenCC s2hk): NMPA device usage (产品声称, 性能声称); a claim is a statement the study must support"
+  ],
+  [
+   "multiplicity",
+   "多重性",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "multiple testing",
+   "多重檢驗",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "Multiple-testing correction",
+   "多重檢驗校正",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "family-wise error rate",
+   "族錯誤率",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "false discovery rate",
+   "錯誤發現率",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "false coverage rate",
+   "錯誤覆蓋率",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "step-up / step-down procedure",
+   "逐步向上／逐步向下程序",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "prior distribution",
+   "先驗分佈",
+   true,
+   "EDB 數學科常用英漢辭彙 (2020-07-08), edb.gov.hk/attachment/tc/curriculum-development/kla/ma/res/Glossary20200708.pdf: 先驗概率; 分佈 as in 二項分佈"
+  ],
+  [
+   "Monte-Carlo",
+   "蒙地卡羅",
+   false,
+   "Hong Kong transliteration (蒙地卡羅); mainland 蒙特卡洛"
+  ],
+  [
+   "draw (Monte-Carlo)",
+   "抽取",
+   false,
+   "from zh (OpenCC s2hk): a Monte-Carlo draw; 抽样 is kept for sampling designs"
+  ],
+  [
+   "assurance",
+   "達成概率",
+   true,
+   "from zh (OpenCC s2hk): never 保证 (guarantee); the probability that the planned study meets its goal"
+  ],
+  [
+   "unattainable",
+   "無法達到",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "integrated power",
+   "積分檢驗效能",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "inverse probability weighting",
+   "逆概率加權",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "sensitivity",
+   "靈敏度",
+   true,
+   "CHP/DH, 快速抗原測試常見問題 (coronavirus.gov.hk/pdf/RapAgTest_FAQ_CHI.pdf): 靈敏度(sensitivity), 特異度(specificity), 陽性預測值, 患病率; never 敏感度 or 敏感性 (敏感性分析 = sensitivity analysis)"
+  ],
+  [
+   "specificity",
+   "特異度",
+   true,
+   "CHP/DH, 快速抗原測試常見問題 (coronavirus.gov.hk/pdf/RapAgTest_FAQ_CHI.pdf): 靈敏度(sensitivity), 特異度(specificity), 陽性預測值, 患病率; never 特異性"
+  ],
+  [
+   "positive predictive value",
+   "陽性預測值",
+   true,
+   "CHP/DH, 快速抗原測試常見問題 (coronavirus.gov.hk/pdf/RapAgTest_FAQ_CHI.pdf): 靈敏度(sensitivity), 特異度(specificity), 陽性預測值, 患病率"
+  ],
+  [
+   "negative predictive value",
+   "陰性預測值",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "diagnostic accuracy",
+   "診斷準確性",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "accuracy (the metric)",
+   "準確率",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "balanced accuracy",
+   "平衡準確率",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "precision (of an estimate)",
+   "精度",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "precision and recall (the metrics)",
+   "精確率和召回率",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "F1 score",
+   "F1分數",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "Matthews correlation coefficient",
+   "馬修斯相關係數",
+   true,
+   "EDB 數學科常用英漢辭彙 (2020-07-08), edb.gov.hk/attachment/tc/curriculum-development/kla/ma/res/Glossary20200708.pdf: 相關係數"
+  ],
+  [
+   "area under the ROC curve",
+   "ROC曲線下面積",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "area under the precision-recall curve",
+   "精確率-召回率曲線下面積",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "weighted kappa",
+   "加權κ係數",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "inter-observer agreement",
+   "觀察者間一致性",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "limits of agreement",
+   "一致性界限",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "mean absolute error",
+   "平均絕對誤差",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "signed error",
+   "有符號誤差",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "mean bias",
+   "平均偏倚",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "C-statistic",
+   "C統計量",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "concordance index (C-index)",
+   "C指數",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "time-dependent AUC",
+   "時間依賴AUC",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "reference standard",
+   "參考標準",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "imperfect reference",
+   "不完美參考標準",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "gold-standard reference",
+   "金標準",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "index test",
+   "待評估測試",
+   false,
+   "Hong Kong 測試 for a diagnostic test (CHP 快速抗原測試), 評估 for evaluation; DOUBT"
+  ],
+  [
+   "ground truth",
+   "真值",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "prevalence",
+   "患病率",
+   true,
+   "CHP/DH, 快速抗原測試常見問題 (coronavirus.gov.hk/pdf/RapAgTest_FAQ_CHI.pdf): 靈敏度(sensitivity), 特異度(specificity), 陽性預測值, 患病率"
+  ],
+  [
+   "case mix",
+   "病例構成",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "enriched sampling",
+   "富集抽樣",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "natural sampling",
+   "自然抽樣",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "evaluable cases",
+   "可評估病例",
+   true,
+   "Hong Kong 評估 (assessment); mainland 可评价"
+  ],
+  [
+   "dropout",
+   "流失",
+   true,
+   "Hong Kong research usage (流失率) for cases lost before analysis; mainland trial jargon 脫落; DOUBT"
+  ],
+  [
+   "cohort",
+   "隊列",
+   true,
+   "HKU press release c_news_detail_19327 / 九七的兒女: 出生隊列研究 (hku.hk/press/c_news_detail_19327.html)"
+  ],
+  [
+   "Total cohort",
+   "總隊列",
+   true,
+   "HKU press release c_news_detail_19327 / 九七的兒女: 出生隊列研究 (hku.hk/press/c_news_detail_19327.html)"
+  ],
+  [
+   "per-class minimum",
+   "每類最小數量",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "collection target",
+   "收集目標",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "floor (minimum count)",
+   "最低要求",
+   false,
+   "from zh (OpenCC s2hk): a hard minimum count; 下限 stays for the lower limit of an interval"
+  ],
+  [
+   "binding (the requirement that sets the cohort)",
+   "起決定作用的",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "Required (count)",
+   "所需數量",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "shortfall",
+   "缺口",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "design effect",
+   "設計效應",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "intraclass correlation",
+   "組內相關係數",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "stratum (strata)",
+   "層",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "class",
+   "類別",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "label (multi-label)",
+   "標籤",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "bin (of a continuous measurement)",
+   "分段",
+   true,
+   "from zh (OpenCC s2hk): never 区间, which is kept for intervals; binned = 分段"
+  ],
+  [
+   "ordinal level",
+   "等級",
+   true,
+   "from zh (OpenCC s2hk): 水准 or 水平 stay for significance and confidence levels"
+  ],
+  [
+   "reader study",
+   "閱片研究",
+   true,
+   "DOUBT: 閱片 (reading slides or images) as in Chinese radiology and pathology; a Hong Kong pathologist to confirm"
+  ],
+  [
+   "reader",
+   "閱片者",
+   false,
+   "as reader study"
+  ],
+  [
+   "multi-reader multi-case",
+   "多閱片者多病例",
+   false,
+   "as reader study"
+  ],
+  [
+   "aided (reading with AI)",
+   "AI輔助",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "unaided (reading without AI)",
+   "無AI輔助",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "concurrent read",
+   "同步閱片",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "random readers",
+   "隨機閱片者",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "fixed readers",
+   "固定閱片者",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "fully crossed design",
+   "完全交叉設計",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "paired split-plot",
+   "配對裂區設計",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "case-nested within test",
+   "病例嵌套於檢測方式內",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "case-nested within reader",
+   "病例嵌套於閱片者內",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "figure of merit",
+   "性能指標",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "drift",
+   "漂移",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "monitoring",
+   "監測",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "ongoing performance monitoring",
+   "持續性能監測",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "control chart",
+   "控制圖",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "average run length",
+   "平均運行長度",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "false alarm",
+   "誤報",
+   false,
+   "Hong Kong usage (誤報); zh 误报警"
+  ],
+  [
+   "sequential probability ratio test",
+   "序貫概率比檢驗",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "deployment",
+   "部署",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "throughput",
+   "通量",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "validation",
+   "確認",
+   true,
+   "from zh (OpenCC s2hk): GB/T 19000-2016 3.8.13, NMPA software and AI guidance (验证与确认), CNAS-CL02: validation = 确认, verification = 验证; external validation = 外部确认"
+  ],
+  [
+   "verification",
+   "驗證",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "training",
+   "訓練",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "training set",
+   "訓練集",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "held-out",
+   "留出",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "fine-tuning",
+   "微調",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "pretraining",
+   "預訓練",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "machine learning",
+   "機器學習",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "deep learning",
+   "深度學習",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "convolutional neural network",
+   "卷積神經網絡",
+   true,
+   "Hong Kong 網絡"
+  ],
+  [
+   "foundation model",
+   "基礎模型",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "transfer learning",
+   "遷移學習",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "learning curve",
+   "學習曲線",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "data augmentation",
+   "數據擴增",
+   false,
+   "Hong Kong 數據 for data"
+  ],
+  [
+   "Autonomous",
+   "自主型",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "Assistive",
+   "輔助型",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "Hybrid",
+   "混合型",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "AI-only",
+   "僅AI",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "routed (to a pathologist)",
+   "分流",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "arm (of a Hybrid workflow or a trial)",
+   "組",
+   false,
+   "from zh (OpenCC s2hk): 自主型组 (the AI-only arm), 阅片者组 (the reader arm), 辅助型组; never 臂 or 分支"
+  ],
+  [
+   "error control (type I error)",
+   "錯誤控制",
+   false,
+   "from zh (OpenCC s2hk): 错误 for type I error and error rates; 误差 only for measurement error"
+  ],
+  [
+   "interval (between checks)",
+   "間隔",
+   false,
+   "from zh (OpenCC s2hk): the time between monitoring checks; 区间 stays for intervals"
+  ],
+  [
+   "selective prediction",
+   "選擇性預測",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "coverage (selective prediction)",
+   "覆蓋率",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "conformal prediction",
+   "保形預測",
+   true,
+   "DOUBT: no Hong Kong source; 共形預測 also seen"
+  ],
+  [
+   "part (specimen)",
+   "部位標本",
+   false,
+   "DOUBT (as zh): no settled Chinese count noun for the anatomic-pathology part"
+  ],
+  [
+   "specimen (clinical pathology)",
+   "標本",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "sample (laboratory portion)",
+   "樣品",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "aliquot",
+   "分裝樣品",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "tissue block",
+   "蠟塊",
+   false,
+   ""
+  ],
+  [
+   "whole-slide image",
+   "全切片影像",
+   true,
+   "PolyU TRUECAM research highlight (polyu.edu.hk, 2025): 全切片影像, 病理人工智能; Hong Kong 影像 for medical images"
+  ],
+  [
+   "glass slide",
+   "玻片",
+   false,
+   "TWGHs Kwong Wah Hospital digital pathology centre (tungwah.org.hk newsletter), HA Quality Times 54: 數碼病理, 組織玻片, 病理科醫生: 組織玻片"
+  ],
+  [
+   "slide",
+   "玻片",
+   false,
+   "TWGHs Kwong Wah Hospital digital pathology centre (tungwah.org.hk newsletter), HA Quality Times 54: 數碼病理, 組織玻片, 病理科醫生"
+  ],
+  [
+   "tile",
+   "圖塊",
+   false,
+   ""
+  ],
+  [
+   "patch",
+   "影像塊",
+   false,
+   "Hong Kong 影像 (image)"
+  ],
+  [
+   "object (a unit inside a part)",
+   "物體",
+   true,
+   "DOUBT: a structure counted inside a part (gland, nucleus); 對象 reads as a target person in Hong Kong"
+  ],
+  [
+   "pathologist",
+   "病理科醫生",
+   true,
+   "TWGHs Kwong Wah Hospital digital pathology centre (tungwah.org.hk newsletter), HA Quality Times 54: 數碼病理, 組織玻片, 病理科醫生; HA usage (解剖病理科醫生)"
+  ],
+  [
+   "pathology (the specialty)",
+   "病理學",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "digital pathology",
+   "數碼病理學",
+   false,
+   "TWGHs Kwong Wah Hospital digital pathology centre (tungwah.org.hk newsletter), HA Quality Times 54: 數碼病理, 組織玻片, 病理科醫生: Hong Kong 數碼 for digital"
+  ],
+  [
+   "computational pathology",
+   "計算病理學",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "immunohistochemistry",
+   "免疫組織化學",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "Software as a Medical Device",
+   "作為醫療器械的軟件",
+   true,
+   "DH Medical Devices Regulation Office (www.mdd.gov.hk): 醫療器械 replaces 醫療儀器 since 2025-01-21; IMDRF SaMD (TR-007 Software Medical Devices); zh 独立软件 is the NMPA term; DOUBT"
+  ],
+  [
+   "In Vitro Diagnostic",
+   "體外診斷",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "package insert",
+   "說明書",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "calibration",
+   "校準",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "calibration slope",
+   "校準斜率",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "calibration-in-the-large",
+   "總體校準",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "net benefit",
+   "淨獲益",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "time-to-event",
+   "事件發生時間",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "censoring",
+   "刪失",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "horizon (time-to-event)",
+   "預測時間點",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "events per variable",
+   "每變量事件數",
+   true,
+   "EDB 數學科常用英漢辭彙 (2020-07-08), edb.gov.hk/attachment/tc/curriculum-development/kla/ma/res/Glossary20200708.pdf: 變量"
+  ],
+  [
+   "hazard ratio",
+   "風險比",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "net reclassification improvement",
+   "淨重新分類改善",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "preset",
+   "預設方案",
+   true,
+   "DOUBT: Hong Kong interfaces use 預設 for default as well; the noun head (方案 against 值) keeps them apart"
+  ],
+  [
+   "value set",
+   "數值集",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "glossary",
+   "詞彙表",
+   true,
+   "Hong Kong 詞彙 (EDB 辭彙); mainland 术语表"
+  ],
+  [
+   "share link",
+   "分享連結",
+   true,
+   "Hong Kong 連結; mainland 链接"
+  ],
+  [
+   "Readability mode",
+   "易讀模式",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "guided tour",
+   "導覽",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "trade-off slider",
+   "權衡滑桿",
+   false,
+   "Hong Kong interface usage 滑桿"
+  ],
+  [
+   "card (a Results tile)",
+   "卡片",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "default (value)",
+   "預設值",
+   false,
+   "Hong Kong and Taiwan interfaces; mainland 默认值"
+  ],
+  [
+   "calculator (this tool)",
+   "計算機",
+   false,
+   "HKEAA DSE FAQ (cdrcloudsams.edb.gov.hk/Files/Q&A/DSE/FAQ-HKEAA-DSE.pdf): 計算機 = calculator (H.K.E.A.A. APPROVED); mainland 计算器; in Hong Kong 電腦 is the computer"
+  ],
+  [
+   "Limited-sample scenario",
+   "樣本有限情景",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "Available sample budget",
+   "可用樣本預算",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "Statistical style",
+   "統計風格",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "CAP-style",
+   "CAP風格",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "FDA-style",
+   "FDA風格",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "Estimation route",
+   "估計路線",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "Testing route",
+   "檢驗路線",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "Study design",
+   "研究設計",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "Sampling design",
+   "抽樣設計",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "Input parameters",
+   "輸入參數",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "Uncertainty Interval Configuration",
+   "不確定性區間設定",
+   false,
+   "Hong Kong 設定 (settings); mainland 设置"
+  ],
+  [
+   "Results",
+   "結果",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "A note for patients",
+   "致病人",
+   false,
+   "Hong Kong 病人 (HA, CHP); mainland 患者"
+  ],
+  [
+   "Safety notice",
+   "安全須知",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "References",
+   "參考文獻",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "diagnostic unit",
+   "診斷單元",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "multi-label",
+   "多標籤",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "single-label",
+   "單標籤",
+   true,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "ordinal",
+   "有序",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "binned continuous",
+   "分段連續",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "prognostic",
+   "預後",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "Timing (Initial, Periodic, Continuous)",
+   "時機（初始、定期、連續）",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "What it is. (glossary heading)",
+   "定義。",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "Read more: (glossary heading)",
+   "延伸閱讀：",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "Why the default works. (glossary heading)",
+   "預設值的依據。",
+   false,
+   "glossary heading; Hong Kong 預設值 (default)"
+  ],
+  [
+   "Why it must be included. (glossary heading)",
+   "為何必須納入。",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "Where it applies. (glossary heading)",
+   "適用範圍。",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "Why it matters. (glossary heading)",
+   "為何重要。",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "How it is used. (glossary heading)",
+   "用法。",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "How to pick a value. (glossary heading)",
+   "如何取值。",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "Plain-language analogy. (glossary heading)",
+   "通俗類比。",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "Plain-English explanation. (glossary heading)",
+   "通俗解釋。",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "Bottom line:",
+   "結論：",
+   false,
+   "from zh (OpenCC s2hk); Hong Kong usage checked"
+  ],
+  [
+   "patient",
+   "病人",
+   false,
+   "HA and CHP usage; 患者 only in fixed mainland-sourced names"
+  ],
+  [
+   "privacy",
+   "私隱",
+   true,
+   "PCPD, 《個人資料（私隱）條例》 (pcpd.org.hk/tc_chi/): 私隱, 個人資料"
+  ],
+  [
+   "personal data",
+   "個人資料",
+   false,
+   "PCPD, 《個人資料（私隱）條例》 (pcpd.org.hk/tc_chi/): 私隱, 個人資料"
+  ],
+  [
+   "laboratory (clinical)",
+   "化驗所",
+   false,
+   "HKAS PD002C (ISO 15189:2022 policy, Chinese): 化驗所, 病理學專科醫生, 服務質素 (itc.gov.hk/en/quality/hkas/doc/PolicyDocument/HKAS_PD002C.pdf); 實驗室 for a research laboratory"
+  ],
+  [
+   "software",
+   "軟件",
+   false,
+   "Hong Kong usage (#790; OGCIO, DH TR-007 軟件); Taiwan 軟體"
+  ],
+  [
+   "data",
+   "數據",
+   false,
+   "Hong Kong usage (#790); 資料 for information and personal data"
+  ],
+  [
+   "file (computer)",
+   "檔案",
+   false,
+   "Hong Kong usage; mainland 文件"
+  ],
+  [
+   "link (hyperlink)",
+   "連結",
+   false,
+   "Hong Kong usage; mainland 链接"
+  ],
+  [
+   "upload",
+   "上載",
+   false,
+   "Hong Kong government usage; mainland 上传"
+  ],
+  [
+   "print",
+   "列印",
+   false,
+   "Hong Kong usage; mainland 打印"
+  ],
+  [
+   "settings",
+   "設定",
+   false,
+   "Hong Kong usage; mainland 设置"
+  ],
+  [
+   "menu",
+   "選單",
+   false,
+   "Hong Kong interface usage; mainland 菜单"
+  ],
+  [
+   "field (input field)",
+   "欄位",
+   false,
+   "Hong Kong interface usage; mainland 字段"
+  ],
+  [
+   "medical device",
+   "醫療器械",
+   true,
+   "DH Medical Devices Regulation Office (www.mdd.gov.hk): 醫療器械 replaces 醫療儀器 since 2025-01-21"
+  ],
+  [
+   "marker (biomarker)",
+   "標記物",
+   false,
+   "Hong Kong 生物標記; mainland 标志物"
+  ],
+  [
+   "row (of a table)",
+   "行",
+   false,
+   "EDB 數學科常用英漢辭彙 (2020-07-08), edb.gov.hk/attachment/tc/curriculum-development/kla/ma/res/Glossary20200708.pdf: row 行 (行向量), column 列 (列向量); the page writes 表格行, 第⟦0⟧行"
+  ],
+  [
+   "column (of a table)",
+   "列",
+   false,
+   "EDB 數學科常用英漢辭彙 (2020-07-08), edb.gov.hk/attachment/tc/curriculum-development/kla/ma/res/Glossary20200708.pdf: column 列; a reviewer suggested Taiwan/Microsoft 欄, which the Hong Kong curriculum does not use"
+  ],
+  [
+   "quality",
+   "質素",
+   false,
+   "HKAS PD002C (ISO 15189:2022 policy, Chinese): 化驗所, 病理學專科醫生, 服務質素 (itc.gov.hk/en/quality/hkas/doc/PolicyDocument/HKAS_PD002C.pdf): 服務質素; 品質 also used; never 質量 for quality"
+  ]
+ ],
+ "style": [
+  "Variant: standard written Chinese (書面語) for Hong Kong readers, in Traditional characters (see the Characters line), the written language of the Hong Kong government, the Department of Health, the Hospital Authority and the Centre for Health Protection. Never colloquial written Cantonese: no 嘅, 咗, 係 (as the copula), 唔, 佢, 喺, 冇, 嚟, 啲, 噉, 嗰, 睇, 俾 (as give). Never Simplified characters.",
+  "Characters: the code points Hong Kong government and hospital web pages use, which Hong Kong fonts draw in the Hong Kong shape: 說, 閱, 脫, 戶, 溫, 啟, 群, 床, 線, 為, with the Hong Kong forms 衞 (衞生署), 裏 and 着 (the aspect particle: 隨着, 接着; 著 for to write and for noted: 著作, 顯著).",
+  "Hong Kong vocabulary, not mainland or Taiwan forms where they differ: 軟件 (software), 數據 (data), 資訊 or 資料 (information), 個人資料 (personal data), 私隱 (privacy), 網絡, 互聯網, 檔案 (file), 連結 (link), 上載 (upload), 下載, 列印 (print), 預設 (default), 設定 (settings), 選單 (menu), 欄位 (field), 程式 (a computer program; 程序 for a procedure), 支援 (a feature or a browser supports), 質素 (quality), 影片 (video), 介面 (interface), 數碼 (digital), 病人 (patient), 計算機 (calculator), 用戶, 屏幕, 按 or 點擊 (click), 化驗所 (clinical laboratory), 醫療器械 (medical device), 標記物 (marker). Do not write the mainland forms 默認, 鏈接, 視頻, 質量 (for quality), 信息 (write 資訊 or 資料), 打印, 上傳, 設置, 菜單, 字段, 支持 (for software support), 數字 (for digital), 激活, 計算器, 患者 (write 病人), 隱私 (write 私隱), 文件 (for a computer file), 蒙特卡洛, 標誌物; nor the Taiwan forms 軟體, 資料 for data, 品質 where 質素 fits, 視窗 (window), 網路, 影音, 滑鼠 for a pointer action (write 游標 or the action itself).",
+  "Register: formal and polite, as Hong Kong government and hospital web texts. Address the reader as 您; instructions start with 請 (請輸入…, 請選擇…) or are plain imperatives in labels and buttons. Labels, buttons, headings, menu items, option and preset names, card and table labels are concise noun phrases without 請, 您 or a final 。. Full sentences (explainers, callouts, tooltips, messages, glossary bodies) are complete written sentences ending in 。.",
+  "Reading level: plain, direct written Chinese about as long and as easy as the English; common words, no classical or stiff phrasing (no 之, 乃, 予以 where 給 or 進行 is natural; no 係 or 乃 for 是), never more formal or more complex than the source. Do not add words the English does not have.",
+  "Punctuation (Hong Kong usage, as the Education Bureau and government texts print it): full-width ，。；：？！（）、 in Chinese prose; 、 between the items of a list of words; 「 」 around a quoted word or phrase in Chinese text, 『 』 inside them (never “ ” or ‘ ’); 《 》 for the title of a published work. Keep half-width punctuation where it belongs to a formula, a symbol, a number, a code, a URL, a file name or an English expression: (Se + Sp) / 2, logit(p), [0, 1], N/G, 95%UI: 4,500 – 5,400, (Riley 2019). Use full-width （ ） around Chinese words and half-width ( ) around a formula or Latin-only content.",
+  "Spacing: no space between Chinese characters, nor between a Chinese character and an adjacent digit, Latin letter, symbol or code (95%置信區間, 最少3名閱片者, AUROC的下限). But keep each item's leading and trailing spaces exactly as in the English (the program joins the pieces).",
+  "No em-dash (—), double dash (——), horizontal bar (―) or long dash as sentence punctuation: write ，：；（） or a new sentence instead. Keep an em-dash only where the English has one as a separator inside a preset or option name. No ellipsis …… unless the English has one.",
+  "Numbers: copy every number exactly as the English writes it (1,775; 0.95; 4,500 – 5,400; 95%; 10^9): decimal point, comma grouping, the en-dash of a range, the % sign directly after the number. Never 萬 or 億, never full-width digits, never Chinese numerals for a number the English writes in digits; the page reads only this format and a validator rejects any change. A count the English writes as a word (one to twelve) is written in Arabic digits with a measure word (two readers = 2名閱片者, at least three classes = 最少3個類別); the validator accepts one digit for each such English word. Chinese numerals stay in fixed words (兩類, 雙側, 單側, 第一, 一對多, 二分類, 一致性). Do not add any other number the English does not have (每個層, not 每1個層). A date is written 2026年12月20日.",
+  "Measure words: 例 for cases and patients counted in a study (120例病例 is redundant: write 120例 or 120個病例), 名 for readers and pathologists, 張 for slides and images, 個 for classes, labels, bins and strata, 次 for draws, checks and repetitions.",
+  "Inequalities and directions exactly: at least N = 最少N or 不少於N; at most N = 最多N or 不超過N; more than N = 超過N or 大於N; fewer than N or below N = 少於N or 低於N; lower limit 下限, upper limit 上限; one-sided 單側, two-sided 雙側. Never swap them.",
+  "Do not use 保證 or 確保 (guarantee, ensure) for a statistical result; say what the design achieves (達到, 滿足). 'assurance' is 達成概率. No hedges (可能, 也許, 大概, 似乎) unless the English hedges; 'anticipated' is 預期 (預期靈敏度) and 'modelled as' is 按…建模.",
+  "Statistical style names never imply endorsement: FDA風格, CAP風格; the FDA and the CAP did not review or endorse SCOPE.",
+  "Eponyms, proper names, abbreviations and metric symbols stay in Latin letters: Wilson法, Clopper-Pearson區間, Bonferroni校正, Holm法, Bland-Altman法, Fisher z變換, Cohen κ, Harrell C指數, AUROC, MCC, F1, PPV. Author-year citations stay exactly (Riley 2019). A Chinese term may carry the English abbreviation in full-width parentheses where the source has it: 全切片影像（WSI）, 作為醫療器械的軟件（SaMD）, 體外診斷（IVD）, 免疫組織化學（IHC）, 每變量事件數（EPV）. 'AI' stays AI (AI輔助, 僅AI); 'artificial intelligence' written out is 人工智能.",
+  "'validation' (the study phase) is 確認 and 'verification' is 驗證 throughout, as ISO 9000:2015 (3.8.13 確認, 3.8.12 驗證) and ISO 15189 write them in Chinese: validation study 確認研究, external validation 外部確認, verification of an IVD 體外診斷驗證. Never write 驗證 for validation, so the two phases stay distinct. The machine-learning validation set is 調優集, the test set 測試集, the training set 訓練集, held-out 留出.",
+  "'precision' of an estimate (the width of its interval) is 精度; the classifier metric precision is 精確率 (陽性預測值 where the text means PPV); the metric accuracy is 準確率, 'diagnostic accuracy' is 診斷準確性. 'sensitivity' is 靈敏度 and 'specificity' 特異度 (Centre for Health Protection usage), never 敏感度, 敏感性 or 特異性.",
+  "'bin' (a range of a continuous measurement: per-bin, binned, segmented) is 分段, never 區間, which is kept for intervals (置信區間, 不確定性區間, 規劃區間); an ordinal 'level' (grade, category) is 等級, while 水平 stays for the significance and confidence level (顯著性水平, 置信水平). A distribution is 分佈 (二項分佈, 先驗分佈), never 分布.",
+  "Pathology units, from the largest: case or accession 病例, part 部位標本 (one separately labelled, separately diagnosed specimen of a surgical case), tissue block 蠟塊, slide 玻片, whole slide image 全切片影像（WSI）, image patch 影像塊, tile 圖塊, object or structure 物體／結構, cell 細胞. Clinical pathology: Specimen 標本, Sample 樣品, Aliquot 分裝樣品, Test / Assay / Analyte 檢測／檢測項目／分析物. The statistical sample is 樣本 (樣本量). The pathologist is 病理科醫生, the patient 病人, the clinical laboratory 化驗所.",
+  "Sentence pieces: Chinese word order differs from English (modifiers before the noun, the verb after time and place phrases). When items with the same context are pieces of one sentence, or one piece is inserted into another (⟦0⟧), write each piece so that the joined Chinese sentence is grammatical, moving a word into the piece where Chinese needs it; an inserted piece is written as the phrase its slot needs.",
+  "Icons are not punctuation: a leading '! ' (warning mark), a leading '?' and a lone ? inside a code (<g4>?</g4>, the help and glossary icons) stay half-width and unchanged.",
+  "An &amp; that joins words in prose is the conjunction 'and': write 和 or 與 (or 、 in a list), not &amp;. Keep &amp; only inside a name or a formula (H&amp;E, Se &amp; Sp in a metric name).",
+  "English curly quotes (&ldquo; &rdquo;, “ ”) around Chinese words become 「 」 directly against the characters; straight quotes ' and \" inside code, formulas and English examples stay as they are."
+ ],
+ "sources": [
+  {
+   "name": "Centre for Health Protection, Department of Health: 快速抗原測試常見問題 (Chinese)",
+   "url": "https://www.coronavirus.gov.hk/pdf/RapAgTest_FAQ_CHI.pdf",
+   "settled": "Downloaded and read 2026-12-23: 靈敏度(sensitivity) 4 uses, 特異度(specificity), 陽性預測值, 低患病率, 樣本."
+  },
+  {
+   "name": "Education Bureau, 數學科常用英漢辭彙 (2020-07-08 edition)",
+   "url": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/ma/res/Glossary20200708.pdf",
+   "settled": "Downloaded and read 2026-12-23: sample size 樣本大小，樣本數，樣本量; confidence interval 置信區間; confidence level 置信水平; level of significance 顯著（性）水平; null hypothesis 原假設; alternative hypothesis 備擇假設; hypothesis testing 假設檢驗; one-tailed test 單尾檢驗，單側檢驗; critical value 臨界值; standard error 標準誤; standard deviation 標準差; type I error 第一類誤差; variance 方差; bias 偏倚; prior probability 先驗概率; binomial distribution 二項分佈; correlation coefficient 相關係數; random variable 隨機變量. Statistical power is not listed."
+  },
+  {
+   "name": "Education Bureau, 高中數學 延伸部分單元一 (微積分與統計) curriculum explanation",
+   "url": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/ma/curr/EN_M1_tc.pdf",
+   "settled": "總體平均值的置信區間 (learning unit 20)."
+  },
+  {
+   "name": "Hong Kong Accreditation Service, HKAS Policy Document 2 (PD002C, ISO 15189:2022), Chinese",
+   "url": "https://www.itc.gov.hk/en/quality/hkas/doc/PolicyDocument/HKAS_PD002C.pdf",
+   "settled": "Downloaded and read 2026-12-23: 化驗所 (medical laboratory), 病理學專科醫生, 服務質素, 測量不確定度, 能力驗證 (proficiency testing), 樣本, 病人. It does not settle validation against verification."
+  },
+  {
+   "name": "Department of Health, Medical Devices Regulation Office (formerly Medical Device Division), Chinese home page",
+   "url": "https://www.mdd.gov.hk/",
+   "settled": "Read 2026-12-23: the Division was renamed on 2025-01-21 and its texts replace 醫療儀器 with 醫療器械 (醫療器械行政管理制度); Technical References TR-007 (software medical devices) and TR-008 (AI medical devices, 2024)."
+  },
+  {
+   "name": "TWGHs Kwong Wah Hospital digital pathology centre; Hospital Authority Quality Times 54 (2025)",
+   "url": "https://www.tungwah.org.hk/newsletter/%e6%9d%b1%e8%8f%af%e4%b8%89%e9%99%a2%e8%b3%87%e5%8a%a9%e5%bb%a3%e8%8f%af%e9%86%ab%e9%99%a2%e6%88%90%e7%ab%8b%e6%95%b8%e4%bd%8d%e7%97%85%e7%90%86%e5%ad%b8%e4%b8%ad%e5%bf%83",
+   "settled": "數碼病理, 組織玻片, AI初步識別, 病理科醫生覆核."
+  },
+  {
+   "name": "The Hong Kong Polytechnic University, TRUECAM research highlight (Chinese)",
+   "url": "https://www.polyu.edu.hk/rio/research-highlight/technology-showcase/drug-research-and-development-diagnostics/trustworthy-ai-framework-truecam-enhances-reliability-of-pathology-ai-in-cancer-diagnosis?sc_lang=tc",
+   "settled": "全切片影像, 病理人工智能, 不確定性."
+  },
+  {
+   "name": "The University of Hong Kong, press release (Children of 1997 birth cohort)",
+   "url": "https://hku.hk/press/c_news_detail_19327.html",
+   "settled": "出生隊列研究: cohort = 隊列."
+  },
+  {
+   "name": "HKEAA / Education Bureau, HKDSE FAQ",
+   "url": "https://cdrcloudsams.edb.gov.hk/Files/Q&A/DSE/FAQ-HKEAA-DSE.pdf",
+   "settled": "計算機 = calculator (印有「H.K.E.A.A. APPROVED」標籤的計算機)."
+  },
+  {
+   "name": "Office of the Privacy Commissioner for Personal Data, 《個人資料（私隱）條例》",
+   "url": "https://www.pcpd.org.hk/tc_chi/",
+   "settled": "私隱 (privacy), 個人資料 (personal data): the privacy policy is 私隱政策."
+  },
+  {
+   "name": "ISO 9000:2015 3.8.12 verification / 3.8.13 validation (Chinese: GB/T 19000-2016 驗證 / 確認), as in the zh termbase",
+   "url": "https://openstd.samr.gov.cn/bzgk/gb/",
+   "settled": "verification = 驗證, validation = 確認 (no Hong Kong standard found that names the pair otherwise)."
+  },
+  {
+   "name": "OpenCC (Open Chinese Convert) s2hk configuration, pip package opencc",
+   "url": "https://github.com/BYVoid/OpenCC",
+   "settled": "The character draft: STPhrases, STCharacters and HKVariants (Hong Kong character forms such as 衞, 裏, 閱, 着)."
+  },
+  {
+   "name": "From the zh termbase (mainland source, used where Hong Kong usage agrees): 国家药品监督管理局《药物临床试验的生物统计学指导原则》(2016年第93号通告)",
+   "url": "https://www.nmpa.gov.cn/directory/web/nmpa/images/MjAxNsTqtdo5M7rFzai45ri9vP4uZG9jeA==.docx",
+   "settled": "Downloaded and counted 2026-12-21: 样本量 (30 uses), 检验效能 (3) with its synonym 把握度 (6), 置信区间 (9; 可信区间 once), Ⅰ类错误 (10) and Ⅱ类错误率, 总Ⅰ类错误, 原假设 / 备择假设, 双侧 / 单侧, 非劣效界值, 优效, 等效, 多重性, 脫落, 主要指标 / 主要终点, 协变量, 分层, 亚组, 期中分析, 偏倚, 以事件发生时间为主要疗效指标 (time-to-event)."
+  },
+  {
+   "name": "From the zh termbase (mainland source, used where Hong Kong usage agrees): 国家药监局器审中心《人工智能医疗器械注册审查指导原则》(2022年第8号通告), full text as reposted by CIRS",
+   "url": "https://www.cirs-group.com/cn/md/gjyjjqszxgyfbrgznylqxzcsczdyzdtg-2022nd8h",
+   "settled": "训练集 / 调优集 / 测试集 (the ML validation set is 调优集, so 验证集 is avoided), 验证与确认 (software verification and validation; 软件确认 = 认定软件满足用戶需求和预期目的), 金标准或参考标准, 数据扩增, 迁移学习, 独立软件, 泛化能力, 标注, 辅助决策."
+  },
+  {
+   "name": "From the zh termbase (mainland source, used where Hong Kong usage agrees): 国家药监局器审中心《深度学习辅助决策医疗器械软件审评要点》(2019)",
+   "url": "https://qx-files.yaozh.com/ssqxfj/gyfbshdxxfzhjc201907.doc",
+   "settled": "ROC曲线 / AUC as the main measures, 组内相关系数 (ICC), Kappa系数, 留出法 and 交叉验证法 (held-out, cross-validation), 训练集 / 调优集 / 测试集."
+  },
+  {
+   "name": "From the zh termbase (mainland source, used where Hong Kong usage agrees): 国家药品监督管理局《体外诊断试剂临床试验技术指导原则》(2021年第72号通告)",
+   "url": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1632727701591097002.docx",
+   "settled": "临床灵敏度 / 临床特异度 (灵敏度 10, 特异度 11 uses; 敏感性 and 特异性 0), 阳性符合率 / 阴性符合率, 临床参考标准 (14), Kappa, 置信区间, 样本量 formula with 显著性水平 and 把握度, Bland-Altman, 偏倚, 受试者工作特征 (ROC) 曲线, 剔除, 脫落."
+  },
+  {
+   "name": "From the zh termbase (mainland source, used where Hong Kong usage agrees): 姚建国. 数字病理学与人工智能. 四川大学学报(医学版) 2021;52(2):156-161. doi:10.12182/20210360101",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10408928/",
+   "settled": "全切片图像（whole slide image，WSI）, 数字病理学, 计算病理学, 玻璃切片, 扫描仪, 免疫组织化学 / 免疫组化."
+  },
+  {
+   "name": "From the zh termbase (mainland source, used where Hong Kong usage agrees): 多阅片者多病例设计在人工智能辅助阅片影像诊断试验评价中的应用. 海军军医大学学报 2025",
+   "url": "https://xuebao.smmu.edu.cn/ajsmmu/article/abstract/20250411",
+   "settled": "多阅片者多病例 (MRMC), 阅片医师, AI辅助阅片 versus 医师独立阅片, Obuchowski-Rockette 法, AUC, 灵敏度, 特异度."
+  },
+  {
+   "name": "From the zh termbase (mainland source, used where Hong Kong usage agrees): GB/T 15834-2011《标点符号用法》; GB/T 15835-2011《出版物上数字用法》",
+   "url": "https://openstd.samr.gov.cn/bzgk/gb/",
+   "settled": "Full-width Chinese punctuation; Arabic digits for counts and measurements in scientific text, Chinese numerals in fixed expressions."
+  },
+  {
+   "name": "From the zh termbase (mainland source, used where Hong Kong usage agrees): GB/T 19000-2016 / ISO 9000:2015《质量管理体系 基础和术语》3.8.12 验证, 3.8.13 确认; CNAS-CL02 (ISO 15189) 检验程序的验证与确认",
+   "url": "https://openstd.samr.gov.cn/bzgk/gb/",
+   "settled": "verification = 验证, validation = 确认 (also the NMPA software and AI guidance above)."
+  },
+  {
+   "name": "From the zh termbase (mainland source, used where Hong Kong usage agrees): 保形预测 (conformal prediction) in Chinese machine-learning teaching material and translated medical-imaging papers",
+   "url": "https://yanxiaodong128.github.io/第六章 保形预测.pdf",
+   "settled": "保形预测 (split / jackknife 保形预测, prediction sets); 共形预测 is the less common variant."
+  },
+  {
+   "name": "From the zh termbase (mainland source, used where Hong Kong usage agrees): 全国科学技术名词审定委员会 术语在线 (CNCTST, termonline.cn)",
+   "url": "https://www.termonline.cn",
+   "settled": "Not queried: its search API answers only to a signed-in session (2026-12-21). The statistics headwords used here (置信区间, 显著性水平, 原假设, 备择假设, 标准误, 自由度, 均方, 裂区设计) are the standard ones of Chinese statistics teaching; a reviewer with access should confirm them there."
+  }
+ ],
+ "resources": {
+  "offer": "本頁面亦提供中文（香港）版本。",
+  "go": "以中文（香港）瀏覽",
+  "no": "不用了，謝謝",
+  "pctUnitWords": [
+   "百分點",
+   "個百分點"
+  ],
+  "labels": {
+   "95% UI": "95%UI",
+   "95% CI": "95%CI"
+  }
+ },
+ "expert_flags": [
+  "validation = 確認 / verification = 驗證 (ISO 9000 Chinese, as zh). No Hong Kong standard names the pair otherwise; HKAS documents use 驗證 for proficiency testing (能力驗證). A Hong Kong pathologist or biostatistician to confirm that 確認 reads naturally for the phase 'Validation' (Taiwan writes 確效).",
+  "power = 檢驗效能 (EDB 假設檢驗; mainland CDE). Hong Kong and Taiwan research texts also write 統計檢定力 / 檢定力. Biostatistician to confirm.",
+  "type I / type II error = 第一類錯誤 / 第二類錯誤 (EDB: 第一類誤差). To confirm.",
+  "preset = 預設方案 beside default = 預設值: Hong Kong interfaces use 預設 for both; alternatives 範本 (template), 預置方案. To confirm.",
+  "calculator = 計算機 (HKEAA); 計算器 is also understood. A reader from Taiwan reads 計算機 as computer. To confirm.",
+  "dropout = 流失 (流失率); mainland 脫落. To confirm with a Hong Kong clinical researcher.",
+  "index test = 待評估測試 and evaluable = 可評估: Hong Kong 評估 for mainland 評價. To confirm.",
+  "object (unit inside a part) = 物體: Hong Kong reads 對象 as a person (a target or partner). To confirm (alternative 結構).",
+  "part = 部位標本 (as zh), reader = 閱片者 and reader study = 閱片研究, assurance = 達成概率, conformal prediction = 保形預測, SaMD = 作為醫療器械的軟件: to confirm.",
+  "95%UI and 95%CI without a space, as zh.",
+  "Register of the methods paragraph: the register set 'methods' below (formal written, no 您, 請 or 我們)."
+ ],
+ "registers": {
+  "methods": {
+   "style": [
+    "Register: the formal written style of Chinese research papers and protocols (書面語, 論文體), because researchers paste this paragraph into a paper or a protocol. Impersonal sentences: no 您, no 你, no 請, no 我們 or 我; the English 'we' becomes no subject or 本研究. No conversational particles (吧, 呢, 啊) and no colloquial Cantonese.",
+    "Instructions to the reader inside this paragraph (correct the inputs, recalculate, add parts, enter a higher power) are written as 應… or 需…, never 請….",
+    "Keep the tense meaning of the English with Chinese means: what was done (was determined = 確定為, were pooled = 合併, was sized = 按…估算樣本量), what holds (is = 為, uses = 採用, gives = 得到).",
+    "A piece that the program joins with the next one ends where Chinese needs it to continue (…，…；), and a piece that ends a sentence ends in 。.",
+    "Everything else in the Style section still applies: Hong Kong vocabulary, terminology, numbers, codes, punctuation, half-width symbols, and no em-dash."
+   ],
+   "forbid": "您|你|我們|(?<![申邀提])請(?!求)|吧|呢"
+  }
+ }
+}

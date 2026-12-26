@@ -1,0 +1,1357 @@
+{
+ "lang": "ko",
+ "status": "draft: researched with web sources (MFDS guidance and the Korean Society of Pathologists' recommendations downloaded and counted 2026-12-23), for expert review",
+ "keep": [
+  "S.C.O.P.E.",
+  "SCOPE",
+  "Sample, Cadence, and Offset Parameter Estimator",
+  "FDA",
+  "CAP",
+  "CLSI",
+  "EP12",
+  "EP15",
+  "EP09",
+  "MCP",
+  "AI-assistant names",
+  "AUROC",
+  "AUPRC",
+  "MCC",
+  "F1",
+  "Se",
+  "Sp",
+  "PPV",
+  "NPV",
+  "BA",
+  "DEFF",
+  "ICC",
+  "MRMC",
+  "OR",
+  "EPV",
+  "ARL",
+  "CUSUM",
+  "EWMA",
+  "SPRT",
+  "WSI",
+  "TOST",
+  "Bonferroni",
+  "Holm",
+  "Benjamini-Hochberg (BH)",
+  "Benjamini-Yekutieli (BY)",
+  "Wilson",
+  "Clopper-Pearson",
+  "Bland-Altman",
+  "Obuchowski-Rockette",
+  "Hillis",
+  "Boyd-Eng-Page",
+  "author-year citations (Riley 2019, Lu 2016)",
+  "mathematical symbols and variable names (α, β, κ_w, n_TP, N, π_T)",
+  "R and Python code",
+  "AI",
+  "IVD",
+  "SaMD",
+  "CNN",
+  "IHC",
+  "H&E",
+  "ER",
+  "PR",
+  "HER2",
+  "Ki-67",
+  "PD-L1",
+  "EGFR",
+  "H-score",
+  "Gleason",
+  "ImageNet",
+  "ROC",
+  "C-index",
+  "tdAUC",
+  "IDI",
+  "NRI",
+  "O/E",
+  "IPW",
+  "FCR",
+  "FDR",
+  "FWER",
+  "PCCP",
+  "Web Worker",
+  "JSON",
+  "URL",
+  "units and their symbols (%, μm, mL)",
+  "Latin-letter abbreviations and eponyms stay in Latin letters inside Korean text (Wilson 방법, Bonferroni 보정, Cohen κ, Fisher z 변환)"
+ ],
+ "terms": [
+  [
+   "sample size",
+   "표본 크기",
+   true,
+   "Kim Ho (SNU) 표본크기/표본수; MFDS writes 대상자 수 / 피험자 수 for trial subjects. 표본 크기 is the statistics headword (owner's list, #790). Spacing 표본 크기 (two nouns)."
+  ],
+  [
+   "sample-size justification",
+   "표본 크기 산출 근거",
+   true,
+   "MFDS 2017: 대상자 수 산출 근거 for a trial protocol"
+  ],
+  [
+   "sample size calculation",
+   "표본 크기 산출",
+   false
+  ],
+  [
+   "power",
+   "검정력",
+   true,
+   "MFDS 2017 AI clinical-validation guideline (downloaded and counted): 가. 검정력 = 대립가설이 참인 경우 귀무가설을 기각하는 올바른 결정을 내릴 확률; Kim Ho (SNU): 검정력(power)"
+  ],
+  [
+   "significance level",
+   "유의수준",
+   true,
+   "Kim Ho (SNU): 유의수준; standard Korean statistics headword"
+  ],
+  [
+   "type I error",
+   "제Ⅰ종 오류",
+   true,
+   "Kim Ho (SNU) writes 제1종 오류 (α); written with the Roman numeral Ⅰ (also usual in Korean texts) because the page keeps the numbers of the English"
+  ],
+  [
+   "type II error",
+   "제Ⅱ종 오류",
+   true,
+   "Kim Ho (SNU) writes 제2종 오류 (β); Roman numeral Ⅱ as for type I"
+  ],
+  [
+   "null hypothesis",
+   "귀무가설",
+   true,
+   "MFDS 2017 AI clinical-validation guideline (downloaded and counted) (definition of 검정력); Kim Ho (SNU)"
+  ],
+  [
+   "alternative hypothesis",
+   "대립가설",
+   true,
+   "MFDS 2017 AI clinical-validation guideline (downloaded and counted); Kim Ho (SNU)"
+  ],
+  [
+   "one-sided",
+   "단측",
+   true,
+   "Kim Ho (SNU): 단측검정"
+  ],
+  [
+   "two-sided",
+   "양측",
+   true,
+   "Kim Ho (SNU): 양측검정"
+  ],
+  [
+   "critical value",
+   "임계값",
+   true
+  ],
+  [
+   "standard deviation",
+   "표준편차",
+   true
+  ],
+  [
+   "standard error",
+   "표준오차",
+   true
+  ],
+  [
+   "confidence interval",
+   "신뢰구간",
+   true,
+   "standard Korean statistics and medical-journal headword (owner's list, #790)"
+  ],
+  [
+   "confidence level",
+   "신뢰수준",
+   false
+  ],
+  [
+   "lower confidence limit",
+   "신뢰하한",
+   true
+  ],
+  [
+   "upper confidence limit",
+   "신뢰상한",
+   true
+  ],
+  [
+   "uncertainty interval",
+   "불확실성 구간",
+   true,
+   "no settled Korean term; modelled on 신뢰구간 (GBD Korean summaries write 불확실성 구간)"
+  ],
+  [
+   "95% UI",
+   "95% UI",
+   true,
+   "kept as the English label, as Korean journals print 95% CI"
+  ],
+  [
+   "95% CI",
+   "95% CI",
+   true
+  ],
+  [
+   "planning interval",
+   "계획 구간",
+   false
+  ],
+  [
+   "half-width",
+   "반폭",
+   true,
+   "the half-width of an interval (구간의 반폭); the margin of error is 오차한계"
+  ],
+  [
+   "closed form",
+   "닫힌 형식",
+   false
+  ],
+  [
+   "binormal (score model)",
+   "이중정규",
+   false,
+   "one term on page and manual (이정규 also occurs in Korean ROC texts); reviewer to confirm"
+  ],
+  [
+   "large-sample",
+   "대표본",
+   true
+  ],
+  [
+   "exact test",
+   "정확 검정",
+   true
+  ],
+  [
+   "score test",
+   "점수 검정",
+   false
+  ],
+  [
+   "mean square",
+   "평균제곱",
+   true
+  ],
+  [
+   "noncentral",
+   "비중심",
+   true
+  ],
+  [
+   "degrees of freedom",
+   "자유도",
+   true
+  ],
+  [
+   "non-inferiority",
+   "비열등성",
+   true,
+   "MFDS 2017 AI clinical-validation guideline (downloaded and counted): 바. 비열등성 시험 = 시험기기의 유효성이 대조기기보다 열등하지 않음을 확인하는 방법"
+  ],
+  [
+   "non-inferiority margin",
+   "비열등성 한계",
+   true
+  ],
+  [
+   "margin",
+   "한계",
+   false
+  ],
+  [
+   "superiority",
+   "우월성",
+   true,
+   "MFDS 2017 AI clinical-validation guideline (downloaded and counted): 사. 우월성 시험"
+  ],
+  [
+   "equivalence",
+   "동등성",
+   true,
+   "MFDS 2017 AI clinical-validation guideline (downloaded and counted): 라. 동등성 시험"
+  ],
+  [
+   "two one-sided tests",
+   "두 단측 검정",
+   true
+  ],
+  [
+   "primary endpoint",
+   "일차 평가변수",
+   true,
+   "MFDS 2017 AI clinical-validation guideline (downloaded and counted): 1차 유효성 평가변수"
+  ],
+  [
+   "co-primary endpoints",
+   "공동 일차 평가변수",
+   false
+  ],
+  [
+   "claim (performance claim)",
+   "주장",
+   false,
+   "a statement the study must support (성능 주장); no settled Korean regulatory term; reviewer to confirm"
+  ],
+  [
+   "multiplicity",
+   "다중성",
+   true
+  ],
+  [
+   "multiple testing",
+   "다중검정",
+   false
+  ],
+  [
+   "Multiple-testing correction",
+   "다중검정 보정",
+   false
+  ],
+  [
+   "family-wise error rate",
+   "가족별 오류율",
+   false
+  ],
+  [
+   "false discovery rate",
+   "거짓발견율",
+   true
+  ],
+  [
+   "false coverage rate",
+   "거짓포함률",
+   false
+  ],
+  [
+   "step-up / step-down procedure",
+   "단계적 상향/하향 절차",
+   false
+  ],
+  [
+   "prior distribution",
+   "사전분포",
+   true
+  ],
+  [
+   "Monte-Carlo",
+   "몬테카를로",
+   false
+  ],
+  [
+   "draw (Monte-Carlo)",
+   "추출",
+   false,
+   "a Monte-Carlo draw; counter 회"
+  ],
+  [
+   "assurance",
+   "달성 확률",
+   true,
+   "never 보장 (guarantee): the probability that the planned study meets its goal; no settled Korean term"
+  ],
+  [
+   "unattainable",
+   "달성 불가",
+   false
+  ],
+  [
+   "integrated power",
+   "적분 검정력",
+   false
+  ],
+  [
+   "inverse probability weighting",
+   "역확률 가중",
+   true
+  ],
+  [
+   "sensitivity",
+   "민감도",
+   true,
+   "MFDS 2017 AI clinical-validation guideline (downloaded and counted): 진단의 민감도, 특이도 (14 uses each); never 감도 or 민감성"
+  ],
+  [
+   "specificity",
+   "특이도",
+   true,
+   "MFDS 2017 AI clinical-validation guideline (downloaded and counted); never 특이성"
+  ],
+  [
+   "positive predictive value",
+   "양성예측도",
+   true,
+   "MFDS 2017 approval guideline list of efficacy variables: 양성예측도, 음성예측도"
+  ],
+  [
+   "negative predictive value",
+   "음성예측도",
+   true
+  ],
+  [
+   "diagnostic accuracy",
+   "진단 정확도",
+   true,
+   "MFDS 2017 AI clinical-validation guideline (downloaded and counted): 판독 정확도, 진단의 정확도"
+  ],
+  [
+   "accuracy (the metric)",
+   "정확도",
+   false
+  ],
+  [
+   "balanced accuracy",
+   "균형 정확도",
+   true
+  ],
+  [
+   "precision (of an estimate)",
+   "정밀도",
+   false
+  ],
+  [
+   "precision and recall (the metrics)",
+   "정밀도와 재현율",
+   true,
+   "Korean machine-learning usage: 정밀도 (precision), 재현율 (recall)"
+  ],
+  [
+   "F1 score",
+   "F1 점수",
+   false
+  ],
+  [
+   "Matthews correlation coefficient",
+   "매튜스 상관계수",
+   true
+  ],
+  [
+   "area under the ROC curve",
+   "ROC 곡선하면적",
+   true,
+   "Korean medical journals: ROC 곡선하면적(AUC)"
+  ],
+  [
+   "area under the precision-recall curve",
+   "정밀도-재현율 곡선하면적",
+   false
+  ],
+  [
+   "weighted kappa",
+   "가중 카파",
+   true
+  ],
+  [
+   "inter-observer agreement",
+   "관찰자 간 일치도",
+   true,
+   "KSP 2020: 일치도, 관찰자 내 변동성, 판독자 간 진단 불일치율"
+  ],
+  [
+   "limits of agreement",
+   "일치 한계",
+   true
+  ],
+  [
+   "mean absolute error",
+   "평균절대오차",
+   true
+  ],
+  [
+   "signed error",
+   "부호 있는 오차",
+   false
+  ],
+  [
+   "mean bias",
+   "평균 편향",
+   false,
+   "MFDS 2017 AI clinical-validation guideline (downloaded and counted): 편향(Bias)"
+  ],
+  [
+   "C-statistic",
+   "C 통계량",
+   true
+  ],
+  [
+   "concordance index (C-index)",
+   "C 지수",
+   false
+  ],
+  [
+   "time-dependent AUC",
+   "시간 의존 AUC",
+   false
+  ],
+  [
+   "reference standard",
+   "참조표준",
+   true,
+   "MFDS 2017 AI clinical-validation guideline (downloaded and counted): 파. 참조표준(Reference Standard) = 진단 또는 예측하고자 하는 질병의 유무나 특정한 상태를 확인하기 위해 사용되는 기준 (29 uses)"
+  ],
+  [
+   "imperfect reference",
+   "불완전 참조표준",
+   true
+  ],
+  [
+   "gold-standard reference",
+   "골드 스탠더드",
+   false,
+   "외래어 표기법: 스탠더드; the error-free reference standard"
+  ],
+  [
+   "index test",
+   "평가 대상 검사",
+   false
+  ],
+  [
+   "ground truth",
+   "정답",
+   false
+  ],
+  [
+   "prevalence",
+   "유병률",
+   true
+  ],
+  [
+   "case mix",
+   "증례 구성",
+   false
+  ],
+  [
+   "enriched sampling",
+   "농축 표본추출",
+   true,
+   "clinical-trial 'enrichment' = 농축 (FDA enrichment strategies in Korean usage); reviewer to confirm"
+  ],
+  [
+   "natural sampling",
+   "자연 표본추출",
+   true
+  ],
+  [
+   "evaluable cases",
+   "평가 가능 증례",
+   true,
+   "case = 증례 (KSP 2020); counter 건"
+  ],
+  [
+   "dropout",
+   "탈락",
+   true,
+   "Kim Ho (SNU): 중도에 탈락하는 사람; 탈락률"
+  ],
+  [
+   "cohort",
+   "코호트",
+   true
+  ],
+  [
+   "Total cohort",
+   "전체 코호트",
+   true
+  ],
+  [
+   "per-class minimum",
+   "클래스별 최소 수",
+   true
+  ],
+  [
+   "collection target",
+   "수집 목표",
+   true
+  ],
+  [
+   "floor (minimum count)",
+   "최소 요건",
+   false,
+   "a hard minimum count; 하한 stays for the lower limit of an interval"
+  ],
+  [
+   "binding (the requirement that sets the cohort)",
+   "결정 요건",
+   false
+  ],
+  [
+   "Required (count)",
+   "필요 수",
+   false
+  ],
+  [
+   "shortfall",
+   "부족분",
+   false
+  ],
+  [
+   "design effect",
+   "설계효과",
+   true
+  ],
+  [
+   "intraclass correlation",
+   "급내상관계수",
+   true
+  ],
+  [
+   "stratum (strata)",
+   "층",
+   true
+  ],
+  [
+   "class",
+   "클래스",
+   false
+  ],
+  [
+   "label (multi-label)",
+   "레이블",
+   false
+  ],
+  [
+   "bin (of a continuous measurement)",
+   "구획",
+   true,
+   "never 구간, which is kept for intervals (신뢰구간, 불확실성 구간); binned = 구획화된"
+  ],
+  [
+   "ordinal level",
+   "등급",
+   true,
+   "수준 stays for significance and confidence levels"
+  ],
+  [
+   "reader study",
+   "판독자 연구",
+   true,
+   "MFDS 2017 AI clinical-validation guideline (downloaded and counted): 판독자 수, 개별 판독자, 판독 결과, 판독 정확도"
+  ],
+  [
+   "reader",
+   "판독자",
+   false,
+   "MFDS 2017 AI clinical-validation guideline (downloaded and counted)"
+  ],
+  [
+   "multi-reader multi-case",
+   "다판독자 다증례",
+   false
+  ],
+  [
+   "aided (reading with AI)",
+   "AI 보조",
+   false
+  ],
+  [
+   "unaided (reading without AI)",
+   "AI 비보조",
+   false
+  ],
+  [
+   "concurrent read",
+   "동시 판독",
+   false
+  ],
+  [
+   "random readers",
+   "무작위 판독자",
+   false
+  ],
+  [
+   "fixed readers",
+   "고정 판독자",
+   false
+  ],
+  [
+   "fully crossed design",
+   "완전 교차 설계",
+   false,
+   "MFDS 2017 AI clinical-validation guideline (downloaded and counted): 나. 교차설계"
+  ],
+  [
+   "paired split-plot",
+   "대응 분할구 설계",
+   true
+  ],
+  [
+   "case-nested within test",
+   "검사 내 증례 내포",
+   true
+  ],
+  [
+   "case-nested within reader",
+   "판독자 내 증례 내포",
+   true
+  ],
+  [
+   "figure of merit",
+   "성능 지표",
+   false
+  ],
+  [
+   "drift",
+   "드리프트",
+   true
+  ],
+  [
+   "monitoring",
+   "모니터링",
+   true
+  ],
+  [
+   "ongoing performance monitoring",
+   "지속적 성능 모니터링",
+   false
+  ],
+  [
+   "control chart",
+   "관리도",
+   true
+  ],
+  [
+   "average run length",
+   "평균 런 길이",
+   false
+  ],
+  [
+   "false alarm",
+   "오경보",
+   false
+  ],
+  [
+   "sequential probability ratio test",
+   "축차확률비검정",
+   true
+  ],
+  [
+   "deployment",
+   "배포",
+   false
+  ],
+  [
+   "throughput",
+   "처리량",
+   false
+  ],
+  [
+   "validation",
+   "검증",
+   true,
+   "KSP 2020 디지털 병리 가이드라인 권고안: 유효성 검증(validation), 유효성 확인(verification); Lab Med Online 2024 (Cho et al.): 검증(validation). Korean AI literature: 외부 검증 (external validation). KS Q ISO 9000 writes 타당성 확인 for validation."
+  ],
+  [
+   "verification",
+   "확인",
+   true,
+   "KSP 2020: 유효성 확인(verification) (regulator's or manufacturer's established performance confirmed); Lab Med Online 2024 writes 검정(verification), avoided because 검정 is the statistical test here. Written 성능 확인 where 확인 alone could read as 'confirm'."
+  ],
+  [
+   "training",
+   "학습",
+   true,
+   "MFDS 2017 AI clinical-validation guideline (downloaded and counted): 학습 데이터 (거. 학습 데이터 = 기계학습에 사용되는 데이터)"
+  ],
+  [
+   "training set",
+   "학습 데이터셋",
+   true
+  ],
+  [
+   "held-out",
+   "홀드아웃",
+   false
+  ],
+  [
+   "fine-tuning",
+   "미세조정",
+   true
+  ],
+  [
+   "pretraining",
+   "사전학습",
+   false
+  ],
+  [
+   "machine learning",
+   "기계학습",
+   true,
+   "MFDS 2017 AI clinical-validation guideline (downloaded and counted): 기계학습"
+  ],
+  [
+   "deep learning",
+   "딥러닝",
+   false
+  ],
+  [
+   "convolutional neural network",
+   "합성곱 신경망",
+   true
+  ],
+  [
+   "foundation model",
+   "파운데이션 모델",
+   false
+  ],
+  [
+   "transfer learning",
+   "전이학습",
+   false
+  ],
+  [
+   "learning curve",
+   "학습 곡선",
+   true
+  ],
+  [
+   "data augmentation",
+   "데이터 증강",
+   false
+  ],
+  [
+   "Autonomous",
+   "자율형",
+   false
+  ],
+  [
+   "Assistive",
+   "보조형",
+   false
+  ],
+  [
+   "Hybrid",
+   "혼합형",
+   false
+  ],
+  [
+   "AI-only",
+   "AI 단독",
+   false
+  ],
+  [
+   "routed (to a pathologist)",
+   "회부",
+   false
+  ],
+  [
+   "arm (of a Hybrid workflow or a trial)",
+   "군",
+   false,
+   "MFDS 2017 AI clinical-validation guideline (downloaded and counted): 시험군, 대조군, 단일군; never 팔 or 분기"
+  ],
+  [
+   "error control (type I error)",
+   "오류 통제",
+   false
+  ],
+  [
+   "interval (between checks)",
+   "간격",
+   false,
+   "the time between monitoring checks; 구간 stays for intervals"
+  ],
+  [
+   "selective prediction",
+   "선택적 예측",
+   true
+  ],
+  [
+   "coverage (selective prediction)",
+   "커버리지",
+   false
+  ],
+  [
+   "conformal prediction",
+   "컨포멀 예측",
+   true,
+   "Korean machine-learning usage writes 컨포멀 예측 (also 등각 예측); reviewer to confirm"
+  ],
+  [
+   "part (specimen)",
+   "부위 검체",
+   false,
+   "one separately labelled, separately diagnosed specimen of a surgical case; KSP 2020 uses 검체 (28 uses) for specimens; reviewer to confirm"
+  ],
+  [
+   "specimen (clinical pathology)",
+   "검체",
+   false,
+   "KSP 2020"
+  ],
+  [
+   "sample (laboratory portion)",
+   "시료",
+   false
+  ],
+  [
+   "aliquot",
+   "분주 시료",
+   false
+  ],
+  [
+   "tissue block",
+   "조직 블록",
+   false
+  ],
+  [
+   "whole-slide image",
+   "전체 슬라이드 영상",
+   true,
+   "KSP 2020: 전체 슬라이드 영상(whole slide imaging, WSI) (29 uses of 전체 슬라이드)"
+  ],
+  [
+   "glass slide",
+   "유리 슬라이드",
+   false,
+   "KSP 2020: 유리 슬라이드 (28 uses)"
+  ],
+  [
+   "slide",
+   "슬라이드",
+   false
+  ],
+  [
+   "tile",
+   "타일",
+   false
+  ],
+  [
+   "patch",
+   "패치",
+   false
+  ],
+  [
+   "object (a unit inside a part)",
+   "객체",
+   true
+  ],
+  [
+   "pathologist",
+   "병리의사",
+   true,
+   "KSP 2020: 병리 의사, 병리 전문의; one word 병리의사 throughout"
+  ],
+  [
+   "pathology (the specialty)",
+   "병리학",
+   false
+  ],
+  [
+   "digital pathology",
+   "디지털 병리",
+   false,
+   "KSP 2020: 디지털 병리(digital pathology)"
+  ],
+  [
+   "computational pathology",
+   "계산 병리학",
+   false
+  ],
+  [
+   "immunohistochemistry",
+   "면역조직화학",
+   true,
+   "KSP 2020: 면역조직화학염색"
+  ],
+  [
+   "Software as a Medical Device",
+   "소프트웨어 의료기기",
+   true,
+   "MFDS 2017 AI clinical-validation guideline (downloaded and counted): 독립형 소프트웨어 형태의 의료기기; SaMD in parentheses at first mention"
+  ],
+  [
+   "In Vitro Diagnostic",
+   "체외진단",
+   false
+  ],
+  [
+   "package insert",
+   "사용설명서",
+   false
+  ],
+  [
+   "calibration",
+   "보정",
+   false
+  ],
+  [
+   "calibration slope",
+   "보정 기울기",
+   true
+  ],
+  [
+   "calibration-in-the-large",
+   "전체 보정",
+   false
+  ],
+  [
+   "net benefit",
+   "순편익",
+   true
+  ],
+  [
+   "time-to-event",
+   "사건 발생 시간",
+   true
+  ],
+  [
+   "censoring",
+   "중도절단",
+   true
+  ],
+  [
+   "horizon (time-to-event)",
+   "예측 시점",
+   false
+  ],
+  [
+   "events per variable",
+   "변수당 사건 수",
+   true
+  ],
+  [
+   "hazard ratio",
+   "위험비",
+   false,
+   "Kim Ho (SNU): 위험비"
+  ],
+  [
+   "net reclassification improvement",
+   "순재분류 개선도",
+   false
+  ],
+  [
+   "preset",
+   "프리셋",
+   true
+  ],
+  [
+   "value set",
+   "값 세트",
+   false
+  ],
+  [
+   "glossary",
+   "용어집",
+   true
+  ],
+  [
+   "share link",
+   "공유 링크",
+   true
+  ],
+  [
+   "Readability mode",
+   "가독성 모드",
+   true
+  ],
+  [
+   "guided tour",
+   "안내 투어",
+   false
+  ],
+  [
+   "trade-off slider",
+   "절충 슬라이더",
+   false
+  ],
+  [
+   "card (a Results tile)",
+   "카드",
+   false
+  ],
+  [
+   "default (value)",
+   "기본값",
+   false
+  ],
+  [
+   "calculator (this tool)",
+   "계산기",
+   false
+  ],
+  [
+   "Limited-sample scenario",
+   "표본 제한 시나리오",
+   true
+  ],
+  [
+   "Available sample budget",
+   "가용 표본 예산",
+   true
+  ],
+  [
+   "Statistical style",
+   "통계 방식",
+   true
+  ],
+  [
+   "CAP-style",
+   "CAP 방식",
+   true
+  ],
+  [
+   "FDA-style",
+   "FDA 방식",
+   true
+  ],
+  [
+   "Estimation route",
+   "추정 경로",
+   false
+  ],
+  [
+   "Testing route",
+   "검정 경로",
+   false
+  ],
+  [
+   "Study design",
+   "연구 설계",
+   true
+  ],
+  [
+   "Sampling design",
+   "표본추출 설계",
+   false
+  ],
+  [
+   "Input parameters",
+   "입력 매개변수",
+   true
+  ],
+  [
+   "Uncertainty Interval Configuration",
+   "불확실성 구간 설정",
+   false
+  ],
+  [
+   "Results",
+   "결과",
+   true
+  ],
+  [
+   "A note for patients",
+   "환자분께 드리는 안내",
+   false
+  ],
+  [
+   "Safety notice",
+   "안전 고지",
+   true
+  ],
+  [
+   "References",
+   "참고문헌",
+   true
+  ],
+  [
+   "diagnostic unit",
+   "진단 단위",
+   true
+  ],
+  [
+   "multi-label",
+   "다중 레이블",
+   true
+  ],
+  [
+   "single-label",
+   "단일 레이블",
+   true
+  ],
+  [
+   "ordinal",
+   "순서형",
+   false
+  ],
+  [
+   "binned continuous",
+   "구획 연속형",
+   false
+  ],
+  [
+   "prognostic",
+   "예후",
+   false
+  ],
+  [
+   "Timing (Initial, Periodic, Continuous)",
+   "시점(초기, 정기, 연속)",
+   false
+  ],
+  [
+   "What it is. (glossary heading)",
+   "정의.",
+   false
+  ],
+  [
+   "Read more: (glossary heading)",
+   "더 읽을거리:",
+   false
+  ],
+  [
+   "Why the default works. (glossary heading)",
+   "기본값의 근거.",
+   false
+  ],
+  [
+   "Why it must be included. (glossary heading)",
+   "포함해야 하는 이유.",
+   false
+  ],
+  [
+   "Where it applies. (glossary heading)",
+   "적용 범위.",
+   false
+  ],
+  [
+   "Why it matters. (glossary heading)",
+   "중요한 이유.",
+   false
+  ],
+  [
+   "How it is used. (glossary heading)",
+   "사용 방법.",
+   false
+  ],
+  [
+   "How to pick a value. (glossary heading)",
+   "값을 정하는 방법.",
+   false
+  ],
+  [
+   "Plain-language analogy. (glossary heading)",
+   "쉬운 비유.",
+   false
+  ],
+  [
+   "Plain-English explanation. (glossary heading)",
+   "쉬운 설명.",
+   false
+  ],
+  [
+   "Bottom line: (§06)",
+   "요점:",
+   false
+  ]
+ ],
+ "style": [
+  "Variant: standard Korean (표준어) as written in the Republic of Korea, following the National Institute of Korean Language (국립국어원): 한글 맞춤법, 띄어쓰기 and 외래어 표기법 (데이터, 소프트웨어, 슬라이더, 프리셋, 모니터링, 스탠더드). Hangul only: never Hanja, never Chinese or Japanese characters. Terminology as in the guidance of the Ministry of Food and Drug Safety (식품의약품안전처, MFDS), the Korean Society of Pathologists (대한병리학회) and Korean medical and statistics journals.",
+  "Register (owner, #790), by the kind of text. (a) Labels, buttons, headings, menu items, tab and option names, preset names, card and table labels and column heads: noun phrases or noun endings (명사형 종결: 입력, 선택, 계산, 표본 크기 계산, 결과 저장), no verb ending and no final period unless the English has one. (b) Sentences that address the reader (instructions, prompts, messages, warnings, status lines, tooltips that tell the reader what to do or what happened, questions, the tour): 하십시오체, the formal polite style: statements in -ㅂ니다/-습니다 (계산합니다, 필요합니다, 표시됩니다), instructions in -십시오 (입력하십시오, 선택하십시오), questions in -ㅂ니까/-습니까. Never 해요체 (-요) and never 반말. (c) Glossary entries (all of each entry, its advice included) and sentences that define or explain a method, a statistical quantity, a formula or a clinical concept without addressing the reader (formula notes and legends, method notes): 한다체, the plain declarative style of Korean papers and textbooks (…이다, …한다, …된다, …이 아니다, …할 수 있다). Keep one register inside one item: if an item mixes explanation with an instruction or a question to the reader, write the whole item in 하십시오체.",
+  "Reading level: plain, direct Korean about as long and as easy as the English; common words, no stiff Sino-Korean bureaucratic phrasing where a plain word exists, never more formal or more complex than the source. Do not add words the English does not have. Avoid the translationese of English pronouns: drop 'you' and 'your' where Korean drops them (입력한 값, not 당신이 입력한 값); never 당신 or 너. 'we' in the page's own voice becomes no subject or 이 계산기 / SCOPE.",
+  "Punctuation: Western punctuation in Korean prose, half-width (. , : ; ? ! ( ) [ ]), as Korean books and journals print it; never full-width (。、，：), never 「」. Quote a word or phrase with “ ” (‘ ’ inside them). A sentence ends with a period; a label or button has none unless the English has one.",
+  "Spacing (띄어쓰기, 한글 맞춤법 제5장): words are separated by spaces; particles (조사) attach to the word before them (검정력은, 클래스별, 표본 크기를), so do 하다 verbs to their noun (계산하다, 입력하십시오); bound nouns and counters are spaced as the standard rules say, but a counter after a digit attaches to it (판독자 3명, 120건, 2개 클래스, 95%). A Latin acronym, symbol or number takes a particle directly (FDA의, AUROC가, N은) and is spaced from the next separate word (AUROC 하한, CAP 방식, 95% 신뢰구간). Keep each item's leading and trailing spaces exactly as in the English (the program joins the pieces).",
+  "Particles after a hole ⟦n⟧, a number or a Latin abbreviation: a particle with two forms (은/는, 이/가, 을/를, 과/와, 으로/로, 이나/나, 이라/라, 이며/며) depends on whether the PRONOUNCED last syllable ends in a consonant, and the translator cannot know what ⟦n⟧ will hold. After ⟦n⟧ never choose one form: put a noun after the hole (⟦0⟧ 클래스의, ⟦0⟧건을, ⟦0⟧ 값은), use a particle with one form (의, 에, 에서, 에게, 도, 만, 까지, 부터, 보다, 마다, 별), or write both forms in the standard way: 은(는), 이(가), 을(를), 과(와), (으)로. After a Latin abbreviation choose by its English letter names (FDA 에프디에이 → FDA는, FDA가; CAP 캡 → CAP은; AUROC → AUROC는; MCC → MCC는; HER2 허투 → HER2는; ICC → ICC는; PPV → PPV는; F1 에프원 → F1은; WSI → WSI는; Holm 홈 → Holm은; Wilson 윌슨 → Wilson은). After a number choose by its Sino-Korean reading: 1 일, 3 삼, 6 육, 7 칠, 8 팔, 0 영, 10 십, 100 백, 1000 천 end in a consonant (3은, 10을); 2 이, 4 사, 5 오, 9 구 and % 퍼센트 end in a vowel (2는, 95%가).",
+  "No em-dash (—), horizontal bar (―) or long dash as sentence punctuation: write a comma, a colon, parentheses or a new sentence. Keep an em-dash only where the English has one as a separator inside a preset or option name. No ellipsis unless the English has one.",
+  "Numbers: copy every number exactly as the English writes it (1,775; 0.95; 4,500 – 5,400; 95%; 10^9): decimal point, comma grouping, the en-dash of a range, % directly after the number. Never 만 or 억, never Hangul numerals (일, 이, 삼, 하나, 둘) for a number the English writes in digits; the page reads only this format and a validator rejects any change. A count the English writes as a word (one to twelve) is written in digits with its counter (two readers = 판독자 2명, at least three classes = 최소 3개 클래스, two classes = 2개 클래스); the validator accepts one digit for each such English word. Native words stay in fixed expressions (두 가지, 양측, 단측, 일대다, 이진 분류, 첫째). Do not add any number the English does not have.",
+  "Counters (단위 명사): 명 for readers, pathologists, patients and raters; 건 for cases (증례) and tests; 개 for classes, labels, bins, strata, levels, parts, rows and items; 장 for slides and images; 회 for draws, checks, looks and repetitions; 년 and 개월 for time. Write the noun and then the count (판독자 3명, 증례 120건) or the count with 개 before the noun (3개 클래스); never a bare digit before a noun without its counter.",
+  "Inequalities and directions exactly: at least N = N 이상 or 최소 N; at most N = N 이하 or 최대 N; more than N = N 초과; fewer than N or below N = N 미만; N or more / N or fewer as 이상 / 이하; lower limit 하한, upper limit 상한; one-sided 단측, two-sided 양측; increase 증가, decrease 감소. Never swap them.",
+  "Do not use 보장 or 확실히 (guarantee, ensure) for a statistical result; say what the design achieves (달성한다, 충족한다). 'assurance' is 달성 확률. No hedges (아마, 대략, …인 것 같다) unless the English hedges; 'anticipated' is 예상 (예상 민감도) and 'modelled as' is …로 모형화한다.",
+  "Statistical style names never imply endorsement: FDA 방식, CAP 방식; the FDA and the CAP did not review or endorse SCOPE.",
+  "Eponyms, proper names, abbreviations and metric symbols stay in Latin letters: Wilson 방법, Clopper-Pearson 구간, Bonferroni 보정, Holm 방법, Bland-Altman 분석, Fisher z 변환, Cohen κ, Harrell C 지수, AUROC, MCC, F1, PPV. Author-year citations stay exactly (Riley 2019). A Korean term may carry the English abbreviation in parentheses where the source has it: 전체 슬라이드 영상(WSI), 소프트웨어 의료기기(SaMD), 체외진단(IVD), 면역조직화학(IHC), 변수당 사건 수(EPV). 'AI' stays AI (AI 보조, AI 단독); 'artificial intelligence' written out is 인공지능.",
+  "'validation' (the study phase) is 검증 and 'verification' is 확인 (성능 확인 where 확인 alone could be read as an ordinary 'confirm'), as the Korean Society of Pathologists writes 유효성 검증(validation) and 유효성 확인(verification): validation study 검증 연구, external validation 외부 검증, verification of an IVD 체외진단 성능 확인. Never write 검증 for verification, so the two phases stay distinct, and never 검정 for verification (검정 is a statistical test). The machine-learning validation set is 튜닝 데이터셋, the test set 시험 데이터셋, the training set 학습 데이터셋, held-out 홀드아웃.",
+  "'precision' of an estimate and the metric precision are both 정밀도 (양성예측도 where the text means PPV); recall is 재현율; the metric accuracy is 정확도, 'diagnostic accuracy' is 진단 정확도. 'sensitivity' is 민감도 and 'specificity' 특이도 (MFDS), never 감도, 민감성 or 특이성.",
+  "'bin' (a range of a continuous measurement: per-bin, binned) is 구획 (구획별, 구획화된), never 구간, which is kept for intervals (신뢰구간, 불확실성 구간, 계획 구간); an ordinal 'level' (grade, category) is 등급, while 수준 stays for the significance and confidence level (유의수준, 신뢰수준).",
+  "Pathology units, from the largest: case or accession 증례, part 부위 검체 (one separately labelled, separately diagnosed specimen of a surgical case), tissue block 조직 블록, slide 슬라이드 (glass slide 유리 슬라이드), whole slide image 전체 슬라이드 영상(WSI), image patch 패치, tile 타일, object or structure 객체/구조, cell 세포. Clinical pathology: Specimen 검체, Sample 시료, Aliquot 분주 시료, Test / Assay / Analyte 검사/분석법/분석물. The statistical sample is 표본 (표본 크기, 표본추출). A study's patients are 환자 (counter 명).",
+  "Sentence pieces: Korean word order differs from English (subject, object, verb; modifiers and relative clauses before the noun; the verb last). When items with the same context are pieces of one sentence, or one piece is inserted into another (⟦0⟧), write each piece so that the joined Korean sentence is grammatical, moving a word into the piece where Korean needs it; an inserted piece is written as the phrase its slot needs (a noun phrase where a noun is needed), with no particle that the host already supplies.",
+  "Icons are not punctuation: a leading '! ' (warning mark), a leading '?' and a lone ? inside a code (<g4>?</g4>, the help and glossary icons) stay unchanged.",
+  "An &amp; that joins words in prose is the conjunction 'and': write 및 (no particle choice needed), not &amp;. Keep &amp; only inside a name or a formula (H&amp;E, Se &amp; Sp in a metric name).",
+  "English curly quotes (&ldquo; &rdquo;, “ ”) around Korean words stay “ ”; straight quotes ' and \" inside code, formulas and English examples stay as they are."
+ ],
+ "sources": [
+  {
+   "name": "식품의약품안전처 식품의약품안전평가원 의료기기심사부 첨단의료기기과, 「인공지능(AI) 기반 의료기기의 임상 유효성 평가 가이드라인(민원인 안내서)」, 2017. 12.",
+   "url": "http://www.medigatenews.com/file/board/pds/2914",
+   "settled": "Downloaded and counted 2026-12-23 (research/src/mfds-ai-clinical-2017.txt). Definitions section: 검정력 (대립가설이 참인 경우 귀무가설을 기각하는 올바른 결정을 내릴 확률), 교차설계, 눈가림, 동등성 시험, 무작위배정, 비열등성 시험, 우월성 시험, 인공지능 기반 의료기기(소프트웨어) = 독립형 소프트웨어 형태의 의료기기, 전향적 / 후향적 임상시험, 평행설계, 학습 데이터, 참조표준(Reference Standard) (29 uses), 1차 유효성 평가 기준. Body: 민감도, 특이도 (14 each), ROC, AUC, 일치율, 판독자 / 판독 결과 / 판독 정확도, 다기관 임상시험, 시험군 / 대조군 / 단일군, 편향(Bias), 대상자 수."
+  },
+  {
+   "name": "식품의약품안전처, 「빅데이터 및 인공지능(AI) 기술이 적용된 의료기기의 허가·심사 가이드라인(민원인 안내서)」, 2017. 11.",
+   "url": "https://medigatenews.com/file/board/pds/2898",
+   "settled": "Downloaded 2026-12-23 (research/src/mfds-ai-bigdata-approval-2017.txt): 기계학습, 학습 데이터, 임상적 유효성, 진단의 정확도, 민감도, 특이도, 양성예측도/음성예측도 listed among efficacy variables (via the clinical guideline), 변경허가."
+  },
+  {
+   "name": "대한병리학회 의료정보연구회, 「디지털 병리 가이드라인 권고안 (Recommendations for Pathologic Practice Using Digital Pathology)」 Ver. 1.0, 2020. 10. (J Pathol Transl Med 2020 suppl.)",
+   "url": "https://www.jpatholtm.org/upload/media/jptm-2020-08-27-suppl1.pdf",
+   "settled": "Downloaded and counted 2026-12-23 (research/src/kspath-digital-2020.txt): 디지털 병리(digital pathology), 전체 슬라이드 영상(whole slide imaging, WSI) (29 uses of 전체 슬라이드), 유리 슬라이드 (28), 검체 (28), 증례, 병리 의사 / 병리 전문의, 면역조직화학염색, 동결절편검사, 판독자 간 / 관찰자 내 변동성, 진단일치도 / 일치도, 유효성 검증(validation) and 유효성 확인(verification) as a pair, 내부 질 관리."
+  },
+  {
+   "name": "김호 (서울대학교 보건대학원), 「건강 연구에서 요구되는 적정 표본크기 결정 방법」 (seminar notes)",
+   "url": "https://healthstat.snu.ac.kr/hokim/seminar/KH4.pdf",
+   "settled": "Downloaded 2026-12-23 (research/src/snu-samplesize.txt): 표본크기 / 표본수, 귀무가설, 대립가설 (양측검정, 단측검정), 제1종 오류, 제2종 오류, 검정력(power), 유의수준, 분위수, 위험비, 중도 탈락."
+  },
+  {
+   "name": "조재형, 임정훈, 김정호. 국내 임상검사실의 검사법 평가절차 현황 고찰 (Current Status of Method Evaluation Procedures Used by Clinical Laboratories in Korea). Lab Med Online 2024;14(3):230-241.",
+   "url": "https://synapse.koreamed.org/articles/1516087645",
+   "settled": "검사법 평가는 검증(validation)과 검정(verification)으로 나누어 볼 수 있다: validation = 검증 confirmed; its 검정 for verification is not used here (it collides with 검정 = statistical test; KSP's 유효성 확인 is used)."
+  },
+  {
+   "name": "KS Q ISO 9000:2015 품질경영시스템 기본사항과 용어 3.8.12 검증(verification), 3.8.13 실현성 확인/타당성 확인(validation) (Korean text as quoted by a regulatory-affairs summary)",
+   "url": "https://medicaldevicera1.tistory.com/12",
+   "settled": "verification = 검증 in the quality-management standard, validation = 타당성 확인: the opposite pairing to Korean pathology and AI usage; recorded as the reason for an expert flag."
+  },
+  {
+   "name": "국립국어원, 한국어 어문 규범 (한글 맞춤법, 띄어쓰기, 외래어 표기법)",
+   "url": "https://korean.go.kr/kornorms/main/main.do",
+   "settled": "Spacing of particles, counters and bound nouns; loanword spellings (데이터, 소프트웨어, 스탠더드)."
+  },
+  {
+   "name": "대한의사협회 의학용어집 (KMA medical terminology, term.kma.org) and 한국통계학회 통계학 용어 (kss.or.kr)",
+   "url": "https://term.kma.org",
+   "settled": "Not queried: the KMA search requires a signed-in session and the Korean Statistical Society's site answered 403 (2026-12-23). The statistics headwords here (신뢰구간, 유의수준, 귀무가설, 대립가설, 표준오차, 자유도, 평균제곱, 급내상관계수, 중도절단) are the standard ones of Korean statistics teaching; a reviewer with access should confirm them there."
+  }
+ ],
+ "resources": {
+  "offer": "이 페이지는 한국어로도 제공됩니다.",
+  "go": "한국어로 보기",
+  "no": "아니요, 괜찮습니다",
+  "pctUnitWords": [
+   "퍼센트포인트",
+   "퍼센트 포인트",
+   "%포인트",
+   "%p"
+  ],
+  "labels": {
+   "95% UI": "95% UI",
+   "95% CI": "95% CI"
+  }
+ },
+ "expert_flags": [
+  "validation = 검증 / verification = 확인 (성능 확인): from the Korean Society of Pathologists' 2020 recommendations (유효성 검증 / 유효성 확인). KS Q ISO 9000 pairs them the other way (검증 = verification, 타당성 확인 = validation), and Korean laboratory medicine writes 검정 for verification. A pathologist or regulatory reviewer should confirm the pair for the SCOPE phases.",
+  "part = 부위 검체: no settled Korean count noun for the US anatomic-pathology 'part' (Korean reports number the 검체 of a case). Pathologist to confirm (alternatives: 검체, 파트).",
+  "case counter 건 (증례 120건): Korean papers also write 120예 or 120례. Reviewer to choose.",
+  "bin = 구획: no settled Korean term distinct from 구간 (interval); 계급 (histogram class) and 빈 were rejected. Biostatistician to confirm.",
+  "assurance = 달성 확률 (avoids 보장, 'guarantee'); Bayesian 'assurance' has no settled Korean term. Biostatistician to confirm.",
+  "uncertainty interval = 불확실성 구간 and the card label 95% UI (kept in Latin letters, as Korean journals print 95% CI): to confirm.",
+  "enriched sampling = 농축 표본추출 (clinical-trial 'enrichment' = 농축), conformal prediction = 컨포멀 예측 (also 등각 예측), claim = 주장, gold standard = 골드 스탠더드, half-width = 반폭, Software as a Medical Device = 소프트웨어 의료기기 (MFDS: 독립형 소프트웨어 형태의 의료기기), arm = 군: to confirm.",
+  "Register: 하십시오체 for sentences addressed to the reader, 한다체 for definitions and explanations (owner, #790), the methods paragraph a register set in 한다체 (below). A native reader should check that the mix reads naturally on the page."
+ ],
+ "registers": {
+  "methods": {
+   "style": [
+    "Register: 한다체, the plain declarative style of Korean research papers and protocols, because researchers paste this paragraph into a paper or a protocol (owner, #790). Sentence endings: -다 (이다, 한다, 된다, 하였다, 되었다, 아니다, 할 수 있다, 필요하다), or a noun where Korean papers end on one. Never a polite ending anywhere in an item, also not inside a sentence: no -습니다, -ㅂ니다, -십시오, -세요, -요, -ㅂ니까; 〜합니다만 becomes 〜하나, 〜하지만; 〜하므로 stays.",
+    "Keep the tense of the English: what was done in the past tense (was determined = 결정하였다, were pooled = 통합하였다, was sized = 산출하였다), what holds in the present (is = 이다, uses = 사용한다, gives = 얻는다).",
+    "A piece that the program joins with the next one ends in the plain connective form where Korean needs one (-이며, -하고, -하므로, -이나), never a polite one; a piece that ends a sentence ends in a plain -다 ending and a period.",
+    "Instructions to the reader inside this paragraph (correct the inputs, recalculate, add parts, enter a higher power) end in -해야 한다 or -할 필요가 있다, never in -하십시오 or -하세요.",
+    "Omit the subject where Korean papers omit it; the English 'we' becomes no subject or 본 연구에서는, never 우리는 or 저희는. No honorifics.",
+    "Everything else in the Style section still applies: terminology, numbers, codes, spacing, particles after holes, punctuation, and no em-dash."
+   ],
+   "forbid": "습니다|(?<!아)니다(?=[\\s.,!?:;)\\]]|$)|니까(?=[\\s.,!?:;)\\]]|$)|십시오|세요|(?:어|아|여|해|에|예|이에|지|죠|네|데|게|래|나|군|고|걸)요(?=[\\s.,!?:;)\\]]|$)|저희|우리는"
+  },
+  "glossary": {
+   "style": [
+    "Register: 한다체 throughout, the plain declarative style of Korean textbooks, dictionaries and medical glossaries, because a glossary entry defines and explains a statistical, clinical or pathology concept (owner, #790: 한다체 for methodology explanations, formulas and clinical definitions). Every sentence of the entry ends in a plain -다 ending (…이다, …한다, …된다, …아니다, …할 수 있다, …이 좋다) or a noun; never a polite ending (-습니다, -ㅂ니다, -십시오, -세요, -요, -ㅂ니까).",
+    "Advice and instructions to the reader inside an entry (How to pick a value, choose a higher value, enter the pilot's estimate, use this option when…) are written in the plain style of a textbook: …로 설정한다, …을 입력한다, …을 선택하는 것이 좋다, …해야 한다, …하면 된다; never -하십시오 or -하세요. A question in an entry ends in -는가 or -인가.",
+    "Keep the headings of the entry (What it is., Why it matters., How to pick a value., Plain-language analogy., Read more:) exactly as the termbase gives them, and keep every code, hole, citation and number of the English.",
+    "Everything else in the Style section still applies: terminology, numbers, codes, spacing, particles after holes, punctuation, and no em-dash."
+   ],
+   "forbid": "습니다|(?<!아)니다(?=[\\s.,!?:;)\\]]|$)|니까(?=[\\s.,!?:;)\\]]|$)|십시오|세요|(?:어|아|여|해|에|예|이에|지|죠|네|데|게|래|나|군|고|걸)요(?=[\\s.,!?:;)\\]]|$)|저희|우리는"
+  }
+ }
+}
