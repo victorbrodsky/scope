@@ -1,6 +1,6 @@
-# Validation study (c2): c2-kappa-robustness
+# Validation study (c2): weighted kappa when the grade shares or the pattern of disagreement differ from the planning table
 
-
+Simulates studies of a graded output in R (100,000 per cell) whose true table departs from the table the plan was made for, to check whether the planned test keeps its type I error and how its power changes.
 
 The results are in `summary.md` and the result files; the protocol fixed the designs, the analyses and the criteria before the run (in the archive).
 

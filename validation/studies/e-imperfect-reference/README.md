@@ -2,7 +2,7 @@
 
 Simulates studies whose reference standard makes errors, independently of the AI given the true class, to check the coverage, the attainment of the target half-width, the bias, the type I error and the power of the designs SCOPE plans with an imperfect reference.
 
-The results are in `summary.md` and the result files; the protocol fixed the designs, the analyses and the criteria before the run (`protocol.md`, as registered).
+The results are in `summary.md` and the result files; the protocol fixed the designs, the analyses and the criteria before the run (`protocol.md`, as locked).
 
 ## Re-running it
 

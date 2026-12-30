@@ -43,23 +43,27 @@ that produced it, and a draft sample-size justification with its references. Thi
 
 ## Validation
 
-[`validation/`](validation/) holds the scripts and data of SCOPE's validation: the comparisons of SCOPE's values with other software
-(R packages, the iMRMC program of the US Food and Drug Administration, pROC) and with values published in the papers and manuals
-that introduced the methods, and the simulation and pathway studies (`validation/studies/`), each with its results. Its README says
-what each part checks, how to re-run it and where each published value comes from. On the page, every method is cited beside the
-formula it supports.
+[`validation/`](validation/) holds the scripts, data and results of the evaluation of SCOPE 93.40, the release that the accompanying
+paper describes:
 
-The studies were registered and run on release 93.36, the release described in a manuscript submitted for peer review.
-Release 93.40 changes no number the calculator computes: every value of the validation was measured again on 93.40 with the
-registered scripts and equals the value that the frozen 93.36 release gives.
-[`validation/logs/reproduction-93.40.md`](validation/logs/reproduction-93.40.md) records each run and its result. It also names
-the few values of the 93.36 package that had been read on an intermediate build of 93.36, before its final fixes,
-and that were measured again: one design of the submitted supplement (study q, design q2b: 381 cases per bin there, 377 in the
-frozen release, the smallest count whose exact power reaches 0.80, as an independent exact computation confirms) and 50 of the
-8,988 rows of the pathway census (FDA-style periodic AUROC checks). No census statistic reported in the manuscript changes.
+- **Agreement with other software and with published results.** All 98 comparisons with published software (R packages and iMRMC, the
+  reader-study program of the US Food and Drug Administration) or with R code written from the published definitions agreed within
+  tolerances set in advance, and SCOPE reproduced all 127 values of eight worked examples in the PASS, SAS and Stata manuals. Of 85
+  published results it reproduced 75 exactly; 6 differ by 1 to 8 participants because the source rounds an intermediate value; 4,
+  the case counts of one reader-study design, are not reproduced, and [`validation/README.md`](validation/README.md) explains why.
+- **What planned studies deliver.** Simulated studies of the planned size, or the enumeration of every outcome, check the error rates,
+  power and coverage that SCOPE states. Results that missed a criterion are listed with those that met it.
+- **Every pathway.** A script walked all 8,988 combinations that the Study design section allows, at their default inputs. This tests
+  completeness, not correctness.
 
-The frozen release, the validation protocols as registered (with their SHA-256 values and the registration tag), the worked examples
-and the full validation package are archived at https://doi.org/10.5281/zenodo.24771970.
+The protocols were written and locked before the runs, on release 93.36. For 93.40 every value that the evaluation reads from SCOPE
+was read again. The counts that the simulations use are unchanged, so most of the simulations were not repeated.
+[`validation/README.md`](validation/README.md) states which release each result comes from, the few counts that had changed, and the
+limits of this evidence. It is the developer's own evaluation: no independent group has reproduced it yet, and the scripts
+and results are provided so that one can. On the page, every method is cited beside the formula it supports.
+
+The frozen release, the locked protocols with their SHA-256 values, the worked examples and the full validation package are archived at
+Zenodo: https://doi.org/10.5281/zenodo.25439442 (version 93.40); https://doi.org/10.5281/zenodo.24771970 leads to the newest version.
 
 ## How to cite
 

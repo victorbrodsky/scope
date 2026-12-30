@@ -2,7 +2,7 @@
 
 Checks ten pathway families that the other studies do not cover, by independent simulation and exact computation in R, and checks that the Hybrid workflow reproduces the single-mode designs.
 
-The results are in `summary.md` and the result files; the protocol fixed the designs, the analyses and the criteria before the run (`protocol.md`, as registered).
+The results are in `summary.md` and the result files; the protocol fixed the designs, the analyses and the criteria before the run (`protocol.md`, as locked).
 
 ## Re-running it
 

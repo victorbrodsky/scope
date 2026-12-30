@@ -1,7 +1,6 @@
-# Validation: SCOPE compared with other software, with published values and with simulation
+# Validation of SCOPE 93.40: other software, published results, simulation and every pathway
 
-This folder holds the scripts and the data of the validation that the paper reports, in two parts (the release each result was produced on
-is named below and in each result file):
+This folder holds the scripts, data and results of the evaluation that the accompanying paper reports, in two parts:
 
 - **The comparisons** (`scripts/`, `results/`, `reference-inputs/`): SCOPE's values compared with other tools (R packages, base R
   code written from the definition of each method, the iMRMC program of the US Food and Drug Administration, pROC) and with the
@@ -10,9 +9,82 @@ is named below and in each result file):
   against the power, type I error and coverage they deliver, and every pathway of the Study design section. Each study folder has its
   own README.
 
-It holds numbers, citations, and our own code and text only. The studies were run under their registration on the frozen release of SCOPE 93.36: study c, study c2, study d, study d2, study d3, study g, study k, study p, the worked examples, the comparisons L3 (registration round r6, SCOPE 93.36, readable build SHA-256 `af45e6a915097546f9d5e6563dee278c0a62e1528b221b284e992824460b7278`); study b, study e, study q, study t, the comparisons L1, the comparisons L2 (registration round final, SCOPE 93.36, readable build SHA-256 `862e9cc505f172d933c822ad19c300bc2509749a9991553fb4ef394bf234e341`). A study of an earlier round was not run again because the later build moves none of the numbers it reports; page texts that a study captured only for the record (the Results and methods paragraphs stored by the comparisons L1) show the wording of the build it read. Release 93.40, the release of this repository, measured every value again with the same scripts, and no number moved: `logs/reproduction-93.40.md` lists every run and its result, and `logs/reproduction-93.40/` holds the comparisons; the result files of the comparisons (`results/`) and the census rows read on 93.40 hold that reading. Each result file and run record names the release and the SHA-256 of the build it read.
-The calculator files of this repository differ from the build of the latest round only in their site and repository addresses and in
-the comments removed from the readable source, so a re-run reads the same values; the scripts check the version, not the file's SHA-256.
+It holds numbers, citations, and our own code and text only.
+
+## Results at a glance
+
+| Question | Evidence | Result | File |
+|---|---|---|---|
+| Does SCOPE agree with other software? | 98 comparisons in 12 method families, each with a tolerance set in advance: published software (R packages; iMRMC at 24 reader-study designs), or R code written from the published definition | 98 of 98 within tolerance | `results/concordance.csv` |
+| Does it reproduce the manuals of other programs? | 127 values of eight worked examples of PASS, SAS and Stata | 127 of 127 | `results/documented-examples.csv` |
+| Does it reproduce published results? | 85 results: 77 printed in the papers that introduced the methods, 8 returned by the program of one of them | 75 exactly; 6 differ by 1 to 8 participants; 4 not reproduced | `results/published.csv`, `results/published-tally.csv` |
+| Do studies of the planned size deliver what SCOPE states? | 566 type I error rates and powers with a criterion fixed in advance, simulated or enumerated | 541 met it; of the other 25, 22 had more power than stated and 3 differ from the stated value by at most 0.022 | each study's `summary.md`; the list is Supplementary Data 4 of the paper |
+| Does every pathway return a result? | all 8,988 combinations of the Study design section, at their default inputs | 8,988 of 8,988 (a test of completeness, not of correctness) | `studies/p-pathway-census/` |
+
+**The 6 that differ.** The source rounds an intermediate value (a standard error, or z = 1.96) and SCOPE does not. With the source's
+rounding, SCOPE returns the printed number.
+
+**The 4 that are not reproduced.** They are the case counts printed for one reader-study design, in which each reading condition has its
+own readers (Hillis and Schartz 2018, Figure 15). The printed counts follow only if the noncentrality parameter of the test is twice the
+value given by the variance of a difference between two independent groups of readers. In 200,000 studies simulated from the published
+model with 10 readers per condition and 135 cases, the power was 0.511; SCOPE computes 0.510, and the formula that returns the printed
+counts gives 0.801.
+
+**The 3 that differ in the unfavorable direction.** Two are type I error rates: 0.055 for a nominal 0.05, for the Wilson rule of a lower
+confidence limit, and 0.061 where SCOPE states 0.056 (nominal 0.05), for the test of a shift in the mean signed error of five readers (an
+exploratory repeat with ten times as many simulated studies gave 0.056). One is a power: 0.585 where SCOPE states 0.607, for six fixed
+readers and 40 cases analyzed with the jackknife. The exact McNemar test, which SCOPE does not plan, had less power than the asymptotic test
+that it plans; study q reports it, and it is not among the 566.
+
+**pROC is a contrast, not an agreement test.** pROC and SCOPE plan an AUROC claim with different variance formulas, so
+`results/proc-comparison.csv` splits the difference into its parts. It is not among the 98.
+
+## Which release each result comes from
+
+The protocols were locked, and the studies run, on release 93.36. Release 93.40, the release of this repository, was then checked against
+them. The table names each build by the first eight characters of the SHA-256 of its readable file; dates are in Coordinated Universal
+Time.
+
+| Date (2026) | Release and build | What was run |
+|---|---|---|
+| December 1 | 93.36, `862e9cc5` | after the first lock (tag `prereg-93.36-final`), every study planned at that time; the reported results of studies b, e, q and t and of the comparisons L1 and L2 come from this run |
+| December 3 | 93.36, final build, `af45e6a9` | after a second lock (tag `prereg-93.36-r6`): the new studies c2, d2, d3 and L3; studies c, g and k again in full; in studies d and p, the parts that the final build changed; the worked examples |
+| December 6 | 93.37, `bf6aa0d2` | the values that the studies read from SCOPE, and four simulated families of study q again (see below) |
+| December 21 and 22 | 93.40, a build before the release, `739d7ee6` | every value that the studies and comparisons read from SCOPE, and the whole census; the planning-interval study (g) again in full |
+| December 29 and 30 | 93.40 as released, `64afde5d` | one census reading of each of the 1,983 pathways (first control chart and correction), the comparisons with iMRMC, pROC and the manuals, and the ten worked examples |
+
+L1 to L3 are the three parts of the comparisons.
+
+**What changed.** Between the final build of 93.36 and 93.40, one kind of count changed, on purpose, in release 93.38: the audit sample of
+the monitoring of a hybrid workflow under natural sampling rises by one case where rounding up each row adds one (for example 837 to 838;
+it appears in designs of studies p, q and t). Every other planned count, power and interval of the evaluation is the same. One design of
+study q (limits of agreement: mean 1, standard deviation 4, tolerance 10) had been read from the earlier build of 93.36, which planned 381
+cases per bin; the final build of 93.36 and every later release plan 377, the smallest count whose exact power reaches 0.80. The simulated
+families of study q that hold it were run again with 377. Fifty rows of the census had also been read from the earlier build; the census
+here was read entirely on 93.40.
+
+**What was not repeated.** Except for the families of study q named above, study g, and the simulations of exact tests and of several claims
+that belong to the comparison scripts, the simulations were not run again after December 3. They take the planned counts from SCOPE as
+inputs, and those counts are the same. Release 93.40 is therefore supported by simulations made for identical plans, not by new ones.
+
+Releases 93.38 and 93.39 were checked in the same way as 93.40. The records are `logs/reproduction-93.37.md` to
+`logs/reproduction-93.40.md`: each lists the runs, the builds, every kind of difference and
+the readings that were taken again.
+
+**The calculator files here.** `index.html` is byte for byte the frozen release that the archive holds. In
+`pathology-ai-sample-size-calculator.html` the comments were removed; compressed, it gives the same `index.html`.
+
+## What this evidence does not show
+
+- It is the developer's own evaluation, and no independent group has reproduced it yet. The comparison and simulation code was written with
+  the assistance of the same language models as SCOPE, so agreement between the two could miss a shared misreading of a method.
+  The comparisons with published software and with printed results are the check on that.
+- The simulated data follow stated models, which are simpler than real data. Among other things, they assume that the AI and the reference
+  err independently given the truth (departures are reported in study e), and they include no differences between sites, scanners or
+  patient groups.
+- Every count depends on its planning inputs. A correct calculation from wrong inputs gives a wrong sample size.
+- Some pathways rest on internal tests alone. The paper names the kind of evidence for each family of pathways.
+- "FDA-style" and "CAP-style" name statistical conventions. Neither organization has reviewed or endorsed SCOPE.
 
 ## The studies
 
@@ -20,25 +92,27 @@ the comments removed from the readable source, so a re-run reads the same values
 |---|---|---|
 | [`b-reader-study-simulation`](studies/b-reader-study-simulation/) | reader-study power against simulated rating data | in the archive |
 | [`c-weighted-kappa`](studies/c-weighted-kappa/) | weighted kappa for a graded (ordinal) output | in the archive |
-| [`c2-kappa-robustness`](studies/c2-kappa-robustness/) |  | in the archive |
+| [`c2-kappa-robustness`](studies/c2-kappa-robustness/) | weighted kappa when the grade shares or the pattern of disagreement differ from the planning table | in the archive |
 | [`d-metric-tests`](studies/d-metric-tests/) | the metric claims (balanced accuracy, MCC, F1, AUROC, AUPRC) | in the archive |
-| [`d2-auprc-robustness`](studies/d2-auprc-robustness/) |  | in the archive |
-| [`d3-auroc-robustness`](studies/d3-auroc-robustness/) |  | in the archive |
-| [`e-imperfect-reference`](studies/e-imperfect-reference/) | imperfect-reference designs under conditional independence | here, as registered |
+| [`d2-auprc-robustness`](studies/d2-auprc-robustness/) | AUPRC claims when the scores do not follow the planning model | in the archive |
+| [`d3-auroc-robustness`](studies/d3-auroc-robustness/) | AUROC claims when the scores do not follow the planning model | in the archive |
+| [`e-imperfect-reference`](studies/e-imperfect-reference/) | imperfect-reference designs under conditional independence | here, as locked |
 | [`g-interval-stability`](studies/g-interval-stability/) | stability and status accounting of the planning interval | in the archive |
 | [`k-clustered-units`](studies/k-clustered-units/) | claims on units inside a part | in the archive |
 | [`p-pathway-census`](studies/p-pathway-census/) | census of the Study design pathways | in the archive |
-| [`q-remaining-pathways`](studies/q-remaining-pathways/) | the remaining pathways | here, as registered |
-| [`t-training-pathways`](studies/t-training-pathways/) | training and fine-tuning pathways | here, as registered |
+| [`q-remaining-pathways`](studies/q-remaining-pathways/) | the remaining pathways | here, as locked |
+| [`t-training-pathways`](studies/t-training-pathways/) | training and fine-tuning pathways | here, as locked |
 
 ## The protocols
 
-Every protocol was written before the run it governs and registered before that run: committed, tagged (`prereg-93.36-final`, `prereg-93.36-r6`, one tag per registration round) and listed
-with its SHA-256 value. A protocol is copied here only as it was registered, byte for byte, so its SHA-256 value can be checked
+Every protocol was locked before the run that it governs: committed to the development repository, tagged (`prereg-93.36-final`, `prereg-93.36-r6`, one tag per round), and its
+SHA-256 value posted on the project's development tracker. File names and tags call this "registration"; it was not a registration in an
+external public registry. A change to a protocol after its first lock is a dated section of the protocol, itself locked before the run it
+governs. A protocol is copied here only as it was locked, byte for byte, so its SHA-256 value can be checked
 (`shasum -a 256 <file>`), and only when it names nothing outside the published files; the others are in the archive, with the
 registry of the SHA-256 values and the tag.
 
-| Registered file | SHA-256 | Here |
+| Locked file | SHA-256 | Here |
 |---|---|---|
 | `logs/comparison-protocol.md` | `5806215edf0c91b9f97a8ef29c9b063a23d85e8adcc743136cbe628e1a4e2034` | in the archive only: the file at this release is not the registered one (its SHA-256 differs from the registry) |
 | `logs/simulation-protocol.md` | `0ee8a874fae55d899720ba0938361b7422a197b0fdff7842d22f73d88b8853d3` | [`validation/logs/simulation-protocol.md`](logs/simulation-protocol.md) |
@@ -55,7 +129,7 @@ registry of the SHA-256 values and the tag.
 | `validation/q-remaining-pathways/protocol.md` | `542df4372ff7e013b02b4e7fc7646b2378d7f23c6ae38b1df0062c689a08902c` | [`validation/studies/q-remaining-pathways/protocol.md`](studies/q-remaining-pathways/protocol.md) |
 | `validation/t-training-pathways/protocol.md` | `5ed691d0d58f1def5dc18cc84ee4c158fc8b1b24a64a78da03f2ee8fd99b0536` | [`validation/studies/t-training-pathways/protocol.md`](studies/t-training-pathways/protocol.md) |
 
-The archive: https://doi.org/10.5281/zenodo.24771970.
+The archive: https://doi.org/10.5281/zenodo.25439442 (version 93.40); https://doi.org/10.5281/zenodo.24771970 leads to the newest version.
 
 ## The comparisons
 

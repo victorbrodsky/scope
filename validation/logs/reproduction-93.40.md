@@ -107,6 +107,12 @@ The calculator changed in three texts (#826): the note about the minimum per cla
 - **Study 653:** identical values on both builds; `scripts/compare653.R` passes; only the build fields of `results/scope653.json` changed.
 - **Figure 1:** the captures are byte-identical to the previous ones, so the figure was not redrawn.
 - **All ten worked examples** were run again on the frozen build, so none carries the label of a release-candidate run any more. Every Results value and every formula is identical. One methods text changed: example 05 (FDA-style validation) prints its sum as 3,954.0 + 1,516.5 + 1,516.5 = 6,987 (before: 3,954 + 1,516 + 1,516 = 6,987). The rest of the differences are times, addresses, saved-file names and counters of the page's own calculations. The paper does not print that sum.
+- **The census of pathways** (`validation/p-pathway-census/release-build-check/`): the 1,983 pathways, each at the first control chart and correction offered, were walked again on this build on 2026-12-30, 03:06 to 03:27 UTC. The total, the card and the status are the same as in the census for 1,983 of 1,983. (The walk of 2026-12-28 had read the build of that date, 9726c232, with the same result.)
+
+## What was not run again on 93.40, and why
+
+- **The stand-alone simulations of studies b, c, c2, d, d2, d3, e, k, q and t, and the 20,000-study simulation of the comparisons L2.** They take their planned counts from the page readings, and those are unchanged since the build on which each was run; with their fixed seeds they would repeat the same calculation. Their results are those of the runs of 2026-12-01 and 2026-12-03 on 93.36, and, for families 1, 2, 4 and 10 of study q, of the run on 93.37 (`reproduction-93.37.md`), which used the count of 377 cases per bin of design q2b.
+- **Run again in full on 93.40:** study g (the planning interval), and the simulations inside the comparison scripts `reference9334.R` (exact binomial designs) and `multiplicity9334.R` (several claims), whose result files are identical byte for byte.
 
 ## Notes
 

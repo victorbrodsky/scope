@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """The 1,983 pathways of the census (each at the first correction and chart option) read again on the build that was released
-(commit 9726c232), compared with the census, which read an earlier build of release 93.40 (commit 4b859f3e). (#818)
+(commit 74de6483, the re-release of 2026-12-29), compared with the census, which read an earlier build of release 93.40 (commit 4b859f3e). (#818)
 
   walk:    NODE_PATH=<Playwright> node ../walk.js --build <released index.html> --out walk.jsonl --targets primary-signatures.json --conc 3
   compare: python3 compare.py walk.jsonl <released index.html>     writes release-build-check.csv and prints the summary

@@ -1,6 +1,6 @@
-# Validation study (d3): d3-auroc-robustness
+# Validation study (d3): AUROC claims when the scores do not follow the planning model
 
-
+Simulates studies in R (20,000 per cell) whose scores depart from the binormal planning model, to check the type I error of the AUROC test and the coverage of the AUROC interval that SCOPE plans.
 
 The results are in `summary.md` and the result files; the protocol fixed the designs, the analyses and the criteria before the run (in the archive).
 

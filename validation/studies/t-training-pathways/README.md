@@ -2,7 +2,7 @@
 
 Documents the learning-curve model of the training and fine-tuning phases for the six outputs, recomputes SCOPE's Totals with an independent implementation in R over a grid of designs, and contrasts the validation, verification and monitoring phases.
 
-The results are in `summary.md` and the result files; the protocol fixed the designs, the analyses and the criteria before the run (`protocol.md`, as registered).
+The results are in `summary.md` and the result files; the protocol fixed the designs, the analyses and the criteria before the run (`protocol.md`, as locked).
 
 ## Re-running it
 

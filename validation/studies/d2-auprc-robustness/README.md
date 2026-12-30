@@ -1,6 +1,6 @@
-# Validation study (d2): d2-auprc-robustness
+# Validation study (d2): AUPRC claims when the scores do not follow the planning model
 
-
+Simulates studies in R (20,000 per null cell, 10,000 per other cell) whose scores depart from the binormal planning model, to check the type I error, the power and the coverage of the AUPRC test and interval that SCOPE plans.
 
 The results are in `summary.md` and the result files; the protocol fixed the designs, the analyses and the criteria before the run (in the archive).
 
