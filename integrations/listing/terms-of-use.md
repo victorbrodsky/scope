@@ -1,6 +1,6 @@
 # SCOPE terms of use
 
-Last updated: November 28, 2026
+Last updated: December 20, 2026
 
 These terms apply to the SCOPE MCP server at https://samplesize.org/scope/mcp and to the SCOPE plugins, extension and skill that connect AI assistants to
 it ("the service"). By using the service you accept them. If you do not accept them, do not use the service.
@@ -39,7 +39,7 @@ change).
 
 To the fullest extent the law allows, the authors and operators of SCOPE are not liable for any direct, indirect, incidental,
 special, consequential or exemplary damages arising from the use of, or inability to use, the service or its results, including
-decisions about the design, size or conduct of a study.
+decisions about the design, size or conduct of a study. Nothing in these terms excludes or limits any liability that cannot be excluded or limited under the law that applies to you.
 
 ## 6. Licenses
 

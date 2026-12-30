@@ -1,0 +1,653 @@
+{
+  "_readme": [
+    "Chinese (Hong Kong, Traditional; Cantonese tour) text of the S.C.O.P.E. guided tour, made from scope-tour.json (English). The tour engine reads this file on a page whose <html lang> is zh-Hant-HK; on any other page it reads scope-tour.json.",
+    "\"pageMatch\" holds the words the tour types or looks for on the translated page (the demo preset's search text); \"audio\" points at this language's narration under yue/."
+  ],
+  "lang": "yue",
+  "htmlLang": "zh-Hant-HK",
+  "dir": "ltr",
+  "version": 1,
+  "demoPreset": "autonomous-lab-ai-fda-clearance-prostate-01-validation",
+  "pageMatch": {
+    "demoPresetQuery": "前列腺演算法01",
+    "glossEntryLabel": "95%UI"
+  },
+  "modal": {
+    "title": "開始導覽",
+    "intro": "以導覽方式介紹S.C.O.P.E.，從選擇預設方案，到解讀、論證和分享結果。全程約五分鐘。",
+    "autoLabel": "播放語音導覽",
+    "autoHint": "請放鬆觀看。導覽會自動進行，並附有語音旁述。",
+    "manualLabel": "自行逐步瀏覽",
+    "manualHint": "沒有旁述。請按自己的步調使用「下一步」和「上一步」。",
+    "soundOn": "旁述聲音：開",
+    "soundOff": "旁述聲音：關",
+    "note": "您可隨時按✕按鈕、Esc鍵或點擊變暗的頁面離開。導覽會載入一個示例預設方案，並在結束時恢復您原有的設定。",
+    "keys": "鍵盤：[[→]]下一站，[[←]]返回，[[Esc]]離開。Page Down和Page Up鍵亦可使用。",
+    "loadingAudio": "正在載入旁述…"
+  },
+  "ui": {
+    "next": "下一步",
+    "back": "上一步",
+    "finish": "完成",
+    "close": "退出導覽",
+    "pause": "暫停",
+    "play": "繼續",
+    "mute": "關閉旁述",
+    "unmute": "開啟旁述",
+    "stepOf": "第{n}步，共{total}步",
+    "audioUnavailable": "無法提供音訊內容。"
+  },
+  "steps": {
+    "welcome": {
+      "title": "歡迎使用S.C.O.P.E.",
+      "text": "S.C.O.P.E.可計算病理學AI研究需要多少樣本（用於訓練、確認、驗證或監測模型），並展示每個答案背後的數學運算。它適用於手機、平板電腦和桌面電腦。",
+      "narration": "[warmly] 歡迎使用 /skoʊp/！它能告訴您，病理學AI研究需要多少樣本，任何裝置都適用。讓我們快速導覽一下。"
+    },
+    "preset": {
+      "title": "從預設方案開始",
+      "text": "請輸入標記物或情景（HER2、Gleason、預後…），然後選擇預設方案。預設方案會以已發表文獻中的數值填寫所有欄位，並列出來源。本導覽將載入一項前列腺癌確認研究。",
+      "tip": {
+        "label": "AI開發人員",
+        "text": "預設方案是一個有充分依據的起點，您可由此再作調整。"
+      },
+      "narration": "從預設方案開始：輸入標記物，例如HER two，然後選擇情景。所有欄位都會以有出處的數值填寫。"
+    },
+    "shyPreset": {
+      "title": "預設方案隨行",
+      "text": "向下捲動後，頂部會出現這條窄欄。您可在頁面任何位置用其選單切換預設方案。",
+      "narration": "向下捲動時，這條窄欄讓預設方案觸手可及。"
+    },
+    "phase": {
+      "title": "階段",
+      "text": "AI處於生命週期的哪個階段？**訓練**或**微調**模型、在臨床使用前**確認**模型，還是在您自己的化驗所**驗證**製造商的聲稱。",
+      "tip": {
+        "label": "病理科醫生",
+        "text": "要在您的化驗所檢查供應商的AI？請選擇「驗證」：軟件選SaMD，檢測試劑盒選IVD。"
+      },
+      "narration": "研究設計從階段開始。[curious] 您是在訓練、確認，還是驗證AI？"
+    },
+    "mode": {
+      "title": "模式",
+      "text": "AI的作用。**自主型**：AI自行發出結果。**輔助型**：病理科醫生借助AI閱讀每個病例。**混合型**：病例分別按兩種方式處理。",
+      "narration": "模式：AI是自主工作、輔助病理科醫生，還是兩者兼有？"
+    },
+    "timing": {
+      "title": "時機",
+      "text": "首次部署，或上線後的持續監測：定期重新測試，或逐例連續檢查，以發現性能漂移。",
+      "narration": "時機：首次部署，或持續監測，以發現性能漂移。"
+    },
+    "style": {
+      "title": "統計風格",
+      "text": "**FDA風格**問的是「能否證明它足夠好？」（非劣效檢驗）。**CAP風格**問的是「能多精確地測量它？」（置信區間估計）。",
+      "narration": "FDA風格問的是：它足夠好嗎？CAP風格問的是：我們能多精確地測量它？"
+    },
+    "outcome": {
+      "title": "輸出類型",
+      "text": "AI的輸出：單一診斷、多個標籤、有序等級、連續評分，或事件發生時間（生存）預測。",
+      "narration": "輸出類型：即AI的輸出，由單一診斷到生存預測都有。"
+    },
+    "sampling": {
+      "title": "抽樣設計",
+      "text": "**富集**：刻意額外收集罕見病例。**自然**：按真實世界的頻率收集病例。自然抽樣較簡單，但通常需要多得多的病例。",
+      "narration": "抽樣設計：以罕見病例富集，或按病例的自然頻率收集。"
+    },
+    "perfMetric": {
+      "title": "性能指標",
+      "text": "評判研究所用的標準：靈敏度和特異度、平衡準確率、F1、AUROC等。此預設方案使用AUROC。",
+      "narration": "接着是評判研究所用的性能指標……"
+    },
+    "multTest": {
+      "title": "多重檢驗校正",
+      "text": "同時檢驗多項聲稱，會提高出現偶然假陽性的機會。校正可使總體錯誤率維持在您設定的水平。",
+      "narration": "以及適用時顯示的多重檢驗校正，用於同時檢驗多項聲稱。"
+    },
+    "inputs": {
+      "title": "§02 · 輸入參數",
+      "text": "只顯示您的研究設計所用的欄位。欄位會隨設計改變而出現或消失。**重設**可恢復預設方案的數值。",
+      "tip": {
+        "label": "生物統計師",
+        "text": "α、檢驗效能、界值和方差輸入均對應標準統計量，每種方法均附引用。"
+      },
+      "narration": "輸入參數：只顯示您的研究設計所需的欄位。"
+    },
+    "power": {
+      "title": "檢驗效能",
+      "text": "若AI的實際表現符合預期，研究成功的機會。0.90表示有90%的機會。檢驗效能越高，所需樣本越多。",
+      "narration": "檢驗效能是研究成功的機會。檢驗效能越高，所需樣本越多。"
+    },
+    "margin": {
+      "title": "非劣效界值",
+      "text": "您仍可接受比基準差多少（就AUROC終點而言，即低於預期AUROC₁的最低要求AUROC₀）。界值越嚴（越小），聲稱越強，所需樣本也越多。",
+      "narration": "非劣效界值，是您可接受比基準差多少。界值越嚴，所需樣本越多。"
+    },
+    "help": {
+      "title": "隨時查看定義",
+      "text": "將游標停在任何**?**（或1 − β等符號）上或點按它，即可打開其詞彙表定義。再點按一次或點按其他位置即可關閉。",
+      "narration": "停留或點按任何問號，即可看到定義。"
+    },
+    "stepper": {
+      "title": "步進按鈕、範圍與檢查",
+      "text": "請輸入數值或使用**−**和**+**。下方說明會解釋該欄位並顯示其允許範圍。超出範圍的數值會保留但被標示，修正前不會顯示結果。",
+      "narration": "輸入數值，或使用加減按鈕。超出範圍的數值會被標示，絕不會被悄悄更改。"
+    },
+    "table": {
+      "title": "每類表格",
+      "text": "每個類別、標籤、等級、分段或風險層佔一行。請為每行命名，並設定其患病率和每行目標。標題會相應變化：每類、每標籤、每等級、每分段或每層。",
+      "tip": {
+        "label": "初接觸病理學的生物統計師",
+        "text": "這就是病例構成：即您熟悉的患病率和層權重輸入。"
+      },
+      "narration": "此表格設定每類數值，例如每個類別的患病率。"
+    },
+    "coverage": {
+      "title": "覆蓋率與Q",
+      "text": "覆蓋率低於1時，AI可跳過沒有把握的病例。此時會出現更多列：誤差範圍、目標準確率和**Q**，即由人覆核的病例比例。在混合型模式中，Q是分流至病理科醫生的比例。",
+      "narration": "降低覆蓋率，便會出現更多列，例如Q，即由人覆核的病例比例。"
+    },
+    "uiConfig": {
+      "title": "§03 · 不確定性區間",
+      "text": "每個結果都附有範圍。進階用戶可在此設定每項輸入的不確定程度。S.C.O.P.E.隨後會重新計算數百次，看答案可變動多少。",
+      "narration": "每個結果都附有範圍。進階用戶可在此調整背後的不確定性。"
+    },
+    "stickyBar": {
+      "title": "結果常駐顯示",
+      "text": "您更改設計或輸入時，此欄會將關鍵數字保留在屏幕上。點按它可跳至完整結果。",
+      "narration": "調整時，此欄讓關鍵數字一直可見。"
+    },
+    "perClassMin": {
+      "title": "§04 · 結果：每類最小數量",
+      "text": "任何內容一有改變，結果即時更新。**每類最小數量**是每個類別為使統計結論成立所需的最少病例數。",
+      "narration": "結果即時更新。每類最小數量，是每個類別所需的最少病例數……"
+    },
+    "totalCohort": {
+      "title": "總隊列及其範圍",
+      "text": "這是規劃所依據的數字：所有類別合計，並已計入流失等真實世界損耗。**95%UI**範圍顯示若您的假設有偏差，數字可變動多少。其標記顯示計算方式（✓精確，~快速估算，=模擬）。",
+      "narration": "而總隊列是規劃所依據的數字。下方範圍顯示它可變動多少。"
+    },
+    "opPoint": {
+      "title": "工作點摘要",
+      "text": "靈敏度、特異度和患病率三者共同決定所有其他經典指標（PPV、NPV、F1、MCC等）。每張卡片均顯示其公式和置信區間。",
+      "narration": "工作點摘要會將您的目標換算成其他常用指標。"
+    },
+    "activeFormula": {
+      "title": "當前公式",
+      "text": "正在執行的精確計算，以純文字逐步列出。",
+      "tip": {
+        "label": "方法學審稿人",
+        "text": "卡片上的每個數字均可由此追溯。"
+      },
+      "narration": "/skoʊp/總會展示運算過程：這是精確的公式……"
+    },
+    "semantic": {
+      "title": "語義公式",
+      "text": "同一數學運算，以有意義的符號排版，讀起來就像教科書中的方程式。",
+      "narration": "以清晰符號表達的同一運算……"
+    },
+    "semanticValues": {
+      "title": "代入當前值的語義公式",
+      "text": "代入您的數字，最終得出結果卡片上的精確數值，任何人都可核對。",
+      "narration": "以及代入您的數字。"
+    },
+    "methodsFields": {
+      "title": "§05 · 依據與方法",
+      "text": "您可選擇填寫系統名稱、參考標準，以及這是否為主要終點。這些內容只會改變措辭，絕不會改變數字。",
+      "narration": "接着，/skoʊp/會為您草擬方法段落……"
+    },
+    "methodsOut": {
+      "title": "您的段落草稿",
+      "text": "可直接審閱的樣本量依據，適用於研究方案或論文。按複製按鈕可將其連同參考文獻複製到剪貼簿。",
+      "narration": "可供審閱，一按即可複製。"
+    },
+    "limited": {
+      "title": "§06 · 樣本有限情景",
+      "text": "樣本少於建議數量？請輸入您實際擁有的數量，S.C.O.P.E.會反向推算，顯示您仍可作出的聲稱。",
+      "narration": "[curious] 病例較少？此部分會根據您擁有的數量反向推算。"
+    },
+    "shortfall": {
+      "title": "輸入您擁有的數量",
+      "text": "我們剛把此類別的**可用數量**減半。卡片現已標示缺口，並以淺白文字說明哪項聲稱仍有依據。",
+      "narration": "我們把此類別的數量減半。卡片會標示缺口，並說明您仍可作出哪些聲稱。"
+    },
+    "slider": {
+      "title": "界值 ↔ 檢驗效能權衡",
+      "text": "樣本較少時，總要有所取捨。滑桿顯示您可聲稱的界值（δ）及相應的檢驗效能。",
+      "narration": "此滑桿讓您在界值與檢驗效能之間取捨。"
+    },
+    "sliderMove": {
+      "title": "犧牲少許檢驗效能",
+      "text": "接受**80%**而非90%的檢驗效能，即可看到δ縮小：樣本相同，您可聲稱更嚴的界值。",
+      "narration": "接受百分之八十而非九十的檢驗效能……便會看到界值變得更嚴。"
+    },
+    "glossary": {
+      "title": "§07 · 詞彙表",
+      "text": "數百個術語，各以淺白語言解釋。您可全部展開，或只打開所需的條目。",
+      "tip": {
+        "label": "學生和新手",
+        "text": "初學統計？請從這裏和?圖示開始。"
+      },
+      "narration": "詞彙表以淺白語言解釋數百個術語。"
+    },
+    "glossEntry": {
+      "title": "條目內容",
+      "text": "條目均採用同一結構：**定義**、為何重要（或預設值的依據）、**對n的影響**（樣本量），以及附來源連結的**延伸閱讀**。",
+      "narration": "每個條目都說明定義、為何重要、對樣本量的影響，以及延伸閱讀。"
+    },
+    "patients": {
+      "title": "§08 · 致病人",
+      "text": "以淺白語言解釋，為何研究規模對診療受這些AI工具影響的人至關重要。",
+      "narration": "還有給病人的說明：這些數字為何重要。"
+    },
+    "references": {
+      "title": "§09 · 參考文獻",
+      "text": "超過450項編號參考文獻，每項後附來源連結（PubMed、DOI或出版商）。",
+      "narration": "[confident] 超過四百五十項參考文獻支持每種方法，每項均附來源連結。"
+    },
+    "safety": {
+      "title": "§10 · 安全須知",
+      "text": "S.C.O.P.E.是規劃輔助工具，不能取代生物統計師、法規專家或化驗所主管的審閱。依賴任何結果前，請先閱讀此部分。",
+      "narration": "還有，請記住：/skoʊp/支援規劃，但不能取代生物統計師的審閱。"
+    },
+    "backTop": {
+      "title": "返回頂部",
+      "text": "使用此按鈕，或在任何位置點按頂部欄的**S.C.O.P.E.**，即可返回頁面頂部。",
+      "narration": "要返回頂部，請使用此按鈕……或在任何位置，點按頂部欄的/skoʊp/。"
+    },
+    "unitSave": {
+      "title": "診斷單元與儲存／載入",
+      "text": "**診斷單元**設定一個樣本的含義（部位標本、玻片、影像塊、細胞、病人…）。預設方案會選擇適合研究的單元。旁邊可將整套設定**下載**為檔案，或**上載**檔案以恢復設定。",
+      "narration": "診斷單元設定一個樣本的含義。旁邊可將設定儲存為檔案，或載入檔案。"
+    },
+    "releaseNotes": {
+      "title": "版本說明",
+      "text": "列出每個版本（最新的排在最前），並標示修正和新功能。說明內容較多，只在您打開時才載入，按一下即可收起。",
+      "narration": "版本說明列出每個版本，最新的排在最前，只在打開時才載入。"
+    },
+    "annotations": {
+      "title": "隱藏或顯示說明",
+      "text": "此按鈕會隱藏大部分說明文字，只精簡顯示輸入和結果。再點按一次即可恢復說明。",
+      "narration": "此按鈕可隱藏說明，精簡顯示，再按即可恢復。"
+    },
+    "toc": {
+      "title": "目錄",
+      "text": "按選單按鈕可打開此面板。您可直接跳至任何部分；已收合的部分會自動展開。",
+      "narration": "按選單按鈕，即可打開目錄。"
+    },
+    "readability": {
+      "title": "易讀模式",
+      "text": "字體更大、對比更高。在手機上會自動開啟。在較大的屏幕上，可將其關閉，以在頁面上顯示更多內容。",
+      "narration": "易讀模式會放大字體。手機上會自動開啟；在大屏幕上可將其關閉，以顯示更多內容。"
+    },
+    "liveCi": {
+      "title": "即時置信區間",
+      "text": "開啟後，您編輯時每個結果下方的模擬範圍會在背景持續更新。在較慢的裝置上可將其關閉，使編輯更流暢。",
+      "narration": "即時置信區間讓範圍隨您的操作持續更新。"
+    },
+    "tocSaveLoad": {
+      "title": "此處也可儲存和載入",
+      "text": "相同的下載和上載按鈕。設定會儲存為一個附校驗碼的小型**JSON**檔案，記錄所有輸入和結果。",
+      "narration": "這裏也可儲存和載入小型JSON檔案。"
+    },
+    "shareLink": {
+      "title": "分享連結",
+      "text": "複製一條可重建此設定的連結。您可將它貼到電郵、聊天或短訊中。",
+      "tip": {
+        "label": "監管人員",
+        "text": "請打開提交者的連結或數值集檔案，確認得出相同的隊列和區間。"
+      },
+      "narration": "複製一條可重建您設定的連結，用於電郵、聊天或短訊。"
+    },
+    "manual": {
+      "title": "用戶手冊",
+      "text": "完整手冊會在新分頁中打開，並為學生、病理科醫生、AI開發人員、生物統計師和監管人員提供閱讀路徑。",
+      "narration": "用戶手冊為每種角色提供閱讀路徑，由病理科醫生到監管人員。"
+    },
+    "sharePreview": {
+      "title": "分享前檢查",
+      "text": "準確列出分享連結會包含哪些數值，並同樣可複製該連結。",
+      "narration": "您還可預先查看分享連結包含的內容。"
+    },
+    "addToAi": {
+      "title": "加入我的AI助手",
+      "text": "您使用Claude、ChatGPT、Gemini、Copilot或其他AI助手？**加入我的AI助手**會說明如何以幾個步驟將S.C.O.P.E.連接至該助手。無需登入，而且助手報告的每個數字均來自此計算機。",
+      "narration": "[cheerfully] 還有一點：將/skoʊp/加入您的AI助手，例如Claude或ChatGPT，讓它的數字直接來自此計算機。"
+    },
+    "language": {
+      "title": "選擇語言",
+      "text": "以另一種語言打開計算機。您的方案會隨之保留：相同的輸入，以您選擇的語言顯示。",
+      "narration": "您也可在這裏切換語言。"
+    },
+    "finish": {
+      "title": "一切就緒！",
+      "text": "您可隨時按**帶我看看！**重新播放導覽。現在請選擇預設方案並開始探索。每個數字都會隨您的操作而更新。",
+      "narration": "[excited] 導覽完成！隨時按帶我看看即可重播。現在選擇預設方案，開始探索吧！"
+    }
+  },
+  "audio": {
+    "sources": [
+      {
+        "src": "yue/scope-tour.m4a?v=1b32d7bf9c",
+        "type": "audio/mp4; codecs=\"mp4a.40.2\""
+      },
+      {
+        "src": "yue/scope-tour.mp3?v=9ef062434e",
+        "type": "audio/mpeg"
+      }
+    ],
+    "voice": "ElevenLabs voice zKFoYl8cbmNOV24Pd47z (Ella - Warm, Clear Hong Kong Cantonese), model eleven_v4",
+    "segments": {
+      "welcome": [
+        0.12,
+        9.091
+      ],
+      "preset": [
+        9.611,
+        20.042
+      ],
+      "shyPreset": [
+        20.562,
+        25.031
+      ],
+      "phase": [
+        25.551,
+        31.837
+      ],
+      "mode": [
+        32.357,
+        38.215
+      ],
+      "timing": [
+        38.735,
+        44.262
+      ],
+      "style": [
+        44.782,
+        53.396
+      ],
+      "outcome": [
+        53.916,
+        59.975
+      ],
+      "sampling": [
+        60.495,
+        66.202
+      ],
+      "perfMetric": [
+        66.722,
+        69.906
+      ],
+      "multTest": [
+        70.426,
+        76.215
+      ],
+      "inputs": [
+        76.735,
+        81.12
+      ],
+      "power": [
+        81.64,
+        87.761
+      ],
+      "margin": [
+        88.281,
+        95.245
+      ],
+      "help": [
+        95.765,
+        99.432
+      ],
+      "stepper": [
+        99.952,
+        107.397
+      ],
+      "table": [
+        107.917,
+        112.321
+      ],
+      "coverage": [
+        112.841,
+        119.562
+      ],
+      "uiConfig": [
+        120.082,
+        125.919
+      ],
+      "stickyBar": [
+        126.439,
+        130.292
+      ],
+      "perClassMin": [
+        130.812,
+        137.53
+      ],
+      "totalCohort": [
+        138.05,
+        143.936
+      ],
+      "opPoint": [
+        144.456,
+        149.009
+      ],
+      "activeFormula": [
+        149.529,
+        154.036
+      ],
+      "semantic": [
+        154.556,
+        157.321
+      ],
+      "semanticValues": [
+        157.841,
+        159.587
+      ],
+      "methodsFields": [
+        160.107,
+        163.574
+      ],
+      "methodsOut": [
+        164.094,
+        166.934
+      ],
+      "limited": [
+        167.454,
+        172.233
+      ],
+      "shortfall": [
+        172.753,
+        179.914
+      ],
+      "slider": [
+        180.434,
+        184.356
+      ],
+      "sliderMove": [
+        184.876,
+        191.312
+      ],
+      "glossary": [
+        191.832,
+        195.562
+      ],
+      "glossEntry": [
+        196.082,
+        202.527
+      ],
+      "patients": [
+        203.047,
+        207.333
+      ],
+      "references": [
+        207.853,
+        213.599
+      ],
+      "safety": [
+        214.119,
+        220.368
+      ],
+      "backTop": [
+        220.888,
+        227.123
+      ],
+      "unitSave": [
+        227.643,
+        234.44
+      ],
+      "releaseNotes": [
+        234.96,
+        241.362
+      ],
+      "annotations": [
+        241.882,
+        246.733
+      ],
+      "toc": [
+        247.253,
+        249.828
+      ],
+      "readability": [
+        250.348,
+        259.21
+      ],
+      "liveCi": [
+        259.73,
+        264.044
+      ],
+      "tocSaveLoad": [
+        264.564,
+        268.674
+      ],
+      "shareLink": [
+        269.194,
+        274.467
+      ],
+      "manual": [
+        274.987,
+        281.099
+      ],
+      "sharePreview": [
+        281.619,
+        285.109
+      ],
+      "addToAi": [
+        285.629,
+        294.527
+      ],
+      "language": [
+        295.047,
+        297.102
+      ],
+      "finish": [
+        297.622,
+        304.095
+      ]
+    },
+    "clipDir": "yue/audio-segments/small",
+    "clipPadL": 0.12,
+    "clips": {
+      "welcome": "01-welcome",
+      "preset": "02-preset",
+      "shyPreset": "03-shyPreset",
+      "phase": "04-phase",
+      "mode": "05-mode",
+      "timing": "06-timing",
+      "style": "07-style",
+      "outcome": "08-outcome",
+      "sampling": "09-sampling",
+      "perfMetric": "10-perfMetric",
+      "multTest": "11-multTest",
+      "inputs": "12-inputs",
+      "power": "13-power",
+      "margin": "14-margin",
+      "help": "15-help",
+      "stepper": "16-stepper",
+      "table": "17-table",
+      "coverage": "18-coverage",
+      "uiConfig": "19-uiConfig",
+      "stickyBar": "20-stickyBar",
+      "perClassMin": "21-perClassMin",
+      "totalCohort": "22-totalCohort",
+      "opPoint": "23-opPoint",
+      "activeFormula": "24-activeFormula",
+      "semantic": "25-semantic",
+      "semanticValues": "26-semanticValues",
+      "methodsFields": "27-methodsFields",
+      "methodsOut": "28-methodsOut",
+      "limited": "29-limited",
+      "shortfall": "30-shortfall",
+      "slider": "31-slider",
+      "sliderMove": "32-sliderMove",
+      "glossary": "33-glossary",
+      "glossEntry": "34-glossEntry",
+      "patients": "35-patients",
+      "references": "36-references",
+      "safety": "37-safety",
+      "backTop": "38-backTop",
+      "unitSave": "39-unitSave",
+      "releaseNotes": "40-releaseNotes",
+      "annotations": "41-annotations",
+      "toc": "42-toc",
+      "readability": "43-readability",
+      "liveCi": "44-liveCi",
+      "tocSaveLoad": "45-tocSaveLoad",
+      "shareLink": "46-shareLink",
+      "manual": "47-manual",
+      "sharePreview": "48-sharePreview",
+      "addToAi": "49-addToAi",
+      "language": "50-language",
+      "finish": "51-finish"
+    },
+    "clipVersions": {
+      "welcome": "654fc80f4c",
+      "preset": "1f50e9e560",
+      "shyPreset": "1f4de2eb9e",
+      "phase": "2aed5b7cd7",
+      "mode": "520f43e6c8",
+      "timing": "0960c44659",
+      "style": "e71ec3126e",
+      "outcome": "8b2ce66b5c",
+      "sampling": "1d62361893",
+      "perfMetric": "4aeb61ce10",
+      "multTest": "ce15706c4d",
+      "inputs": "0dd72340ad",
+      "power": "c818ad4662",
+      "margin": "6738517440",
+      "help": "7e5922e5e1",
+      "stepper": "8945bda7b1",
+      "table": "86ef83589b",
+      "coverage": "78cf195df7",
+      "uiConfig": "18a1f9d707",
+      "stickyBar": "d96bdaecec",
+      "perClassMin": "5e7637f178",
+      "totalCohort": "85cbf834f3",
+      "opPoint": "c69829734b",
+      "activeFormula": "53e4e3936a",
+      "semantic": "9878a8d855",
+      "semanticValues": "4eef59a48a",
+      "methodsFields": "abaa08ea2b",
+      "methodsOut": "9eeee57a5a",
+      "limited": "6af01f44e4",
+      "shortfall": "4be07d15ba",
+      "slider": "0dcfa86c83",
+      "sliderMove": "b139f7d797",
+      "glossary": "ed56cbf950",
+      "glossEntry": "2e0b1e0038",
+      "patients": "4607e996b1",
+      "references": "575e8ed806",
+      "safety": "326cab652d",
+      "backTop": "823ac0f5fb",
+      "unitSave": "df2c2edc32",
+      "releaseNotes": "a1cda61449",
+      "annotations": "a8635d2c9f",
+      "toc": "f9232d6c6a",
+      "readability": "d06f737747",
+      "liveCi": "65f176f7c1",
+      "tocSaveLoad": "ac0666d561",
+      "shareLink": "70cac8d7d9",
+      "manual": "7ed2131900",
+      "sharePreview": "610dfe2e57",
+      "addToAi": "36731f5a24",
+      "language": "f2bec6110d",
+      "finish": "380e2b1220"
+    },
+    "totalSeconds": 304.5
+  }
+}

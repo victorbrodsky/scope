@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SCOPE 개인정보 처리방침</title>
+<meta name="description" content="SCOPE MCP 서버 및 어시스턴트 연동에 관한 SCOPE 개인정보 처리방침입니다.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15.5' fill='%236B1E2A'/%3E%3Cellipse cx='14.5' cy='15.5' rx='9.2' ry='8.4' fill='%23F5E0E5' transform='rotate(-12 14.5 15.5)'/%3E%3Cellipse cx='12.5' cy='14' rx='4.5' ry='3.9' fill='%234A1820' transform='rotate(-12 12.5 14)'/%3E%3Ccircle cx='11.5' cy='13.2' r='1.3' fill='%23D9A77A'/%3E%3C/svg%3E">
+<style>
+:root { --bg: #ffffff; --fg: #1d1d1f; --muted: #5a5a60; --accent: #6b1e2a; --rule: #e3dcdc; --code: #f5eeee; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #171516; --fg: #ece8e8; --muted: #b3aaab; --accent: #e0b088; --rule: #3a3234; --code: #2a2425; } }
+:root[data-theme="dark"] { --bg: #171516; --fg: #ece8e8; --muted: #b3aaab; --accent: #e0b088; --rule: #3a3234; --code: #2a2425; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 4px; color: var(--accent); }
+h2 { font-size: 1.2rem; margin: 2rem 0 0.5rem; padding-top: 1rem; border-top: 1px solid var(--rule); }
+p, li { overflow-wrap: anywhere; }
+.updated { color: var(--muted); margin-top: 0; }
+a { color: var(--accent); }
+code { background: var(--code); padding: 0 4px; border-radius: 4px; font-size: 0.92em; }
+ul, ol { padding-inline-start: 1.4rem; }
+li { margin: 0.3rem 0; }
+footer { margin-top: 3rem; color: var(--muted); font-size: 0.9rem; }
+.back { margin: 0 0 1.25rem; font-size: 0.95rem; }
+.back-link { color: var(--accent); font-weight: 600; text-decoration: none; }
+.back-link:hover, .back-link:focus-visible { text-decoration: underline; text-underline-offset: 2px; }
+footer .back { margin: 0 0 0.6rem; }
+.translation-note { color: var(--muted); font-style: italic; }
+</style>
+<style id="scope-i18n-layout">/*! scope-fix:rtl (#790): right-to-left layout (dir="rtl") and the font stacks of Hebrew, Arabic, Hindi, Korean and Chinese; no rule applies to an English page */
+
+:root:lang(he) {
+  --serif: 'Cormorant Garamond', 'Noto Serif Hebrew', 'David', 'Frank Ruehl CLM', 'New Peninim MT', 'Times New Roman', serif;
+  --sans: 'Manrope', 'Noto Sans Hebrew', 'Arial Hebrew', 'Segoe UI', 'Rubik', Arial, sans-serif;
+  --mono: 'JetBrains Mono', 'Noto Sans Hebrew', 'Arial Hebrew', 'Segoe UI', Arial, monospace;
+}
+:lang(he) { font-synthesis: weight; }   /* as :lang(ja), :lang(zh), :lang(ko) already: no synthesized slant (Hebrew has no italic) */
+:root:lang(ar) {
+  --serif: 'Cormorant Garamond', 'Noto Naskh Arabic', 'Geeza Pro', 'Traditional Arabic', 'Times New Roman', serif;
+  --sans: 'Manrope', 'Noto Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif;
+  --mono: 'JetBrains Mono', 'Noto Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, monospace;
+}
+:lang(ar) { font-synthesis: weight; }   /* as :lang(he): no synthesized slant (Arabic has no italic) */
+:root:lang(hi) {
+  --serif: 'Cormorant Garamond', 'Noto Serif Devanagari', 'Kohinoor Devanagari', 'Devanagari MT', 'Nirmala UI', 'Mangal', serif;
+  --sans: 'Manrope', 'Noto Sans Devanagari', 'Kohinoor Devanagari', 'Devanagari Sangam MN', 'Nirmala UI', 'Mangal', sans-serif;
+  --mono: 'JetBrains Mono', 'Noto Sans Devanagari', 'Kohinoor Devanagari', 'Nirmala UI', 'Mangal', monospace;
+}
+:lang(hi) { font-synthesis: weight; }   /* as :lang(he): no synthesized slant (Devanagari has no italic) */
+:root:lang(ko) {
+  --serif: 'Cormorant Garamond', 'AppleMyungjo', 'Nanum Myeongjo', 'Noto Serif KR', 'Noto Serif CJK KR', 'Batang', serif;
+  --sans: 'Manrope', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', 'Nanum Gothic', sans-serif;
+  --mono: 'JetBrains Mono', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', monospace;
+}
+:root:lang(ko) body, :root:lang(ko) body * { word-break: keep-all !important; overflow-wrap: break-word; }
+:root:lang(zh) {
+  --serif: 'Cormorant Garamond', 'Songti SC', 'STSong', 'Noto Serif SC', 'Source Han Serif SC', 'Noto Serif CJK SC', 'SimSun', serif;
+  --sans: 'Manrope', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', 'Source Han Sans SC', 'Noto Sans CJK SC', sans-serif;
+  --mono: 'JetBrains Mono', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', 'Noto Sans CJK SC', monospace;
+}
+:root:lang(zh-Hant) {   /* a later page in Traditional characters (yue: zh-Hant-HK) takes the Traditional fonts */
+  --serif: 'Cormorant Garamond', 'Songti TC', 'Noto Serif TC', 'Noto Serif CJK TC', 'PMingLiU', serif;
+  --sans: 'Manrope', 'PingFang HK', 'PingFang TC', 'Microsoft JhengHei', 'Noto Sans TC', 'Noto Sans CJK TC', sans-serif;
+  --mono: 'JetBrains Mono', 'PingFang HK', 'PingFang TC', 'Microsoft JhengHei', 'Noto Sans TC', monospace;
+}
+
+:root:is(:lang(he), :lang(ar), :lang(fa), :lang(hi)) body *:not(.scope-block):not(.scope-block *):not(.sticky-shy-brand) { letter-spacing: normal !important; }
+:root:is(:lang(he), :lang(ar), :lang(fa)) em:not(#refsBody *):not(.gloss-ref *):not(.scope-block *) { font-style: normal; font-weight: 600; }
+:root:is(:lang(he), :lang(ar), :lang(fa)) :is(h1, h2, h3, cite, .scope-subtitle-line, .scope-ci-inline-label):not(#refsBody *):not(.gloss-ref *) { font-style: normal; }
+</style>
+</head>
+<body>
+<main>
+<nav class="back" aria-label="SCOPE"><a class="back-link" href="./" data-file-href="index.html">← S.C.O.P.E. 계산기</a></nav>
+<h1>SCOPE 개인정보 처리방침</h1>
+<!-- scope-site-analytics tag=ga4 events=inputs audience=everyone mcp=calls fonts=local -->
+<!-- scope-site-404-analytics -->
+<p class="updated">최종 수정일: 2026년 12월 20일</p>
+<p class="translation-note">이 페이지는 <a href="../privacy.html">영어 원문</a>의 번역본입니다. 내용이 서로 다른 경우 영어 원문이 적용됩니다.</p>
+<p>이 방침은 <a href="https://samplesize.org/scope/">https://samplesize.org/scope/</a>의 SCOPE 웹사이트(영어 및 사이트가 제공하는 다른 언어로 된 계산기와 사용자 설명서(예: <a href="https://samplesize.org/scope/es/">https://samplesize.org/scope/es/</a>), 릴리스 노트, <a href="https://samplesize.org/legacy/scope/">https://samplesize.org/legacy/scope/</a>에 보관된 이전 버전)와 AI 어시스턴트가 SCOPE 표본 크기 계산기를 사용할 수 있게 하는 <a href="https://samplesize.org/scope/mcp">https://samplesize.org/scope/mcp</a>의 SCOPE MCP 서버, 그리고 이 서버에 연결되는 SCOPE 플러그인, 확장 프로그램 및 스킬에 적용됩니다.</p>
+<h2>요약</h2>
+<ul>
+<li>계정과 로그인이 없습니다. 이용자가 누구인지 묻지 않습니다.</li>
+<li>계산기는 브라우저에서 실행되며, 입력한 내용을 스스로 전송하지 않도록 설계되었습니다. 이용자가 허락하면 웹사이트의 분석에는 입력한 내용, 즉 숫자와 선택 항목, 그리고 표의 행에 붙인 이름(환자 정보가 아니라 클래스, 레이블 및 층의 제목을 위한 것)이 포함되며, 이 내용은 전송 전에 필터링되어 이메일 주소와 웹 주소, 날짜, 전화번호, 4자리 이상 연속된 숫자가 제거됩니다(“웹사이트의 Google Analytics” 참조). 계산기에 개인정보를 입력하지 마십시오. 공유 링크는 이용자가 직접 열거나 보내기로 선택한 경우에만 계획을 전달합니다(“웹사이트” 참조).</li>
+<li>이용자가 허락하면 웹사이트는 Google Analytics를 사용하여 방문 수를 집계하고 어떤 페이지, 기능, 연구 설계 및 입력값이 사용되는지 파악하며, 이를 통해 개선할 점을 알아봅니다. 허락하지 않으면 사이트는 Google Analytics를 불러오거나 그 쿠키를 설정하지 않도록 설계되었습니다. 각 페이지 하단의 “쿠키 설정”에서 언제든지 선택을 변경할 수 있습니다.</li>
+<li>또한 호스팅 제공업체의 요청 로그를 이용하여 쿠키 없이 일별 합계로만 방문 수를 집계합니다. 이 집계는 사이트에 표시되지 않습니다(“웹사이트” 참조).</li>
+<li>MCP 서버는 어시스턴트가 도구 호출로 보내는 계획 값을 받아 답을 계산하여 반환합니다. 이 서버는 계획 값을 호출 동안과 짧은 캐시 기간 동안에만 메모리에 보관하고(“보존 기간” 참조), 데이터베이스, 파일 또는 로그에는 보관하지 않도록 설계되었습니다.</li>
+<li>MCP 서버는 Google Analytics를 통해 사용 통계를 보냅니다. 여기에는 어떤 도구가 호출되는지, 소요 시간, 성공 여부, 호출이 사용하는 연구 설계 옵션과 프리셋, 답에 포함된 링크가 열리는 언어가 포함됩니다. 이 서버는 계획 값의 숫자와 텍스트, IP 주소 및 이용자를 식별하는 모든 정보를 제외하도록 설계되었습니다.</li>
+<li>SCOPE에는 계획 값만 필요합니다. 환자 데이터, 이름, 기록 번호 또는 기타 식별자를 입력하지 마십시오.</li>
+</ul>
+<h2>책임자</h2>
+<p>SCOPE는 Victor Brodsky, MD의 무료 오픈소스 프로젝트이며, Victor Brodsky가 여기에 설명된 데이터의 이용 방식을 결정합니다(EU 및 영국 일반 개인정보 보호 규정(GDPR)상의 “컨트롤러”). 연락처: <a href="https://github.com/victorbrodsky/scope/issues">https://github.com/victorbrodsky/scope/issues</a>.</p>
+<h2>웹사이트</h2>
+<p><a href="https://samplesize.org/scope/">https://samplesize.org/scope/</a>의 계산기는 정적 웹 페이지입니다. 계산은 브라우저에서 실행되며, 계산기는 입력값을 스스로 제출하지 않도록 설계되었습니다. 글꼴은 페이지에 포함되어 있으므로 다른 서버에 글꼴을 요청하지 않습니다. 온라인 상태에서는 자체 설명서, 릴리스 노트 및 안내 투어 파일을 불러올 수 있습니다. 레거시 보관소에 보관된 이전 버전은 게시된 그대로 유지되므로 여전히 Google Fonts에서 글꼴을 불러옵니다(이 경우 Google이 IP 주소와 브라우저 정보를 받습니다). <a href="https://samplesize.org/scope/">https://samplesize.org/scope/</a>의 페이지와 그 미러는 현재 버전을 알려 주는 작은 파일인 <a href="https://samplesize.org/scope/version.json">https://samplesize.org/scope/version.json</a>도 읽습니다(같은 사이트는 호스팅 제공업체 자체 주소에서도 응답하며, 그곳에서도 이 파일을 읽습니다). 다른 곳에서 연 페이지 사본(저장된 파일, 다른 사이트)은 먼저 새 버전을 확인할지 묻고, 이용자가 동의한 경우에만 이 파일을 읽습니다. 레거시 보관소에 보관된 이전 버전은 이 파일을 읽지 않습니다. 이 요청은 입력값과 쿠키를 전달하지 않도록 설계되었습니다.</p>
+<p>호스팅 제공업체는 사이트를 제공하고 보호하기 위해 각 요청의 일반적인 정보(IP 주소, 시각, 요청한 주소, 참조 페이지 및 브라우저)를 받습니다. 끊어진 링크를 찾고 자동화된 탐색으로부터 사이트를 보호하기 위해, 존재하지 않는 주소에 대한 요청을 포함하여 이 요청 로그를 검토할 수 있으며, 열람할 수 있는 사본은 최대 30일 동안 보관됩니다. 이 검토는 사이트를 정상적이고 안전하게 운영하려는 정당한 이익(GDPR 제6조 제1항 (f)호)에 근거합니다.</p>
+<p>또한 쿠키 선택과 관계없이 모든 방문자에 대해, 쿠키를 사용하지 않고 브라우저에 아무것도 저장하지 않으면서 이 요청 로그로 방문 수를 집계합니다. 운영자가 실행하는 스크립트가 로그를 읽고 일별 합계(페이지 및 언어별 페이지 조회수, 고유 방문자 수 추정치, 검색 엔진, 기타 자동화된 클라이언트 및 AI 어시스턴트의 요청 비율)만 보관합니다. 고유 방문자 수를 추정하기 위해 스크립트는 각 요청의 IP 주소와 브라우저 정보를 해당 실행을 위해 생성되고 실행 종료 시 폐기되는 무작위 키를 사용해 일방향 코드로 변환하며, 주소와 코드는 모두 보관하지 않습니다. 이 합계는 사이트에 표시되지 않습니다. 이 집계는 사이트의 이용 정도를 파악하려는 정당한 이익(GDPR 제6조 제1항 (f)호)에 근거합니다.</p>
+<p>쿠키 배너에서 한 선택은 다시 묻지 않도록 이 브라우저의 로컬 저장소(쿠키가 아님)에 24개월 동안 보관되며, 이용자의 기기에만 남습니다. 한 번의 선택은 모든 언어의 사이트 모든 페이지, 즉 계산기, 설명서 및 이 페이지들에 적용됩니다. 페이지는 또한 몇 가지 작동 정보를 이용자의 기기에 있는 브라우저에 보관합니다. 언어 메뉴를 위해 찾은 언어 목록, 그리고 언어 제안에 “아니요, 괜찮습니다”로 답한 경우 그 답을 브라우저 세션 동안, 분석을 허용한 경우에는 18개월 동안 보관합니다. 이전 버전의 안내에서 “이 안내 숨기기”를 누르면 그 시각이 1시간 동안 브라우저에 보관됩니다.</p>
+<p>공유 링크는 계획의 입력값을 주소에 담고 있습니다. 링크를 열면 이 입력값이 주소의 일부로 페이지 호스트에 전송되며, 호스트의 요청 로그와 브라우저 방문 기록에 나타날 수 있습니다. 공유 링크를 가진 사람은 누구나 그 입력값을 볼 수 있으므로, 공유하는 계획에 식별자를 넣지 마십시오. 사이트는 Google Analytics가 링크와 링크에 담긴 계획을 받지 않도록 설계되었으며, 이용자가 허락한 경우 이용자가 직접 입력한 값만 집계합니다(아래 참조).</p>
+<p>어시스턴트가 채팅 안에 계산기를 표시하면 페이지는 <a href="https://samplesize.org/scope/">https://samplesize.org/scope/</a>에서 채팅 창으로 불러와집니다. 이 페이지는 어시스턴트가 이용자의 작업을 따라갈 수 있도록 현재 설계, 변경한 입력값 및 주요 결과를 채팅 창에만 알리고, 채팅에서 오는 메시지에 따라 동작하지 않도록 설계되었습니다. 채팅 안에서는 페이지에 쿠키 배너가 표시되지 않으며 분석을 불러오지 않습니다.</p>
+<h2 id="site-analytics">웹사이트의 Google Analytics</h2>
+<p>사이트는 쿠키 배너 또는 “쿠키 설정”에서 “분석 허용”을 선택한 후에만 Google 태그(googletagmanager.com에서 제공)를 불러오도록 설계되었습니다. 거부하거나, 브라우저가 Global Privacy Control 신호를 보내고 이용자가 달리 선택하지 않은 경우, 사이트는 Google Analytics를 불러오거나 그 쿠키를 설정하지 않습니다.</p>
+<p>기록하는 정보: 조회한 페이지(공유 링크의 입력값이 제외되도록 “?” 또는 “#” 이후 부분을 뺀 주소), 각 페이지의 언어와 해당 페이지가 계산기인지 설명서인지, 조회 시각과 기간, 이용자를 연결한 사이트 또는 이용자가 따라온 링크의 캠페인 레이블(예: samplesize.ai를 통한 방문), 국가와 언어, 기기 유형, 브라우저와 운영체제, 어떤 기능, 연구 설계 옵션 및 프리셋이 사용되는지, 입력한 숫자와 선택 항목(입력 매개변수, 클래스 구성, 구간 다이얼, 방법 메뉴 및 표본 제한 섹션에서)과 그 값이 대체한 이전 값, 그리고 표의 행에 붙인 이름(축약되고 이메일 주소와 웹 주소, 날짜, 긴 숫자가 제거된 것). 존재하지 않는 주소에 응답하는 페이지(“페이지를 찾을 수 없음”)에서는 요청된 주소(“?” 또는 “#” 이후 부분을 뺀 경로만, 100자로 축약하고 그 안의 이메일 주소나 긴 숫자는 대체한 것)와 방문자가 이 사이트의 페이지에서 왔는지, 다른 사이트(그 주소만 기록)에서 왔는지, 둘 다 아닌지도 기록합니다.</p>
+<p>입력하는 내용: 입력 매개변수(클래스, 레이블, 등급, 구획 및 층 표 포함), 불확실성 구간 조절 항목, 방법 섹션의 메뉴, 표본 제한 섹션(예산, 가용 수 및 절충 슬라이더)에서 변경하는 각 숫자, 옵션 및 스위치와 그것이 대체한 값 및 기본값, 그리고 클래스, 레이블, 등급, 구획 및 층 표의 행에 붙이는 이름. 이 입력란은 클래스, 레이블, 등급 및 층의 명칭을 위한 것이며 개별 환자에 관한 정보를 위한 것이 아닙니다. 이름은 전송되기 전에 필터링됩니다. 이 사이트는 이메일 주소, 웹 주소, 날짜, 전화번호 또는 4자리 이상 연속된 숫자로 보이는 것은 모두 대체하고, 이름을 100자로 줄이도록 설계되어 있습니다. 방법 섹션의 자유 텍스트 입력란(시스템 설명, 참조표준 및 사용자 지정 실행 가능성 진술)은 포함되지 않습니다. Google의 약관은 개인을 식별하는 정보를 Google에 보내는 것을 허용하지 않으므로, 그러한 정보를 계산기에 입력하지 마십시오. 이 값은 계산기가 어떤 용도로 사용되는지(사람들이 어떤 설계, 가정 및 표 행으로 계획하는지) 파악하여 기본값, 프리셋 및 기능을 개선하는 데 사용하며, 누군가를 식별하는 데에는 절대 사용하지 않습니다.</p>
+<p>방식: Google Analytics는 브라우저의 방문을 서로 구별하는 쿠키 2개(<code>_ga</code>, <code>_ga_&lt;id&gt;</code>)를 설정합니다. 이 사이트는 이 쿠키의 수명을 최대 24개월로 설정하며, 브라우저가 그보다 먼저 삭제할 수 있습니다. Google Analytics는 IP 주소를 사용하여 국가를 추정합니다. Google은 EU 사용자의 IP 주소를 기록하거나 저장하지 않는다고 밝히고 있습니다.</p>
+<p>설정 내용: 광고 기능, Google 신호, 광고 맞춤설정, 그리고 Google 자체 제품을 위한 데이터 공유를 해제했으며, Google Analytics가 이벤트 수준 데이터를 14개월 동안 보관하도록 설정했습니다. 그 이후에는 집계 보고서만 남습니다.</p>
+<p>법적 근거: 동의(GDPR 제6조 제1항 (a)호, 그리고 ePrivacy 지침 및 영국 PECR의 쿠키 관련 규정). 동의는 언제든지, 동의할 때와 마찬가지로 쉽게 철회할 수 있으며, 철회는 그 이전에 이루어진 측정에 영향을 미치지 않습니다.</p>
+<p>Google은 데이터 처리 약관에 따라 처리자로서 이 데이터를 대신 처리합니다. Google이 자사 서비스를 사용하는 사이트 및 앱의 정보를 사용하는 방식: <a href="https://policies.google.com/technologies/partner-sites">Google 파트너의 사이트 또는 앱 사용 시 Google의 데이터 사용 방식</a>.</p>
+<p>쿠키 배너와 그 설정은 현재 읽고 있는 페이지의 언어로 표시되며, 이 방침을 요약한 것입니다. 이 방침은 영어로 작성되었으며, 번역문과 영어 원문이 다를 경우 영어 원문이 적용됩니다.</p>
+<p>선택: 각 페이지 하단의 “쿠키 설정”에서 언제든지 변경할 수 있습니다. Google은 모든 사이트에서 Google Analytics를 차단하는 브라우저 부가 기능도 제공합니다: <a href="https://tools.google.com/dlpage/gaoptout">https://tools.google.com/dlpage/gaoptout</a>.</p>
+<h2>MCP 서버가 받는 정보</h2>
+<p>AI 어시스턴트가 SCOPE 도구를 호출하면 서버는 도구의 인수를 받습니다. 이는 연구의 계획 값으로, 예를 들어 예상 민감도, 한계, 클래스 구성, 예산 또는 이러한 값을 담은 공유 링크입니다. 클래스 이름이나 시스템 이름처럼 직접 제공하기로 선택한 자유 텍스트도 포함될 수 있습니다.</p>
+<p>연결 과정에서는 서버와 서버를 운영하는 호스팅 제공자에게 일반적인 요청 메타데이터도 전달됩니다. 요청이 발생한 IP 주소(대개 본인이 아닌 AI 어시스턴트 제공자의 주소), 시각, 요청한 주소, 응답 상태 및 크기, 그리고 사용자 에이전트와 같은 기술적 헤더입니다.</p>
+<h2>MCP 서버의 정보 사용 방식</h2>
+<ul>
+<li><strong>답을 계산하기 위해.</strong> 서버는 서버 내 브라우저에서 SCOPE 계산기를 열고, 값을 적용하고, 결과를 읽어 AI 어시스턴트에 반환합니다.</li>
+<li><strong>오래 걸리는 계산을 마치기 위해.</strong> 계획 구간 계산이 한 번의 호출보다 오래 걸리면, 서버는 그 계산을 최대 3분 동안 계속 실행합니다. 완료된 결과는 최대 10분 동안 메모리에 보관하여, 같은 호출을 다시 하면 완료된 결과를 받을 수 있게 합니다. 이 메모리는 디스크에 기록되지 않도록 설계되어 있으며, 서버를 재시작하면 삭제됩니다.</li>
+<li><strong>서비스를 운영하고 보호하기 위해.</strong> 서버 자체 로그는 도구 이름, 소요 시간, 크기 및 오류 코드를 기록하고 도구 인수는 기록하지 않도록 설계되어 있습니다. 호스팅 제공자는 플랫폼을 운영하고 보안을 유지하기 위해 요청 메타데이터를 기록합니다.</li>
+<li><strong>SCOPE의 사용 방식을 파악하기 위해.</strong> 서버는 각 호출마다 Google Analytics에 다음 정보를 보냅니다. 도구 이름, 사용한 주소(일반 주소 또는 ChatGPT용 주소), 클라이언트 종류(예: "claude" 또는 "chatgpt". 사용자 에이전트에서 판별하며, 사용자 에이전트 자체는 보내지 않음), SCOPE 플러그인이나 확장 프로그램이 연결의 출처 패키지를 밝히는 경우 그 패키지(예: "claude-plugin"), 호출의 성공 여부와 소요 시간, 계산기 버전, 그리고 답이 연결하는 계산기 페이지의 언어와 AI 어시스턴트가 요청한 언어(각각 "es"와 같은 언어 코드). 계획을 계산하는 호출의 경우 계획의 연구 설계 옵션, 프리셋 식별자(예: "autonomous" 또는 "validation") 및 계획의 상태도 보내며, 계획의 숫자나 텍스트는 절대 보내지 않습니다. 이 통계는 MCP 서버에서 온 것으로 표시되어 웹사이트 방문과 구분하여 집계됩니다. 이 통계 없이 서버를 사용하려면 <a href="https://samplesize.org/scope/mcp?analytics=off">https://samplesize.org/scope/mcp?analytics=off</a> 주소로 서버를 추가하십시오(ChatGPT의 경우 <a href="https://samplesize.org/scope/mcp/chatgpt?analytics=off">https://samplesize.org/scope/mcp/chatgpt?analytics=off</a>). <code>X-Scope-Analytics: off</code>, <code>Sec-GPC: 1</code> 또는 <code>DNT: 1</code> 헤더를 보내는 연결도 집계되지 않습니다.</li>
+</ul>
+<p>이 사용 통계는 자유 텍스트(클래스, 레이블 또는 층 이름, 시스템 이름, 단위), 공유 링크, IP 주소, 사용자 에이전트, 그 밖에 본인이나 대화를 식별하는 모든 정보를 제외하도록 설계되어 있습니다. 각 호출은 새로운 난수로 기록되므로, 통계는 호출을 서로 연결하거나 특정인과 연결하지 않습니다. Google Analytics가 이 통계를 이벤트 수준 데이터로 14개월 동안 보관하도록 설정했으며, 그 이후에는 집계 보고서만 남습니다. 무료 도구를 개선하는 데 대한 정당한 이익을 근거로 하며, 통계가 개인과 관련될 수 있는 범위에서는 연락하여 이의를 제기할 수 있습니다. Google은 위에 설명한 바와 같이 처리자로서 이 통계를 대신 처리합니다. 보내 주신 값을 판매하거나 대여하지 않으며, 프로필 작성, 모델 학습 또는 광고에 사용하지 않습니다.</p>
+<h2>데이터를 처리하는 다른 주체</h2>
+<ul>
+<li>AI 어시스턴트 제공자(예: Anthropic, OpenAI, Google 또는 xAI)는 SCOPE에 보내도록 요청한 내용과 SCOPE가 반환한 내용을 포함한 대화를 해당 제공자 자체의 개인정보 처리방침에 따라 처리합니다.</li>
+<li>호스팅 제공자는 위에 설명한 바와 같이 자체 약관에 따라 요청 메타데이터를 처리합니다.</li>
+<li>Google은 Google Analytics의 처리자로서 위에 설명한 바와 같이 웹사이트의 분석 데이터와 MCP 서버의 사용 통계를 처리합니다.</li>
+</ul>
+<h2>유럽 외 지역으로의 이전</h2>
+<p>호스팅 제공자와 Google은 미국 및 기타 국가에서 이 데이터를 처리할 수 있습니다. Google LLC는 EU-미국 데이터 프라이버시 프레임워크, 그 영국 확장 및 스위스-미국 데이터 프라이버시 프레임워크(<a href="https://www.dataprivacyframework.gov">https://www.dataprivacyframework.gov</a>)의 참여자로 등재되어 있으며, Google의 데이터 처리 약관은 이러한 이전에 적용하는 보호 조치를 설명합니다. 이 사항이 변경되면 이 섹션을 업데이트하겠습니다.</p>
+<h2>보관 기간</h2>
+<ul>
+<li>도구 인수 및 결과: 설계상 메모리에만, 호출이 진행되는 동안 보관하며, 캐시된 결과는 추가로 최대 10분 동안 보관합니다.</li>
+<li>요청 로그로 산출한 방문 수: 특정인을 나타내지 않는 일별 합계만, 유용한 기간 동안 보관합니다.</li>
+<li>서버 자체 로그(도구 이름, 소요 시간, 크기, 오류 코드): 30일. 서버가 사용하는 로깅 서비스의 기본 보관 기간입니다. 호스팅 제공자는 자체 보관 규칙에 따라 자체 요청 로그를 보관합니다. 웹사이트 요청 로그 중 저희가 읽고 검토할 수 있는 사본: 최대 30일.</li>
+<li>Google Analytics: 이벤트 수준 데이터는 14개월(저희 설정), 집계 보고서는 분석 속성이 존재하는 동안 보관합니다.</li>
+<li>쿠키 선택: 브라우저에 24개월 동안 보관합니다. 페이지 작동 정보: 브라우저 세션 동안 보관하며, 분석을 허용한 경우 언어 제안에 대한 “아니요, 괜찮습니다” 선택은 18개월 동안 보관합니다.</li>
+</ul>
+<h2>권리 및 선택</h2>
+<ul>
+<li>EU 및 영국 GDPR과 스위스 연방 데이터보호법에 따라 본인에 관한 개인정보의 제공, 정정 또는 삭제, 사용의 제한 또는 사용에 대한 이의 제기, 그리고 이동 가능한 형식으로의 수령을 요청할 수 있습니다. 분석에 대한 동의는 언제든지 철회할 수 있으며, 철회는 그 이전에 이루어진 처리에 영향을 미치지 않습니다. 또한 데이터 보호 감독기관(EU에서는 거주 국가의 감독기관, 영국에서는 ICO, 스위스에서는 FDPIC)에 민원을 제기할 수 있습니다.</li>
+<li>계정이나 저장된 계획을 보관하지 않으므로, 대개 어떤 데이터가 본인의 것인지 알 수 없습니다. <code>_ga</code> 쿠키의 값을 보내 주시면, 그와 연결된 데이터에 대해 Google Analytics의 삭제 도구를 사용하겠습니다. 로그 항목이 본인과 관련된다고 생각되면 연락해 주십시오. 확인해 드리겠습니다. 공개적으로 하고 싶지 않은 요청은 개인 정보 없이 이슈를 등록하고 연락받을 방법을 알려 주십시오. 신원을 드러내지 않아도 되는 연락 방법을 직접 정할 수 있으며, 그 방법으로 답변드리겠습니다.</li>
+<li>이 데이터의 제공은 SCOPE 사용에 필요하지 않으며, 이용자에 관한 어떠한 결정도 자동화된 수단으로 내려지지 않습니다.</li>
+<li>분석 기능 없이 SCOPE 사용: 쿠키 배너에서 거부하거나, 페이지를 저장하여 오프라인으로 사용하십시오(저장된 사본은 분석 도구를 불러오지 않도록 설계되어 있습니다).</li>
+<li>AI 어시스턴트 없이 SCOPE 사용: 브라우저에서 계산기를 여십시오. 어시스턴트에서 SCOPE 커넥터, 플러그인 또는 확장 프로그램은 언제든지 제거할 수 있습니다.</li>
+</ul>
+<h2>아동</h2>
+<p>SCOPE는 전문가용 연구 계획 도구입니다. 아동을 대상으로 하지 않으며, 아동으로부터 정보를 고의로 수집하지 않습니다.</p>
+<h2>변경</h2>
+<p>이 방침의 모든 변경 사항은 이 페이지에 게시하고 상단의 날짜를 갱신합니다. 변경 사항이 쿠키 질문의 내용에 영향을 주는 경우, 사이트에서 다시 질문합니다.</p>
+<h2>연락처</h2>
+<p>이 방침에 관한 질문 및 지원: <a href="https://github.com/victorbrodsky/scope/issues">https://github.com/victorbrodsky/scope/issues</a>.</p>
+<footer><p class="back"><a class="back-link" href="./" data-file-href="index.html">← S.C.O.P.E. 계산기</a></p><span translate="no">SCOPE: <a href="https://samplesize.org/scope/" data-scope-site-address>https://samplesize.org/scope/</a>.</span> <span>이 페이지는 CC BY-SA 4.0에 따라 배포됩니다.</span></footer>
+</main>
+<script>if(location.protocol==='file:')document.querySelectorAll('a[data-file-href]').forEach(function(a){a.setAttribute('href',a.getAttribute('data-file-href'));});</script>
+</body>
+</html>

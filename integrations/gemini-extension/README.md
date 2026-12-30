@@ -7,6 +7,13 @@ Its manifest follows the Gemini CLI extension reference
 (https://github.com/google-gemini/gemini-cli/blob/main/docs/extensions/reference.md): `gemini-extension.json` at the root, the server
 under `mcpServers` with `httpUrl` (the Streamable HTTP transport), and `contextFileName`.
 
+## Privacy
+
+The server computes each answer and returns it; it keeps no accounts or saved plans and does not log tool arguments. It sends
+usage statistics to Google Analytics: which tools are called, whether they succeed and how long they take, and the Study-design options of a computed plan, never its numbers or any text; the extension names itself to the server (the header X-Scope-Channel in
+`gemini-extension.json`), so that its calls are counted apart; adding the header X-Scope-Analytics: off there turns the
+statistics off. Privacy policy: https://samplesize.org/scope/privacy.html.
+
 ## Install
 
 Gemini CLI expects the extension's folder name to match its `name`, `scope-sample-size`. From a copy of this folder under that name:

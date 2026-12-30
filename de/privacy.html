@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SCOPE-Datenschutzerklärung</title>
+<meta name="description" content="SCOPE-Datenschutzerklärung für den SCOPE-MCP-Server und seine Assistenten-Integrationen.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15.5' fill='%236B1E2A'/%3E%3Cellipse cx='14.5' cy='15.5' rx='9.2' ry='8.4' fill='%23F5E0E5' transform='rotate(-12 14.5 15.5)'/%3E%3Cellipse cx='12.5' cy='14' rx='4.5' ry='3.9' fill='%234A1820' transform='rotate(-12 12.5 14)'/%3E%3Ccircle cx='11.5' cy='13.2' r='1.3' fill='%23D9A77A'/%3E%3C/svg%3E">
+<style>
+:root { --bg: #ffffff; --fg: #1d1d1f; --muted: #5a5a60; --accent: #6b1e2a; --rule: #e3dcdc; --code: #f5eeee; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #171516; --fg: #ece8e8; --muted: #b3aaab; --accent: #e0b088; --rule: #3a3234; --code: #2a2425; } }
+:root[data-theme="dark"] { --bg: #171516; --fg: #ece8e8; --muted: #b3aaab; --accent: #e0b088; --rule: #3a3234; --code: #2a2425; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 4px; color: var(--accent); }
+h2 { font-size: 1.2rem; margin: 2rem 0 0.5rem; padding-top: 1rem; border-top: 1px solid var(--rule); }
+p, li { overflow-wrap: anywhere; }
+.updated { color: var(--muted); margin-top: 0; }
+a { color: var(--accent); }
+code { background: var(--code); padding: 0 4px; border-radius: 4px; font-size: 0.92em; }
+ul, ol { padding-inline-start: 1.4rem; }
+li { margin: 0.3rem 0; }
+footer { margin-top: 3rem; color: var(--muted); font-size: 0.9rem; }
+.back { margin: 0 0 1.25rem; font-size: 0.95rem; }
+.back-link { color: var(--accent); font-weight: 600; text-decoration: none; }
+.back-link:hover, .back-link:focus-visible { text-decoration: underline; text-underline-offset: 2px; }
+footer .back { margin: 0 0 0.6rem; }
+.translation-note { color: var(--muted); font-style: italic; }
+</style>
+<style id="scope-i18n-layout">/*! scope-fix:rtl (#790): right-to-left layout (dir="rtl") and the font stacks of Hebrew, Arabic, Hindi, Korean and Chinese; no rule applies to an English page */
+
+:root:lang(he) {
+  --serif: 'Cormorant Garamond', 'Noto Serif Hebrew', 'David', 'Frank Ruehl CLM', 'New Peninim MT', 'Times New Roman', serif;
+  --sans: 'Manrope', 'Noto Sans Hebrew', 'Arial Hebrew', 'Segoe UI', 'Rubik', Arial, sans-serif;
+  --mono: 'JetBrains Mono', 'Noto Sans Hebrew', 'Arial Hebrew', 'Segoe UI', Arial, monospace;
+}
+:lang(he) { font-synthesis: weight; }   /* as :lang(ja), :lang(zh), :lang(ko) already: no synthesized slant (Hebrew has no italic) */
+:root:lang(ar) {
+  --serif: 'Cormorant Garamond', 'Noto Naskh Arabic', 'Geeza Pro', 'Traditional Arabic', 'Times New Roman', serif;
+  --sans: 'Manrope', 'Noto Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif;
+  --mono: 'JetBrains Mono', 'Noto Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, monospace;
+}
+:lang(ar) { font-synthesis: weight; }   /* as :lang(he): no synthesized slant (Arabic has no italic) */
+:root:lang(hi) {
+  --serif: 'Cormorant Garamond', 'Noto Serif Devanagari', 'Kohinoor Devanagari', 'Devanagari MT', 'Nirmala UI', 'Mangal', serif;
+  --sans: 'Manrope', 'Noto Sans Devanagari', 'Kohinoor Devanagari', 'Devanagari Sangam MN', 'Nirmala UI', 'Mangal', sans-serif;
+  --mono: 'JetBrains Mono', 'Noto Sans Devanagari', 'Kohinoor Devanagari', 'Nirmala UI', 'Mangal', monospace;
+}
+:lang(hi) { font-synthesis: weight; }   /* as :lang(he): no synthesized slant (Devanagari has no italic) */
+:root:lang(ko) {
+  --serif: 'Cormorant Garamond', 'AppleMyungjo', 'Nanum Myeongjo', 'Noto Serif KR', 'Noto Serif CJK KR', 'Batang', serif;
+  --sans: 'Manrope', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', 'Nanum Gothic', sans-serif;
+  --mono: 'JetBrains Mono', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', monospace;
+}
+:root:lang(ko) body, :root:lang(ko) body * { word-break: keep-all !important; overflow-wrap: break-word; }
+:root:lang(zh) {
+  --serif: 'Cormorant Garamond', 'Songti SC', 'STSong', 'Noto Serif SC', 'Source Han Serif SC', 'Noto Serif CJK SC', 'SimSun', serif;
+  --sans: 'Manrope', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', 'Source Han Sans SC', 'Noto Sans CJK SC', sans-serif;
+  --mono: 'JetBrains Mono', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', 'Noto Sans CJK SC', monospace;
+}
+:root:lang(zh-Hant) {   /* a later page in Traditional characters (yue: zh-Hant-HK) takes the Traditional fonts */
+  --serif: 'Cormorant Garamond', 'Songti TC', 'Noto Serif TC', 'Noto Serif CJK TC', 'PMingLiU', serif;
+  --sans: 'Manrope', 'PingFang HK', 'PingFang TC', 'Microsoft JhengHei', 'Noto Sans TC', 'Noto Sans CJK TC', sans-serif;
+  --mono: 'JetBrains Mono', 'PingFang HK', 'PingFang TC', 'Microsoft JhengHei', 'Noto Sans TC', monospace;
+}
+
+:root:is(:lang(he), :lang(ar), :lang(fa), :lang(hi)) body *:not(.scope-block):not(.scope-block *):not(.sticky-shy-brand) { letter-spacing: normal !important; }
+:root:is(:lang(he), :lang(ar), :lang(fa)) em:not(#refsBody *):not(.gloss-ref *):not(.scope-block *) { font-style: normal; font-weight: 600; }
+:root:is(:lang(he), :lang(ar), :lang(fa)) :is(h1, h2, h3, cite, .scope-subtitle-line, .scope-ci-inline-label):not(#refsBody *):not(.gloss-ref *) { font-style: normal; }
+</style>
+</head>
+<body>
+<main>
+<nav class="back" aria-label="SCOPE"><a class="back-link" href="./" data-file-href="index.html">← S.C.O.P.E.-Rechner</a></nav>
+<h1>SCOPE-Datenschutzerklärung</h1>
+<!-- scope-site-analytics tag=ga4 events=inputs audience=everyone mcp=calls fonts=local -->
+<!-- scope-site-404-analytics -->
+<p class="updated">Zuletzt aktualisiert: 20. Dezember 2026</p>
+<p class="translation-note">Diese Seite ist eine Übersetzung der <a href="../privacy.html">englischen Fassung</a>. Bei Abweichungen gilt die englische Fassung.</p>
+<p>Diese Erklärung gilt für die SCOPE-Website unter <a href="https://samplesize.org/scope/">https://samplesize.org/scope/</a> (den Rechner und sein Benutzerhandbuch, auf Englisch und in den anderen Sprachen, die die Website anbietet, zum Beispiel <a href="https://samplesize.org/scope/es/">https://samplesize.org/scope/es/</a>, die Versionshinweise und die früheren Versionen, die unter <a href="https://samplesize.org/legacy/scope/">https://samplesize.org/legacy/scope/</a> aufbewahrt werden) sowie für den SCOPE-MCP-Server unter <a href="https://samplesize.org/scope/mcp">https://samplesize.org/scope/mcp</a>, über den KI-Assistenten den SCOPE-Fallzahlrechner nutzen können, zusammen mit den SCOPE-Plugins, der Erweiterung und dem Skill, die sich mit ihm verbinden.</p>
+<h2>Kurz gesagt</h2>
+<ul>
+<li>Es gibt keine Konten und keine Anmeldung. Wir fragen nicht, wer Sie sind.</li>
+<li>Der Rechner läuft in Ihrem Browser und ist so ausgelegt, dass er Ihre Eingaben nicht von sich aus sendet. Mit Ihrer Erlaubnis umfasst die Analyse der Website, was Sie eingeben: die Zahlen und Auswahlen sowie die Namen, die Sie den Zeilen ihrer Tabellen geben (gedacht für Titel von Klassen, Labels und Strata, nicht für Angaben zu Patientinnen und Patienten); diese werden vor dem Senden gefiltert, um E-Mail- und Webadressen, Datumsangaben, Telefonnummern und Folgen von vier oder mehr Ziffern zu entfernen (siehe „Google Analytics auf der Website“). Bitte geben Sie keine personenbezogenen Daten in den Rechner ein. Ein Freigabelink überträgt einen Plan nur, wenn Sie sich entscheiden, ihn zu öffnen oder zu senden (siehe „Die Website“).</li>
+<li>Mit Ihrer Erlaubnis verwendet die Website Google Analytics, um Besuche zu zählen und zu sehen, welche Seiten, Funktionen, Studiendesigns und Eingabewerte genutzt werden, damit wir wissen, was wir verbessern sollten. Ohne Ihre Erlaubnis ist die Website so ausgelegt, dass sie Google Analytics nicht lädt und dessen Cookies nicht setzt. Sie können Ihre Wahl jederzeit über „Cookie-Einstellungen“ unten auf jeder Seite ändern.</li>
+<li>Wir zählen Besuche außerdem anhand der Anfrageprotokolle unseres Hosting-Anbieters, ohne Cookies und nur als Tagessummen; diese Zahlen werden auf der Website nicht angezeigt (siehe „Die Website“).</li>
+<li>Der MCP-Server empfängt die Planungswerte, die Ihr Assistent in einem Tool-Aufruf sendet, berechnet die Antwort und gibt sie zurück. Er ist so ausgelegt, dass er diese Werte nur im Arbeitsspeicher hält, für den Aufruf und einen kurzen Cache (siehe „Speicherdauer“), und nicht in einer Datenbank, einer Datei oder seinen Protokollen.</li>
+<li>Der MCP-Server sendet uns Nutzungsstatistiken über Google Analytics: welche Tools aufgerufen werden, wie lange sie dauern, ob sie erfolgreich sind, welche Optionen unter „Studiendesign“ und welche Voreinstellung ein Aufruf verwendet und in welcher Sprache sich die Links der Antwort öffnen. Er ist so ausgelegt, dass er die Zahlen und Texte Ihrer Planungswerte, Ihre IP-Adresse und alles, was Sie identifiziert, weglässt.</li>
+<li>SCOPE benötigt nur Planungswerte. Geben Sie keine Patientendaten, Namen, Aktennummern oder andere Identifikatoren ein.</li>
+</ul>
+<h2>Verantwortlicher</h2>
+<p>SCOPE ist ein kostenloses Open-Source-Projekt von Victor Brodsky, MD, der entscheidet, wie die hier beschriebenen Daten verwendet werden (der „Verantwortliche“ im Sinne der EU-Datenschutz-Grundverordnung (DSGVO) und der UK GDPR). Kontakt: <a href="https://github.com/victorbrodsky/scope/issues">https://github.com/victorbrodsky/scope/issues</a>.</p>
+<h2>Die Website</h2>
+<p>Der Rechner unter <a href="https://samplesize.org/scope/">https://samplesize.org/scope/</a> ist eine statische Webseite. Seine Berechnungen laufen in Ihrem Browser, und er ist so ausgelegt, dass er Eingaben nicht von sich aus übermittelt. Seine Schriftarten sind Teil der Seite, daher ruft er keine Schriftarten von anderen Servern ab. Wenn eine Internetverbindung besteht, kann er seine eigenen Dateien für Handbuch, Versionshinweise und geführte Tour laden. Die früheren Versionen im Legacy-Archiv laden ihre Schriftarten weiterhin von Google Fonts (Google erhält dabei Ihre IP-Adresse und Angaben zu Ihrem Browser), weil sie genau so aufbewahrt werden, wie sie veröffentlicht wurden. Die Seite unter <a href="https://samplesize.org/scope/">https://samplesize.org/scope/</a> und ihre Spiegelseite lesen außerdem <a href="https://samplesize.org/scope/version.json">https://samplesize.org/scope/version.json</a>, eine kleine Datei, die die aktuelle Version nennt (dieselbe Website ist auch unter den eigenen Adressen ihres Hosting-Anbieters erreichbar und liest die Datei dort). Eine Kopie der Seite, die an einem anderen Ort geöffnet wird (eine gespeicherte Datei, eine andere Website), fragt zuerst, ob nach einer neueren Version gesucht werden soll, und liest diese Datei nur, wenn Sie zustimmen; eine frühere Version im Legacy-Archiv liest sie nicht. Diese Anfrage ist so ausgelegt, dass sie keine Eingaben und kein Cookie überträgt.</p>
+<p>Unser Hosting-Anbieter erhält die üblichen Angaben zu jeder Anfrage (die IP-Adresse, den Zeitpunkt, die angeforderte Adresse, die verweisende Seite und den Browser), um die Website auszuliefern und zu schützen. Wir können diese Anfrageprotokolle prüfen, einschließlich Anfragen nach Adressen, die nicht existieren, um defekte Links zu finden und die Website vor automatisierten Ausspähversuchen zu schützen; die Kopie, die wir lesen können, wird bis zu 30 Tage aufbewahrt. Für diese Prüfung stützen wir uns auf unser berechtigtes Interesse, die Website funktionsfähig und sicher zu halten (Art. 6 Abs. 1 lit. f DSGVO).</p>
+<p>Wir zählen Besuche außerdem anhand dieser Anfrageprotokolle, ohne Cookies und ohne etwas in Ihrem Browser zu speichern, für alle Besucherinnen und Besucher unabhängig von ihrer Cookie-Wahl: Ein Skript, das wir ausführen, liest die Protokolle und behält nur Tagessummen (Seitenaufrufe pro Seite und Sprache, eine Schätzung der Anzahl unterschiedlicher Besucherinnen und Besucher sowie den Anteil der Anfragen von Suchmaschinen, anderen automatisierten Clients und KI-Assistenten). Um unterschiedliche Besucherinnen und Besucher zu schätzen, wandelt es die IP-Adresse und die Browserangaben jeder Anfrage in einen Einweg-Code um, mit einem zufälligen Schlüssel, der für diesen Durchlauf erzeugt und an dessen Ende verworfen wird; weder die Adressen noch die Codes werden aufbewahrt. Diese Summen werden auf der Website nicht angezeigt. Wir stützen uns auf unser berechtigtes Interesse zu wissen, wie stark die Website genutzt wird (Art. 6 Abs. 1 lit. f DSGVO).</p>
+<p>Ihre Wahl im Cookie-Banner wird im lokalen Speicher (Local Storage) dieses Browsers (nicht in einem Cookie) für 24 Monate gespeichert, damit Sie nicht erneut gefragt werden; sie bleibt auf Ihrem Gerät. Eine Wahl gilt für jede Seite der Website, in jeder Sprache: den Rechner, das Handbuch und diese Seiten. Die Seite speichert außerdem einige Arbeitsangaben in Ihrem Browser auf Ihrem Gerät: die Sprachen, die sie für ihr Sprachmenü gefunden hat, und, wenn Sie ihren Sprachvorschlag mit „Nein, danke“ beantworten, diese Antwort, und zwar für die Browsersitzung oder für 18 Monate, wenn Sie die Analyse erlaubt haben. Im Hinweis einer früheren Version speichert „Diesen Hinweis ausblenden“ den Zeitpunkt für eine Stunde in Ihrem Browser.</p>
+<p>Ein Freigabelink enthält die Eingaben des Plans in seiner Adresse: Wenn Sie ihn öffnen, werden diese Eingaben als Teil der Adresse an den Host der Seite gesendet und können in dessen Anfrageprotokollen und in Ihrem Browserverlauf erscheinen. Jede Person mit einem Freigabelink kann dessen Eingaben lesen; nehmen Sie daher keine Identifikatoren in Pläne auf, die Sie teilen. Die Website ist so ausgelegt, dass Google Analytics weder den Link noch den darin enthaltenen Plan erhält; mit Ihrer Erlaubnis zählt es nur die Werte, die Sie selbst eingeben (siehe unten).</p>
+<p>Wenn ein Assistent den Rechner im Chat anzeigt, wird die Seite von <a href="https://samplesize.org/scope/">https://samplesize.org/scope/</a> in Ihr Chatfenster geladen. Sie ist so ausgelegt, dass sie das aktuelle Design, die von Ihnen geänderten Eingaben und das Hauptergebnis nur an das Chatfenster meldet, damit Ihr Assistent verfolgen kann, was Sie tun, und dass sie nicht auf Nachrichten aus dem Chat reagiert. Im Chat zeigt die Seite kein Cookie-Banner an und lädt keine Analyse.</p>
+<h2 id="site-analytics">Google Analytics auf der Website</h2>
+<p>Die Website ist so ausgelegt, dass sie das Google-Tag (von googletagmanager.com) erst lädt, nachdem Sie im Cookie-Banner oder unter „Cookie-Einstellungen“ „Analyse erlauben“ gewählt haben. Wenn Sie ablehnen oder wenn Ihr Browser das Signal Global Privacy Control sendet und Sie nichts anderes gewählt haben, lädt die Website Google Analytics nicht und setzt dessen Cookies nicht.</p>
+<p>Was erfasst wird: die Seiten, die Sie aufrufen (ihre Adresse ohne den Teil nach „?“ oder „#“, sodass die Eingaben eines Freigabelinks ausgelassen werden), die Sprache jeder Seite und ob es sich um den Rechner oder das Handbuch handelt, wann und wie lange, die Website, die auf Sie verwiesen hat, oder die Kampagnenkennung des Links, dem Sie gefolgt sind (zum Beispiel ein Besuch über samplesize.ai), Ihr Land und Ihre Sprache, die Art des Geräts, Browser und Betriebssystem sowie welche Funktionen, Optionen unter „Studiendesign“ und Voreinstellungen genutzt werden, und die Zahlen und Auswahlen, die Sie eingeben (in den Eingabeparametern, der Klassenzusammensetzung, den Intervallreglern, den Methodenmenüs und dem Abschnitt zur begrenzten Fallzahl), zusammen mit den Werten, die sie ersetzt haben, sowie die Namen, die Sie Tabellenzeilen geben, gekürzt und ohne E-Mail- und Webadressen, Datumsangaben und lange Zahlen. Auf der Seite, die bei einer nicht existierenden Adresse erscheint („Seite nicht gefunden“), wird außerdem die angefragte Adresse erfasst (nur ihr Pfad, ohne den Teil nach „?“ oder „#“, auf 100 Zeichen gekürzt, wobei darin enthaltene E-Mail-Adressen oder lange Zahlen ersetzt werden) sowie ob die Besucherin oder der Besucher von einer Seite dieser Website, von einer anderen Website (von der nur die Adresse erfasst wird) oder von keiner von beiden kam.</p>
+<p>Was Sie eingeben: jede Zahl, Option und jeden Schalter, die Sie in den Eingabeparametern (einschließlich der Klassen-, Label-, Grad-, Bereichs- und Strata-Tabellen), an den Reglern für das Unsicherheitsintervall, in den Menüs des Methodenabschnitts und im Abschnitt zur begrenzten Fallzahl (das Budget, die verfügbaren Anzahlen und die Abwägungsregler) ändern, zusammen mit dem Wert, den sie ersetzt haben, und ihrem Standardwert; sowie die Namen, die Sie den Zeilen der Klassen-, Label-, Grad-, Bereichs- und Strata-Tabellen geben. Diese Felder sind für die Bezeichnungen von Klassen, Labels, Graden und Strata gedacht, nicht für Informationen über einzelne Patientinnen und Patienten, und die Namen werden vor dem Senden gefiltert: Die Website ist darauf ausgelegt, alles zu ersetzen, was wie eine E-Mail-Adresse, eine Webadresse, ein Datum, eine Telefonnummer oder eine Folge von vier oder mehr Ziffern aussieht, und einen Namen auf 100 Zeichen zu kürzen. Die Freitextfelder des Methodenabschnitts (die Beschreibung des Systems, der Referenzstandard und eine eigene Machbarkeitsaussage) sind nicht enthalten. Die Bedingungen von Google erlauben es uns nicht, Google Informationen zu senden, die eine Person identifizieren; geben Sie solche Informationen daher bitte nicht in den Rechner ein. Wir verwenden diese Werte, um zu erfahren, wofür der Rechner verwendet wird (mit welchen Designs, Annahmen und Tabellenzeilen geplant wird), damit wir seine Standardwerte, Voreinstellungen und Funktionen verbessern können, und niemals, um jemanden zu identifizieren.</p>
+<p>Wie: Google Analytics setzt zwei Cookies, <code>_ga</code> und <code>_ga_&lt;id&gt;</code>, die die Besuche Ihres Browsers voneinander unterscheiden. Die Website legt ihre Lebensdauer auf höchstens 24 Monate fest; Ihr Browser kann sie früher löschen. Google Analytics verwendet Ihre IP-Adresse, um Ihr Land zu schätzen; Google gibt an, dass es die IP-Adressen von Nutzern in der EU weder protokolliert noch speichert.</p>
+<p>Unsere Einstellungen: Wir haben Werbefunktionen, Google Signals, die Personalisierung von Werbung und die Weitergabe unserer Daten an Google für dessen eigene Produkte deaktiviert, und wir haben Google Analytics so eingestellt, dass Daten auf Ereignisebene 14 Monate lang aufbewahrt werden; danach verbleiben nur aggregierte Berichte.</p>
+<p>Rechtsgrundlage: Ihre Einwilligung (Artikel 6 Absatz 1 Buchstabe a DSGVO sowie die Cookie-Vorschriften der ePrivacy-Richtlinie und der britischen PECR). Sie können sie jederzeit widerrufen, so einfach, wie Sie sie erteilt haben; dies berührt nicht die zuvor erfolgte Messung.</p>
+<p>Google verarbeitet diese Daten für uns als unser Auftragsverarbeiter gemäß seinen Bedingungen zur Datenverarbeitung. Wie Google Informationen von den Websites und Apps verwendet, die seine Dienste nutzen: <a href="https://policies.google.com/technologies/partner-sites">Wie Google Daten verwendet, wenn Sie Websites oder Apps unserer Partner nutzen</a>.</p>
+<p>Das Cookie-Banner und seine Einstellungen werden in der Sprache der Seite angezeigt, die Sie gerade lesen, und fassen diese Richtlinie zusammen. Diese Richtlinie ist auf Englisch verfasst; wo eine Übersetzung und der englische Text voneinander abweichen, gilt der englische Text.</p>
+<p>Ihre Wahl: Ändern Sie sie jederzeit über „Cookie-Einstellungen“ unten auf jeder Seite. Google bietet außerdem ein Browser-Add-on an, das Google Analytics auf allen Websites blockiert: <a href="https://tools.google.com/dlpage/gaoptout">https://tools.google.com/dlpage/gaoptout</a>.</p>
+<h2>Was der MCP-Server empfängt</h2>
+<p>Wenn Ihr Assistent ein SCOPE-Tool aufruft, empfängt der Server die Argumente des Tools. Dies sind Planungswerte für eine Studie, zum Beispiel eine erwartete Sensitivität, eine Grenze, ein Klassenmix, ein Budget oder ein Freigabelink, der solche Werte codiert. Sie können auch Freitext enthalten, den Sie selbst angeben, etwa einen Klassennamen oder einen Systemnamen.</p>
+<p>Ihre Verbindung übermittelt außerdem die üblichen Metadaten der Anfrage an den Server und an den Hosting-Anbieter, der ihn betreibt: die IP-Adresse, von der die Anfrage kommt (oft die des Anbieters Ihres Assistenten, nicht Ihre eigene), den Zeitpunkt, die angefragte Adresse, den Status und die Größe der Antwort sowie technische Header wie den User-Agent.</p>
+<h2>Wie der MCP-Server sie verwendet</h2>
+<ul>
+<li><strong>Um die Antwort zu berechnen.</strong> Der Server öffnet den SCOPE-Rechner in einem Browser auf dem Server, übernimmt die Werte, liest das Ergebnis aus und gibt es an Ihren Assistenten zurück.</li>
+<li><strong>Um lange Berechnungen abzuschließen.</strong> Wenn ein Planungsintervall länger als einen Aufruf dauert, lässt der Server diese Berechnung bis zu 3 Minuten weiterlaufen. Er hält fertige Ergebnisse bis zu 10 Minuten im Arbeitsspeicher, damit derselbe Aufruf bei Wiederholung das fertige Ergebnis erhält. Er ist darauf ausgelegt, diesen Speicher nicht auf die Festplatte zu schreiben; ein Neustart des Servers löscht ihn.</li>
+<li><strong>Um den Dienst zu betreiben und zu schützen.</strong> Die eigenen Protokolle des Servers sind darauf ausgelegt, Tool-Namen, Laufzeiten, Größen und Fehlercodes zu erfassen, nicht jedoch Tool-Argumente. Der Hosting-Anbieter erfasst Metadaten der Anfragen, um seine Plattform zu betreiben und abzusichern.</li>
+<li><strong>Um zu erfahren, wie SCOPE verwendet wird.</strong> Bei jedem Aufruf sendet der Server an Google Analytics den Namen des Tools, die verwendete Adresse (die allgemeine oder die für ChatGPT), die Art des Clients (zum Beispiel „claude“ oder „chatgpt“, abgeleitet aus dem User-Agent, der selbst nicht gesendet wird), das Paket, aus dem die Verbindung stammt, sofern ein SCOPE-Plugin oder eine SCOPE-Erweiterung es angibt (zum Beispiel „claude-plugin“), ob der Aufruf erfolgreich war und wie lange er gedauert hat, die Version des Rechners sowie die Sprache der Rechnerseite, auf die die Antwort verlinkt, und die Sprache, die Ihr Assistent angefordert hat (jeweils als Sprachcode, etwa „es“). Bei einem Aufruf, der einen Plan berechnet, sendet er außerdem die Optionen des Studiendesigns des Plans und die Kennung der Voreinstellung (zum Beispiel „autonomous“ oder „validation“) sowie den Status des Plans; niemals seine Zahlen oder Texte. Diese Statistiken sind als vom MCP-Server stammend gekennzeichnet, damit sie getrennt von Besuchen der Website gezählt werden. Um den Server ohne sie zu nutzen, fügen Sie ihn mit der Adresse <a href="https://samplesize.org/scope/mcp?analytics=off">https://samplesize.org/scope/mcp?analytics=off</a> hinzu (für ChatGPT <a href="https://samplesize.org/scope/mcp/chatgpt?analytics=off">https://samplesize.org/scope/mcp/chatgpt?analytics=off</a>); eine Verbindung, die den Header <code>X-Scope-Analytics: off</code>, <code>Sec-GPC: 1</code> oder <code>DNT: 1</code> sendet, wird ebenfalls nicht gezählt.</li>
+</ul>
+<p>Diese Nutzungsstatistiken sind darauf ausgelegt, Freitext (Klassen-, Label- oder Strata-Namen, Systemnamen, Einheiten), Freigabelinks, Ihre IP-Adresse, den User-Agent und alles andere auszulassen, was Sie oder Ihre Unterhaltung identifiziert: Jeder Aufruf wird unter einer neuen Zufallszahl erfasst, sodass die Statistiken Aufrufe weder miteinander noch mit einer Person verknüpfen. Wir haben Google Analytics so eingestellt, dass sie 14 Monate lang als Daten auf Ereignisebene aufbewahrt werden; danach verbleiben nur aggregierte Berichte. Wir stützen uns auf unser berechtigtes Interesse an der Verbesserung eines kostenlosen Werkzeugs; soweit sich die Statistiken auf eine Person beziehen könnten, können Sie widersprechen, indem Sie uns kontaktieren. Google verarbeitet sie für uns als unser Auftragsverarbeiter, wie oben beschrieben. Wir verkaufen oder vermieten die Werte, die Sie senden, nicht, und wir verwenden sie nicht, um Profile zu erstellen, Modelle zu trainieren oder für Werbung.</p>
+<h2>Wer sonst Daten verarbeitet</h2>
+<ul>
+<li>Der Anbieter Ihres KI-Assistenten (zum Beispiel Anthropic, OpenAI, Google oder xAI) verarbeitet Ihre Unterhaltung, einschließlich dessen, was Sie ihn an SCOPE senden lassen und was SCOPE zurückgibt, gemäß der eigenen Datenschutzerklärung dieses Anbieters.</li>
+<li>Unser Hosting-Anbieter verarbeitet Metadaten der Anfragen, wie oben beschrieben, gemäß seinen eigenen Bedingungen.</li>
+<li>Google verarbeitet als unser Auftragsverarbeiter für Google Analytics die Analysedaten der Website und die Nutzungsstatistiken des MCP-Servers, wie oben beschrieben.</li>
+</ul>
+<h2>Übermittlungen außerhalb Europas</h2>
+<p>Unser Hosting-Anbieter und Google können diese Daten in den Vereinigten Staaten und in anderen Ländern verarbeiten. Google LLC ist als Teilnehmer am EU-US-Datenschutzrahmen (EU-US Data Privacy Framework), dessen Erweiterung für das Vereinigte Königreich und dem Swiss-US Data Privacy Framework gelistet (<a href="https://www.dataprivacyframework.gov">https://www.dataprivacyframework.gov</a>), und die Bedingungen von Google zur Datenverarbeitung beschreiben die Garantien, die Google für solche Übermittlungen anwendet. Sollte sich dies ändern, werden wir diesen Abschnitt aktualisieren.</p>
+<h2>Speicherdauer</h2>
+<ul>
+<li>Tool-Argumente und Ergebnisse: konzeptionsgemäß nur im Arbeitsspeicher, für die Dauer des Aufrufs, zuzüglich bis zu 10 Minuten für ein zwischengespeichertes Ergebnis.</li>
+<li>Die aus den Anfrageprotokollen ermittelten Besuchszahlen: nur Tagessummen, die keine Person beschreiben, so lange, wie sie nützlich sind.</li>
+<li>Die eigenen Protokolle des Servers (Tool-Namen, Laufzeiten, Größen, Fehlercodes): 30 Tage, die Standard-Speicherdauer des verwendeten Protokollierungsdienstes. Der Hosting-Anbieter bewahrt seine eigenen Anfrageprotokolle gemäß seinen Aufbewahrungsregeln auf; die Kopie der Anfrageprotokolle der Website, die wir lesen und prüfen können: bis zu 30 Tage.</li>
+<li>Google Analytics: Daten auf Ereignisebene 14 Monate lang (unsere Einstellung); aggregierte Berichte so lange, wie die Analytics-Property besteht.</li>
+<li>Ihre Cookie-Auswahl: in Ihrem Browser, 24 Monate lang. Die Arbeitsdaten der Seite: für die Dauer der Browsersitzung, und ein „Nein, danke“ zum Sprachvorschlag 18 Monate lang, sofern Sie die Analyse erlaubt haben.</li>
+</ul>
+<h2>Ihre Rechte und Wahlmöglichkeiten</h2>
+<ul>
+<li>Nach der DSGVO, der UK-DSGVO und dem Schweizer Datenschutzgesetz (DSG) können Sie von uns verlangen, Ihnen personenbezogene Daten über Sie bereitzustellen, sie zu berichtigen oder zu löschen, ihre Verarbeitung einzuschränken oder ihr zu widersprechen und sie in einem übertragbaren Format zu erhalten. Sie können Ihre Einwilligung zur Analyse jederzeit widerrufen; dies berührt nicht, was zuvor erfolgt ist. Sie können sich außerdem bei einer Datenschutzaufsichtsbehörde beschweren (in der EU bei der Behörde Ihres Landes, im Vereinigten Königreich beim ICO, in der Schweiz beim EDÖB).</li>
+<li>Da wir keine Konten und keine gespeicherten Pläne führen, können wir in der Regel nicht erkennen, welche Daten Ihre sind. Wenn Sie uns den Wert Ihres Cookies <code>_ga</code> senden, verwenden wir das Löschwerkzeug von Google Analytics für die damit verknüpften Daten. Wenn Sie der Ansicht sind, dass sich ein Protokolleintrag auf Sie bezieht, kontaktieren Sie uns, und wir gehen der Sache nach. Für ein Anliegen, das Sie nicht öffentlich stellen möchten, eröffnen Sie ein Issue ohne persönliche Angaben und teilen Sie mit, wie wir Sie erreichen sollen: Sie können einen Kontaktweg Ihrer Wahl nennen, der nicht offenlegen muss, wer Sie sind, und wir antworten Ihnen darüber.</li>
+<li>Die Bereitstellung dieser Daten ist für die Nutzung von SCOPE nicht erforderlich, und es werden keine automatisierten Entscheidungen über Sie getroffen.</li>
+<li>SCOPE ohne Analyse nutzen: Lehnen Sie im Cookie-Banner ab, oder speichern Sie die Seite und nutzen Sie sie offline (eine gespeicherte Kopie ist so ausgelegt, dass sie keine Analyse lädt).</li>
+<li>SCOPE ohne den Assistenten nutzen: Öffnen Sie den Rechner in einem Browser. Entfernen Sie den SCOPE-Connector, das SCOPE-Plugin oder die SCOPE-Erweiterung jederzeit aus Ihrem Assistenten.</li>
+</ul>
+<h2>Kinder</h2>
+<p>SCOPE ist ein professionelles Werkzeug zur Studienplanung. Es richtet sich nicht an Kinder, und wir erhalten nicht wissentlich Informationen von Kindern.</p>
+<h2>Änderungen</h2>
+<p>Wir veröffentlichen jede Änderung dieser Richtlinie auf dieser Seite und aktualisieren das Datum oben. Wenn eine Änderung betrifft, was die Cookie-Abfrage erfragt, fragt die Website erneut.</p>
+<h2>Kontakt</h2>
+<p>Fragen zu dieser Richtlinie und Support: <a href="https://github.com/victorbrodsky/scope/issues">https://github.com/victorbrodsky/scope/issues</a>.</p>
+<footer><p class="back"><a class="back-link" href="./" data-file-href="index.html">← S.C.O.P.E.-Rechner</a></p><span translate="no">SCOPE: <a href="https://samplesize.org/scope/" data-scope-site-address>https://samplesize.org/scope/</a>.</span> <span>Diese Seite wird unter CC BY-SA 4.0 veröffentlicht.</span></footer>
+</main>
+<script>if(location.protocol==='file:')document.querySelectorAll('a[data-file-href]').forEach(function(a){a.setAttribute('href',a.getAttribute('data-file-href'));});</script>
+</body>
+</html>

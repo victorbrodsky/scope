@@ -1,8 +1,8 @@
 {
  "groups_where_hidden_metric_options_vary": [],
  "recheck": {
-  "same": 2400,
-  "differs": 0
+  "same": 2893,
+  "differs": 1
  },
  "status": {
   "ok": 8988
@@ -40470,6 +40470,104 @@
     }
    ],
    "unreachable_or_on_another_state": 0
+  },
+  {
+   "round": "r940",
+   "re_read": 8988,
+   "identical": 8985,
+   "changed_rows": 3,
+   "changed_fields": {
+    "nTotal": 1,
+    "card": 1,
+    "ids": 3,
+    "formula": 2
+   },
+   "changed": [
+    {
+     "signature": "verification-samd|autonomous|initial|n/a|cap-gold|single|natural|auprc|n/a|bonferroni",
+     "fields": [
+      "nTotal",
+      "card",
+      "ids"
+     ],
+     "total_before": 328.42105263157896,
+     "total_after": 63.15789473684212,
+     "card_before": "330",
+     "card_after": "64"
+    },
+    {
+     "signature": "verification-samd|hybrid|periodic|n/a|fda|single|enriched|auprc|n/a|n/a",
+     "fields": [
+      "formula",
+      "ids"
+     ],
+     "total_before": 1264,
+     "total_after": 1264,
+     "card_before": "1,264",
+     "card_after": "1,264"
+    },
+    {
+     "signature": "verification-samd|hybrid|periodic|n/a|fda|single|natural|auprc|n/a|n/a",
+     "fields": [
+      "formula",
+      "ids"
+     ],
+     "total_before": 1264,
+     "total_after": 1264,
+     "card_before": "1,264",
+     "card_after": "1,264"
+    }
+   ],
+   "unreachable_or_on_another_state": 0
+  },
+  {
+   "round": "r940f",
+   "re_read": 4,
+   "identical": 1,
+   "changed_rows": 3,
+   "changed_fields": {
+    "nTotal": 1,
+    "card": 1,
+    "ids": 3,
+    "formula": 2
+   },
+   "changed": [
+    {
+     "signature": "verification-samd|autonomous|initial|n/a|cap-gold|single|natural|auprc|n/a|bonferroni",
+     "fields": [
+      "nTotal",
+      "card",
+      "ids"
+     ],
+     "total_before": 63.15789473684212,
+     "total_after": 328.42105263157896,
+     "card_before": "64",
+     "card_after": "330"
+    },
+    {
+     "signature": "verification-samd|hybrid|periodic|n/a|fda|single|enriched|auprc|n/a|n/a",
+     "fields": [
+      "formula",
+      "ids"
+     ],
+     "total_before": 1264,
+     "total_after": 1264,
+     "card_before": "1,264",
+     "card_after": "1,264"
+    },
+    {
+     "signature": "verification-samd|hybrid|periodic|n/a|fda|single|natural|auprc|n/a|n/a",
+     "fields": [
+      "formula",
+      "ids"
+     ],
+     "total_before": 1264,
+     "total_after": 1264,
+     "card_before": "1,264",
+     "card_after": "1,264"
+    }
+   ],
+   "unreachable_or_on_another_state": 0
   }
  ],
  "pathways_primary": 1983,
@@ -40519,7 +40617,7 @@
  "page_errors": {},
  "walk_seconds_sum_over_pages": 3629,
  "versions": [
-  "93.390"
+  "93.400"
  ],
  "unreachable_reasons": {
   "perfMetric=sesp (disabled)": 1080,
@@ -40551,7 +40649,8 @@
   "readable_rows_without_minified_row": 0,
   "non_ok_compared": 0,
   "readable_read_on": {
-   "r939": 307
+   "r940": 306,
+   "r940f": 1
   }
  }
 }

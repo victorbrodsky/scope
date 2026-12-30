@@ -10,7 +10,7 @@ From the root of the repository: `bash validation/studies/g-interval-stability/s
 
 The scripts that read SCOPE drive the two calculator files of the repository root in Chromium with Playwright (`npm install --prefix validation`, then `npx --prefix validation playwright install chromium`; or set `NODE_PATH` to a folder that holds playwright) or cut SCOPE's own functions from the readable build; the R scripts load their packages at the top, and the versions of the original run are in the `R-session*.txt` files. A script that first checks that the calculator files are the frozen release (`freeze/verify_freeze.sh`, listed below where a script does) needs the archive's `frozen-build/` folder, which keeps the layout of the development repository: check the files with the archive's `release.sha256` instead.
 
-Some scripts read or name files that this repository does not hold: `freeze/manifest-v93.390.tsv` (`scripts/make_summary.py`); `freeze/verify_freeze.sh` (`scripts/run_all.sh`, `scripts/run_reread.sh`). The archive holds the paper package as a whole; the tools of the development test suite are not published.
+Some scripts read or name files that this repository does not hold: `freeze/manifest-v93.400.tsv` (`scripts/make_summary.py`); `freeze/verify_freeze.sh` (`scripts/run_all.sh`, `scripts/run_reread.sh`). The archive holds the paper package as a whole; the tools of the development test suite are not published.
 
 ## Files
 
@@ -88,6 +88,42 @@ Some scripts read or name files that this repository does not hold: `freeze/mani
 | `results-93.39/tables/sup-interval-stability.md` | result |
 | `results-93.39/unit-plan-draws.csv` | result |
 | `results-93.39/unresolved-branch-check.json` | result |
+| `results-93.40/README.md` | result |
+| `results-93.40/block-endpoints.csv` | result |
+| `results-93.40/builds.json` | result |
+| `results-93.40/derived-cards.csv` | result |
+| `results-93.40/draws/assistive-reader.json` | result |
+| `results-93.40/draws/binned-ki67.json` | result |
+| `results-93.40/draws/cap-auroc.json` | result |
+| `results-93.40/draws/corr-calibration.json` | result |
+| `results-93.40/draws/corr-pearson.json` | result |
+| `results-93.40/draws/default-cap-imperfect.json` | result |
+| `results-93.40/draws/fda-mcc.json` | result |
+| `results-93.40/draws/fda-sesp.json` | result |
+| `results-93.40/draws/hybrid.json` | result |
+| `results-93.40/draws/multi-label.json` | result |
+| `results-93.40/draws/ordinal-gleason.json` | result |
+| `results-93.40/draws/periodic-er.json` | result |
+| `results-93.40/draws/periodic-prostate01.json` | result |
+| `results-93.40/draws/prognostic-prostate.json` | result |
+| `results-93.40/draws/prognostic-training.json` | result |
+| `results-93.40/draws/training-foundation.json` | result |
+| `results-93.40/draws/units-in-part-040-parts.json` | result |
+| `results-93.40/draws/units-in-part-040.json` | result |
+| `results-93.40/draws/units-in-part.json` | result |
+| `results-93.40/endpoint-stability.csv` | result |
+| `results-93.40/headline.json` | result |
+| `results-93.40/interval-stability.csv` | result |
+| `results-93.40/parity.json` | result |
+| `results-93.40/pilot-timing.json` | result |
+| `results-93.40/status-accounting.csv` | result |
+| `results-93.40/status-reasons.csv` | result |
+| `results-93.40/summary.csv` | result |
+| `results-93.40/summary.md` | result |
+| `results-93.40/table.md` | result |
+| `results-93.40/tables/sup-interval-stability.md` | result |
+| `results-93.40/unit-plan-draws.csv` | result |
+| `results-93.40/unresolved-branch-check.json` | result |
 | `results/block-endpoints.csv` | result |
 | `results/builds.json` | result |
 | `results/derived-cards.csv` | result |

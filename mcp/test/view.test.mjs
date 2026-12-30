@@ -71,7 +71,13 @@ describe('MCP Apps view (ui://scope/calculator.html)', () => {
     assert.equal(await calcFrame.evaluate(() => !!window.SCOPE_API && document.getElementById('nTotal').textContent.trim()), '542');
     const view = page.frames().find((f) => f.url().includes('/view.html'));
     assert.match(await view.evaluate(() => document.getElementById('headline').textContent), /Total 542/);
-    assert.equal(await view.evaluate(() => document.getElementById('openLink').getAttribute('href')), shown.structuredContent.openUrl);
+    // scope-fix:view-open-link: the link follows the plan the page reported (its state), at the tool's address and section
+    const href = new URL(await view.evaluate(() => document.getElementById('openLink').getAttribute('href'))), want = new URL(shown.structuredContent.openUrl);
+    const reported = (/state="([^"]+)"/.exec(t) || [])[1];
+    assert.ok(reported, 'the report carries the plan');
+    assert.equal(href.origin + href.pathname + href.hash, want.origin + want.pathname + want.hash);
+    assert.equal(href.searchParams.get('input'), reported);
+    assert.equal(href.searchParams.get('embed'), null);
     await view.locator('#fullBtn').click();
     await view.waitForFunction(() => document.getElementById('fullBtn').textContent === 'Exit full screen', null, { timeout: 10000 });
     assert.ok((await page.evaluate(() => window.log)).includes('ui/request-display-mode'));

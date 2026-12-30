@@ -1,6 +1,6 @@
 # S.C.O.P.E. guided tour: order, tooltip text and narration
 
-50 stops. The narration is 279 s of audio; a full narrated run takes about 4 min 50 s, including scrolling. The tour loads the demo preset *autonomous-lab-ai-fda-clearance-prostate-01-validation* and restores the visitor's own settings when it ends.
+51 stops. The narration is 282 s of audio; a full narrated run takes about 4 min 53 s, including scrolling. The tour loads the demo preset *autonomous-lab-ai-fda-clearance-prostate-01-validation* and restores the visitor's own settings when it ends.
 
 Stops whose page element is hidden for the current design are skipped automatically. To edit the text, change `scope-tour.json`. Editing a `narration` line also means regenerating that clip and rebuilding the narration audio with the maintenance script of the development repository, which updates the times (see `scope-tour-narration.json`).
 
@@ -354,8 +354,15 @@ Stops whose page element is hidden for the current design are skipped automatica
 
 **Narration:** “One more thing: add SCOPE to your AI assistant, like Claude or ChatGPT, so its numbers come straight from this calculator.”
 
-## 50. You're all set!  `finish`
-*Highlights:* "Where do I start?" callout with Show me!  ·  *Audio:* 272.71–278.42 s (5.7 s)
+## 50. Choose your language  `language`
+*Highlights:* Language button at the top of the page + its panel with the list of languages (opened, then closed)  ·  *Audio:* 272.71–275.67 s (3.0 s)
+
+**Tooltip:** Open the calculator in another language. Your plan comes with you: the same inputs, in the language you choose.
+
+**Narration:** “You can also switch languages, right up here.”
+
+## 51. You're all set!  `finish`
+*Highlights:* "Where do I start?" callout with Show me!  ·  *Audio:* 276.19–281.90 s (5.7 s)
 
 **Tooltip:** Replay the tour any time with **Show me!**. Now pick a preset and explore. Every number updates as you go.
 

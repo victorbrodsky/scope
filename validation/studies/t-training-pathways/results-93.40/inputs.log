@@ -1,0 +1,25 @@
+training-wsi single ok 1,556 17 groups
+training-wsi multi ok 1,297 18 groups
+training-wsi ordinal ok 360 21 groups
+training-wsi cont-segmented ok 778 15 groups
+training-wsi cont-correlation ok 778 13 groups
+training-wsi prognostic-time-to-event ok 2,625 17 groups
+training-cnn single ok 410 17 groups
+training-cnn multi ok 342 18 groups
+training-cnn ordinal ok 303 21 groups
+training-cnn cont-segmented ok 206 15 groups
+training-cnn cont-correlation ok 600 13 groups
+training-cnn prognostic-time-to-event ok 2,625 17 groups
+fine-tuning-imagenet single ok 1,556 18 groups
+fine-tuning-imagenet multi ok 1,297 19 groups
+fine-tuning-imagenet ordinal ok 180 22 groups
+fine-tuning-imagenet cont-segmented ok 778 16 groups
+fine-tuning-imagenet cont-correlation ok 778 14 groups
+fine-tuning-imagenet prognostic-time-to-event ok 2,625 18 groups
+fine-tuning-foundation single ok 120 18 groups
+fine-tuning-foundation multi ok 100 19 groups
+fine-tuning-foundation ordinal ok 180 22 groups
+fine-tuning-foundation cont-segmented ok 120 16 groups
+fine-tuning-foundation cont-correlation ok 120 14 groups
+fine-tuning-foundation prognostic-time-to-event ok 2,625 18 groups
+wrote results/inputs-shown.json

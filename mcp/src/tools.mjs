@@ -1,10 +1,12 @@
 // The 14 SCOPE tools (CONTRACT section 3). Every tool is stateless: a plan travels as `state` (the page's own share payload) and
 // comes back changed with `shareUrl` and `sectionUrls` on the public calculator address. Every number comes from the calculator page
 // (through the engine) or from the catalog built from that page; nothing here computes a sample size.
+import { analytics } from './analytics.mjs';
 import { z } from 'zod';
 import { ScopeError } from './engine.mjs';
 import { StateError, parseState, decodePayload, publicUrls, callKey, SECTION_IDS } from './state.mjs';
 import { versionCheck } from './version.mjs';
+import { siteLanguages } from './languages.mjs';   // #748: the languages the calculator is published in
 
 export const VIEW_URI = 'ui://scope/calculator.html';
 
@@ -93,9 +95,15 @@ function statusOf(results) {
   return { code: st.code || null, reasons };
 }
 
-function sharePart(cfg, snap) {
+// #748: with a language (L, from languages.mjs) the links are on that language's page; the plan (state) is the same
+let shareUrlMax = null;   // the page's limit of a share link's length (the catalog's), set by createTools
+function sharePart(cfg, snap, L = null) {
   const sl = snap.share;
   if (!sl) return { state: null, shareUrl: null, sectionUrls: null, linkTooLong: null };
+  if (L && L.url !== cfg.publicBaseUrl) {
+    const u = publicUrls(L.url, sl.payload);
+    return { state: sl.payload, shareUrl: u.shareUrl, sectionUrls: u.sectionUrls, linkLength: u.shareUrl.length, linkTooLong: !!sl.tooLong || (shareUrlMax ? u.shareUrl.length > shareUrlMax : false) };
+  }
   const { sectionUrls } = publicUrls(cfg.publicBaseUrl, sl.payload);
   return { state: sl.payload, shareUrl: sl.url, sectionUrls, linkLength: sl.length, linkTooLong: !!sl.tooLong };
 }
@@ -143,9 +151,9 @@ function pendingText(snap) {
 }
 
 /** The result of a calculation as structured data. */
-function resultData(cfg, snap) {
+function resultData(cfg, snap, L = null) {
   const d = designOf(snap.design), cards = cardsOf(snap.results), total = cards.find((c) => c.id === 'nTotalContainer') || null;
-  const sh = sharePart(cfg, snap);
+  const sh = sharePart(cfg, snap, L);
   return {
     scopeVersion: snap.info && snap.info.scopeVersion, status: statusOf(snap.results), statusLine: snap.results.statusLine || null,
     design: d.values, designLabels: d.labels, designSummary: d.text,
@@ -249,17 +257,25 @@ export function createTools({ cfg, engine, catalog, log }) {
 
   const calcRead = (include = []) => ({ inputs: include.includes('inputs'), limitedSample: include.includes('limitedSample') });
 
+  // #748: every tool takes `language` (src/languages.mjs): it changes only the addresses of the result, never what the page computes
+  const langs = siteLanguages(cfg, log);
+  const langOf = (a) => langs.pick(a && a.language, a && (a.state ?? a.shareUrl));
+  const baseOf = (L) => (L ? L.url : base);
+  shareUrlMax = (catalog.info && catalog.info.shareUrlMax) || null;
+
   const tools = [];
-  const add = (name, config, handler) => tools.push({ name, config, handler });
+  const add = (name, config, handler) => tools.push({ name, config: { ...config, inputSchema: { ...config.inputSchema, language: langs.param(name) } },
+    handler: async (a, extra) => langs.decorate(name, langOf(a), await handler(a, extra)) });
 
   add('scope_about', {
     title: 'About SCOPE',
-    description: 'What the S.C.O.P.E. sample-size calculator and this server are: version, release, the calculator, manual and release-notes addresses, and the workflow in brief. Call it first if you have not used SCOPE in this conversation.',
+    description: 'What the S.C.O.P.E. sample-size calculator and this server are: version, release, the calculator, manual and release-notes addresses, the languages the calculator is published in (with `language`, the addresses in that language), and the workflow in brief. Call it first if you have not used SCOPE in this conversation.',
     inputSchema: {}, annotations: ANN('About SCOPE'),
-  }, async () => {
+  }, async (a) => {
+    const L = langOf(a), lBase = baseOf(L), lManual = L ? L.manualUrl : manualUrl, lNotes = L ? new URL('#release-notes', L.url).toString() : notesUrl;   // #748
     const data = {
       name: 'S.C.O.P.E. (Sample, Cadence, and Offset Parameter Estimator)', scopeVersion: catalog.version, release: catalog.release, generatedAtUtc: catalog.info.source.generatedAtUtc,
-      calculatorUrl: base, manualUrl, releaseNotesUrl: notesUrl,
+      calculatorUrl: lBase, manualUrl: lManual, releaseNotesUrl: lNotes,
       purpose: 'Sample sizes for training, fine-tuning, validation, verification and ongoing monitoring of pathology-AI models (FDA-style hypothesis tests and CAP/CLSI-style confidence intervals; single-label, multi-label, ordinal, continuous and prognostic tasks; autonomous, assistive and hybrid use), re-testing cadence and drift detection.',
       howItWorks: 'Each tool opens the real calculator page in a headless browser, makes the changes a person would make (clicks and typing), and reads the results the page displays. No number is computed by this server.',
       workflow: WORKFLOW, tools: tools.map((t) => t.name),
@@ -268,8 +284,11 @@ export function createTools({ cfg, engine, catalog, log }) {
       stateNote: 'A plan travels as `state` (the share payload of the page). Pass it to the next tool; give the person the `shareUrl`.',
       limits: `Each call has a budget of about ${Math.round(cfg.callTimeoutMs / 1000)} s; a Monte-Carlo interval that takes longer keeps computing in the background, and the same call made again returns it.`,
     };
+    if (langs.published.length) data.languages = langs.list();   // #748: listed only where the calculator is published in other languages
     const text = [`${data.name}, version ${data.scopeVersion} (release ${data.release}).`, data.purpose, data.howItWorks, 'Workflow:', ...WORKFLOW, data.stateNote, data.limits,
-      `Calculator: ${base}`, `Manual: ${manualUrl}`, `Release notes: ${notesUrl}`, data.versionCheck.text, 'SCOPE is a planning aid; its results do not replace a statistician\u0027s review or regulatory advice.'].join('\n');
+      `Calculator: ${lBase}`, `Manual: ${lManual}`, `Release notes: ${lNotes}`,
+      ...(data.languages ? ['Languages (pass the code as `language` to any SCOPE tool): ' + data.languages.map((x) => `${x.code} (${x.name}) ${x.url}`).join('; ')] : []),
+      data.versionCheck.text, 'SCOPE is a planning aid; its results do not replace a statistician\u0027s review or regulatory advice.'].join('\n');
     return ok(text, data);
   });
 
@@ -281,10 +300,10 @@ export function createTools({ cfg, engine, catalog, log }) {
     let groups, sh = null;
     if (a.state) {
       const snap = await engine.execute({ payload: payloadOf(a.state), waitForIntervals: false, read: {} });
-      groups = snap.design; sh = sharePart(cfg, snap);
+      groups = snap.design; sh = sharePart(cfg, snap, langOf(a));
     } else {
       groups = catalog.design;
-      const u = publicUrls(base, null);
+      const u = publicUrls(baseOf(langOf(a)), null);
       sh = { state: null, shareUrl: u.shareUrl, sectionUrls: u.sectionUrls };
     }
     const data = { groups: groups.map((g) => ({ ...g, howToChoose: GROUP_NOTES[g.name] || null })), current: designOf(groups).values, ...sh };
@@ -305,7 +324,7 @@ export function createTools({ cfg, engine, catalog, log }) {
   }, async (a) => {
     const snap = await engine.execute({ payload: payloadOf(a.state), design: a.design, waitForIntervals: false, read: { inputs: true } });
     const d = designOf(snap.design), inp = inputsData(snap.inputs, catalog, !!a.withGlossary);
-    const data = { design: d.values, designSummary: d.text, inputs: inp, applied: snap.applied, ...sharePart(cfg, snap) };
+    const data = { design: d.values, designSummary: d.text, inputs: inp, applied: snap.applied, ...sharePart(cfg, snap, langOf(a)) };
     const text = [`Inputs for: ${d.text}.`, inputsText(snap.inputs), `Plan link: ${data.shareUrl}`].join('\n');
     return ok(text, data);
   });
@@ -321,7 +340,7 @@ export function createTools({ cfg, engine, catalog, log }) {
     const payload = payloadOf(a.state), wait = a.waitForIntervals !== false, include = a.include || [];
     const key = callKey({ t: 'calculate', payload, design: a.design, inputs: a.inputs, composition: a.composition, dials: a.dials, wait, include: [...include].sort() });
     const snap = await engine.execute({ payload, design: a.design, inputs: a.inputs, composition: a.composition, dials: a.dials, waitForIntervals: wait, read: calcRead(include), key });
-    const data = resultData(cfg, snap);
+    const data = resultData(cfg, snap, langOf(a));
     if (snap.inputs) data.inputs = inputsData(snap.inputs, catalog, false);
     if (snap.limitedSample) data.limitedSample = limitedData(snap.limitedSample);
     let text = resultText(data);
@@ -339,7 +358,7 @@ export function createTools({ cfg, engine, catalog, log }) {
     annotations: ANN('Limited-sample scenario'),
   }, async (a) => {
     const snap = await engine.execute({ payload: payloadOf(a.state), budget: a.budget, available: a.available, sliders: a.sliders, waitForIntervals: false, read: { limitedSample: true } });
-    const res = resultData(cfg, snap), ls = limitedData(snap.limitedSample);
+    const res = resultData(cfg, snap, langOf(a)), ls = limitedData(snap.limitedSample);
     const data = { limitedSample: ls, total: res.total, status: res.status, design: res.design, designSummary: res.designSummary, applied: snap.applied, notices: res.notices, changedInputs: res.changedInputs,
       state: res.state, shareUrl: res.shareUrl, sectionUrls: res.sectionUrls, linkTooLong: res.linkTooLong };
     const text = [`Limited-sample scenario for: ${res.designSummary}.`, res.total ? `Required ${res.total.title}: ${res.total.value}.` : '', limitedText(snap.limitedSample), noticeText(snap),
@@ -363,7 +382,7 @@ export function createTools({ cfg, engine, catalog, log }) {
     const entries = catalog.getGlossary(slugs);
     const cites = ((snap.justification && snap.justification.references) || []).map((r) => { const t = typeof r === 'string' ? r : r.text; const m = catalog.matchReference(t); return { text: t, urls: m ? m.urls : (r.urls || []) }; });
     const d = designOf(snap.design);
-    const data = { design: d.values, designSummary: d.text, formulas: snap.results.formulas, glossary: entries, references: cites, total: cardsOf(snap.results).find((c) => c.id === 'nTotalContainer') || null, ...sharePart(cfg, snap) };
+    const data = { design: d.values, designSummary: d.text, formulas: snap.results.formulas, glossary: entries, references: cites, total: cardsOf(snap.results).find((c) => c.id === 'nTotalContainer') || null, ...sharePart(cfg, snap, langOf(a)) };
     const L = [`Explanation for: ${d.text}.`];
     if (data.total) L.push(`${data.total.title}: ${data.total.value}.`);
     const f = snap.results.formulas || {};
@@ -384,7 +403,7 @@ export function createTools({ cfg, engine, catalog, log }) {
     annotations: ANN('Search the glossary'),
   }, async (a) => {
     const hits = catalog.searchGlossary(a.query, a.limit || 5);
-    const data = { query: a.query, count: hits.length, entries: hits, glossaryUrl: new URL('#section-07', base).toString() };
+    const data = { query: a.query, count: hits.length, entries: hits, glossaryUrl: new URL('#section-07', baseOf(langOf(a))).toString() };
     const text = hits.length ? hits.map((g) => `${g.name}${g.symbol ? ' (' + g.symbol + ')' : ''} [slug ${g.slug}]: ${clip(g.text, 1500)}${g.references.length ? '\nReferences: ' + g.references.map((r) => r.text + (r.urls[0] ? ' ' + r.urls[0] : '')).join(' | ') : ''}`).join('\n\n') : `No glossary entry matches "${a.query}".`;
     return ok(text, data);
   });
@@ -396,7 +415,7 @@ export function createTools({ cfg, engine, catalog, log }) {
     annotations: ANN('Search the references'),
   }, async (a) => {
     const hits = catalog.searchReferences(a.query || '', a.limit || 10);
-    const data = { query: a.query || null, count: hits.length, total: catalog.references.length, references: hits, referencesUrl: new URL('#section-09', base).toString() };
+    const data = { query: a.query || null, count: hits.length, total: catalog.references.length, references: hits, referencesUrl: new URL('#section-09', baseOf(langOf(a))).toString() };
     const text = hits.length ? hits.map((r) => `- ${r.text}${r.urls.length ? ' ' + r.urls.join(' ') : ''}`).join('\n') : `No reference matches "${a.query}".`;
     return ok(text, data);
   });
@@ -415,8 +434,9 @@ export function createTools({ cfg, engine, catalog, log }) {
       if (payload && !decodePayload(payload)) throw new StateError('The state cannot be decoded as a SCOPE share payload.');
       payload = payload || catalog.info.defaultPayload;
     }
-    const { shareUrl, sectionUrls } = publicUrls(base, payload);
+    const L = langOf(a), { shareUrl, sectionUrls } = publicUrls(baseOf(L), payload);   // #748
     if (length == null) { length = shareUrl.length; tooLong = catalog.info.shareUrlMax ? length > catalog.info.shareUrlMax : null; }
+    else if (L && L.url !== base) { length = shareUrl.length; tooLong = !!tooLong || (catalog.info.shareUrlMax ? length > catalog.info.shareUrlMax : false); }
     const url = a.section ? sectionUrls[a.section] : shareUrl;
     const data = { url, shareUrl, sectionUrls, state: payload, linkLength: length, linkTooLong: tooLong, changedInputs: changesOf(payload), applied };
     const text = `Share link${a.section ? ' (opens at ' + a.section + ')' : ''}: ${url}${tooLong ? '\nThis link is too long for some browsers; scope_export_plan gives the JSON Download instead.' : ''}\nInputs changed from SCOPE\u0027s defaults: ${changesText(data.changedInputs)}.`;
@@ -432,7 +452,7 @@ export function createTools({ cfg, engine, catalog, log }) {
     const payload = payloadOf(a.state), wait = a.waitForIntervals !== false;
     const key = callKey({ t: 'export', payload, design: a.design, inputs: a.inputs, wait });
     const snap = await engine.execute({ payload, design: a.design, inputs: a.inputs, waitForIntervals: wait, read: { download: true }, key });
-    const res = resultData(cfg, snap);
+    const res = resultData(cfg, snap, langOf(a));
     if (!snap.download) {
       const data = { pending: snap.pending, total: res.total, state: res.state, shareUrl: res.shareUrl };
       return ok(`The JSON Download waits for the Monte-Carlo intervals, which are still being computed. ${snap.pending ? snap.pending.message : ''} (Or call with waitForIntervals: false for a file with the fast estimates.)`, data);
@@ -474,7 +494,7 @@ export function createTools({ cfg, engine, catalog, log }) {
         return ok('The plan was not opened; nothing changed. ' + why, data);
       }
     }
-    const res = resultData(cfg, snap), inputs = inputsData(snap.inputs, catalog, false);
+    const res = resultData(cfg, snap, langOf(a)), inputs = inputsData(snap.inputs, catalog, false);
     const reasons = [];
     if (sourceKind === 'shareUrl') {
       const j = decodePayload(payloadIn);
@@ -502,7 +522,7 @@ export function createTools({ cfg, engine, catalog, log }) {
     annotations: ANN('Release notes'),
   }, async (a) => {
     const list = catalog.releaseNotes({ count: a.count || 3, version: a.version || null, kind: a.kind || null });
-    const data = { count: list.length, releases: list, releaseNotesUrl: notesUrl };
+    const data = { count: list.length, releases: list, releaseNotesUrl: langOf(a) ? new URL('#release-notes', langOf(a).url).toString() : notesUrl };
     const text = list.length ? list.map((r) => [`v${r.version} (release ${r.releaseNumber}${r.releasedAtUtc ? ', ' + r.releasedAtUtc.slice(0, 10) : ''})${r.codename ? ': ' + r.codename : ''}`, r.summary ? clip(r.summary, 1200) : '', ...r.highlights.slice(0, 40).map((h) => '- ' + clip(h, 600))].filter(Boolean).join('\n')).join('\n\n') : `No release matches ${a.version || ''}.`;
     return ok(text, data);
   });
@@ -514,16 +534,17 @@ export function createTools({ cfg, engine, catalog, log }) {
     annotations: ANN('Search the manual'),
   }, async (a) => {
     const hits = catalog.searchManual(a.query || '', a.section || '', a.query ? 4 : 50);
-    const link = (m) => (m.anchor ? new URL('#' + m.anchor, manualUrl).toString() : manualUrl);
+    const L = langOf(a), mUrl = L ? L.manualUrl : manualUrl;   // #748: that language's manual where it is published, else the English one
+    const link = (m) => (m.anchor ? new URL('#' + m.anchor, mUrl).toString() : mUrl);
     const sections = hits.map((m) => ({ title: m.title, anchor: m.anchor, url: link(m), text: m.text }));
-    const data = { query: a.query || null, section: a.section || null, count: sections.length, sections, manualUrl };
+    const data = { query: a.query || null, section: a.section || null, count: sections.length, sections, manualUrl: mUrl };
     const text = sections.length ? sections.map((m) => `${m.title} (${m.url})${m.text ? '\n' + clip(m.text, 3000) : ''}`).join('\n\n') : `No manual section matches "${a.query || a.section}".`;
     return ok(text, data);
   });
 
   add('scope_show_calculator', {
     title: 'Show the calculator',
-    description: 'Step 6. Shows the live calculator with this plan in the chat, opened at a section (results by default), where the host supports MCP Apps; the person can check and change it there, and the assistant is told what they change. Elsewhere, returns the link to open it. Use it after calculating, so the person sees the page the numbers come from.',
+    description: 'Step 6. Shows the live calculator with this plan in the chat, opened at a section (results by default), where the host supports MCP Apps; the person can check and change it there, and the assistant is told what they change. Elsewhere, returns the link to open it. Use it after calculating, so the person sees the page the numbers come from. With `language` (a code that scope_about lists), the page and the view around it are in that language, with the same plan and numbers.',
     inputSchema: { state: zState.optional(), section: z.enum(['studyDesign', 'inputs', 'results', 'justification', 'limitedSample', 'glossary', 'references']).optional().describe('Where the page opens (default results).') },
     annotations: ANN('Show the calculator'),
     _meta: { ui: { resourceUri: VIEW_URI }, 'ui/resourceUri': VIEW_URI, 'openai/outputTemplate': VIEW_URI, 'openai/toolInvocation/invoking': 'Opening the calculator', 'openai/toolInvocation/invoked': 'Calculator opened' },
@@ -531,7 +552,7 @@ export function createTools({ cfg, engine, catalog, log }) {
     const payload = payloadOf(a.state);
     if (payload && !decodePayload(payload)) throw new StateError('The state cannot be decoded as a SCOPE share payload.');
     const section = a.section || 'results', hash = SECTION_IDS[section];
-    const { mk, shareUrl } = publicUrls(base, payload);
+    const { mk, shareUrl } = publicUrls(baseOf(langOf(a)), payload);   // #748: that language's page
     const embedUrl = mk(hash, { embed: 'mcp' });
     const openUrl = mk(hash);
     const j = decodePayload(payload);
@@ -577,15 +598,22 @@ export function withPlanVersionNotice(name, args, r) {
   return out;
 }
 
-export function wrapHandler(name, handler, log) {
+/** The User-Agent of the HTTP request behind a tool call (only its client family is recorded). */
+function userAgentOf(extra) { try { const h = extra && extra.requestInfo && extra.requestInfo.headers; return (h && (h['user-agent'] || h['User-Agent'])) || ''; } catch (e) { return ''; } }
+
+export function wrapHandler(name, handler, log, ctx = {}) {
+  // #725: the usage events (analytics.mjs; off unless configured), recorded after the answer is built and sent after it is returned
+  const record = (info) => { try { analytics(log).toolCall({ tool: name, flavor: ctx.flavor, scopeVersion: ctx.scopeVersion, userAgent: userAgentOf(info.extra), ...info }); } catch (e) { /* never in the way */ } };
   return async (args, extra) => {
     const t0 = Date.now();
     try {
       const r = await handler(args || {}, extra);
       log.info('tool', { tool: name, ms: Date.now() - t0, ok: !r.isError });
+      record({ extra, ms: Date.now() - t0, ok: !r.isError, code: r.isError ? 'tool-error' : null, result: r });
       return withVersionNotice(name, withPlanVersionNotice(name, args, r));
     } catch (e) {
       log.info('tool', { tool: name, ms: Date.now() - t0, ok: false, code: e.code || 'error' });
+      record({ extra, ms: Date.now() - t0, ok: false, code: e.code || 'error' });
       // an unexpected error is logged by its type only: browser error messages can quote the values that were typed
       if (!(e instanceof ScopeError) && !(e instanceof StateError)) log.error('tool failed', { tool: name, err: (e && e.name) || 'Error' });
       return fail(e);

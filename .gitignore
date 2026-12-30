@@ -1,8 +1,8 @@
 # macOS Finder metadata
 .DS_Store
-# dependencies installed for the MCP server (mcp/) and the reproducibility scripts (reproducibility/)
+# dependencies installed for the MCP server (mcp/) and the validation scripts (validation/)
 node_modules/
-reproducibility/package-lock.json
+validation/package-lock.json
 # built by the MCP server's scripts (scripts/prepare_static.mjs, npm run build:catalog)
 /mcp/static/
 /mcp/catalog/

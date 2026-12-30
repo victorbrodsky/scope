@@ -1,0 +1,653 @@
+{
+  "_readme": [
+    "Portuguese text of the S.C.O.P.E. guided tour, made from scope-tour.json (English). The tour engine reads this file on a page whose <html lang> is pt-BR; on any other page it reads scope-tour.json.",
+    "\"pageMatch\" holds the words the tour types or looks for on the translated page (the demo preset's search text); \"audio\" points at this language's narration under pt/."
+  ],
+  "lang": "pt",
+  "htmlLang": "pt-BR",
+  "dir": "ltr",
+  "version": 1,
+  "demoPreset": "autonomous-lab-ai-fda-clearance-prostate-01-validation",
+  "pageMatch": {
+    "demoPresetQuery": "Algoritmo de próstata 01",
+    "glossEntryLabel": "II 95%"
+  },
+  "modal": {
+    "title": "Fazer o tour",
+    "intro": "Um tour guiado pelo S.C.O.P.E., da escolha de uma predefinição à leitura, defesa e compartilhamento dos resultados. Leva cerca de cinco minutos e meio.",
+    "autoLabel": "Reproduzir o tour narrado",
+    "autoHint": "Relaxe. Ele avança sozinho, com narração em áudio.",
+    "manualLabel": "Avançar por conta própria",
+    "manualHint": "Sem narração. Use Avançar e Voltar no seu ritmo.",
+    "soundOn": "Som da narração: ativado",
+    "soundOff": "Som da narração: desativado",
+    "note": "Saia a qualquer momento com o botão ✕, a tecla Esc ou um clique na página escurecida. O tour carrega uma predefinição de exemplo e restaura as suas configurações ao terminar.",
+    "keys": "Teclado: [[→]] próxima parada, [[←]] voltar, [[Esc]] sair. Page Down e Page Up também funcionam.",
+    "loadingAudio": "Carregando narração…"
+  },
+  "ui": {
+    "next": "Avançar",
+    "back": "Voltar",
+    "finish": "Concluir",
+    "close": "Sair do tour",
+    "pause": "Pausar",
+    "play": "Continuar",
+    "mute": "Silenciar narração",
+    "unmute": "Ativar narração",
+    "stepOf": "{n} de {total}",
+    "audioUnavailable": "O áudio não está disponível."
+  },
+  "steps": {
+    "welcome": {
+      "title": "Boas-vindas ao S.C.O.P.E.",
+      "text": "O S.C.O.P.E. calcula quantas amostras um estudo de IA em patologia precisa (para treinar, validar, verificar ou monitorar um modelo) e mostra os cálculos por trás de cada resposta. Funciona em celulares, tablets e computadores.",
+      "narration": "[warmly] Boas-vindas ao /skoʊp/! Ele mostra quantas amostras o seu estudo de IA em patologia precisa, em qualquer dispositivo. Vamos fazer um tour rápido."
+    },
+    "preset": {
+      "title": "Comece com uma predefinição",
+      "text": "Digite um marcador ou cenário (HER2, Gleason, prognóstico…) e escolha uma predefinição. Ela preenche todos os campos com valores da literatura publicada e cita as fontes. Neste tour, carregamos um estudo de validação em câncer de próstata.",
+      "tip": {
+        "label": "Desenvolvedores de IA",
+        "text": "Uma predefinição é um ponto de partida defensável. Ajuste a partir dele."
+      },
+      "narration": "Comece com uma predefinição: digite um marcador, como rér dois, e escolha um cenário. Todos os campos são preenchidos com valores citados."
+    },
+    "shyPreset": {
+      "title": "As predefinições acompanham você",
+      "text": "Ao rolar a página para baixo, esta barra fina aparece no topo. O menu dela troca de predefinição a partir de qualquer ponto da página.",
+      "narration": "Ao rolar a página, esta barra deixa as predefinições a um toque."
+    },
+    "phase": {
+      "title": "Fase",
+      "text": "Em que fase da vida está a IA? **Treinamento** ou **ajuste fino** de um modelo, **validação** antes do uso clínico ou **verificação** da alegação de um fabricante no seu próprio laboratório.",
+      "tip": {
+        "label": "Patologistas",
+        "text": "Vai avaliar a IA de um fornecedor no seu laboratório? Escolha Verificação: SaMD para software, IVD para um kit de teste."
+      },
+      "narration": "O delineamento começa pela fase: [curious] você está treinando, validando ou verificando uma IA?"
+    },
+    "mode": {
+      "title": "Modo",
+      "text": "O que a IA faz. **Autônomo**: ela emite resultados por conta própria. **Assistivo**: um patologista lê cada caso com o auxílio dela. **Híbrido**: alguns casos seguem cada caminho.",
+      "narration": "Modo: ela trabalha sozinha, ajuda um patologista, ou as duas coisas?"
+    },
+    "timing": {
+      "title": "Momento",
+      "text": "Uma primeira implantação ou o monitoramento contínuo após o lançamento: retestes periódicos ou verificações contínuas, caso a caso, que detectam a deriva de desempenho.",
+      "narration": "Momento: a primeira implantação, ou o monitoramento contínuo para detectar a deriva."
+    },
+    "style": {
+      "title": "Estilo estatístico",
+      "text": "O **estilo FDA** pergunta “Podemos provar que é bom o suficiente?” (um teste de não inferioridade). O **estilo CAP** pergunta “Com que precisão podemos medi-lo?” (uma estimativa por intervalo de confiança).",
+      "narration": "O estilo FDA pergunta: é bom o suficiente? O estilo CAP pergunta: com que precisão podemos medi-lo?"
+    },
+    "outcome": {
+      "title": "Tipo de saída",
+      "text": "O que a IA produz: um diagnóstico, vários rótulos, um grau ordenado, um escore contínuo ou uma predição de tempo até o evento (sobrevida).",
+      "narration": "Tipo de saída: o que a IA produz, de um diagnóstico a uma predição de sobrevida."
+    },
+    "sampling": {
+      "title": "Plano amostral",
+      "text": "**Enriquecida**: coletar deliberadamente casos raros adicionais. **Natural**: incluir os casos na frequência do mundo real. A amostragem natural é mais simples, mas geralmente exige muito mais casos.",
+      "narration": "Plano amostral: enriquecer com casos raros, ou incluir os casos conforme eles chegam naturalmente."
+    },
+    "perfMetric": {
+      "title": "Métrica de desempenho",
+      "text": "O critério pelo qual o estudo é avaliado: sensibilidade e especificidade, acurácia balanceada, F1, AUROC e outras. Esta predefinição usa AUROC.",
+      "narration": "Depois, a métrica que avalia o seu estudo…"
+    },
+    "multTest": {
+      "title": "Correção para testes múltiplos",
+      "text": "Testar várias alegações ao mesmo tempo aumenta a chance de um falso positivo por acaso. Uma correção mantém a taxa de erro global no nível definido.",
+      "narration": "e uma correção, exibida quando se aplica, para testar várias alegações ao mesmo tempo."
+    },
+    "inputs": {
+      "title": "§02 · Parâmetros de entrada",
+      "text": "Somente os campos usados pelo delineamento do estudo são exibidos. Eles aparecem e desaparecem conforme o delineamento muda. **Redefinir** restaura os valores da predefinição.",
+      "tip": {
+        "label": "Bioestatísticos",
+        "text": "α, poder, margens e variâncias correspondem às grandezas padrão, e cada método é citado."
+      },
+      "narration": "Parâmetros de entrada: só aparecem os campos de que o seu delineamento precisa."
+    },
+    "power": {
+      "title": "Poder",
+      "text": "A probabilidade de o estudo ter sucesso se a IA realmente tiver o desempenho esperado. 0.90 significa 90% de chance. Mais poder exige mais amostras.",
+      "narration": "O poder é a chance de sucesso do seu estudo. Mais poder exige mais amostras."
+    },
+    "margin": {
+      "title": "Margem de não inferioridade",
+      "text": "Quanto pior que a referência comparativa ainda seria aceitável (para um desfecho de AUROC, o piso AUROC₀ abaixo do AUROC₁ previsto). Uma margem mais estreita (menor) sustenta uma alegação mais forte e exige mais amostras.",
+      "narration": "A margem é quanto pior do que a referência você aceitaria. Margens mais estreitas exigem mais amostras."
+    },
+    "help": {
+      "title": "Definições sob demanda",
+      "text": "Passe o cursor sobre qualquer **?** (ou um símbolo como 1 − β) ou toque nele para abrir a definição no glossário. Toque novamente, ou em qualquer outro lugar, para fechá-la.",
+      "narration": "Aponte ou toque em uma interrogação para ver a definição."
+    },
+    "stepper": {
+      "title": "Seletores, intervalos e verificações",
+      "text": "Digite um valor ou use **−** e **+**. A nota abaixo explica o campo e mostra o intervalo permitido. Valores fora do intervalo são mantidos, mas sinalizados, e nenhum resultado aparece até que sejam corrigidos.",
+      "narration": "Digite um valor, ou use mais e menos. Valores fora do intervalo são sinalizados, nunca alterados em silêncio."
+    },
+    "table": {
+      "title": "Tabela por classe",
+      "text": "Uma linha por classe, rótulo, grau, faixa ou estrato de risco. Nomeie cada linha e defina a prevalência e as metas por linha. O título se adapta: por classe, por rótulo, por nível ordinal, por faixa ou por estrato.",
+      "tip": {
+        "label": "Bioestatísticos iniciantes em patologia",
+        "text": "Esta é a composição de casos: as entradas conhecidas de prevalência e peso dos estratos."
+      },
+      "narration": "Esta tabela define valores por classe, como a prevalência de cada classe."
+    },
+    "coverage": {
+      "title": "Cobertura e Q",
+      "text": "Uma cobertura abaixo de 1 permite que a IA deixe de lado os casos em que tem dúvida. Surgem então mais colunas: margem de erro, acurácia-alvo e **Q**, a proporção de casos que uma pessoa revisa. No modo Híbrido, Q é a proporção encaminhada a um patologista.",
+      "narration": "Reduza a cobertura, e surgem mais colunas, como a coluna quê, a proporção de casos que uma pessoa revisa."
+    },
+    "uiConfig": {
+      "title": "§03 · Intervalos de incerteza",
+      "text": "Cada resultado vem acompanhado de um intervalo. Aqui, usuários avançados definem o grau de incerteza de cada entrada. O S.C.O.P.E. então refaz o cálculo centenas de vezes para ver o quanto a resposta pode variar.",
+      "narration": "Cada resultado vem com um intervalo. Aqui, especialistas podem ajustar a incerteza por trás dele."
+    },
+    "stickyBar": {
+      "title": "Resultados sempre à vista",
+      "text": "Esta barra mantém os números principais na tela enquanto você altera o delineamento ou as entradas. Toque nela para ir aos resultados completos.",
+      "narration": "Esta barra mantém os números-chave à vista enquanto você ajusta."
+    },
+    "perClassMin": {
+      "title": "§04 · Resultados: mínimo por classe",
+      "text": "Os resultados são atualizados assim que algo muda. O **mínimo por classe** é o menor número de casos de que cada classe precisa para que as estatísticas se sustentem.",
+      "narration": "Os resultados são atualizados na hora. O mínimo por classe é o menor número de casos de que cada classe precisa…"
+    },
+    "totalCohort": {
+      "title": "Coorte total e seu intervalo",
+      "text": "O número para o planejamento: todas as classes combinadas, após as perdas reais, como as de seguimento. O intervalo **II 95%** mostra o quanto ele pode variar se as suas estimativas estiverem erradas. A marca indica como foi calculado (✓ exato, ~ estimativa rápida, = simulação).",
+      "narration": "e a coorte total é o número que orienta o planejamento. O intervalo abaixo mostra o quanto ele pode variar."
+    },
+    "opPoint": {
+      "title": "Resumo do ponto de operação",
+      "text": "Sensibilidade, especificidade e prevalência, em conjunto, determinam todas as outras métricas clássicas (PPV, NPV, F1, MCC e outras). Cada cartão mostra sua fórmula e seu intervalo de confiança.",
+      "narration": "O resumo do ponto de operação traduz as suas metas em outras métricas conhecidas."
+    },
+    "activeFormula": {
+      "title": "Fórmula ativa",
+      "text": "O cálculo exato em execução, passo a passo, em texto simples.",
+      "tip": {
+        "label": "Revisores de métodos",
+        "text": "Cada número dos cartões pode ser rastreado a partir daqui."
+      },
+      "narration": "O /skoʊp/ sempre mostra o cálculo: eis a fórmula exata…"
+    },
+    "semantic": {
+      "title": "Fórmula semântica",
+      "text": "A mesma matemática, composta com símbolos significativos, para ser lida como uma equação de livro-texto.",
+      "narration": "a mesma conta, em símbolos claros…"
+    },
+    "semanticValues": {
+      "title": "Fórmula semântica com os valores atuais",
+      "text": "Os seus números inseridos, terminando no valor exato do cartão de resultado, para que qualquer pessoa possa conferi-lo.",
+      "narration": "e com os seus números inseridos."
+    },
+    "methodsFields": {
+      "title": "§05 · Justificativa e métodos",
+      "text": "Opcionalmente, adicione o nome do seu sistema, o padrão de referência e se este é o desfecho primário. Esses dados só alteram a redação, nunca os números.",
+      "narration": "Em seguida, o /skoʊp/ redige o seu parágrafo de métodos…"
+    },
+    "methodsOut": {
+      "title": "Seu parágrafo preliminar",
+      "text": "Uma justificativa do tamanho da amostra pronta para revisão, para um protocolo ou artigo. O botão de copiar a copia, com as referências, para a área de transferência.",
+      "narration": "pronto para revisão, e para copiar com um clique."
+    },
+    "limited": {
+      "title": "§06 · Cenário de amostra limitada",
+      "text": "Tem menos amostras do que o recomendado? Insira o que você realmente tem, e o S.C.O.P.E. faz o cálculo inverso para mostrar o que ainda é possível alegar.",
+      "narration": "[curious] Tem menos casos? Esta seção faz o cálculo inverso, a partir do que você tem."
+    },
+    "shortfall": {
+      "title": "Insira o que você tem",
+      "text": "Acabamos de reduzir pela metade a contagem **Disponível** desta classe. O cartão agora sinaliza o déficit e explica, em palavras simples, qual alegação ainda é defensável.",
+      "narration": "Vamos reduzir pela metade a contagem desta classe. O cartão sinaliza o déficit e explica o que você ainda pode alegar."
+    },
+    "slider": {
+      "title": "Compensação margem ↔ poder",
+      "text": "Com menos amostras, algo precisa ceder. O controle deslizante mostra a margem que pode ser alegada (δ) e o poder correspondente.",
+      "narration": "Este controle equilibra a margem que você pode alegar e o poder."
+    },
+    "sliderMove": {
+      "title": "Abra mão de um pouco de poder",
+      "text": "Aceite poder de **80%** em vez de 90% e veja δ diminuir: com as mesmas amostras, é possível alegar uma margem mais estreita.",
+      "narration": "Aceite oitenta por cento de poder em vez de noventa… e veja a margem ficar mais estreita."
+    },
+    "glossary": {
+      "title": "§07 · Glossário",
+      "text": "Centenas de termos, cada um explicado em linguagem simples. Expanda todos ou abra apenas o que precisar.",
+      "tip": {
+        "label": "Estudantes e iniciantes",
+        "text": "Começando em estatística? Comece por aqui e pelos ícones ?."
+      },
+      "narration": "O glossário explica centenas de termos em linguagem simples."
+    },
+    "glossEntry": {
+      "title": "Dentro de um verbete",
+      "text": "Os verbetes seguem um padrão: **O que é**, por que é importante (ou por que o valor padrão funciona), o **efeito sobre n** (o tamanho da amostra) e **Saiba mais**, com um link para a fonte.",
+      "narration": "Cada verbete traz o que é, por que importa, o efeito sobre o tamanho da amostra, e onde saber mais."
+    },
+    "patients": {
+      "title": "§08 · Uma nota para pacientes",
+      "text": "Uma explicação em linguagem simples de por que o tamanho do estudo importa para as pessoas cujo cuidado é afetado por essas ferramentas de IA.",
+      "narration": "[warmly] Há até uma nota para pacientes, sobre por que esses números importam."
+    },
+    "references": {
+      "title": "§09 · Referências",
+      "text": "Mais de 450 referências numeradas, cada uma seguida de um link para a fonte (PubMed, DOI ou editora).",
+      "narration": "[confident] Mais de quatrocentas e cinquenta referências, cada uma com link para a fonte, embasam cada método."
+    },
+    "safety": {
+      "title": "§10 · Aviso de segurança",
+      "text": "O S.C.O.P.E. é um auxílio ao planejamento. Ele não substitui a revisão por um bioestatístico, especialista regulatório ou diretor de laboratório. Leia este aviso antes de confiar em um resultado.",
+      "narration": "E lembre-se: o /skoʊp/ apoia o planejamento, mas não substitui a revisão de um bioestatístico."
+    },
+    "backTop": {
+      "title": "Voltar ao topo",
+      "text": "Use este botão, ou toque em **S.C.O.P.E.** na barra superior a partir de qualquer ponto, para voltar ao topo da página.",
+      "narration": "Para voltar ao topo, use este botão… ou toque em /skoʊp/ na barra superior, de qualquer lugar da página."
+    },
+    "unitSave": {
+      "title": "Unidade diagnóstica e salvar/carregar",
+      "text": "O campo **Unidade diagnóstica** define o que representa uma amostra (parte, lâmina, patch, célula, paciente…). As predefinições escolhem a unidade adequada ao estudo. Ao lado, **baixe** toda a configuração como arquivo ou **carregue** um arquivo para restaurá-la.",
+      "narration": "A unidade diagnóstica define o que representa uma amostra. Ao lado, salve a sua configuração em um arquivo, ou carregue uma."
+    },
+    "releaseNotes": {
+      "title": "Notas de versão",
+      "text": "Todas as versões, da mais recente à mais antiga, com correções e recursos identificados. As notas são extensas, por isso só são carregadas quando abertas e se recolhem com um clique.",
+      "narration": "As notas de versão listam cada versão, da mais nova à mais antiga, e só carregam ao abrir."
+    },
+    "annotations": {
+      "title": "Ocultar ou mostrar explicações",
+      "text": "Este botão oculta a maior parte do texto explicativo, para uma visão compacta apenas das entradas e dos resultados. Toque nele novamente para trazer as explicações de volta.",
+      "narration": "Este botão oculta as explicações para uma visão compacta, e as traz de volta."
+    },
+    "toc": {
+      "title": "Sumário",
+      "text": "O botão de menu abre este painel. Vá direto para qualquer seção; seções recolhidas se abrem automaticamente.",
+      "narration": "O botão de menu abre o sumário."
+    },
+    "readability": {
+      "title": "Modo de legibilidade",
+      "text": "Texto maior e com mais contraste. É ativado automaticamente em celulares. Em telas maiores, desative-o para caber mais conteúdo na página.",
+      "narration": "O modo de legibilidade aumenta o texto. Ele é ativado automaticamente em celulares; em telas grandes, desative-o para ver mais."
+    },
+    "liveCi": {
+      "title": "Intervalos de confiança em tempo real",
+      "text": "Quando ativado, os intervalos simulados abaixo de cada resultado continuam sendo atualizados em segundo plano durante a edição. Desative-o para uma edição mais ágil em dispositivos mais lentos.",
+      "narration": "Os intervalos em tempo real se atualizam enquanto você trabalha."
+    },
+    "tocSaveLoad": {
+      "title": "Salvar e carregar, aqui também",
+      "text": "Os mesmos botões de baixar e carregar. Uma configuração é salva como um pequeno arquivo **JSON** com soma de verificação, que registra todas as entradas e os resultados.",
+      "narration": "Salvar e carregar também estão aqui, como um pequeno arquivo /ˈdʒejsõ/."
+    },
+    "shareLink": {
+      "title": "Compartilhar um link",
+      "text": "Copia um link que reconstrói exatamente esta configuração. Cole-o em um e-mail, chat ou mensagem de texto.",
+      "tip": {
+        "label": "Reguladores",
+        "text": "Abra o link ou o arquivo de valores de um requerente e confirme a mesma coorte e o mesmo intervalo."
+      },
+      "narration": "Copie um link para a sua configuração exata, para um e-mail, chat ou mensagem."
+    },
+    "manual": {
+      "title": "Manual do usuário",
+      "text": "O manual completo abre em uma nova aba, com roteiros de leitura para estudantes, patologistas, desenvolvedores de IA, bioestatísticos e reguladores.",
+      "narration": "O manual traz roteiros de leitura para cada perfil, do patologista ao regulador."
+    },
+    "sharePreview": {
+      "title": "Revise antes de compartilhar",
+      "text": "Lista exatamente quais valores um link compartilhado levará e também copia esse link.",
+      "narration": "E você pode conferir antes o que um link compartilhado contém."
+    },
+    "addToAi": {
+      "title": "Adicionar ao meu assistente de IA",
+      "text": "Usa Claude, ChatGPT, Gemini, Copilot ou outro assistente de IA? **Adicionar ao meu assistente de IA** mostra como conectar o S.C.O.P.E. a ele em poucos passos. Não é preciso fazer login, e todo número que o seu assistente informar vem desta calculadora.",
+      "narration": "[cheerfully] Mais uma coisa: adicione o /skoʊp/ ao seu assistente de IA, como Claude ou ChatGPT, para que os números dele venham direto desta calculadora."
+    },
+    "language": {
+      "title": "Escolha o idioma",
+      "text": "Abra a calculadora em outro idioma. Seu plano vai junto: as mesmas entradas, no idioma escolhido.",
+      "narration": "Você também pode trocar de idioma, bem aqui em cima."
+    },
+    "finish": {
+      "title": "Tudo pronto!",
+      "text": "Repita o tour quando quiser com **Mostre-me!**. Agora escolha uma predefinição e explore. Cada número é atualizado à medida que você avança.",
+      "narration": "[excited] Esse foi o tour! Repita quando quiser com o botão Mostre-me. Agora escolha uma predefinição e explore!"
+    }
+  },
+  "audio": {
+    "sources": [
+      {
+        "src": "pt/scope-tour.m4a?v=4841ab8478",
+        "type": "audio/mp4; codecs=\"mp4a.40.2\""
+      },
+      {
+        "src": "pt/scope-tour.mp3?v=e6e0e77dbf",
+        "type": "audio/mpeg"
+      }
+    ],
+    "voice": "ElevenLabs voice WlyexGXUZChMcXINS0SV (Amanda), model eleven_v4",
+    "segments": {
+      "welcome": [
+        0.12,
+        9.903
+      ],
+      "preset": [
+        10.423,
+        20.567
+      ],
+      "shyPreset": [
+        21.087,
+        25.395
+      ],
+      "phase": [
+        25.915,
+        32.55
+      ],
+      "mode": [
+        33.07,
+        38.671
+      ],
+      "timing": [
+        39.191,
+        45.356
+      ],
+      "style": [
+        45.876,
+        55.039
+      ],
+      "outcome": [
+        55.559,
+        61.962
+      ],
+      "sampling": [
+        62.482,
+        69.648
+      ],
+      "perfMetric": [
+        70.168,
+        73.356
+      ],
+      "multTest": [
+        73.876,
+        79.952
+      ],
+      "inputs": [
+        80.472,
+        85.843
+      ],
+      "power": [
+        86.363,
+        92.549
+      ],
+      "margin": [
+        93.069,
+        100.592
+      ],
+      "help": [
+        101.112,
+        105.125
+      ],
+      "stepper": [
+        105.645,
+        114.271
+      ],
+      "table": [
+        114.791,
+        119.962
+      ],
+      "coverage": [
+        120.482,
+        128.033
+      ],
+      "uiConfig": [
+        128.553,
+        135.518
+      ],
+      "stickyBar": [
+        136.038,
+        140.204
+      ],
+      "perClassMin": [
+        140.724,
+        148.403
+      ],
+      "totalCohort": [
+        148.923,
+        156.14
+      ],
+      "opPoint": [
+        156.66,
+        162.318
+      ],
+      "activeFormula": [
+        162.838,
+        167.256
+      ],
+      "semantic": [
+        167.776,
+        170.72
+      ],
+      "semanticValues": [
+        171.24,
+        173.402
+      ],
+      "methodsFields": [
+        173.922,
+        177.983
+      ],
+      "methodsOut": [
+        178.503,
+        181.789
+      ],
+      "limited": [
+        182.309,
+        187.964
+      ],
+      "shortfall": [
+        188.484,
+        196.581
+      ],
+      "slider": [
+        197.101,
+        201.637
+      ],
+      "sliderMove": [
+        202.157,
+        208.36
+      ],
+      "glossary": [
+        208.88,
+        213.004
+      ],
+      "glossEntry": [
+        213.524,
+        220.847
+      ],
+      "patients": [
+        221.367,
+        226.114
+      ],
+      "references": [
+        226.634,
+        233.271
+      ],
+      "safety": [
+        233.791,
+        240.644
+      ],
+      "backTop": [
+        241.164,
+        248.353
+      ],
+      "unitSave": [
+        248.873,
+        257.868
+      ],
+      "releaseNotes": [
+        258.388,
+        265.07
+      ],
+      "annotations": [
+        265.59,
+        270.902
+      ],
+      "toc": [
+        271.422,
+        273.871
+      ],
+      "readability": [
+        274.391,
+        283.629
+      ],
+      "liveCi": [
+        284.149,
+        288.342
+      ],
+      "tocSaveLoad": [
+        288.862,
+        293.47
+      ],
+      "shareLink": [
+        293.99,
+        299.381
+      ],
+      "manual": [
+        299.901,
+        305.496
+      ],
+      "sharePreview": [
+        306.016,
+        309.885
+      ],
+      "addToAi": [
+        310.405,
+        319.789
+      ],
+      "language": [
+        320.309,
+        323.777
+      ],
+      "finish": [
+        324.297,
+        331.378
+      ]
+    },
+    "clipDir": "pt/audio-segments/small",
+    "clipPadL": 0.12,
+    "clips": {
+      "welcome": "01-welcome",
+      "preset": "02-preset",
+      "shyPreset": "03-shyPreset",
+      "phase": "04-phase",
+      "mode": "05-mode",
+      "timing": "06-timing",
+      "style": "07-style",
+      "outcome": "08-outcome",
+      "sampling": "09-sampling",
+      "perfMetric": "10-perfMetric",
+      "multTest": "11-multTest",
+      "inputs": "12-inputs",
+      "power": "13-power",
+      "margin": "14-margin",
+      "help": "15-help",
+      "stepper": "16-stepper",
+      "table": "17-table",
+      "coverage": "18-coverage",
+      "uiConfig": "19-uiConfig",
+      "stickyBar": "20-stickyBar",
+      "perClassMin": "21-perClassMin",
+      "totalCohort": "22-totalCohort",
+      "opPoint": "23-opPoint",
+      "activeFormula": "24-activeFormula",
+      "semantic": "25-semantic",
+      "semanticValues": "26-semanticValues",
+      "methodsFields": "27-methodsFields",
+      "methodsOut": "28-methodsOut",
+      "limited": "29-limited",
+      "shortfall": "30-shortfall",
+      "slider": "31-slider",
+      "sliderMove": "32-sliderMove",
+      "glossary": "33-glossary",
+      "glossEntry": "34-glossEntry",
+      "patients": "35-patients",
+      "references": "36-references",
+      "safety": "37-safety",
+      "backTop": "38-backTop",
+      "unitSave": "39-unitSave",
+      "releaseNotes": "40-releaseNotes",
+      "annotations": "41-annotations",
+      "toc": "42-toc",
+      "readability": "43-readability",
+      "liveCi": "44-liveCi",
+      "tocSaveLoad": "45-tocSaveLoad",
+      "shareLink": "46-shareLink",
+      "manual": "47-manual",
+      "sharePreview": "48-sharePreview",
+      "addToAi": "49-addToAi",
+      "language": "50-language",
+      "finish": "51-finish"
+    },
+    "clipVersions": {
+      "welcome": "0778231746",
+      "preset": "3d37fae68a",
+      "shyPreset": "e9efef4ec6",
+      "phase": "d456b20f09",
+      "mode": "493c9f717d",
+      "timing": "816451f258",
+      "style": "71587066c6",
+      "outcome": "3f34b0393e",
+      "sampling": "f8384dbce0",
+      "perfMetric": "180d45507f",
+      "multTest": "ef7ede4203",
+      "inputs": "a8efa71b01",
+      "power": "122ae17101",
+      "margin": "052065e3d3",
+      "help": "37cbcb5c91",
+      "stepper": "3dc28e72ba",
+      "table": "d525622fa3",
+      "coverage": "6ae45a5596",
+      "uiConfig": "acecb69b15",
+      "stickyBar": "1a56937bfd",
+      "perClassMin": "ecc332367d",
+      "totalCohort": "b8cf2770f7",
+      "opPoint": "632e4ee3da",
+      "activeFormula": "71f7ae710e",
+      "semantic": "6df0a3909b",
+      "semanticValues": "f66ece197c",
+      "methodsFields": "c9ad37912c",
+      "methodsOut": "927bc75ac9",
+      "limited": "0aaf4f7b77",
+      "shortfall": "f4db56408b",
+      "slider": "9c8a8e5375",
+      "sliderMove": "2416c5712a",
+      "glossary": "c83518e7f5",
+      "glossEntry": "f56ebdc446",
+      "patients": "698d2c8135",
+      "references": "e1d62f51a0",
+      "safety": "9a3fed5a12",
+      "backTop": "cfb0b88255",
+      "unitSave": "e983477c21",
+      "releaseNotes": "f5ce40b4ec",
+      "annotations": "31f0492862",
+      "toc": "2ece7013f8",
+      "readability": "6236519f84",
+      "liveCi": "a082ff9958",
+      "tocSaveLoad": "e87dc82eed",
+      "shareLink": "cd31de78b8",
+      "manual": "20bfaf2308",
+      "sharePreview": "e20885ea64",
+      "addToAi": "592c3704e0",
+      "language": "f4fb9a6898",
+      "finish": "b3562f569c"
+    },
+    "totalSeconds": 331.78
+  }
+}

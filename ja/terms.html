@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SCOPE利用規約</title>
+<meta name="description" content="SCOPE MCPサーバーおよびそのアシスタント連携に関するSCOPE利用規約。">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15.5' fill='%236B1E2A'/%3E%3Cellipse cx='14.5' cy='15.5' rx='9.2' ry='8.4' fill='%23F5E0E5' transform='rotate(-12 14.5 15.5)'/%3E%3Cellipse cx='12.5' cy='14' rx='4.5' ry='3.9' fill='%234A1820' transform='rotate(-12 12.5 14)'/%3E%3Ccircle cx='11.5' cy='13.2' r='1.3' fill='%23D9A77A'/%3E%3C/svg%3E">
+<style>
+:root { --bg: #ffffff; --fg: #1d1d1f; --muted: #5a5a60; --accent: #6b1e2a; --rule: #e3dcdc; --code: #f5eeee; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #171516; --fg: #ece8e8; --muted: #b3aaab; --accent: #e0b088; --rule: #3a3234; --code: #2a2425; } }
+:root[data-theme="dark"] { --bg: #171516; --fg: #ece8e8; --muted: #b3aaab; --accent: #e0b088; --rule: #3a3234; --code: #2a2425; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 4px; color: var(--accent); }
+h2 { font-size: 1.2rem; margin: 2rem 0 0.5rem; padding-top: 1rem; border-top: 1px solid var(--rule); }
+p, li { overflow-wrap: anywhere; }
+.updated { color: var(--muted); margin-top: 0; }
+a { color: var(--accent); }
+code { background: var(--code); padding: 0 4px; border-radius: 4px; font-size: 0.92em; }
+ul, ol { padding-inline-start: 1.4rem; }
+li { margin: 0.3rem 0; }
+footer { margin-top: 3rem; color: var(--muted); font-size: 0.9rem; }
+.back { margin: 0 0 1.25rem; font-size: 0.95rem; }
+.back-link { color: var(--accent); font-weight: 600; text-decoration: none; }
+.back-link:hover, .back-link:focus-visible { text-decoration: underline; text-underline-offset: 2px; }
+footer .back { margin: 0 0 0.6rem; }
+.translation-note { color: var(--muted); font-style: italic; }
+</style>
+<style id="scope-i18n-layout">/*! scope-fix:rtl (#790): right-to-left layout (dir="rtl") and the font stacks of Hebrew, Arabic, Hindi, Korean and Chinese; no rule applies to an English page */
+
+:root:lang(he) {
+  --serif: 'Cormorant Garamond', 'Noto Serif Hebrew', 'David', 'Frank Ruehl CLM', 'New Peninim MT', 'Times New Roman', serif;
+  --sans: 'Manrope', 'Noto Sans Hebrew', 'Arial Hebrew', 'Segoe UI', 'Rubik', Arial, sans-serif;
+  --mono: 'JetBrains Mono', 'Noto Sans Hebrew', 'Arial Hebrew', 'Segoe UI', Arial, monospace;
+}
+:lang(he) { font-synthesis: weight; }   /* as :lang(ja), :lang(zh), :lang(ko) already: no synthesized slant (Hebrew has no italic) */
+:root:lang(ar) {
+  --serif: 'Cormorant Garamond', 'Noto Naskh Arabic', 'Geeza Pro', 'Traditional Arabic', 'Times New Roman', serif;
+  --sans: 'Manrope', 'Noto Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif;
+  --mono: 'JetBrains Mono', 'Noto Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, monospace;
+}
+:lang(ar) { font-synthesis: weight; }   /* as :lang(he): no synthesized slant (Arabic has no italic) */
+:root:lang(hi) {
+  --serif: 'Cormorant Garamond', 'Noto Serif Devanagari', 'Kohinoor Devanagari', 'Devanagari MT', 'Nirmala UI', 'Mangal', serif;
+  --sans: 'Manrope', 'Noto Sans Devanagari', 'Kohinoor Devanagari', 'Devanagari Sangam MN', 'Nirmala UI', 'Mangal', sans-serif;
+  --mono: 'JetBrains Mono', 'Noto Sans Devanagari', 'Kohinoor Devanagari', 'Nirmala UI', 'Mangal', monospace;
+}
+:lang(hi) { font-synthesis: weight; }   /* as :lang(he): no synthesized slant (Devanagari has no italic) */
+:root:lang(ko) {
+  --serif: 'Cormorant Garamond', 'AppleMyungjo', 'Nanum Myeongjo', 'Noto Serif KR', 'Noto Serif CJK KR', 'Batang', serif;
+  --sans: 'Manrope', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', 'Nanum Gothic', sans-serif;
+  --mono: 'JetBrains Mono', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', monospace;
+}
+:root:lang(ko) body, :root:lang(ko) body * { word-break: keep-all !important; overflow-wrap: break-word; }
+:root:lang(zh) {
+  --serif: 'Cormorant Garamond', 'Songti SC', 'STSong', 'Noto Serif SC', 'Source Han Serif SC', 'Noto Serif CJK SC', 'SimSun', serif;
+  --sans: 'Manrope', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', 'Source Han Sans SC', 'Noto Sans CJK SC', sans-serif;
+  --mono: 'JetBrains Mono', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', 'Noto Sans CJK SC', monospace;
+}
+:root:lang(zh-Hant) {   /* a later page in Traditional characters (yue: zh-Hant-HK) takes the Traditional fonts */
+  --serif: 'Cormorant Garamond', 'Songti TC', 'Noto Serif TC', 'Noto Serif CJK TC', 'PMingLiU', serif;
+  --sans: 'Manrope', 'PingFang HK', 'PingFang TC', 'Microsoft JhengHei', 'Noto Sans TC', 'Noto Sans CJK TC', sans-serif;
+  --mono: 'JetBrains Mono', 'PingFang HK', 'PingFang TC', 'Microsoft JhengHei', 'Noto Sans TC', monospace;
+}
+
+:root:is(:lang(he), :lang(ar), :lang(fa), :lang(hi)) body *:not(.scope-block):not(.scope-block *):not(.sticky-shy-brand) { letter-spacing: normal !important; }
+:root:is(:lang(he), :lang(ar), :lang(fa)) em:not(#refsBody *):not(.gloss-ref *):not(.scope-block *) { font-style: normal; font-weight: 600; }
+:root:is(:lang(he), :lang(ar), :lang(fa)) :is(h1, h2, h3, cite, .scope-subtitle-line, .scope-ci-inline-label):not(#refsBody *):not(.gloss-ref *) { font-style: normal; }
+</style>
+</head>
+<body>
+<main>
+<nav class="back" aria-label="SCOPE"><a class="back-link" href="./" data-file-href="index.html">← S.C.O.P.E.計算ツール</a></nav>
+<h1>SCOPE利用規約</h1>
+<p class="updated">最終更新日：2026年12月20日</p>
+<p class="translation-note">このページは<a href="../terms.html">英語版</a>の翻訳です。内容に相違がある場合は、英語版が適用されます。</p>
+<p>本規約は、<a href="https://samplesize.org/scope/mcp">https://samplesize.org/scope/mcp</a>で提供されるSCOPE MCPサーバー、ならびにAIアシスタントをこのサーバーに接続するSCOPEのプラグイン、拡張機能およびスキル（以下「本サービス」）に適用されます。本サービスを利用することにより、本規約に同意したものとみなされます。本規約に同意しない場合は、本サービスを利用しないでください。</p>
+<h2>1. SCOPEとは</h2>
+<p>SCOPE（S.C.O.P.E.、Sample, Cadence, and Offset Parameter Estimator）は、病理の人工知能研究のサンプルサイズを計画する計算ツールです。本サービスにより、AIアシスタントは<a href="https://samplesize.org/scope/">https://samplesize.org/scope/</a>の公開計算ツールを使用し、その結果を報告できます。</p>
+<h2>2. 計画ツールであり、医学的または規制上の助言ではない</h2>
+<ul>
+<li>SCOPEは研究を計画するものです。患者の診断、治療またはモニタリングを行うものではなく、患者の診療を目的としたものでもありません。</li>
+<li>SCOPEの結果は医学的、法的または規制上の助言ではなく、ソフトウェアライセンスは規制当局による承認ではありません。SCOPEによるサンプルサイズは、研究、機器またはプロトコルが規制当局、倫理委員会または学術誌に受け入れられることを意味するものではありません。</li>
+<li>すべての結果は、入力された値と、SCOPEが実装する手法に依存します。これらの手法はマニュアルおよびSCOPEが作成する方法の段落に記載されています。研究に適した入力値を選択する責任は利用者にあります。計画に依拠する前に、資格のある生物統計家に確認を受けてください。</li>
+<li>AIアシスタントは依頼内容や結果を誤って解釈することがあります。数値を使用する前に、計算ツール自体で確認してください（共有リンクを開くと同じ計画が表示されます）。</li>
+</ul>
+<h2>3. 許容される利用</h2>
+<ul>
+<li>計画用の値のみを送信してください。患者データ、保護対象医療情報、氏名、記録番号その他の識別子は送信しないでください。</li>
+<li>本サービスの妨害、過負荷または不正アクセスを試みないでください。また、本サービスを他のシステムへの攻撃に使用しないでください。</li>
+<li>本サービスまたはその結果を、規制当局、専門団体またはAI提供事業者が推奨したものとして示さないでください。</li>
+</ul>
+<h2>4. 無保証</h2>
+<p>本サービスは「現状有姿」かつ「提供可能な範囲」で提供され、正確性、特定目的への適合性および権利非侵害の保証を含め、明示または黙示を問わずいかなる保証も行いません。本サービスがいつでも利用可能であること、誤りがないこと、または変更されないことを約束するものではありません。結果はSCOPEのバージョン間で変わることがあります。使用したバージョンを引用してください（リリースノートにすべての変更が記載されています）。</p>
+<h2>5. 責任の制限</h2>
+<p>法律で認められる最大限の範囲において、SCOPEの作成者および運営者は、本サービスまたはその結果の利用または利用不能（研究のデザイン、規模または実施に関する判断を含みます）から生じるいかなる直接的、間接的、付随的、特別、結果的または懲罰的損害についても責任を負いません。本規約のいかなる規定も、お客様に適用される法律の下で除外または制限することができない責任を除外または制限するものではありません。</p>
+<h2>6. ライセンス</h2>
+<ul>
+<li>SCOPE計算ツール、そのMCPサーバーおよびすべてのスクリプトは、GNU Affero General Public License バージョン3（AGPL-3.0）の下で公開されています。改変したバージョンをネットワークサービスとして運用する場合、このライセンスにより、その利用者にソースコードを提供することが求められます。</li>
+<li>ドキュメント（マニュアル、リリースノート、スキルおよびこれらのページ）は、クリエイティブ・コモンズ表示-継承 4.0 国際ライセンス（CC BY-SA 4.0）の下で公開されています。</li>
+<li>S.C.O.P.E.およびSCOPEの名称ならびにS.C.O.P.E.のロゴはVictor Brodskyの商標であり、これらのライセンスの対象外です。改変したバージョン、または書面による許可なく一般向けにホストされたコピーは、別の名称を使用する必要があります（SCOPEリポジトリのTRADEMARKS.md）。</li>
+<li>ライセンスの全文は、SCOPEリポジトリのLICENSE、NOTICEおよびLICENSE-docsファイルにあります。本規約は、これらのライセンスがコードおよびドキュメントに付与する権利を制限するものではなく、ホストされたサービスの利用を規律するものです。</li>
+<li>SCOPEが引用する参考文献は、それぞれの著者および出版社に帰属します。</li>
+</ul>
+<h2>7. プライバシー</h2>
+<p>本サービスにおけるデータの取り扱いについては、プライバシーポリシーに記載しています：<a href="https://samplesize.org/scope/privacy.html">https://samplesize.org/scope/privacy.html</a>。</p>
+<h2>8. 変更と終了</h2>
+<p>当方は、本規約、本サービスもしくはそのツールをいつでも変更し、または本サービスをいつでも終了することができます。変更はこのページに掲載し、冒頭の日付を更新します。利用者は、コネクター、プラグインまたは拡張機能を削除することにより、いつでも本サービスの利用を終了できます。</p>
+<h2>9. お問い合わせ</h2>
+<p>ご質問とサポート：<a href="https://github.com/victorbrodsky/scope/issues">https://github.com/victorbrodsky/scope/issues</a>。</p>
+<footer><p class="back"><a class="back-link" href="./" data-file-href="index.html">← S.C.O.P.E.計算ツール</a></p><span translate="no">SCOPE: <a href="https://samplesize.org/scope/" data-scope-site-address>https://samplesize.org/scope/</a>.</span> <span>このページはCC BY-SA 4.0の下で公開されています。</span></footer>
+</main>
+<script>if(location.protocol==='file:')document.querySelectorAll('a[data-file-href]').forEach(function(a){a.setAttribute('href',a.getAttribute('data-file-href'));});</script>
+</body>
+</html>

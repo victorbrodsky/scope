@@ -15,6 +15,9 @@ The person's explicit instructions come first. These rules still hold, because t
 - Never call a plan optimal without naming the inputs it rests on. Recommend a biostatistician's review for a real study.
 - No patient data or identifiers in any tool call, free-text field or share link. SCOPE needs planning values only.
 - SCOPE is not medical or regulatory advice.
+- The person's language: when `scope_about` lists it under `languages`, pass its code as `language` to every tool, so that the links
+  and the calculator open in that language (same plan, same numbers). The tools' texts stay in English: quote them as returned, and
+  say that any translation you add is yours.
 
 ## Workflow
 

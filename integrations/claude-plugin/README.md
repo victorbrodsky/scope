@@ -24,7 +24,10 @@ The calculator itself is free to use in a browser at https://samplesize.org/scop
 - It runs no program on your computer. It has no hooks, no scripts and no local server.
 - When Claude calls a SCOPE tool, the tool's arguments (your planning values, such as anticipated sensitivity, a margin, a class
   mix or a share link) are sent to the SCOPE server at https://samplesize.org/scope/mcp to compute the answer. The server keeps no accounts and no saved
-  plans and does not log tool arguments. See the privacy policy: https://samplesize.org/scope/privacy.html.
+  plans and does not log tool arguments. It sends usage statistics to Google Analytics: which tools are called, whether they succeed and how long they take, and the Study-design options of a computed plan, never its numbers or any text; this plugin's
+  connector names the plugin to the server (the header X-Scope-Channel in `.mcp.json`), so that its calls are counted apart;
+  adding the header X-Scope-Analytics: off there turns the statistics off.
+  See the privacy policy: https://samplesize.org/scope/privacy.html.
 - Results contain links to the public calculator at https://samplesize.org/scope/. Opening one loads the calculator in your browser.
 - Do not enter patient data or identifiers. SCOPE needs planning values only.
 

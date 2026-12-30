@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conditions d'utilisation de SCOPE</title>
+<meta name="description" content="Conditions d'utilisation de SCOPE pour le serveur MCP SCOPE et ses intégrations aux assistants.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15.5' fill='%236B1E2A'/%3E%3Cellipse cx='14.5' cy='15.5' rx='9.2' ry='8.4' fill='%23F5E0E5' transform='rotate(-12 14.5 15.5)'/%3E%3Cellipse cx='12.5' cy='14' rx='4.5' ry='3.9' fill='%234A1820' transform='rotate(-12 12.5 14)'/%3E%3Ccircle cx='11.5' cy='13.2' r='1.3' fill='%23D9A77A'/%3E%3C/svg%3E">
+<style>
+:root { --bg: #ffffff; --fg: #1d1d1f; --muted: #5a5a60; --accent: #6b1e2a; --rule: #e3dcdc; --code: #f5eeee; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #171516; --fg: #ece8e8; --muted: #b3aaab; --accent: #e0b088; --rule: #3a3234; --code: #2a2425; } }
+:root[data-theme="dark"] { --bg: #171516; --fg: #ece8e8; --muted: #b3aaab; --accent: #e0b088; --rule: #3a3234; --code: #2a2425; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 4px; color: var(--accent); }
+h2 { font-size: 1.2rem; margin: 2rem 0 0.5rem; padding-top: 1rem; border-top: 1px solid var(--rule); }
+p, li { overflow-wrap: anywhere; }
+.updated { color: var(--muted); margin-top: 0; }
+a { color: var(--accent); }
+code { background: var(--code); padding: 0 4px; border-radius: 4px; font-size: 0.92em; }
+ul, ol { padding-inline-start: 1.4rem; }
+li { margin: 0.3rem 0; }
+footer { margin-top: 3rem; color: var(--muted); font-size: 0.9rem; }
+.back { margin: 0 0 1.25rem; font-size: 0.95rem; }
+.back-link { color: var(--accent); font-weight: 600; text-decoration: none; }
+.back-link:hover, .back-link:focus-visible { text-decoration: underline; text-underline-offset: 2px; }
+footer .back { margin: 0 0 0.6rem; }
+.translation-note { color: var(--muted); font-style: italic; }
+</style>
+<style id="scope-i18n-layout">/*! scope-fix:rtl (#790): right-to-left layout (dir="rtl") and the font stacks of Hebrew, Arabic, Hindi, Korean and Chinese; no rule applies to an English page */
+
+:root:lang(he) {
+  --serif: 'Cormorant Garamond', 'Noto Serif Hebrew', 'David', 'Frank Ruehl CLM', 'New Peninim MT', 'Times New Roman', serif;
+  --sans: 'Manrope', 'Noto Sans Hebrew', 'Arial Hebrew', 'Segoe UI', 'Rubik', Arial, sans-serif;
+  --mono: 'JetBrains Mono', 'Noto Sans Hebrew', 'Arial Hebrew', 'Segoe UI', Arial, monospace;
+}
+:lang(he) { font-synthesis: weight; }   /* as :lang(ja), :lang(zh), :lang(ko) already: no synthesized slant (Hebrew has no italic) */
+:root:lang(ar) {
+  --serif: 'Cormorant Garamond', 'Noto Naskh Arabic', 'Geeza Pro', 'Traditional Arabic', 'Times New Roman', serif;
+  --sans: 'Manrope', 'Noto Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif;
+  --mono: 'JetBrains Mono', 'Noto Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, monospace;
+}
+:lang(ar) { font-synthesis: weight; }   /* as :lang(he): no synthesized slant (Arabic has no italic) */
+:root:lang(hi) {
+  --serif: 'Cormorant Garamond', 'Noto Serif Devanagari', 'Kohinoor Devanagari', 'Devanagari MT', 'Nirmala UI', 'Mangal', serif;
+  --sans: 'Manrope', 'Noto Sans Devanagari', 'Kohinoor Devanagari', 'Devanagari Sangam MN', 'Nirmala UI', 'Mangal', sans-serif;
+  --mono: 'JetBrains Mono', 'Noto Sans Devanagari', 'Kohinoor Devanagari', 'Nirmala UI', 'Mangal', monospace;
+}
+:lang(hi) { font-synthesis: weight; }   /* as :lang(he): no synthesized slant (Devanagari has no italic) */
+:root:lang(ko) {
+  --serif: 'Cormorant Garamond', 'AppleMyungjo', 'Nanum Myeongjo', 'Noto Serif KR', 'Noto Serif CJK KR', 'Batang', serif;
+  --sans: 'Manrope', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', 'Nanum Gothic', sans-serif;
+  --mono: 'JetBrains Mono', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', monospace;
+}
+:root:lang(ko) body, :root:lang(ko) body * { word-break: keep-all !important; overflow-wrap: break-word; }
+:root:lang(zh) {
+  --serif: 'Cormorant Garamond', 'Songti SC', 'STSong', 'Noto Serif SC', 'Source Han Serif SC', 'Noto Serif CJK SC', 'SimSun', serif;
+  --sans: 'Manrope', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', 'Source Han Sans SC', 'Noto Sans CJK SC', sans-serif;
+  --mono: 'JetBrains Mono', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', 'Noto Sans CJK SC', monospace;
+}
+:root:lang(zh-Hant) {   /* a later page in Traditional characters (yue: zh-Hant-HK) takes the Traditional fonts */
+  --serif: 'Cormorant Garamond', 'Songti TC', 'Noto Serif TC', 'Noto Serif CJK TC', 'PMingLiU', serif;
+  --sans: 'Manrope', 'PingFang HK', 'PingFang TC', 'Microsoft JhengHei', 'Noto Sans TC', 'Noto Sans CJK TC', sans-serif;
+  --mono: 'JetBrains Mono', 'PingFang HK', 'PingFang TC', 'Microsoft JhengHei', 'Noto Sans TC', monospace;
+}
+
+:root:is(:lang(he), :lang(ar), :lang(fa), :lang(hi)) body *:not(.scope-block):not(.scope-block *):not(.sticky-shy-brand) { letter-spacing: normal !important; }
+:root:is(:lang(he), :lang(ar), :lang(fa)) em:not(#refsBody *):not(.gloss-ref *):not(.scope-block *) { font-style: normal; font-weight: 600; }
+:root:is(:lang(he), :lang(ar), :lang(fa)) :is(h1, h2, h3, cite, .scope-subtitle-line, .scope-ci-inline-label):not(#refsBody *):not(.gloss-ref *) { font-style: normal; }
+</style>
+</head>
+<body>
+<main>
+<nav class="back" aria-label="SCOPE"><a class="back-link" href="./" data-file-href="index.html">← Calculateur S.C.O.P.E.</a></nav>
+<h1>Conditions d'utilisation de SCOPE</h1>
+<p class="updated">Dernière mise à jour : 20 décembre 2026</p>
+<p class="translation-note">Cette page est une traduction de la <a href="../terms.html">version anglaise</a>. En cas de divergence, la version anglaise prévaut.</p>
+<p>Les présentes conditions s'appliquent au serveur MCP SCOPE à l'adresse <a href="https://samplesize.org/scope/mcp">https://samplesize.org/scope/mcp</a> ainsi qu'aux plugins, à l'extension et à la compétence (skill) SCOPE qui y connectent des assistants IA (« le service »). En utilisant le service, vous les acceptez. Si vous ne les acceptez pas, n'utilisez pas le service.</p>
+<h2>1. Qu'est-ce que SCOPE</h2>
+<p>SCOPE (S.C.O.P.E., Sample, Cadence, and Offset Parameter Estimator) est un calculateur qui planifie la taille d'échantillon des études d'intelligence artificielle en pathologie. Le service permet à un assistant IA d'utiliser le calculateur public à l'adresse <a href="https://samplesize.org/scope/">https://samplesize.org/scope/</a> et d'en communiquer les résultats.</p>
+<h2>2. Un outil de planification, pas un avis médical ou réglementaire</h2>
+<ul>
+<li>SCOPE planifie des études. Il ne diagnostique, ne traite ni ne surveille aucun patient, et il n'est destiné à la prise en charge d'aucun patient.</li>
+<li>Ses résultats ne constituent pas un avis médical, juridique ou réglementaire, et une licence logicielle n'est pas une autorisation réglementaire. Une taille d'échantillon issue de SCOPE ne signifie pas qu'une étude, un dispositif ou un protocole sera accepté par une autorité réglementaire, un comité d'éthique ou une revue.</li>
+<li>Chaque résultat dépend des données que vous saisissez et des méthodes mises en œuvre par SCOPE, décrites dans son manuel et dans le paragraphe de méthodes qu'il rédige. Il vous incombe de choisir des données d'entrée adaptées à votre étude. Faites relire un plan par un biostatisticien qualifié avant de vous y fier.</li>
+<li>Un assistant IA peut mal interpréter une demande ou un résultat. Vérifiez les chiffres dans le calculateur lui-même (le lien de partage ouvre le même plan) avant de les utiliser.</li>
+</ul>
+<h2>3. Utilisation acceptable</h2>
+<ul>
+<li>N'envoyez que des valeurs de planification. N'envoyez pas de données de patients, d'informations de santé protégées, de noms, de numéros de dossier ni d'autres identifiants.</li>
+<li>N'essayez pas de perturber ou de surcharger le service ni d'y accéder sans autorisation, et ne l'utilisez pas pour attaquer d'autres systèmes.</li>
+<li>Ne présentez pas le service ou ses résultats comme approuvés par une autorité réglementaire, un organisme professionnel ou un fournisseur d'IA.</li>
+</ul>
+<h2>4. Absence de garantie</h2>
+<p>Le service est fourni « en l'état » et « selon disponibilité », sans garantie d'aucune sorte, expresse ou implicite, y compris les garanties d'exactitude, d'adéquation à un usage particulier et d'absence de contrefaçon. Nous ne promettons pas que le service sera disponible à tout moment, exempt d'erreurs ou inchangé. Les résultats peuvent changer d'une version de SCOPE à l'autre ; citez la version que vous avez utilisée (les notes de version répertorient chaque modification).</p>
+<h2>5. Limitation de responsabilité</h2>
+<p>Dans toute la mesure permise par la loi, les auteurs et exploitants de SCOPE ne sauraient être tenus responsables de tout dommage direct, indirect, accessoire, spécial, consécutif ou exemplaire résultant de l'utilisation ou de l'impossibilité d'utiliser le service ou ses résultats, y compris des décisions relatives au plan, à la taille ou à la conduite d'une étude. Aucune disposition des présentes conditions n'exclut ni ne limite une responsabilité qui ne peut être exclue ou limitée en vertu de la loi qui vous est applicable.</p>
+<h2>6. Licences</h2>
+<ul>
+<li>Le calculateur SCOPE, son serveur MCP et chaque script sont publiés sous la licence GNU Affero General Public License, version 3 (AGPL-3.0). Si vous exploitez une version modifiée en tant que service réseau, la licence vous impose de proposer son code source à ses utilisateurs.</li>
+<li>La documentation (le manuel, les notes de version, la compétence et ces pages) est publiée sous la licence Creative Commons Attribution - Partage dans les mêmes conditions 4.0 International (CC BY-SA 4.0).</li>
+<li>Les noms S.C.O.P.E. et SCOPE ainsi que les logos S.C.O.P.E. sont des marques de Victor Brodsky que ces licences ne couvrent pas : une version modifiée, ou une copie hébergée pour le public sans autorisation écrite, doit utiliser un autre nom (TRADEMARKS.md dans le dépôt SCOPE).</li>
+<li>Les textes complets des licences se trouvent dans les fichiers LICENSE, NOTICE et LICENSE-docs du dépôt SCOPE. Les présentes conditions ne limitent pas les droits que ces licences accordent sur le code et la documentation ; elles régissent votre utilisation du service hébergé.</li>
+<li>Les références citées par SCOPE appartiennent à leurs auteurs et éditeurs.</li>
+</ul>
+<h2>7. Confidentialité</h2>
+<p>La manière dont le service traite les données est décrite dans la politique de confidentialité : <a href="https://samplesize.org/scope/privacy.html">https://samplesize.org/scope/privacy.html</a>.</p>
+<h2>8. Modifications et fin du service</h2>
+<p>Nous pouvons modifier ces conditions, le service ou ses outils, ou arrêter le service, à tout moment. Nous publierons les modifications sur cette page et mettrons à jour la date figurant en haut. Vous pouvez cesser d'utiliser le service à tout moment en retirant le connecteur, le plugin ou l'extension.</p>
+<h2>9. Contact</h2>
+<p>Questions et assistance : <a href="https://github.com/victorbrodsky/scope/issues">https://github.com/victorbrodsky/scope/issues</a>.</p>
+<footer><p class="back"><a class="back-link" href="./" data-file-href="index.html">← Calculateur S.C.O.P.E.</a></p><span translate="no">SCOPE: <a href="https://samplesize.org/scope/" data-scope-site-address>https://samplesize.org/scope/</a>.</span> <span>Cette page est publiée sous licence CC BY-SA 4.0.</span></footer>
+</main>
+<script>if(location.protocol==='file:')document.querySelectorAll('a[data-file-href]').forEach(function(a){a.setAttribute('href',a.getAttribute('data-file-href'));});</script>
+</body>
+</html>

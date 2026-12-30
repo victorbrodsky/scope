@@ -109,7 +109,7 @@ re_same = [r for r in reopen if r.get('same')]
 
 L = []
 A = L.append
-A('# Pathway census of SCOPE 93.39: results')
+A('# Pathway census of SCOPE 93.40: results')
 A('')
 sha = lambda d, role: (d.get(role) or {}).get('sha256', '?')
 A(f'Builds read: the census was registered and first run on SCOPE 93.36 (tag `v93.360`): `index.html` (minified; SHA-256 `{sha(builds, "minified")}`) for the walk and `pathology-ai-sample-size-calculator.html` (readable; SHA-256 `{sha(builds, "readable")}`) for the comparison (`raw/builds-read.json`). Each later round read the pathways again on the builds it names below, and every row of `pathway-census.csv` holds the reading of the round in its column `read_round` (`SCOPE_VERSION` "{", ".join(st.get("versions", []))}"). Every number below is read from the files of this folder; `protocol.md` states the checks and their criteria, and `README.md` describes the method and how to re-run it. The census reads the page; nothing is simulated, so no number carries Monte Carlo error.')
@@ -137,7 +137,7 @@ for _rs in st.get('rounds') or []:   # the census brought to the build of a late
     _ap = (applyres.get('round') or {}).get(_rid) or []
     _and = lambda xs: xs[0] if len(xs) == 1 else ', '.join(xs[:-1]) + ' and ' + xs[-1]
     A('')
-    if _rr.get('reproduction'):   # a later release reading every pathway again (tools/census_r937.py of the 93.39 package): not a registration round
+    if _rr.get('reproduction'):   # a later release reading every pathway again (tools/census_r937.py of the 93.40 package): not a registration round
         _subset = len(rows) != _rs['re_read']
         A(f'**Release {_rr.get("release", "?")}' + (', its final build' if _subset else ': every pathway read again') + f'** (a reproduction of the census on that release, not a registration round: the targets, '
           + ('the walk' if _subset else 'the walk and every check') + ' were run unchanged, and the protocol was not registered again): '

@@ -15,6 +15,9 @@
 //   --require-icons (both modes; #775, scope-fix:site-icons): a page that carries the calculator's inline icon must also name the five
 //       links to the site's icon files (src/site_icons.mjs), which the deployment writes (prepare_static.mjs): a served page
 //       without them is a problem.
+// #748: the hreflang links of the language versions (<link rel="alternate" hreflang>) are addresses of the site too: each must be
+// staged (live: answer 200 with a page, asked with HEAD), and the versions must name each other (each page names itself, and every
+// page it names names it back).
 // Exit status 1 when a check fails. Import: { collectRefs, checkStaged, checkLive }.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -58,6 +61,7 @@ export function collectRefs(html, pageUrl) {
   for (const m of head.matchAll(TAG('link'))) {
     const a = attrs(m[0]); const rel = (a.rel || '').toLowerCase().trim();
     if (rel === 'canonical') add('page', 'canonical', a.href);
+    else if (rel === 'alternate' && a.hreflang) add('page', 'alternate ' + a.hreflang, a.href, { hreflang: a.hreflang });   // #748: a language version
     else if (rel === 'manifest') add('manifest', 'manifest', a.href);
     else if (ICON_RELS.includes(rel)) add('icon', rel, a.href, { sizes: a.sizes, type: a.type });
   }
@@ -132,7 +136,10 @@ function readHead(file) {
 }
 
 /** Before deploying: { problems, checked, notChecked } for the pages of a staged folder. */
-export function checkStaged({ dir, site = null, root = null, icons = false, log = () => {} }) {
+// englishOnly (93.40): a staging without the language tree (prepare_static.mjs with no --languages and no languages.json, as a fresh
+// checkout of either repository runs it). The hreflang links of the English pages then name language pages that the deployment stages
+// from the language tree: they are listed as not checked, not as problems. A deployment stages the languages, so they are checked there.
+export function checkStaged({ dir, site = null, root = null, icons = false, englishOnly = false, log = () => {} }) {
   dir = path.resolve(dir);
   const idx = path.join(dir, 'index.html');
   if (!site && fs.existsSync(idx)) {
@@ -159,7 +166,10 @@ export function checkStaged({ dir, site = null, root = null, icons = false, log 
     const loc = fileFor(ref.url);
     if (loc.outside) { if (loc.outside !== 'another site') notChecked.push(`${ref.key} ${ref.url} (${loc.outside})`); return; }
     const where = path.relative(dir, page) || page;
-    if (!fs.existsSync(loc.file)) { problems.push(`${where}: ${ref.key} ${ref.url} is not staged (no ${path.relative(root || dir, loc.file)})`); return; }
+    if (!fs.existsSync(loc.file)) {
+      if (englishOnly && ref.key.startsWith('alternate ')) { notChecked.push(`${ref.key} ${ref.url} (a language page; English-only staging)`); return; }
+      problems.push(`${where}: ${ref.key} ${ref.url} is not staged (no ${path.relative(root || dir, loc.file)})`); return;
+    }
     checked.push(`${ref.key} ${ref.url}`);
     if (ref.kind === 'image' || ref.kind === 'icon') checkImageBytes(ref, fs.readFileSync(loc.file), problems, where);
     if (ref.kind === 'manifest') {
@@ -167,10 +177,27 @@ export function checkStaged({ dir, site = null, root = null, icons = false, log 
       if (!icons) problems.push(`${where}: the manifest ${ref.url} is not valid JSON`); else icons.forEach((i) => check(i, page));
     }
   };
+  const alternates = new Map();   // #748: page file -> { self, urls } of its hreflang links (x-default aside)
   for (const page of htmlFiles(dir)) {
     const rel = path.relative(dir, page).split(path.sep).join('/');
     const pageUrl = new URL(rel.endsWith('index.html') ? rel.slice(0, -'index.html'.length) : rel, base).href;
-    for (const ref of collectRefs(readHead(page), pageUrl)) check(ref, page);
+    const refs = collectRefs(readHead(page), pageUrl);
+    for (const ref of refs) check(ref, page);
+    const alt = refs.filter((r) => r.key.startsWith('alternate ') && r.key !== 'alternate x-default');
+    if (alt.length) alternates.set(page, { self: (refs.find((r) => r.key === 'canonical') || {}).url || pageUrl, urls: new Set(alt.map((r) => r.url)) });
+  }
+  // #748: the language versions name each other (a search engine ignores hreflang links that are not returned): each page names
+  // itself, and each staged page that it names names it back
+  for (const [page, { self, urls }] of alternates) {
+    const where = path.relative(dir, page) || page;
+    if (!urls.has(self)) problems.push(`${where}: its hreflang links do not name the page itself (${self})`);
+    for (const u of urls) {
+      if (u === self) continue;
+      const loc = fileFor(u);
+      if (loc.outside || !fs.existsSync(loc.file)) continue;   // a page of this site that is not staged is reported above
+      const other = alternates.get(loc.file);
+      if (!other || !other.urls.has(self)) problems.push(`${where}: its hreflang link ${u} does not name ${self} back`);
+    }
   }
   // #775 (scope-fix:site-icons): with icons, every page that carries the calculator's inline icon names the site's icon files
   if (icons) for (const page of htmlFiles(dir)) for (const p of iconProblems(readHead(page), base.href)) problems.push(`${path.relative(dir, page) || page}: ${p}`);
@@ -178,8 +205,8 @@ export function checkStaged({ dir, site = null, root = null, icons = false, log 
   return { site: base.href, problems, checked, notChecked };
 }
 
-async function get(url, ua, redirect = 'follow') {
-  const r = await fetch(url, { headers: { 'User-Agent': ua, Accept: '*/*' }, redirect });
+async function get(url, ua, redirect = 'follow', method = 'GET') {
+  const r = await fetch(url, { method, headers: { 'User-Agent': ua, Accept: '*/*' }, redirect });
   const buf = redirect === 'manual' ? Buffer.alloc(0) : Buffer.from(await r.arrayBuffer());
   return { status: r.status, type: (r.headers.get('content-type') || '').split(';')[0].trim(), location: r.headers.get('location'), buf, url: r.url };
 }
@@ -197,7 +224,7 @@ export async function checkLive({ siteUrl, rootIcons = false, entries = [], icon
   const one = async (ref) => {
     const id = ref.key + ' ' + ref.url; if (seen.has(id)) return; seen.add(id);
     for (const ua of ref.kind === 'image' ? [UA_BROWSER, UA_PREVIEW] : [UA_BROWSER]) {
-      const r = await get(ref.url, ua);
+      const r = await get(ref.url, ua, 'follow', ref.key.startsWith('alternate ') ? 'HEAD' : 'GET');   // #748: a language page: its status and type
       const who = ua === UA_PREVIEW ? 'link-preview crawler' : 'browser';
       const okType = ref.kind === 'page' ? r.type === 'text/html' : ref.kind === 'manifest' ? /json/.test(r.type) : /^image\//.test(r.type);
       if (r.status !== 200 || !okType) { problems.push(`${ref.key} ${ref.url} (as a ${who}): ${r.status} ${r.type || '(no type)'}`); continue; }

@@ -26,9 +26,11 @@ import vm from 'node:vm';
 import zlib from 'node:zlib';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
+import { minifyHtml, docProblems } from './minify_docs.mjs';   // 93.40: the page served minified, as the calculator and the manuals
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 export const TEMPLATE = path.resolve(HERE, '..', 'deploy', 'site', '404.html');
+const NOT_FOUND_SLOT_TEXT = '<!-- scope-404:analytics -->';   // = site_analytics.mjs NOT_FOUND_SLOT
 const BASE_RE = /^(\/[A-Za-z0-9._~-]+)*$/;
 
 /** The @font-face rules of the site's fonts (<site>/fonts/scope-fonts.css and scope-font-fallbacks.css), with addresses from the
@@ -92,8 +94,18 @@ export function writeNotFoundPage({ pub, base = '', seconds = null, template = n
       if (L.dir && L.dir !== mine.dir) throw new Error(`site_404: ${L.code} is ${L.dir} in languages.json, ${mine.dir} in the 404 page`);
     }
   }
-  fs.writeFileSync(path.join(pub, '404.html'), html);
-  const bytes = Buffer.byteLength(html), gz = zlib.gzipSync(html, { level: 9 }).length;
+  // 93.40 (owner, 2026-12-21): served minified with the calculator's options and without development comments, as the manuals
+  // (scripts/minify_docs.mjs); the analytics slot (#725) is kept for site_analytics.mjs. SCOPE_404_READABLE=1 writes the readable page.
+  let served = html;
+  if (!process.env.SCOPE_404_READABLE) {
+    const KEEP = '<!--!scope-404-slot-->', withKeep = html.split(NOT_FOUND_SLOT_TEXT).join(KEEP);
+    const min = minifyHtml(withKeep), problems = docProblems(withKeep, min);
+    if (problems.length) throw new Error('site_404: the minified page is not sound: ' + problems.join('; '));
+    served = min.split(KEEP).join(NOT_FOUND_SLOT_TEXT);
+    pageLanguages(html);   // the table was read from the readable page above
+  }
+  fs.writeFileSync(path.join(pub, '404.html'), served);
+  const bytes = Buffer.byteLength(served), gz = zlib.gzipSync(served, { level: 9 }).length;
   if (missing.length) log(`site_404: warning: languages.json lists ${missing.join(', ')}, which the 404 page does not speak (its missing addresses get the English page): give deploy/site/404.html those languages`);
   log(`site_404: 404.html written (${bytes} bytes, ${gz} gzipped; ${Object.keys(langs).length} languages; countdown ${seconds ? seconds + ' s' : 'off'}; fonts ${fonts ? 'the site\'s own' : 'fallbacks only (no ' + path.join(base, 'fonts') + ')'})`);
   return { file: path.join(pub, '404.html'), bytes, gzip: gz, languages: Object.keys(langs), seconds, missing };
@@ -103,7 +115,7 @@ export function writeNotFoundPage({ pub, base = '', seconds = null, template = n
 export async function checkNotFoundLive({ site, pub, log = (m) => process.stderr.write(m + '\n') }) {
   site = String(site).replace(/\/+$/, ''); pub = path.resolve(pub);
   const staged = fs.readFileSync(path.join(pub, '404.html'), 'utf8');
-  const base = (/var BASE = '([^']*)';/.exec(staged) || [])[1] ?? '';
+  const base = (/\bid=["']?go["']?[^>]*?\shref=["']?([^"'\s>]*?)\/["'\s>]/.exec(staged) || [])[1] ?? '';   // the calculator link ({{BASE}}/), readable or minified page
   const nonce = 'no-such-page-' + crypto.randomBytes(5).toString('hex');
   const problems = [];
   for (const p of [`/${nonce}`, `${base}/${nonce}`, `${base}/es/${nonce}/`]) {

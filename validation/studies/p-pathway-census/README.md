@@ -6,11 +6,11 @@ The results are in `summary.md` and the result files; the protocol fixed the des
 
 ## Re-running it
 
-From the root of the repository, run the scripts of this folder in the order its `summary.md` and its protocol give (`analyze.py`, `build_tables.py`, `census_lib.js`, `consistency_check.py`, `correction_note_check.js`, `design_texts.js`, `dump_radios.js`, `fresh_check.js`, `hidden_radio_check.js`, `make_clean_targets.py`, `make_leaf_targets.py`, `make_refresh_targets.py`, `make_sample.py`, `record_builds.py`, `refresh_round.py`, `refresh_rows.sh`, `reopen_check.js`, `summarize_apply.py`, `walk.js`, `write_summary.py`).
+From the root of the repository, run the scripts of this folder in the order its `summary.md` and its protocol give (`analyze.py`, `build_tables.py`, `census_lib.js`, `consistency_check.py`, `correction_note_check.js`, `design_texts.js`, `dump_radios.js`, `fresh_check.js`, `hidden_radio_check.js`, `make_clean_targets.py`, `make_leaf_targets.py`, `make_refresh_targets.py`, `make_sample.py`, `record_builds.py`, `refresh_round.py`, `refresh_rows.sh`, `release-build-check/compare.py`, `reopen_check.js`, `summarize_apply.py`, `walk.js`, `write_summary.py`).
 
 The scripts that read SCOPE drive the two calculator files of the repository root in Chromium with Playwright (`npm install --prefix validation`, then `npx --prefix validation playwright install chromium`; or set `NODE_PATH` to a folder that holds playwright) or cut SCOPE's own functions from the readable build; the R scripts load their packages at the top, and the versions of the original run are in the `R-session*.txt` files. A script that first checks that the calculator files are the frozen release (`freeze/verify_freeze.sh`, listed below where a script does) needs the archive's `frozen-build/` folder, which keeps the layout of the development repository: check the files with the archive's `release.sha256` instead.
 
-Some scripts read or name files that this repository does not hold: `freeze/calculator-93.39/` (`refresh_round.py`); `freeze/rounds/manifest-` (`refresh_round.py`); `test-suite/tools/param_sweep.js` (`summarize_apply.py`, `write_summary.py`). The archive holds the paper package as a whole; the tools of the development test suite are not published.
+Some scripts read or name files that this repository does not hold: `freeze/calculator-93.40/` (`refresh_round.py`); `freeze/rounds/manifest-` (`refresh_round.py`); `test-suite/tools/param_sweep.js` (`summarize_apply.py`, `write_summary.py`). The archive holds the paper package as a whole; the tools of the development test suite are not published.
 
 ## Files
 
@@ -46,6 +46,8 @@ Some scripts read or name files that this repository does not hold: `freeze/calc
 | `raw/builds-read-r937f.json` | result |
 | `raw/builds-read-r938.json` | result |
 | `raw/builds-read-r939.json` | result |
+| `raw/builds-read-r940.json` | result |
+| `raw/builds-read-r940f.json` | result |
 | `raw/builds-read.json` | result |
 | `raw/clean-signatures-chart.json` | result |
 | `raw/clean-signatures-correction.json` | result |
@@ -94,6 +96,8 @@ Some scripts read or name files that this repository does not hold: `freeze/calc
 | `raw/r937f-refresh.json` | result |
 | `raw/r938-refresh.json` | result |
 | `raw/r939-refresh.json` | result |
+| `raw/r940-refresh.json` | result |
+| `raw/r940f-refresh.json` | result |
 | `raw/radios-default.json` | result |
 | `raw/reopen-check-index.json` | result |
 | `raw/reopen-check.log` | result |
@@ -112,6 +116,8 @@ Some scripts read or name files that this repository does not hold: `freeze/calc
 | `raw/walk-minified-r937f.jsonl.gz` | result |
 | `raw/walk-minified-r938.jsonl.gz` | result |
 | `raw/walk-minified-r939.jsonl.gz` | result |
+| `raw/walk-minified-r940.jsonl.gz` | result |
+| `raw/walk-minified-r940f.jsonl.gz` | result |
 | `raw/walk-minified-refresh.jsonl.gz` | result |
 | `raw/walk-minified.jsonl.gz` | result |
 | `raw/walk-minified.log` | result |
@@ -120,11 +126,17 @@ Some scripts read or name files that this repository does not hold: `freeze/calc
 | `raw/walk-readable-r937f.jsonl` | result |
 | `raw/walk-readable-r938.jsonl` | result |
 | `raw/walk-readable-r939.jsonl` | result |
+| `raw/walk-readable-r940.jsonl` | result |
+| `raw/walk-readable-r940f.jsonl` | result |
 | `raw/walk-readable-sample.jsonl.gz` | result |
 | `raw/walk-readable-sample.log` | result |
 | `record_builds.py` | script |
 | `refresh_round.py` | script |
 | `refresh_rows.sh` | script |
+| `release-build-check/compare.py` | script |
+| `release-build-check/primary-signatures.json` | result |
+| `release-build-check/release-build-check.csv` | result |
+| `release-build-check/walk.jsonl.gz` | result |
 | `reopen_check.js` | script |
 | `results/run-record-final.json` | result |
 | `results/run-record.json` | result |

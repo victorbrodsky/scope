@@ -14,6 +14,7 @@ import { Engine } from './engine.mjs';
 import { ensureCatalog } from './catalog.mjs';
 import { VersionCheck } from './version.mjs';
 import { createMcpServer, SERVER_VERSION } from './server.mjs';
+import { analytics } from './analytics.mjs';
 
 const MAX_BODY = 6 * 1024 * 1024;
 const TYPES = {
@@ -95,7 +96,7 @@ export function createApp({ cfg, engine, catalog, log }) {
         await transport.handleRequest(req, res, body);
         return;
       }
-      if (cfg.healthPaths.includes(p)) return sendJson(res, 200, { ok: true, service: 'scope-mcp', serverVersion: SERVER_VERSION, scopeVersion: catalog.version, release: catalog.release, publicBaseUrl: cfg.publicBaseUrl, startedAt, engine: engine.status() });
+      if (cfg.healthPaths.includes(p)) return sendJson(res, 200, { ok: true, service: 'scope-mcp', serverVersion: SERVER_VERSION, scopeVersion: catalog.version, release: catalog.release, publicBaseUrl: cfg.publicBaseUrl, startedAt, engine: engine.status(), analytics: (({ level, sent, failed, dropped, pending }) => ({ level, sent, failed, dropped, pending }))(analytics(log).stats()) });
       if (p === '/.well-known/openai-apps-challenge') return cfg.openaiAppsChallenge ? sendText(res, 200, cfg.openaiAppsChallenge) : sendText(res, 404, 'Not found');
       if (p === '/llms.txt' && (req.method === 'GET' || req.method === 'HEAD')) {
         const f = path.join(root, 'llms.txt');
@@ -127,7 +128,9 @@ export async function main(overrides = {}) {
   await new Promise((r) => app.listen(cfg.port, cfg.host, r));
   const port = app.address().port;
   log.info('listening', { port, mcp: cfg.mcpPath, chatgpt: cfg.chatgptMcpPath, publicBaseUrl: cfg.publicBaseUrl, serveStatic: cfg.serveStatic, pool: cfg.poolSize, callTimeoutMs: cfg.callTimeoutMs, scopeVersion: catalog.version });
-  const stop = async (sig) => { log.info('stopping', { signal: sig }); app.close(); await engine.close(); process.exit(0); };
+  const a = analytics(log);   // #725: off unless configured
+  if (a.enabled) log.info('analytics', { level: a.level });
+  const stop = async (sig) => { log.info('stopping', { signal: sig }); app.close(); await Promise.race([a.flush(), new Promise((r) => setTimeout(r, 3000))]); await engine.close(); process.exit(0); };
   process.once('SIGTERM', () => stop('SIGTERM')); process.once('SIGINT', () => stop('SIGINT'));
   return { app, engine, cfg, port };
 }

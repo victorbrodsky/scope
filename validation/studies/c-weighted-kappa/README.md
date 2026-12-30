@@ -31,6 +31,13 @@ Some scripts read or name files that this repository does not hold: `freeze/veri
 | `results-93.39/scope-values-enriched.json` | result |
 | `results-93.39/scope-values-minified-build.json` | result |
 | `results-93.39/scope-values.json` | result |
+| `results-93.40/README.md` | result |
+| `results-93.40/build-comparison.txt` | result |
+| `results-93.40/default-floors.json` | result |
+| `results-93.40/scope-values-enriched-minified-build.json` | result |
+| `results-93.40/scope-values-enriched.json` | result |
+| `results-93.40/scope-values-minified-build.json` | result |
+| `results-93.40/scope-values.json` | result |
 | `results/build-comparison.txt` | result |
 | `results/cells.csv` | result |
 | `results/compare_builds.log` | result |

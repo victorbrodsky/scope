@@ -1,4 +1,4 @@
-# Study (q): independent simulation and exact checks of the remaining pathways of SCOPE 93.39.
+# Study (q): independent simulation and exact checks of the remaining pathways of SCOPE 93.40.
 # Protocol: protocol.md (written before this script was run). Nothing here calls SCOPE's code: the counts SCOPE plans, the rule of each
 # claim and the values SCOPE states are read from results/scope-values.json and results/scope-functions.json; every test, interval and
 # probability is implemented in R.

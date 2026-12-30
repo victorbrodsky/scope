@@ -1,0 +1,6 @@
+2026-12-21 18:38:09 START g-run_all | load 132.21 129.54 120.63 | cmd: nice -n 10 bash development-notes/publication-93.40/validation/g-interval-stability/scripts/run_all.sh
+2026-12-21 20:09:08 END   g-run_all | exit 0 | 5459 s | load 466.50 366.86 276.66
+2026-12-21 20:09:08 START t-page-reads | load 466.50 366.86 276.66 | cmd: nice -n 10 bash development-notes/publication-93.40/validation/t-training-pathways/run_page_reads.sh
+2026-12-21 21:27:38 END   t-page-reads | exit 0 | 4710 s | load 94.04 90.44 100.08
+2026-12-21 21:27:38 START t-check-inputs | load 94.04 90.44 100.08 | cmd: nice -n 10 python3 development-notes/publication-93.40/validation/t-training-pathways/check_stored_inputs.py HEAD
+2026-12-21 21:27:39 END   t-check-inputs | exit 0 | 1 s | load 94.04 90.44 100.08

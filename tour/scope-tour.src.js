@@ -9,13 +9,23 @@
  *   Audio: scope-tour.m4a (fallback scope-tour.mp3): one narration file, played segment by
  *          segment using the start/end times in scope-tour.json → audio.segments.
  *
- * Public API: window.ScopeTour.open() (show the start dialog), .start('auto'|'manual'), .stop().
+ *   Languages (#748): on a page whose <html lang> names another language (or with data-tour-lang on this
+ *          script element) the text is scope-tour.<lang>.json (scope-tour.<lang>.js in a calculator opened as
+ *          a file), which names its own audio under <lang>/; scope-tour.json (English) is the fallback.
+ *
+ * Public API: window.ScopeTour.open() (show the start dialog), .start('auto'|'manual'), .stop(), .lang().
  *   #755: when the narration cannot be played (its files missing or undecodable, playback refused, a clip
  *          failing later), a narrated tour goes on silently on its timed path and says so for 2 seconds
  *          (ui.audioUnavailable, "Audio content is not available."; once per tour, again only after the narration worked since).
  * scope-fix:tour-audio-followups (#771, #772): the tooltip's sound button stays while any narration can play (the per-stop clips when
  *          the combined file is missing); a stop waits at most 3 s for narration still on its way, which then starts late,
  *          and takes that wait off its timed length (never a second full wait).
+ *
+ * 93.40: stop 50 "Choose your language" lights the language selector (#langBtn), opens its panel (#langPanel) with the page's
+ *        own button and closes it again; skipped where the page shows no language button (a page that reaches no other language).
+ *
+ *   Language menu: the start dialog lists the languages the calculator reaches (window.ScopeLanguages, from the language
+ *          selector; none without it) and opens the chosen one on the same dialog (?tour kept).
  *
  * The tour never changes the calculator's code paths: it uses the page's own controls and its
  * exported helpers (applyPreset, _v9253_collectValueSet / _v9253_applyValueSet, showGlossaryTooltip),
@@ -34,6 +44,15 @@
   })();
   const ASSET = (name) => SCRIPT_BASE + name;
   const LOCAL = (function () { try { return location.protocol === 'file:'; } catch (e) { return false; } })();
+  const TOUR_LANG = (function () {
+    try {
+      const s = document.currentScript;
+      let v = (s && s.getAttribute && s.getAttribute('data-tour-lang')) || document.documentElement.getAttribute('lang') || 'en';
+      v = String(v).trim().toLowerCase().split(/[-_]/)[0];
+      if (v === 'nb' || v === 'nn') v = 'no';
+      return /^[a-z]{2,3}$/.test(v) ? v : 'en';
+    } catch (e) { return 'en'; }
+  })();
 
   const DEFAULT_CONTENT = {
  "version": 1,
@@ -49,7 +68,8 @@
   "soundOff": "Narration sound: off",
   "note": "Leave at any time with the ✕ button, the Esc key, or a click on the darkened page. The tour loads a sample preset and puts your own settings back when it ends.",
   "keys": "Keyboard: [[→]] next stop, [[←]] back, [[Esc]] leave. Page Down and Page Up work too.",
-  "loadingAudio": "Loading narration…"
+  "loadingAudio": "Loading narration…",
+  "language": "Language"
  },
  "ui": {
   "next": "Next",
@@ -337,6 +357,11 @@
    "text": "Use Claude, ChatGPT, Gemini, Copilot, or another AI assistant? **Add to my AI assistant** shows how to connect S.C.O.P.E. to it in a few steps. No sign-in needed, and every number your assistant reports comes from this calculator.",
    "narration": "One more thing: add SCOPE to your AI assistant, like Claude or ChatGPT, so its numbers come straight from this calculator."
   },
+  "language": {
+   "title": "Choose your language",
+   "text": "Open the calculator in another language. Your plan comes with you: the same inputs, in the language you choose.",
+   "narration": "You can also switch languages, right up here."
+  },
   "finish": {
    "title": "You're all set!",
    "text": "Replay the tour any time with **Show me!**. Now pick a preset and explore. Every number updates as you go.",
@@ -346,11 +371,11 @@
  "audio": {
   "sources": [
    {
-    "src": "scope-tour.m4a?v=b2cb734911",
+    "src": "scope-tour.m4a?v=ab0666d412",
     "type": "audio/mp4; codecs=\"mp4a.40.2\""
    },
    {
-    "src": "scope-tour.mp3?v=305d5443f7",
+    "src": "scope-tour.mp3?v=4f2a98557a",
     "type": "audio/mpeg"
    }
   ],
@@ -552,12 +577,16 @@
     263.659,
     272.187
    ],
-   "finish": [
+   "language": [
     272.707,
-    278.417
+    275.669
+   ],
+   "finish": [
+    276.189,
+    281.899
    ]
   },
-  "totalSeconds": 278.82
+  "totalSeconds": 282.3
  }
 };
 
@@ -566,7 +595,12 @@
   const $$ = (sel, root) => { try { return Array.from((root || doc).querySelectorAll(sel)); } catch (e) { return []; } };
   const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
   const reducedMotion = () => { try { return window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) { return false; } };
-  const words = s => String(s || '').replace(/\[[^\]]*\]/g, ' ').split(/\s+/).filter(Boolean).length;
+  const words = s => {
+    const t = String(s || '').replace(/\[[^\]]*\]/g, ' ');
+    const n = t.split(/\s+/).filter(Boolean).length;
+    const cjk = (t.match(/[\u3040-\u30ff\u3400-\u9fff\uf900-\ufaff]/g) || []).length, th = (t.match(/[\u0e00-\u0e7f]/g) || []).length;
+    return n + Math.round(cjk * 0.6 + th * 0.2);
+  };
   const vw = () => doc.documentElement.clientWidth || window.innerWidth;
   const vh = () => window.innerHeight || doc.documentElement.clientHeight;
   const isPhone = () => vw() < 600 || (vw() > vh() && vh() < 600);
@@ -619,12 +653,30 @@
   let jsonOk = false;
   function loadContent() {
     if (contentPromise) return contentPromise;
-    if (LOCAL) return (contentPromise = Promise.resolve(CONTENT));
-    contentPromise = fetch(ASSET('scope-tour.json'), { cache: 'no-cache' })
-      .then(r => (r.ok ? r.json() : null))
-      .then(j => { if (j && j.steps && typeof j.steps === 'object') { CONTENT = mergeContent(DEFAULT_CONTENT, j); jsonOk = true; } return CONTENT; })
+    if (LOCAL) return (contentPromise = TOUR_LANG === 'en' ? Promise.resolve(CONTENT) : loadLocalLang());
+    const getJson = name => fetch(ASSET(name), { cache: 'no-cache' }).then(r => (r.ok ? r.json() : null));
+    const valid = j => !!(j && j.steps && typeof j.steps === 'object');
+    const first = TOUR_LANG === 'en' ? getJson('scope-tour.json')
+      : getJson('scope-tour.' + TOUR_LANG + '.json').catch(() => null).then(j => (valid(j) ? j : getJson('scope-tour.json')));
+    contentPromise = first
+      .then(j => { if (valid(j)) { CONTENT = mergeContent(DEFAULT_CONTENT, j); jsonOk = true; } return CONTENT; })
       .catch(() => CONTENT);
     return contentPromise;
+  }
+  function loadLocalLang() {
+    return new Promise(res => {
+      let done = false;
+      const fin = () => {
+        if (done) return; done = true;
+        const j = window.ScopeTourContent && window.ScopeTourContent[TOUR_LANG];
+        if (j && j.steps && typeof j.steps === 'object') CONTENT = mergeContent(DEFAULT_CONTENT, j);
+        res(CONTENT);
+      };
+      try {
+        const s = doc.createElement('script'); s.src = ASSET('scope-tour.' + TOUR_LANG + '.js'); s.async = true;
+        s.onload = fin; s.onerror = fin; (doc.head || doc.body).appendChild(s); setTimeout(fin, 8000);
+      } catch (e) { fin(); }
+    });
   }
   function mergeContent(base, j) {
     const out = Object.assign({}, base, j);
@@ -635,6 +687,7 @@
     return out;
   }
   const T = (k) => (CONTENT.ui && CONTENT.ui[k]) || (DEFAULT_CONTENT.ui[k]) || k;
+  const pageMatch = (k, dflt) => { const m = CONTENT.pageMatch; return (m && typeof m[k] === 'string' && m[k]) || dflt; };
 
   const Narration = {
     el: null, src: null, blobUrl: null, fetching: null, available: null, segs: {},
@@ -900,6 +953,7 @@
         .map(s => [s, Page.expanded(s)]),
       sharePreview: !!($('#sharePreview') || {}).open,
       aiPanel: ($('#addToAiBtn') || { getAttribute: () => 'false' }).getAttribute('aria-expanded') === 'true',
+      langPanel: ($('#langBtn') || { getAttribute: () => 'false' }).getAttribute('aria-expanded') === 'true',
       releaseNotes: ($('#releaseNotesToggle') || { getAttribute: () => 'false' }).getAttribute('aria-expanded') === 'true',
       legendOpen: $$('#legendGrid .legend-item.open'),
       changedInputs: false
@@ -918,6 +972,7 @@
     try { s.sections.forEach(([sel, open]) => { if (Page.expanded(sel) !== open) { const b = $(sel); if (b) b.click(); } }); } catch (e) {}
     try { const d = $('#sharePreview'); if (d && d.open !== s.sharePreview) d.open = s.sharePreview; } catch (e) {}
     try { const b = $('#addToAiBtn'); if (b && (b.getAttribute('aria-expanded') === 'true') !== s.aiPanel) b.click(); } catch (e) {}
+    try { const b = $('#langBtn'); if (b && (b.getAttribute('aria-expanded') === 'true') !== s.langPanel) b.click(); } catch (e) {}
     try {
       const t = $('#releaseNotesToggle');
       if (t && (t.getAttribute('aria-expanded') === 'true') !== s.releaseNotes) t.click();
@@ -946,13 +1001,24 @@
   const sel = s => () => $(s);
   const firstRow = () => $('#compositionRows .composition-row');
   const shortageCard = () => $('#shortageCards .shortage-card[data-bin-idx="0"]') || $('#shortageCards .shortage-card');
+  const requiredCell = c => {
+    let n = c && $('input[id^="shortageAvail_"]', c);
+    while (n && n.parentElement && !n.parentElement.classList.contains('shortage-card-grid')) n = n.parentElement;
+    const nx = n && n.parentElement ? n.nextElementSibling : null;
+    return nx ? $('strong', nx) : null;
+  };
+  const countOf = t => { const d = normDigits(t).replace(/\D/g, ''); return d ? parseFloat(d) : NaN; };
   const tradeBlock = () => { const s = $('#section-06 input[type="range"]'); return s ? (s.closest('.tradeoff-block') || s.parentElement) : null; };
   const tradeTop = () => { const b = tradeBlock(); if (!b) return null; const parts = ['.tradeoff-label', '.tradeoff-live-pair', 'input[type="range"]', '.tradeoff-axis'].map(q => $(q, b)).filter(Boolean); return parts.length ? parts : b; };
   const tradeCore = () => { const b = tradeBlock(); if (!b) return null; const parts = ['.tradeoff-live-pair', 'input[type="range"]'].map(q => $(q, b)).filter(Boolean); return parts.length ? parts : b; };
   const tradeAim = () => (isPhone() ? tradeCore() : tradeTop());
   const tradeKeep = () => { const b = tradeBlock(); if (!b) return null; return $$('.live-cell-value', b).concat([$('input[type="range"]', b)]).filter(Boolean); };
   const aiBtnParts = () => { const b = $('#addToAiBtn'); if (!b) return []; const v = [$('.eyebrow-print-label', b), $('svg', b), $('.eyebrow-ai-chev', b)].filter(x => x && isShown(x)); return v.length ? v : [b]; };
-  const uiLegendItem = () => $$('#legendGrid .legend-item').find(d => /^\s*95%\s*UI/.test(($('.legend-toggle', d) || {}).textContent || '')) || $('#legendGrid .legend-item');
+  const langBtnParts = () => { const b = $('#langBtn'); if (!b) return []; const v = [$('svg', b), $('.eyebrow-lang-name', b), $('.eyebrow-ai-chev', b)].filter(x => x && isShown(x)); return v.length ? v : [b]; };
+  const langHead = () => { const btn = langBtnParts(), eb = $('#langBtn') && $('#langBtn').parentElement; return eb && eb.classList.contains('eyebrow') && isShown(eb) && btn[0] && rectOf(btn[0]).left > eb.getBoundingClientRect().left + 2 ? [eb].concat(btn) : btn; };
+  const langState = () => (run && run.stepCtx && run.stepCtx.state) || {};
+  const uiLegendItem = () => $$('#legendGrid .legend-item').find(d => /^\s*95%\s*UI/.test(($('.legend-toggle', d) || {}).textContent || '')) || legendByLabel(pageMatch('glossEntryLabel', '')) || $('#legendGrid .legend-item');
+  const legendByLabel = l => (l ? $$('#legendGrid .legend-item').find(d => String(($('.legend-toggle', d) || {}).textContent || '').trim().indexOf(l) === 0) : null);
   const firstLegendRow = () => {
     const items = $$('#legendGrid .legend-item').slice(0, 12).filter(isShown);
     if (!items.length) return [];
@@ -963,7 +1029,13 @@
     if (!Page.expanded(btnSel)) { const b = $(btnSel); if (b) { b.click(); return true; } }
     return false;
   };
-  const parsePct = el => { const m = el && /(-?\d+(?:\.\d+)?)\s*%/.exec(el.textContent || ''); return m ? parseFloat(m[1]) : NaN; };
+  const DIGIT0 = [0x0660, 0x06F0, 0x0966, 0x09E6, 0x0E50];
+  const normDigits = s => String(s || '').replace(/[\u0660-\u0669\u06F0-\u06F9\u0966-\u096F\u09E6-\u09EF\u0E50-\u0E59]/g, c => { const k = c.charCodeAt(0); return String(k - DIGIT0.find(b => k >= b && k <= b + 9)); }).replace(/\u066B/g, '.').replace(/\u066A/g, '%');
+  const parsePct = el => {
+    const s = normDigits(el && el.textContent);
+    const m = /(-?\d+(?:[.,]\d+)?)\s*%/.exec(s) || /%\s*(-?\d+(?:[.,]\d+)?)/.exec(s);
+    return m ? parseFloat(m[1].replace(',', '.')) : NaN;
+  };
 
   const STEPS = {
     welcome: { el: () => vw() < 700 ? ['.masthead-title-row'] : ['.masthead-title-row', 'header .lede'] },
@@ -979,7 +1051,7 @@
         if (!Page.hasPreset(id)) return;
         const inp = $('#presetComboboxInput');
         if (Page.currentPreset() === id && !ctx.firstVisit) return;
-        const word = 'Prostate Algorithm 01';
+        const word = pageMatch('demoPresetQuery', 'Prostate Algorithm 01');
         ctx.state.prevText = inp.value; ctx.state.typing = true;
         inp.value = '';
         for (let i = 1; i <= word.length; i++) {
@@ -1239,6 +1311,34 @@
       },
       leave(ctx) { const b = $('#addToAiBtn'), p = $('#addToAiPanel'); if (ctx.state.opened && b && p && !p.hidden) b.click(); }
     },
+    language: {
+      el: () => { const p = $('#langPanel'), l = $('#langList'); return langState().listOnly && p && !p.hidden && l ? [l] : langHead(); },
+      extra: () => { const p = $('#langPanel'); return p && !p.hidden && !langState().listOnly ? [p] : []; },
+      pulse: () => (langState().listOnly ? [] : langBtnParts()), pulseUnion: true, padTop: 3,
+      when: () => { const b = $('#langBtn'); return !!(b && $('#langPanel') && isShown(b)); },
+      async act(ctx) {
+        if (!(await ctx.wait(800))) return;
+        const b = $('#langBtn'), p = $('#langPanel');
+        if (!b || !p) return;
+        if (p.hidden) {
+          const y0 = window.scrollY;
+          b.click(); ctx.state.opened = true; focusNext();
+          if (!(await ctx.frame())) return;
+          const U = unionRects(langHead().concat([p]).map(rectOf)), th = tipEl ? tipEl.offsetHeight : 0;
+          if (U && U.height + 12 + th + 30 > vh()) {
+            const l = $('#langList');
+            if (l) { ctx.state.listOnly = true; ctx.state.y0 = y0; await ctx.scrollTo(window.scrollY + l.getBoundingClientRect().top - insets(false).top - 8); if (!ctx.alive()) return; }
+          }
+        }
+        if (!(await ctx.wait(1900))) return;
+        if (ctx.state.opened && !p.hidden) {
+          b.click(); ctx.state.opened = false; focusNext();
+          if (ctx.state.listOnly) { ctx.state.listOnly = false; await ctx.scrollTo(ctx.state.y0); if (!ctx.alive()) return; }
+        }
+        await ctx.wait(350);
+      },
+      leave(ctx) { const b = $('#langBtn'), p = $('#langPanel'); if (ctx.state.opened && b && p && !p.hidden) b.click(); ctx.state.opened = false; ctx.state.listOnly = false; }
+    },
     finish: {
       el: '#onboardingCallout',
       async enter() { Page.setAnnotations(true); return true; }
@@ -1339,8 +1439,8 @@
     if (run && run.halvedOnce) { ctx.state.halved = true; return; }
     let inp = shortageInput(); const c = shortageCard();
     if (!inp || !c) return;
-    const reqEl = $$('strong', c).find(s => /Required/i.test((s.parentElement || {}).textContent || ''));
-    const req = reqEl ? parseFloat(String(reqEl.textContent).replace(/[^\d.]/g, '')) : NaN;
+    const reqEl = $$('strong', c).find(s => /Required/i.test((s.parentElement || {}).textContent || '')) || requiredCell(c);
+    const req = reqEl ? countOf(reqEl.textContent) : NaN;
     const cur = parseFloat(inp.value);
     const base = isFinite(req) && req > 0 ? req : cur;
     if (!isFinite(base) || base < 2) return;
@@ -1387,8 +1487,8 @@
     if (run && run.halvedOnce) return;
     const c = shortageCard(); const inp = c && $('input[id^="shortageAvail_"]', c);
     if (!inp) return;
-    const reqEl = $$('strong', c).find(s => /Required/i.test((s.parentElement || {}).textContent || ''));
-    const req = reqEl ? parseFloat(String(reqEl.textContent).replace(/[^\d.]/g, '')) : NaN;
+    const reqEl = $$('strong', c).find(s => /Required/i.test((s.parentElement || {}).textContent || '')) || requiredCell(c);
+    const req = reqEl ? countOf(reqEl.textContent) : NaN;
     const cur = parseFloat(inp.value);
     const base = isFinite(req) && req > 0 ? req : cur;
     if (!isFinite(base) || base < 2) return;
@@ -1429,14 +1529,14 @@ svg.dim path{pointer-events:auto;cursor:pointer;fill:rgba(var(--ink-deep-rgb,28,
 .kicker{font-family:var(--mono,'JetBrains Mono',monospace);font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#6B1E2A);font-weight:600;margin:2px 0 4px}
 h2{font-family:var(--serif,'Cormorant Garamond',Georgia,serif);font-style:italic;font-weight:600;font-size:21px;line-height:1.15;margin:0;color:var(--ink,#1C1B17)}
 .titles{flex:1;min-width:0}
-.x{flex:none;width:30px;height:30px;margin:-4px -6px 0 0;border:1px solid transparent;border-radius:4px;background:transparent;color:var(--ink-2,#4A4840);display:grid;place-items:center;cursor:pointer;padding:0}
+.x{flex:none;width:30px;height:30px;margin-block: -4px 0; margin-inline: 0 -6px;border:1px solid transparent;border-radius:4px;background:transparent;color:var(--ink-2,#4A4840);display:grid;place-items:center;cursor:pointer;padding:0}
 .x:hover{background:var(--accent-soft,#F0E4E0);color:var(--accent,#6B1E2A)}
 .x svg{width:16px;height:16px}
 .body{overflow:auto;min-height:0}
 .text{font-size:14.5px;line-height:1.55;margin:0;color:var(--ink,#1C1B17)}
 .text strong{color:var(--accent,#6B1E2A);font-weight:700}
-.aud{margin:9px 0 0;padding:7px 9px;border-left:3px solid var(--warm-tan,#6F4F2A);background:rgba(var(--tan-lt-rgb,217,167,122),.16);border-radius:0 4px 4px 0;font-size:13px;line-height:1.45;color:var(--ink-1,#2C2A22)}
-.aud b{font-family:var(--mono,'JetBrains Mono',monospace);font-size:10.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--accent,#6B1E2A);margin-right:6px;font-weight:700}
+.aud{margin:9px 0 0;padding:7px 9px;border-inline-start:3px solid var(--warm-tan,#6F4F2A);background:rgba(var(--tan-lt-rgb,217,167,122),.16);border-start-start-radius: 0; border-start-end-radius: 4px; border-end-end-radius: 4px; border-end-start-radius: 0;font-size:13px;line-height:1.45;color:var(--ink-1,#2C2A22)}
+.aud b{font-family:var(--mono,'JetBrains Mono',monospace);font-size:10.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--accent,#6B1E2A);margin-inline-end:6px;font-weight:700}
 .prog{height:3px;background:rgba(var(--ink-rgb,28,27,23),.1);border-radius:2px;margin:10px 0 9px;overflow:hidden}
 .prog i{display:block;height:100%;background:var(--accent,#6B1E2A);width:0;transition:width .3s ease}
 .foot{display:flex;align-items:center;gap:6px;flex-wrap:nowrap}
@@ -1459,10 +1559,10 @@ button:focus-visible{outline:2px solid var(--accent,#6B1E2A);outline-offset:2px}
 .modal{position:fixed;z-index:5;left:50%;top:50%;transform:translate(-50%,-50%) scale(.97);width:min(460px,calc(100vw - 24px));max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);overflow:auto;background:var(--surface,#fff);border:1px solid var(--border,#D4C9B3);border-top:3px solid var(--accent,#6B1E2A);border-radius:6px;box-shadow:0 24px 64px rgba(0,0,0,.34),0 6px 16px rgba(0,0,0,.18);padding:22px 24px 18px;pointer-events:auto;opacity:0;transition:opacity .2s ease,transform .2s ease}
 .modal.show{opacity:1;transform:translate(-50%,-50%) scale(1)}
 .modal h2{font-size:25px;font-weight:500}
-.modal h2::before{content:'';display:inline-block;width:22px;height:1px;background:var(--accent,#6B1E2A);vertical-align:middle;margin-right:10px;margin-bottom:4px}
+.modal h2::before{content:'';display:inline-block;width:22px;height:1px;background:var(--accent,#6B1E2A);vertical-align:middle;margin-inline-end:10px;margin-bottom:4px}
 .modal .intro{font-size:14.5px;line-height:1.55;color:var(--ink-2,#4A4840);margin:10px 0 16px}
 .opts{display:grid;gap:10px}
-.opt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:12px 14px;border-radius:5px;cursor:pointer;border:1px solid var(--border-strong,#A89A7E);background:var(--surface-2,#FBF8F1);color:var(--ink,#1C1B17);font:inherit}
+.opt{display:flex;align-items:center;gap:12px;width:100%;text-align:start;padding:12px 14px;border-radius:5px;cursor:pointer;border:1px solid var(--border-strong,#A89A7E);background:var(--surface-2,#FBF8F1);color:var(--ink,#1C1B17);font:inherit}
 .opt:hover{border-color:var(--accent,#6B1E2A)}
 .opt.primary{background:var(--accent,#6B1E2A);border-color:var(--accent,#6B1E2A);color:var(--surface,#fff)}
 .opt.primary:hover{filter:brightness(1.12)}
@@ -1480,8 +1580,8 @@ button.ic[aria-pressed="false"]{color:var(--ink-3,#807D72)}
 @media (hover:hover) and (pointer:fine){.modal .keys{display:block}}
 .rm .modal .keys{font-size:14px}
 .modal .note{font-size:13px;line-height:1.5;color:var(--ink-2,#4A4840);margin:14px 0 0;padding-top:12px;border-top:1px solid var(--border,#D4C9B3)}
-.modal .x{position:absolute;right:12px;top:12px;margin:0}
-@media (max-height:520px){.modal{width:min(680px,calc(100vw - 24px));padding:14px 20px 12px}.modal h2{font-size:22px}.modal .intro{margin:6px 0 10px}.opts{grid-template-columns:1fr 1fr;gap:8px}.opt{padding:9px 11px;gap:10px}.opt .oi{width:32px;height:32px}.soundrow{margin-top:8px}.modal .note{margin-top:8px;padding-top:8px}.modal .x{top:8px;right:8px}}
+.modal .x{position:absolute;inset-inline-end:12px;top:12px;margin:0}
+@media (max-height:520px){.modal{width:min(680px,calc(100vw - 24px));padding:14px 20px 12px}.modal h2{font-size:22px}.modal .intro{margin:6px 0 10px}.opts{grid-template-columns:1fr 1fr;gap:8px}.opt{padding:9px 11px;gap:10px}.opt .oi{width:32px;height:32px}.soundrow{margin-top:8px}.modal .note{margin-top:8px;padding-top:8px}.modal .x{top:8px;inset-inline-end:8px}}
 /* readability mode and small screens */
 .rm .text{font-size:16px}.rm .aud{font-size:15px}.rm h2{font-size:23px}.rm button.b{font-size:12.5px}.rm .count{font-size:12.5px}.rm .kicker{font-size:12px}
 .rm .modal .intro,.rm .opt .oh{font-size:16px}.rm .modal .note{font-size:14px}.rm .opt .ol{font-size:13px}
@@ -1495,9 +1595,41 @@ button.ic[aria-pressed="false"]{color:var(--ink-3,#807D72)}
 .toast.show{opacity:1;pointer-events:auto}
 .rm .toast{font-size:16px}
 @media (prefers-reduced-motion: reduce){.toast{transition:none}}
+.nols :is(.kicker,.aud b,.count,button.b,.opt .ol){letter-spacing:normal}.nols h2{font-style:normal}
+/* Language menu: the start dialog's language menu (two or more reachable languages only) */
+.langrow{margin:12px 0 0;padding-top:10px;border-top:1px solid var(--border,#D4C9B3)}
+.langbtn{display:inline-flex;align-items:center;gap:7px;min-height:34px;max-width:100%;padding:6px 10px;border:1px solid var(--border-strong,#A89A7E);border-radius:3px;background:transparent;color:var(--ink,#1C1B17);font:inherit;font-size:13px;line-height:1.3;cursor:pointer}
+@media (hover:hover){.langbtn:hover{border-color:var(--accent,#6B1E2A);color:var(--accent,#6B1E2A)}.langopt:hover{background:rgba(var(--tan-lt-rgb,217,167,122),.2)}}
+.langbtn svg{width:15px;height:15px;flex:none}.langbtn .ln{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.langbtn .cv{font-size:.8em;transition:transform .15s ease}.langbtn[aria-expanded="true"] .cv{transform:rotate(180deg)}
+.langlist{list-style:none;margin:8px 0 0;padding:4px;border:1px solid var(--border,#D4C9B3);border-radius:5px;background:var(--surface-2,#FBF8F1);display:grid;grid-template-columns:repeat(var(--lang-cols,2),minmax(0,1fr));gap:2px;box-sizing:border-box}
+.langlist li{display:flex;min-width:0}
+.langlist.scrolls{overflow-y:auto;overscroll-behavior:contain}
+.langlist.scrolls::-webkit-scrollbar{width:9px}.langlist.scrolls::-webkit-scrollbar-track{background:transparent}.langlist.scrolls::-webkit-scrollbar-thumb{background:var(--border-strong,#A89A7E);border:2px solid var(--surface-2,#FBF8F1);border-radius:5px}
+.langmore{position:relative;height:0;pointer-events:none;display:none}.langmore.on{display:block}
+.langmore::before{content:'';position:absolute;inset-inline-start:1px;inset-inline-end:1px;bottom:1px;height:10px;border-radius:0 0 4px 4px;background:linear-gradient(to bottom,transparent,var(--surface-2,#FBF8F1))}
+.langmore svg{position:absolute;left:50%;bottom:-11px;width:24px;height:24px;margin-inline-start:-12px;padding:3px;box-sizing:border-box;border-radius:50%;background:var(--surface,#fff);border:1px solid var(--border-strong,#A89A7E);box-shadow:0 1px 4px rgba(0,0,0,.18);color:var(--accent,#6B1E2A);animation:langbob 1.5s ease-in-out 3}
+@keyframes langbob{50%{transform:translateY(3px)}}
+.langopt{display:block;flex:1 1 auto;min-width:0;width:100%;min-height:34px;padding:7px 10px;border:0;border-radius:3px;background:transparent;color:var(--accent,#6B1E2A);font:inherit;font-size:14px;line-height:1.3;text-align:start;cursor:pointer}
+.langlist.measure{display:block}.langlist.measure li{display:block}.langlist.measure .langopt{width:max-content}.langlist.measure.min .langopt{width:min-content}
+.langopt.opp{text-align:end}
+.langopt[aria-current="true"]{color:var(--ink,#1C1B17);font-weight:700}.langopt[disabled]{opacity:.5;cursor:default}
+.langmsg{margin:8px 0 0;font-size:13px;line-height:1.45;color:var(--accent,#6B1E2A)}.langmsg:empty{display:none}
+.rm .langbtn{font-size:15px}.rm .langopt{font-size:16px}.rm .langmsg{font-size:14.5px}
+@media (max-height:520px){.langrow{margin-top:8px;padding-top:8px}}
+.langrow.split{margin:0;padding:0;border:0}.soundrow .langbtn.inline{margin-inline-start:auto}
+.modal.langview>:not(.x):not(.langrow){display:none}
+.modal.langview{width:min(680px,calc(100vw - 24px))}
+.modal.langview .langrow{margin:0;padding:0;border:0}.modal.langview .langbtn{max-width:calc(100% - 52px)}.modal.langview .langlist{margin-top:10px}
+@media (pointer:coarse){.langbtn,.langopt{min-height:44px}}
+@media (prefers-reduced-motion: reduce){.langbtn .cv{transition:none}.langmore svg{animation:none}}
 @media print{.layer{display:none}}
+
+/* scope-fix:rtl (#790): right to left (the host inherits the page's dir) */
+:host-context([dir="rtl"]) .k, :host-context([dir="rtl"]) kbd { unicode-bidi: isolate; }
 `;
   const ICON = {
+    globe: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18"/><path d="M12 3a14 14 0 0 0 0 18"/></svg>',
     x: '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3.5 3.5l9 9M12.5 3.5l-9 9"/></svg>',
     play: '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 2.8v10.4L13 8z" fill="currentColor"/></svg>',
     pause: '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.8h2.8v10.4H4zM9.2 2.8H12v10.4H9.2z" fill="currentColor"/></svg>',
@@ -1506,6 +1638,7 @@ button.ic[aria-pressed="false"]{color:var(--ink-3,#807D72)}
     soundOff: '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M2.5 6h2.4L8.5 3v10L4.9 10H2.5z" fill="currentColor" stroke="none"/><path d="M10.6 6l3.6 4M14.2 6l-3.6 4"/></svg>'
   };
 
+  const RTLDIR = () => { try { return getComputedStyle(document.documentElement).direction === 'rtl'; } catch (e) { return false; } };
   let host = null, root = null, layer = null, svg = null, pathEl = null, tipEl = null, liveEl = null;
   let rings = [], pulses = [], bridges = [];
   function buildUI() {
@@ -1513,6 +1646,10 @@ button.ic[aria-pressed="false"]{color:var(--ink-3,#807D72)}
     host = doc.createElement('div');
     host.id = 'scope-tour-host';
     host.setAttribute('data-scope-tour', '');
+    try {
+      const pl = String(doc.documentElement.getAttribute('lang') || '').toLowerCase(), cl = String(CONTENT.htmlLang || CONTENT.lang || 'en');
+      if ((CONTENT.lang || (pl && pl.split('-')[0] !== 'en')) && cl.toLowerCase() !== pl) host.setAttribute('lang', cl);
+    } catch (e) {  }
     host.style.cssText = 'position:fixed;inset:0;z-index:2147483000;pointer-events:none;';
     root = host.attachShadow ? host.attachShadow({ mode: 'open' }) : host;
     const style = doc.createElement('style'); style.textContent = TOUR_CSS; root.appendChild(style);
@@ -1525,6 +1662,7 @@ button.ic[aria-pressed="false"]{color:var(--ink-3,#807D72)}
     if (!layer) return;
     layer.classList.toggle('rm', doc.body.classList.contains('readability-mode'));
     layer.classList.toggle('tight', vh() < 560 || vw() < 380);
+    layer.classList.toggle('nols', /^(ar|he|fa|hi)(-|$)/i.test(String(doc.documentElement.getAttribute('lang') || '')));
   }
   function ensureOverlay() {
     if (svg) return;
@@ -1658,8 +1796,8 @@ button.ic[aria-pressed="false"]{color:var(--ink-3,#807D72)}
     const mu = button('ic', 'mute', T('mute'), ICON.soundOn); mu.classList.add('mu'); mu.title = T('mute');
     const cnt = doc.createElement('span'); cnt.className = 'count';
     const sp = doc.createElement('span'); sp.className = 'sp';
-    const back = button('b', 'back', null); back.textContent = T('back'); back.classList.add('bk'); back.title = T('back') + ' (\u2190)'; back.setAttribute('aria-keyshortcuts', 'ArrowLeft PageUp');
-    const next = button('b primary', 'next', null); next.textContent = T('next'); next.classList.add('nx'); next.title = T('next') + ' (\u2192)'; next.setAttribute('aria-keyshortcuts', 'ArrowRight PageDown');
+    const back = button('b', 'back', null); back.textContent = T('back'); back.classList.add('bk'); back.title = T('back') + (RTLDIR() ? ' (\u2192)' : ' (\u2190)'); back.setAttribute('aria-keyshortcuts', RTLDIR() ? 'ArrowRight PageUp' : 'ArrowLeft PageUp');
+    const next = button('b primary', 'next', null); next.textContent = T('next'); next.classList.add('nx'); next.title = T('next') + (RTLDIR() ? ' (\u2190)' : ' (\u2192)'); next.setAttribute('aria-keyshortcuts', RTLDIR() ? 'ArrowLeft PageDown' : 'ArrowRight PageDown');
     [pp, mu, cnt, sp, back, next].forEach(n => foot.appendChild(n));
     layer.appendChild(tipEl);
     return tipEl;
@@ -1842,6 +1980,7 @@ button.ic[aria-pressed="false"]{color:var(--ink-3,#807D72)}
       const x = button('x', 'modal-close', T('close'), ICON.x); x.title = T('close');
       [x, h, intro, opts, row, note].concat(m.keys ? [keys] : []).forEach(n => modalEl.appendChild(n));
       layer.appendChild(backdropEl); layer.appendChild(modalEl);
+      addLangMenu(modalEl);
       { const b = backdropEl, md = modalEl; requestAnimationFrame(() => { if (b.isConnected) b.classList.add('show'); if (md.isConnected) md.classList.add('show'); }); }
       try { autoBtn.focus({ preventScroll: true }); } catch (e) { autoBtn.focus(); }
       armEvents();
@@ -1858,6 +1997,142 @@ button.ic[aria-pressed="false"]{color:var(--ink-3,#807D72)}
     const btn = doc.getElementById('scopeTourBtn');
     const f = (lastFocus && lastFocus.isConnected && lastFocus !== doc.body) ? lastFocus : btn;
     try { if (f && f.focus) f.focus({ preventScroll: true }); } catch (e) {}
+  }
+
+  function langApi() { try { const a = window.ScopeLanguages; return a && typeof a.list === 'function' && typeof a.go === 'function' ? a : null; } catch (e) { return null; } }
+  function langList() {
+    const a = langApi(); if (!a) return null;
+    let l; try { l = a.list(); } catch (e) { return null; }
+    if (!Array.isArray(l)) return null;
+    l = l.filter(x => x && /^[a-z]{2,3}$/.test(x.code) && typeof x.name === 'string' && x.name.trim());
+    const pl = String(doc.documentElement.getAttribute('lang') || 'en').trim().toLowerCase();
+    const cur = l.find(x => pl === x.code || pl.indexOf(x.code + '-') === 0 || pl === String(x.lang || '').toLowerCase());
+    return l.length > 1 && cur ? { list: l, cur } : null;
+  }
+  const langLabel = () => ((CONTENT.modal && CONTENT.modal.language) || DEFAULT_CONTENT.modal.language || 'Language');
+  function placeLangBtn(md) {
+    const r = md && md._langRow; if (!r) return;
+    const b = r._btn, sound = $('.soundrow', md), view = md.classList.contains('langview');
+    let short = false; try { short = window.matchMedia('(max-height: 520px)').matches; } catch (e) {  }
+    const split = short && !!sound && !view;
+    r.classList.toggle('split', split); b.classList.toggle('inline', split);
+    if (split) { if (b.parentElement !== sound) sound.appendChild(b); if (r.previousElementSibling !== sound) sound.after(r); }
+    else { if (b.parentElement !== r) r.prepend(b); if (!view && md.lastElementChild !== r) md.appendChild(r); }
+    const ul = $('.langlist', r); if (ul) { if (b.parentElement === r) b.after(ul); else r.prepend(ul); if (r._more) ul.after(r._more); }
+  }
+  function addLangMenu(md) {
+    const a = langApi(); if (!a || !md) return;
+    const build = () => {
+      if (modalEl !== md || md._langRow) return;
+      const L = langList(); if (!L) return;
+      const row = doc.createElement('div'); row.className = 'langrow';
+      const b = button('langbtn', 'lang-menu', langLabel() + ': ' + L.cur.name, ICON.globe);
+      b.title = b.getAttribute('aria-label'); b.setAttribute('aria-expanded', 'false');
+      const nm = doc.createElement('span'); nm.className = 'ln'; nm.textContent = L.cur.name; nm.setAttribute('lang', L.cur.lang || L.cur.code); nm.setAttribute('translate', 'no');
+      const cv = doc.createElement('span'); cv.className = 'cv'; cv.setAttribute('aria-hidden', 'true'); cv.textContent = '▾';
+      b.appendChild(nm); b.appendChild(cv);
+      const msg = doc.createElement('p'); msg.className = 'langmsg'; msg.setAttribute('role', 'alert');
+      row.appendChild(b); row.appendChild(msg); md.appendChild(row);
+      row._btn = b; row._langs = L; row._vp = innerWidth + 'x' + innerHeight; md._langRow = row;
+      placeLangBtn(md);
+    };
+    try { if (typeof a.ready === 'function') { const p = a.ready(build); if (p && typeof p.then === 'function') p.then(build, () => {}); } else build(); } catch (e) {  }
+  }
+  function layLangList() {
+    const md = modalEl, r = md && md._langRow, ul = r && $('.langlist', r); if (!ul) return;
+    const wasView = md.classList.contains('langview');
+    r._vp = innerWidth + 'x' + innerHeight;
+    md.classList.remove('langview'); ul.classList.remove('scrolls'); ul.style.removeProperty('max-height'); placeLangBtn(md);
+    const items = $$('.langopt', ul), n = items.length;
+    items.forEach(o => { o.classList.remove('opp'); o.style.removeProperty('padding-inline-end'); });
+    const widest = min => { ul.classList.add('measure'); ul.classList.toggle('min', min); const w = Math.max.apply(null, items.map(o => o.getBoundingClientRect().width)); ul.classList.remove('measure', 'min'); return Math.ceil(w) + 1; };
+    const wide = widest(false), word = widest(true);
+    const cols = w => { const cs = getComputedStyle(ul), g = parseFloat(cs.columnGap) || 0, inner = ul.clientWidth - (parseFloat(cs.paddingLeft) || 0) - (parseFloat(cs.paddingRight) || 0); return Math.max(1, Math.min(n, Math.floor((inner + g) / (w + g)))); };
+    const even = c => { while (c > 1 && Math.ceil(n / (c - 1)) === Math.ceil(n / c)) c--; return c; };
+    const set = c => { ul.style.setProperty('--lang-cols', String(c)); return c; };
+    const over = () => md.scrollHeight > md.clientHeight + 1;
+    const c0 = set(even(cols(wide)));
+    if (!over() && Math.ceil(n / c0) <= 6) { alignOpp(ul, items); return; }
+    md.classList.add('langview'); placeLangBtn(md);
+    let c = set(even(cols(wide)));
+    const most = cols(word);
+    while (over() && c < most) c = set(c + 1);
+    if (!wasView) md.scrollTop = 0;
+    if (over()) {
+      const room = ul.getBoundingClientRect().height - (md.scrollHeight - md.clientHeight);
+      ul.classList.add('scrolls'); ul.style.maxHeight = Math.floor(room) + 'px'; ul.scrollTop = 0;
+      const u = ul.getBoundingClientRect();
+      let h = 0; items.forEach(o => { const a = o.getBoundingClientRect(), cut = a.top - u.top + a.height * 0.7; if (cut <= room && cut > h) h = cut; });
+      ul.style.maxHeight = Math.max(Math.floor(h), 60) + 'px'; md.scrollTop = 0;
+    }
+    alignOpp(ul, items);
+    langMore(r);
+  }
+  function alignOpp(ul, items) {
+    const pdir = getComputedStyle(ul).direction === 'rtl' ? 'rtl' : 'ltr';
+    const opp = items.filter(o => { const t = o.firstElementChild; return t && (t.dir === 'rtl' || t.dir === 'ltr') && t.dir !== pdir; });
+    if (!opp.length) return;
+    const colw = {};
+    items.forEach(o => { const k = Math.round(o.getBoundingClientRect().left), t = o.firstElementChild, w = t ? t.getBoundingClientRect().width : 0; colw[k] = Math.max(colw[k] || 0, w); });
+    opp.forEach(o => {
+      const a = o.getBoundingClientRect(), cs = getComputedStyle(o), ps = parseFloat(pdir === 'rtl' ? cs.paddingRight : cs.paddingLeft) || 0, pe = parseFloat(pdir === 'rtl' ? cs.paddingLeft : cs.paddingRight) || 0;
+      o.classList.add('opp'); o.style.setProperty('padding-inline-end', Math.max(pe, a.width - ps - colw[Math.round(a.left)]).toFixed(2) + 'px');
+    });
+  }
+  function langMore(r) { const ul = r && $('.langlist', r); if (r && r._more) r._more.classList.toggle('on', !!ul && ul.scrollTop + ul.clientHeight < ul.scrollHeight - 2); }
+  function toggleLangMenu(open) {
+    const md = modalEl, r = md && md._langRow; if (!r) return;
+    const b = r._btn; if (open === undefined) open = b.getAttribute('aria-expanded') !== 'true';
+    b.setAttribute('aria-expanded', open ? 'true' : 'false');
+    const old = $('.langlist', r); if (old) old.remove();
+    if (r._more) { r._more.remove(); r._more = null; }
+    if (!open) { if (md.classList.contains('langview')) { md.classList.remove('langview'); placeLangBtn(md); md.scrollTop = r._back || 0; } return; }
+    if (!old) r._back = md.scrollTop;
+    const ul = doc.createElement('ul'); ul.className = 'langlist'; ul.setAttribute('translate', 'no'); ul.setAttribute('aria-label', langLabel());
+    r._langs.list.forEach(l => {
+      const li = doc.createElement('li'), o = button('langopt', 'lang:' + l.code, null), s = doc.createElement('span');
+      s.textContent = l.name; s.setAttribute('lang', l.lang || l.code); s.dir = l.dir === 'rtl' ? 'rtl' : (l.dir === 'ltr' ? 'ltr' : 'auto');
+      o.setAttribute('lang', l.lang || l.code); o.appendChild(s);
+      if (l.code === r._langs.cur.code) o.setAttribute('aria-current', 'true');
+      li.appendChild(o); ul.appendChild(li);
+    });
+    const more = doc.createElement('div'); more.className = 'langmore'; more.setAttribute('aria-hidden', 'true');
+    more.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>';
+    r._more = more; ul.addEventListener('scroll', () => langMore(r), { passive: true });
+    if (b.parentElement === r) b.after(ul); else r.prepend(ul);
+    ul.after(more);
+    layLangList();
+    const first = $('.langopt:not([aria-current])', ul) || $('.langopt', ul);
+    try { first.focus({ preventScroll: true }); } catch (e) {  }
+  }
+  function pickLang(code) {
+    const r = modalEl && modalEl._langRow, a = langApi(); if (!r || !a) return;
+    const b = r._btn, msg = $('.langmsg', r);
+    if (code === r._langs.cur.code) { toggleLangMenu(false); try { b.focus(); } catch (e) {} return; }
+    if (!r._langs.list.some(l => l.code === code) || r._going) return;
+    if (!/(^|[?&])tour(=|&|$)/.test(location.search)) setTourFlag(true);
+    msg.textContent = ''; r._going = true;
+    $$('.langopt', r).forEach(o => { o.disabled = true; });
+    const done = res => {
+      if (res && res.ok === false) {
+        r._going = false; $$('.langopt', r).forEach(o => { o.disabled = false; });
+        msg.textContent = String(res.message || ''); toggleLangMenu(false); try { b.focus(); } catch (e) {}
+      }
+    };
+    let p; try { p = a.go(code, { keep: ['tour'], silent: true }); } catch (e) { p = { ok: false }; }
+    if (p && typeof p.then === 'function') p.then(done, () => done({ ok: false })); else done(p);
+  }
+  function langKey(e) {
+    const r = modalEl && modalEl._langRow, ul = r && $('.langlist', r); if (!ul) return false;
+    const items = $$('.langopt', ul).filter(o => !o.disabled), b = r._btn, act = root.activeElement, i = items.indexOf(act);
+    const to = n => { e.stopPropagation(); e.preventDefault(); if (items[n]) items[n].focus(); return true; };
+    if (e.key === 'Escape') { e.stopPropagation(); e.preventDefault(); toggleLangMenu(false); try { b.focus(); } catch (x) {} return true; }
+    if (!items.length || (i < 0 && act !== b)) return false;
+    if (e.key === 'ArrowDown') return to(i < 0 ? 0 : (i + 1) % items.length);
+    if (e.key === 'ArrowUp') return to(i < 0 ? items.length - 1 : (i - 1 + items.length) % items.length);
+    if (e.key === 'Home' && i >= 0) return to(0);
+    if (e.key === 'End' && i >= 0) return to(items.length - 1);
+    return false;
   }
 
   let run = null;
@@ -2249,6 +2524,7 @@ button.ic[aria-pressed="false"]{color:var(--ink-3,#807D72)}
   }
   function swallow(e) { if (host && inHost(e)) e.stopPropagation(); }
   function handleAct(act) {
+    if (/^lang:[a-z]{2,3}$/.test(act)) { pickLang(act.slice(5)); return; }
     switch (act) {
       case 'dim': case 'close': stop(false); break;
       case 'next': next(); break;
@@ -2256,6 +2532,7 @@ button.ic[aria-pressed="false"]{color:var(--ink-3,#807D72)}
       case 'pause': togglePause(); break;
       case 'mute': if (run) { run.muted = !run.muted; Narration.setMuted(run.muted); updateTransportButtons(); } break;
       case 'modal-close': closeModal(); break;
+      case 'lang-menu': toggleLangMenu(); break;
       case 'sound': if (modalEl && modalEl._audioDisabled) break; soundOn = !soundOn; soundWish = soundOn; if (modalEl && modalEl._syncSound) modalEl._syncSound(); break;
       case 'start-auto': start('auto'); break;
       case 'start-manual': start('manual'); break;
@@ -2280,9 +2557,10 @@ button.ic[aria-pressed="false"]{color:var(--ink-3,#807D72)}
     if (!host) return;
     const inside = inHost(e);
     if (modalEl) {
+      if (langKey(e)) return;
       if (e.key === 'Escape') { e.stopPropagation(); e.preventDefault(); closeModal(); return; }
       if (e.key === 'Tab') {
-        const f = $$('button', modalEl); if (!f.length) return;
+        const f = $$('button', modalEl).filter(b => !b.disabled && b.getClientRects().length); if (!f.length) return;
         const a = root.activeElement || doc.activeElement;
         const i = f.indexOf(a);
         e.preventDefault(); e.stopPropagation();
@@ -2306,13 +2584,15 @@ button.ic[aria-pressed="false"]{color:var(--ink-3,#807D72)}
       }
     }
     if (typing) return;
-    if (e.key === 'ArrowRight' || e.key === 'PageDown') { e.preventDefault(); e.stopPropagation(); next(); }
-    else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); e.stopPropagation(); back(); }
+    const fwdKey = RTLDIR() ? 'ArrowLeft' : 'ArrowRight', bwdKey = RTLDIR() ? 'ArrowRight' : 'ArrowLeft';
+    if (e.key === fwdKey || e.key === 'PageDown') { e.preventDefault(); e.stopPropagation(); next(); }
+    else if (e.key === bwdKey || e.key === 'PageUp') { e.preventDefault(); e.stopPropagation(); back(); }
     else if (inside) e.stopPropagation();
   }
   let reaimT = 0;
   function onResize() {
     syncLayerClasses();
+    if (modalEl && modalEl._langRow && modalEl._langRow._vp !== innerWidth + 'x' + innerHeight) { if ($('.langlist', modalEl)) layLangList(); else { modalEl._langRow._vp = innerWidth + 'x' + innerHeight; placeLangBtn(modalEl); } }
     if (run) run.peek = false;
     if (run && run.current) { run.current.lastAvoidKey = ''; run.current.drawSig = ''; run.current.side = null; layoutCurrent(false); }
     clearTimeout(reaimT);
@@ -2397,6 +2677,6 @@ button.ic[aria-pressed="false"]{color:var(--ink-3,#807D72)}
     });
   }
 
-  window.ScopeTour = { audioStatus: () => ({ src: Narration.src, available: Narration.available, segments: Object.keys(Narration.segs || {}).length, clips: Object.keys(Narration.segBlobs || {}).length, clipExt: Narration._segExt || null, elSrc: (Narration.el && Narration.el.src) || null }), open: openModal, start: m => loadContent().then(() => start(m === 'auto' ? 'auto' : 'manual')), stop: () => stop(false), version: '1.0.0', _steps: STEPS };
+  window.ScopeTour = { audioStatus: () => ({ src: Narration.src, available: Narration.available, segments: Object.keys(Narration.segs || {}).length, clips: Object.keys(Narration.segBlobs || {}).length, clipExt: Narration._segExt || null, elSrc: (Narration.el && Narration.el.src) || null }), open: openModal, start: m => loadContent().then(() => start(m === 'auto' ? 'auto' : 'manual')), stop: () => stop(false), lang: () => CONTENT.lang || 'en', version: '1.1.0', _steps: STEPS };
   if (doc.readyState === 'loading') doc.addEventListener('DOMContentLoaded', init); else init();
 })();

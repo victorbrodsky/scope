@@ -71,6 +71,20 @@ background job: the call returns with `intervalsFinal: false`, `intervalState: '
 draws }` and a note to call again with a larger `cicfg_mcTimeoutSec` (at most 3,600 s) or fewer `cicfg_mcIterations`; such a result is
 not cached. A background job that meets the stop ends at once as well.
 
+**Languages (#748).** Every tool also takes `language`, the language of the SCOPE page that the result's addresses open: a site code
+(`es`), a language tag (`es-MX`, `zh-Hans`) or a language name (`Spanish`, `Español`). The languages are those that the staged
+`languages.json` lists and whose pages are staged (`<base><code>/`, with the declared `<html lang>` and the English page's calculator
+version); `scope_about` lists them (`languages`, only when there are languages other than English). With a published language the
+result's `shareUrl`, `sectionUrls`, `url`, the view's `embedUrl` and `openUrl`, the manual, glossary, references and release-notes
+addresses are on that language's page (`<base><code>/`, its manual at `<base><code>/manual/` where published, else the English manual),
+and the result carries `language` (`requested`, `code`, `name`, `htmlLang`, `dir`, `available`, `matchedBy`, `url`, `manualUrl`,
+`manualLanguage`, `textLanguage: 'en'`, `note`; `scope_show_calculator` adds `viewText`, the view's reviewed strings) with the note
+appended to the text. Without `language`, a share link given as `state` (or `shareUrl`) on a language page keeps that language. A
+language that is not published answers with the English addresses and `available: false`. The language never changes what the tools
+compute or read: every tool works on the English page, so numbers, cards, formulas, the methods paragraph and the catalog texts are
+the English reference version, and the same plan opened on the language page shows the same numbers. Without a language every
+result is exactly as before.
+
 | Tool | Parameters | Returns |
 |:---|:---|:---|
 | `scope_about` | none | version, release, what the server can do, the calculator, manual and release-notes addresses, the workflow in brief |
@@ -97,7 +111,9 @@ in an iframe, sends the calculator `scope:hello`, and forwards each `scope:state
 (when the host offers it). Resource `_meta.ui`: `csp: { frameDomains: [PUBLIC_ORIGIN] }`, `domain` (by endpoint, section 3),
 `prefersBorder: true`, on the resources/read content item and on the resources/list entry. When no `scope:state` arrives within about
 8 seconds of the frame's load (a host that does not allow the embedded site), the view hides the frame and shows a button that opens
-`structuredContent.openUrl` through `ui/open-link`, and the share link as text. The calculator is served with no `X-Frame-Options` and
+`structuredContent.openUrl` through `ui/open-link`, and the share link as text. With `structuredContent.language` (#748) the view
+writes its own words from `language.viewText` (each key checked; English for a missing one), declares `language.htmlLang`, and tells
+the model in which language the page is shown (`scope.language` in the structured context). The calculator is served with no `X-Frame-Options` and
 no restrictive `frame-ancestors`. The calculator is
 served from the same registrable domain as the MCP server (`https://example.com/scope/` and `https://example.com/scope/mcp`).
 
@@ -107,5 +123,6 @@ served from the same registrable domain as the MCP server (`https://example.com/
 HTTP, no sign-in; `/scope/mcp/chatgpt` for ChatGPT), `/healthz` (also `/scope/healthz`), `/llms.txt`, `/.well-known/openai-apps-challenge` (`OPENAI_APPS_CHALLENGE`);
 locally the server can also serve the calculator itself (`SERVE_STATIC=1`). Environment: `PUBLIC_BASE_URL`, `PORT`, `POOL_SIZE`,
 `CALL_TIMEOUT_MS`, `BACKGROUND_CAP_MS`, `BACKGROUND_MAX_JOBS`, `RESULT_CACHE_TTL_MS`, `STATIC_DIR`, `CATALOG_DIR`, `SERVE_STATIC`,
-`CLAUDE_MCP_URL`, `OPENAI_WIDGET_DOMAIN`, `OPENAI_APPS_CHALLENGE`, `LOG_LEVEL`. Tool arguments are never logged. The catalog
+`CLAUDE_MCP_URL`, `OPENAI_WIDGET_DOMAIN`, `OPENAI_APPS_CHALLENGE`, `LOG_LEVEL`. The languages come from `STATIC_DIR/languages.json`
+(#748; written by `scripts/prepare_static.mjs`). Tool arguments are never logged. The catalog
 (`catalog/`, glossary, references, release notes, manual sections, design groups) is built from the calculator files and never committed.

@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>תנאי השימוש של SCOPE</title>
+<meta name="description" content="תנאי השימוש של SCOPE עבור שרת ה-MCP של SCOPE והשילובים שלו עם עוזרים.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15.5' fill='%236B1E2A'/%3E%3Cellipse cx='14.5' cy='15.5' rx='9.2' ry='8.4' fill='%23F5E0E5' transform='rotate(-12 14.5 15.5)'/%3E%3Cellipse cx='12.5' cy='14' rx='4.5' ry='3.9' fill='%234A1820' transform='rotate(-12 12.5 14)'/%3E%3Ccircle cx='11.5' cy='13.2' r='1.3' fill='%23D9A77A'/%3E%3C/svg%3E">
+<style>
+:root { --bg: #ffffff; --fg: #1d1d1f; --muted: #5a5a60; --accent: #6b1e2a; --rule: #e3dcdc; --code: #f5eeee; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #171516; --fg: #ece8e8; --muted: #b3aaab; --accent: #e0b088; --rule: #3a3234; --code: #2a2425; } }
+:root[data-theme="dark"] { --bg: #171516; --fg: #ece8e8; --muted: #b3aaab; --accent: #e0b088; --rule: #3a3234; --code: #2a2425; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 4px; color: var(--accent); }
+h2 { font-size: 1.2rem; margin: 2rem 0 0.5rem; padding-top: 1rem; border-top: 1px solid var(--rule); }
+p, li { overflow-wrap: anywhere; }
+.updated { color: var(--muted); margin-top: 0; }
+a { color: var(--accent); }
+code { background: var(--code); padding: 0 4px; border-radius: 4px; font-size: 0.92em; }
+ul, ol { padding-inline-start: 1.4rem; }
+li { margin: 0.3rem 0; }
+footer { margin-top: 3rem; color: var(--muted); font-size: 0.9rem; }
+.back { margin: 0 0 1.25rem; font-size: 0.95rem; }
+.back-link { color: var(--accent); font-weight: 600; text-decoration: none; }
+.back-link:hover, .back-link:focus-visible { text-decoration: underline; text-underline-offset: 2px; }
+footer .back { margin: 0 0 0.6rem; }
+.translation-note { color: var(--muted); font-style: italic; }
+</style>
+<style id="scope-i18n-layout">/*! scope-fix:rtl (#790): right-to-left layout (dir="rtl") and the font stacks of Hebrew, Arabic, Hindi, Korean and Chinese; no rule applies to an English page */
+
+:root:lang(he) {
+  --serif: 'Cormorant Garamond', 'Noto Serif Hebrew', 'David', 'Frank Ruehl CLM', 'New Peninim MT', 'Times New Roman', serif;
+  --sans: 'Manrope', 'Noto Sans Hebrew', 'Arial Hebrew', 'Segoe UI', 'Rubik', Arial, sans-serif;
+  --mono: 'JetBrains Mono', 'Noto Sans Hebrew', 'Arial Hebrew', 'Segoe UI', Arial, monospace;
+}
+:lang(he) { font-synthesis: weight; }   /* as :lang(ja), :lang(zh), :lang(ko) already: no synthesized slant (Hebrew has no italic) */
+:root:lang(ar) {
+  --serif: 'Cormorant Garamond', 'Noto Naskh Arabic', 'Geeza Pro', 'Traditional Arabic', 'Times New Roman', serif;
+  --sans: 'Manrope', 'Noto Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif;
+  --mono: 'JetBrains Mono', 'Noto Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, monospace;
+}
+:lang(ar) { font-synthesis: weight; }   /* as :lang(he): no synthesized slant (Arabic has no italic) */
+:root:lang(hi) {
+  --serif: 'Cormorant Garamond', 'Noto Serif Devanagari', 'Kohinoor Devanagari', 'Devanagari MT', 'Nirmala UI', 'Mangal', serif;
+  --sans: 'Manrope', 'Noto Sans Devanagari', 'Kohinoor Devanagari', 'Devanagari Sangam MN', 'Nirmala UI', 'Mangal', sans-serif;
+  --mono: 'JetBrains Mono', 'Noto Sans Devanagari', 'Kohinoor Devanagari', 'Nirmala UI', 'Mangal', monospace;
+}
+:lang(hi) { font-synthesis: weight; }   /* as :lang(he): no synthesized slant (Devanagari has no italic) */
+:root:lang(ko) {
+  --serif: 'Cormorant Garamond', 'AppleMyungjo', 'Nanum Myeongjo', 'Noto Serif KR', 'Noto Serif CJK KR', 'Batang', serif;
+  --sans: 'Manrope', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', 'Nanum Gothic', sans-serif;
+  --mono: 'JetBrains Mono', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', monospace;
+}
+:root:lang(ko) body, :root:lang(ko) body * { word-break: keep-all !important; overflow-wrap: break-word; }
+:root:lang(zh) {
+  --serif: 'Cormorant Garamond', 'Songti SC', 'STSong', 'Noto Serif SC', 'Source Han Serif SC', 'Noto Serif CJK SC', 'SimSun', serif;
+  --sans: 'Manrope', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', 'Source Han Sans SC', 'Noto Sans CJK SC', sans-serif;
+  --mono: 'JetBrains Mono', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', 'Noto Sans CJK SC', monospace;
+}
+:root:lang(zh-Hant) {   /* a later page in Traditional characters (yue: zh-Hant-HK) takes the Traditional fonts */
+  --serif: 'Cormorant Garamond', 'Songti TC', 'Noto Serif TC', 'Noto Serif CJK TC', 'PMingLiU', serif;
+  --sans: 'Manrope', 'PingFang HK', 'PingFang TC', 'Microsoft JhengHei', 'Noto Sans TC', 'Noto Sans CJK TC', sans-serif;
+  --mono: 'JetBrains Mono', 'PingFang HK', 'PingFang TC', 'Microsoft JhengHei', 'Noto Sans TC', monospace;
+}
+
+:root:is(:lang(he), :lang(ar), :lang(fa), :lang(hi)) body *:not(.scope-block):not(.scope-block *):not(.sticky-shy-brand) { letter-spacing: normal !important; }
+:root:is(:lang(he), :lang(ar), :lang(fa)) em:not(#refsBody *):not(.gloss-ref *):not(.scope-block *) { font-style: normal; font-weight: 600; }
+:root:is(:lang(he), :lang(ar), :lang(fa)) :is(h1, h2, h3, cite, .scope-subtitle-line, .scope-ci-inline-label):not(#refsBody *):not(.gloss-ref *) { font-style: normal; }
+</style>
+</head>
+<body>
+<main>
+<nav class="back" aria-label="SCOPE"><a class="back-link" href="./" data-file-href="index.html">→ מחשבון ⁦S.C.O.P.E.⁩</a></nav>
+<h1>תנאי השימוש של SCOPE</h1>
+<p class="updated">עדכון אחרון: 20 בדצמבר 2026</p>
+<p class="translation-note">דף זה הוא תרגום של <a href="../terms.html">הגרסה האנגלית</a>. במקרה של אי-התאמה ביניהן, הגרסה האנגלית היא הקובעת.</p>
+<p>תנאים אלה חלים על שרת ה-MCP של SCOPE בכתובת <a href="https://samplesize.org/scope/mcp">https://samplesize.org/scope/mcp</a> ועל התוספים, ההרחבה והמיומנות (skill) של SCOPE המחברים אליו עוזרי בינה מלאכותית ("השירות"). השימוש בשירות מהווה הסכמה לתנאים אלה. מי שאינו מסכים להם, אין להשתמש בשירות.</p>
+<h2>1. מה זה SCOPE</h2>
+<p>SCOPE (⁦S.C.O.P.E.⁩, Sample, Cadence, and Offset Parameter Estimator) הוא מחשבון לתכנון גודל המדגם של מחקרי בינה מלאכותית בפתולוגיה. השירות מאפשר לעוזר בינה מלאכותית להשתמש במחשבון הציבורי בכתובת <a href="https://samplesize.org/scope/">https://samplesize.org/scope/</a> ולדווח על תוצאותיו.</p>
+<h2>2. כלי תכנון, לא ייעוץ רפואי או רגולטורי</h2>
+<ul>
+<li>SCOPE מתכנן מחקרים. הוא אינו מאבחן, מטפל או מנטר אף מטופל, והוא אינו מיועד לטיפול באף מטופל.</li>
+<li>תוצאותיו אינן ייעוץ רפואי, משפטי או רגולטורי, ורישיון תוכנה אינו אישור רגולטורי. גודל מדגם שהתקבל מ-SCOPE אינו אומר שמחקר, מכשיר או פרוטוקול יתקבלו על ידי רגולטור, ועדת אתיקה או כתב עת.</li>
+<li>כל תוצאה תלויה בקלטים שאתם מזינים ובשיטות ש-SCOPE מיישם, המתוארות במדריך שלו ובפסקת השיטות שהוא כותב. האחריות לבחירת קלטים המתאימים למחקר מוטלת עליכם. יש להעביר תוכנית לבדיקת ביוסטטיסטיקאי מוסמך לפני שמסתמכים עליה.</li>
+<li>עוזר בינה מלאכותית עלול לפרש לא נכון בקשה או תוצאה. יש לבדוק את המספרים מול המחשבון עצמו (הקישור לשיתוף פותח את אותה תוכנית) לפני השימוש בהם.</li>
+</ul>
+<h2>3. שימוש מותר</h2>
+<ul>
+<li>יש לשלוח ערכי תכנון בלבד. אין לשלוח נתוני מטופלים, מידע רפואי מוגן, שמות, מספרי רשומות או מזהים אחרים.</li>
+<li>אין לנסות לשבש את השירות, להעמיס עליו או להשיג אליו גישה בלתי מורשית, ואין להשתמש בו לתקיפת מערכות אחרות.</li>
+<li>אין להציג את השירות או את תוצאותיו כמאושרים על ידי רגולטור, גוף מקצועי או ספק בינה מלאכותית כלשהו.</li>
+</ul>
+<h2>4. היעדר אחריות</h2>
+<p>השירות מסופק "כמות שהוא" ו-"בהתאם לזמינותו", ללא אחריות מכל סוג, מפורשת או משתמעת, לרבות אחריות לדיוק, להתאמה למטרה מסוימת ולאי-הפרה. איננו מתחייבים שהשירות יהיה זמין בכל עת, נקי משגיאות או ללא שינוי. התוצאות עשויות להשתנות בין גרסאות SCOPE; יש לציין את הגרסה שבה נעשה שימוש (הערות הגרסה מפרטות כל שינוי).</p>
+<h2>5. הגבלת אחריות</h2>
+<p>במידה המרבית שהדין מתיר, המחברים והמפעילים של SCOPE אינם אחראים לכל נזק ישיר, עקיף, אגבי, מיוחד, תוצאתי או עונשי הנובע מהשימוש בשירות או בתוצאותיו, או מאי-היכולת להשתמש בהם, לרבות החלטות על מערך המחקר, גודלו או ניהולו. דבר בתנאים אלה אינו שולל או מגביל אחריות שאינה ניתנת לשלילה או להגבלה לפי הדין החל עליכם.</p>
+<h2>6. רישיונות</h2>
+<ul>
+<li>מחשבון SCOPE, שרת ה-MCP שלו וכל סקריפט מפורסמים לפי GNU Affero General Public License, גרסה 3 (AGPL-3.0). מי שמפעיל גרסה מותאמת כשירות רשת, הרישיון מחייב אותו להציע את קוד המקור שלה למשתמשיה.</li>
+<li>התיעוד (המדריך, הערות הגרסה, המיומנות (skill) ודפים אלה) מפורסם לפי רישיון Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).</li>
+<li>השמות ⁦S.C.O.P.E.⁩ ו-SCOPE והסמלילים של ⁦S.C.O.P.E.⁩ הם סימני מסחר של Victor Brodsky שרישיונות אלה אינם חלים עליהם: גרסה מותאמת, או עותק המתארח לציבור ללא רשות בכתב, חייבים להשתמש בשם אחר (TRADEMARKS.md במאגר של SCOPE).</li>
+<li>הנוסח המלא של הרישיונות נמצא בקבצים LICENSE, ‏NOTICE ו-LICENSE-docs במאגר של SCOPE. תנאים אלה אינם מגבילים את הזכויות שרישיונות אלה מעניקים לגבי הקוד והתיעוד; הם חלים על השימוש שלכם בשירות המתארח.</li>
+<li>המקורות ש-SCOPE מצטט שייכים למחבריהם ולמוציאים לאור שלהם.</li>
+</ul>
+<h2>7. פרטיות</h2>
+<p>אופן הטיפול של השירות בנתונים מתואר במדיניות הפרטיות: <a href="https://samplesize.org/scope/privacy.html">https://samplesize.org/scope/privacy.html</a>.</p>
+<h2>8. שינויים וסיום</h2>
+<p>אנו רשאים לשנות תנאים אלה, את השירות או את הכלים שלו, או להפסיק את השירות, בכל עת. שינויים יפורסמו בדף זה, והתאריך בראש הדף יעודכן. ניתן להפסיק את השימוש בשירות בכל עת על ידי הסרת המחבר, התוסף או ההרחבה.</p>
+<h2>9. יצירת קשר</h2>
+<p>שאלות ותמיכה: <a href="https://github.com/victorbrodsky/scope/issues">https://github.com/victorbrodsky/scope/issues</a>.</p>
+<footer><p class="back"><a class="back-link" href="./" data-file-href="index.html">→ מחשבון ⁦S.C.O.P.E.⁩</a></p><span translate="no">SCOPE: <a href="https://samplesize.org/scope/" data-scope-site-address>https://samplesize.org/scope/</a>.</span> <span>דף זה מפורסם לפי רישיון CC BY-SA 4.0.</span></footer>
+</main>
+<script>if(location.protocol==='file:')document.querySelectorAll('a[data-file-href]').forEach(function(a){a.setAttribute('href',a.getAttribute('data-file-href'));});</script>
+</body>
+</html>

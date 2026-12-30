@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>מדיניות הפרטיות של SCOPE</title>
+<meta name="description" content="מדיניות הפרטיות של SCOPE עבור שרת ה-MCP של SCOPE ועבור שילוביו בעוזרי בינה מלאכותית.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15.5' fill='%236B1E2A'/%3E%3Cellipse cx='14.5' cy='15.5' rx='9.2' ry='8.4' fill='%23F5E0E5' transform='rotate(-12 14.5 15.5)'/%3E%3Cellipse cx='12.5' cy='14' rx='4.5' ry='3.9' fill='%234A1820' transform='rotate(-12 12.5 14)'/%3E%3Ccircle cx='11.5' cy='13.2' r='1.3' fill='%23D9A77A'/%3E%3C/svg%3E">
+<style>
+:root { --bg: #ffffff; --fg: #1d1d1f; --muted: #5a5a60; --accent: #6b1e2a; --rule: #e3dcdc; --code: #f5eeee; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #171516; --fg: #ece8e8; --muted: #b3aaab; --accent: #e0b088; --rule: #3a3234; --code: #2a2425; } }
+:root[data-theme="dark"] { --bg: #171516; --fg: #ece8e8; --muted: #b3aaab; --accent: #e0b088; --rule: #3a3234; --code: #2a2425; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 4px; color: var(--accent); }
+h2 { font-size: 1.2rem; margin: 2rem 0 0.5rem; padding-top: 1rem; border-top: 1px solid var(--rule); }
+p, li { overflow-wrap: anywhere; }
+.updated { color: var(--muted); margin-top: 0; }
+a { color: var(--accent); }
+code { background: var(--code); padding: 0 4px; border-radius: 4px; font-size: 0.92em; }
+ul, ol { padding-inline-start: 1.4rem; }
+li { margin: 0.3rem 0; }
+footer { margin-top: 3rem; color: var(--muted); font-size: 0.9rem; }
+.back { margin: 0 0 1.25rem; font-size: 0.95rem; }
+.back-link { color: var(--accent); font-weight: 600; text-decoration: none; }
+.back-link:hover, .back-link:focus-visible { text-decoration: underline; text-underline-offset: 2px; }
+footer .back { margin: 0 0 0.6rem; }
+.translation-note { color: var(--muted); font-style: italic; }
+</style>
+<style id="scope-i18n-layout">/*! scope-fix:rtl (#790): right-to-left layout (dir="rtl") and the font stacks of Hebrew, Arabic, Hindi, Korean and Chinese; no rule applies to an English page */
+
+:root:lang(he) {
+  --serif: 'Cormorant Garamond', 'Noto Serif Hebrew', 'David', 'Frank Ruehl CLM', 'New Peninim MT', 'Times New Roman', serif;
+  --sans: 'Manrope', 'Noto Sans Hebrew', 'Arial Hebrew', 'Segoe UI', 'Rubik', Arial, sans-serif;
+  --mono: 'JetBrains Mono', 'Noto Sans Hebrew', 'Arial Hebrew', 'Segoe UI', Arial, monospace;
+}
+:lang(he) { font-synthesis: weight; }   /* as :lang(ja), :lang(zh), :lang(ko) already: no synthesized slant (Hebrew has no italic) */
+:root:lang(ar) {
+  --serif: 'Cormorant Garamond', 'Noto Naskh Arabic', 'Geeza Pro', 'Traditional Arabic', 'Times New Roman', serif;
+  --sans: 'Manrope', 'Noto Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif;
+  --mono: 'JetBrains Mono', 'Noto Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, monospace;
+}
+:lang(ar) { font-synthesis: weight; }   /* as :lang(he): no synthesized slant (Arabic has no italic) */
+:root:lang(hi) {
+  --serif: 'Cormorant Garamond', 'Noto Serif Devanagari', 'Kohinoor Devanagari', 'Devanagari MT', 'Nirmala UI', 'Mangal', serif;
+  --sans: 'Manrope', 'Noto Sans Devanagari', 'Kohinoor Devanagari', 'Devanagari Sangam MN', 'Nirmala UI', 'Mangal', sans-serif;
+  --mono: 'JetBrains Mono', 'Noto Sans Devanagari', 'Kohinoor Devanagari', 'Nirmala UI', 'Mangal', monospace;
+}
+:lang(hi) { font-synthesis: weight; }   /* as :lang(he): no synthesized slant (Devanagari has no italic) */
+:root:lang(ko) {
+  --serif: 'Cormorant Garamond', 'AppleMyungjo', 'Nanum Myeongjo', 'Noto Serif KR', 'Noto Serif CJK KR', 'Batang', serif;
+  --sans: 'Manrope', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', 'Nanum Gothic', sans-serif;
+  --mono: 'JetBrains Mono', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', monospace;
+}
+:root:lang(ko) body, :root:lang(ko) body * { word-break: keep-all !important; overflow-wrap: break-word; }
+:root:lang(zh) {
+  --serif: 'Cormorant Garamond', 'Songti SC', 'STSong', 'Noto Serif SC', 'Source Han Serif SC', 'Noto Serif CJK SC', 'SimSun', serif;
+  --sans: 'Manrope', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', 'Source Han Sans SC', 'Noto Sans CJK SC', sans-serif;
+  --mono: 'JetBrains Mono', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', 'Noto Sans CJK SC', monospace;
+}
+:root:lang(zh-Hant) {   /* a later page in Traditional characters (yue: zh-Hant-HK) takes the Traditional fonts */
+  --serif: 'Cormorant Garamond', 'Songti TC', 'Noto Serif TC', 'Noto Serif CJK TC', 'PMingLiU', serif;
+  --sans: 'Manrope', 'PingFang HK', 'PingFang TC', 'Microsoft JhengHei', 'Noto Sans TC', 'Noto Sans CJK TC', sans-serif;
+  --mono: 'JetBrains Mono', 'PingFang HK', 'PingFang TC', 'Microsoft JhengHei', 'Noto Sans TC', monospace;
+}
+
+:root:is(:lang(he), :lang(ar), :lang(fa), :lang(hi)) body *:not(.scope-block):not(.scope-block *):not(.sticky-shy-brand) { letter-spacing: normal !important; }
+:root:is(:lang(he), :lang(ar), :lang(fa)) em:not(#refsBody *):not(.gloss-ref *):not(.scope-block *) { font-style: normal; font-weight: 600; }
+:root:is(:lang(he), :lang(ar), :lang(fa)) :is(h1, h2, h3, cite, .scope-subtitle-line, .scope-ci-inline-label):not(#refsBody *):not(.gloss-ref *) { font-style: normal; }
+</style>
+</head>
+<body>
+<main>
+<nav class="back" aria-label="SCOPE"><a class="back-link" href="./" data-file-href="index.html">→ מחשבון ⁦S.C.O.P.E.⁩</a></nav>
+<h1>מדיניות הפרטיות של SCOPE</h1>
+<!-- scope-site-analytics tag=ga4 events=inputs audience=everyone mcp=calls fonts=local -->
+<!-- scope-site-404-analytics -->
+<p class="updated">עדכון אחרון: 20 בדצמבר 2026</p>
+<p class="translation-note">דף זה הוא תרגום של <a href="../privacy.html">הגרסה האנגלית</a>. במקרה של אי-התאמה ביניהן, הגרסה האנגלית היא הקובעת.</p>
+<p>מדיניות זו חלה על אתר SCOPE בכתובת <a href="https://samplesize.org/scope/">https://samplesize.org/scope/</a> (המחשבון ומדריך המשתמש שלו, באנגלית ובשפות האחרות שהאתר מציע, לדוגמה <a href="https://samplesize.org/scope/es/">https://samplesize.org/scope/es/</a>, הערות הגרסה שלו והגרסאות הקודמות השמורות בכתובת <a href="https://samplesize.org/legacy/scope/">https://samplesize.org/legacy/scope/</a>) ועל שרת ה-MCP של SCOPE בכתובת <a href="https://samplesize.org/scope/mcp">https://samplesize.org/scope/mcp</a>, המאפשר לעוזרי בינה מלאכותית להשתמש במחשבון גודל המדגם של SCOPE, וכן על התוספים (plugins), ההרחבה והמיומנות (skill) של SCOPE המתחברים אליו.</p>
+<h2>בקצרה</h2>
+<ul>
+<li>אין חשבונות ואין התחברות. איננו שואלים מי אתם.</li>
+<li>המחשבון פועל בדפדפן שלכם ומתוכנן שלא לשלוח מעצמו את מה שאתם מקלידים. בהסכמתכם, ניתוח הנתונים של האתר כולל את מה שאתם מזינים: המספרים והבחירות, והשמות שאתם נותנים לשורות הטבלאות שלו (המיועדים לכותרות של מחלקות, תוויות ושכבות, ולא למידע על מטופלים). כל אלה מסוננים לפני שליחתם כדי להסיר כתובות דואר אלקטרוני וכתובות אינטרנט, תאריכים, מספרי טלפון ורצפים של ארבע ספרות או יותר (ראו "Google Analytics באתר"). נא לא להקליד מידע אישי במחשבון. קישור לשיתוף נושא תוכנית רק כאשר אתם בוחרים לפתוח או לשלוח אותו (ראו "האתר").</li>
+<li>בהסכמתכם, האתר משתמש ב-Google Analytics כדי לספור ביקורים ולראות באילו דפים, תכונות, מערכי מחקר וערכי קלט נעשה שימוש, כדי שנדע מה לשפר. ללא הסכמתכם, האתר מתוכנן שלא לטעון את Google Analytics ושלא להציב את העוגיות שלו. ניתן לשנות את בחירתכם בכל עת באמצעות "הגדרות עוגיות" בתחתית כל דף.</li>
+<li>אנו סופרים ביקורים גם מתוך יומני הבקשות של ספק האחסון שלנו, ללא עוגיות, כסיכומים יומיים בלבד; ספירות אלה אינן מוצגות באתר (ראו "האתר").</li>
+<li>שרת ה-MCP מקבל את ערכי התכנון שהעוזר שלכם שולח בקריאה לכלי, מחשב את התשובה ומחזיר אותה. הוא מתוכנן לשמור אותם בזיכרון בלבד, למשך הקריאה ובמטמון קצר (ראו "תקופת השמירה"), ולא במסד נתונים, בקובץ או ביומנים שלו.</li>
+<li>שרת ה-MCP שולח אלינו סטטיסטיקות שימוש באמצעות Google Analytics: אילו כלים נקראים, כמה זמן הם נמשכים, האם הם מצליחים, באילו אפשרויות של מערך המחקר ובאיזו תצורה מוכנה משתמשת הקריאה, ובאיזו שפה נפתחים הקישורים שבתשובה. הוא מתוכנן להשמיט את המספרים והטקסט של ערכי התכנון שלכם, את כתובת ה-IP שלכם וכל דבר המזהה אתכם.</li>
+<li>SCOPE זקוק לערכי תכנון בלבד. אין להזין נתוני מטופלים, שמות, מספרי רשומות או מזהים אחרים.</li>
+</ul>
+<h2>מי אחראי</h2>
+<p>SCOPE הוא פרויקט חינמי בקוד פתוח של Victor Brodsky, MD, הקובע כיצד נעשה שימוש בנתונים המתוארים כאן ("בקר" (controller) לפי התקנה הכללית להגנת מידע (GDPR) של האיחוד האירופי ושל הממלכה המאוחדת). יצירת קשר: <a href="https://github.com/victorbrodsky/scope/issues">https://github.com/victorbrodsky/scope/issues</a>.</p>
+<h2>האתר</h2>
+<p>המחשבון בכתובת <a href="https://samplesize.org/scope/">https://samplesize.org/scope/</a> הוא דף אינטרנט סטטי. החישובים שלו מתבצעים בדפדפן שלכם, והוא מתוכנן שלא לשלוח קלטים מעצמו. הגופנים שלו הם חלק מהדף, ולכן הוא אינו מבקש גופנים משרתים אחרים. כאשר הוא מחובר לרשת, הוא עשוי לטעון את קובצי המדריך, הערות הגרסה והסיור המודרך שלו עצמו. הגרסאות הקודמות השמורות בארכיון הגרסאות הישנות עדיין טוענות את הגופנים שלהן מ-Google Fonts (ואז Google מקבלת את כתובת ה-IP שלכם ופרטי הדפדפן שלכם), משום שהן נשמרות בדיוק כפי שפורסמו. הדף בכתובת <a href="https://samplesize.org/scope/">https://samplesize.org/scope/</a> ואתר המראה שלו קוראים גם את <a href="https://samplesize.org/scope/version.json">https://samplesize.org/scope/version.json</a>, קובץ קטן המציין את הגרסה הנוכחית (אותו אתר זמין גם בכתובות של ספק האחסון עצמו, וקורא את הקובץ שם). עותק של הדף שנפתח בכל מקום אחר (קובץ שמור, אתר אחר) שואל תחילה אם לבדוק אם קיימת גרסה חדשה יותר, וקורא את הקובץ רק אם תסכימו; גרסה קודמת השמורה בארכיון הגרסאות הישנות אינה קוראת אותו. בקשה זו מתוכננת שלא לשאת שום קלט ושום עוגייה.</p>
+<p>ספק האחסון שלנו מקבל את הפרטים הרגילים של כל בקשה (כתובת ה-IP, השעה, הכתובת המבוקשת, הדף המפנה והדפדפן) כדי לספק את האתר ולהגן עליו. אנו עשויים לעיין ביומני בקשות אלה, כולל בקשות לכתובות שאינן קיימות, כדי לאתר קישורים שבורים ולהגן על האתר מפני סריקה אוטומטית; העותק שאנו יכולים לקרוא נשמר עד 30 יום. לצורך עיון זה אנו מסתמכים על האינטרס הלגיטימי שלנו בשמירה על תקינות האתר ואבטחתו (סעיף 6(1)(f) ל-GDPR).</p>
+<p>אנו גם סופרים ביקורים מתוך יומני בקשות אלה, ללא עוגיות וללא שמירת דבר בדפדפן שלכם, לגבי כל מבקר ללא קשר לבחירתו בעניין העוגיות: סקריפט שאנו מריצים קורא את היומנים ושומר סיכומים יומיים בלבד (צפיות בדפים לפי דף ושפה, אומדן של מספר המבקרים הייחודיים, וחלקן של הבקשות ממנועי חיפוש, מלקוחות אוטומטיים אחרים ומעוזרי בינה מלאכותית). כדי לאמוד את מספר המבקרים הייחודיים, הוא הופך את כתובת ה-IP ופרטי הדפדפן של כל בקשה לקוד חד-כיווני באמצעות מפתח אקראי שנוצר לאותה ריצה ונמחק בסופה; לא הכתובות ולא הקודים נשמרים. סיכומים אלה אינם מוצגים באתר. אנו מסתמכים על האינטרס הלגיטימי שלנו לדעת באיזו מידה נעשה שימוש באתר (סעיף 6(1)(f) ל-GDPR).</p>
+<p>הבחירה שלכם בבאנר העוגיות נשמרת באחסון המקומי של דפדפן זה (לא בעוגייה) למשך 24 חודשים, כדי שלא תישאלו שוב; היא נשארת במכשיר שלכם. בחירה אחת חלה על כל דפי האתר, בכל השפות: המחשבון, המדריך ודפים אלה. הדף גם שומר כמה פרטים תפעוליים בדפדפן שלכם, במכשיר שלכם: השפות שמצא עבור תפריט השפות שלו, ואם השבתם להצעת השפה שלו "לא, תודה", את התשובה הזאת, למשך הפעלת הדפדפן, או למשך 18 חודשים אם אישרתם ניתוח נתונים. בהודעה של גרסה קודמת, "הסתרת הודעה זו" שומרת את מועד הלחיצה בדפדפן שלכם למשך שעה אחת.</p>
+<p>קישור לשיתוף נושא את הקלטים של התוכנית בכתובת שלו: כאשר אתם פותחים אותו, קלטים אלה נשלחים למארח הדף כחלק מהכתובת, ועשויים להופיע ביומני הבקשות שלו ובהיסטוריית הדפדפן שלכם. כל מי שיש בידיו קישור לשיתוף יכול לקרוא את הקלטים שבו, ולכן אין לכלול מזהים בתוכניות שאתם משתפים. האתר מתוכנן כך ש-Google Analytics לא יקבל לא את הקישור ולא את התוכנית שהוא נושא; בהסכמתכם הוא סופר רק את הערכים שאתם מזינים בעצמכם (ראו להלן).</p>
+<p>כאשר עוזר מציג את המחשבון בתוך הצ׳אט, הדף נטען מ-<a href="https://samplesize.org/scope/">https://samplesize.org/scope/</a> לתוך חלון הצ׳אט שלכם. הוא מתוכנן לדווח על מערך המחקר הנוכחי, על הקלטים ששיניתם ועל התוצאה העיקרית לחלון הצ׳אט בלבד, כדי שהעוזר שלכם יוכל לעקוב אחר מה שאתם עושים, ושלא לפעול לפי הודעות מהצ׳אט. בתוך הצ׳אט הדף אינו מציג באנר עוגיות ואינו טוען ניתוח נתונים.</p>
+<h2 id="site-analytics">Google Analytics באתר</h2>
+<p>האתר מתוכנן לטעון את התג של Google (מ-googletagmanager.com) רק לאחר שתבחרו "אישור ניתוח נתונים" בבאנר העוגיות או ב"הגדרות עוגיות". אם תסרבו, או אם הדפדפן שלכם שולח את אות Global Privacy Control ולא בחרתם אחרת, האתר אינו טוען את Google Analytics ואינו מציב את העוגיות שלו.</p>
+<p>מה הוא מתעד: הדפים שבהם אתם צופים (הכתובת שלהם ללא החלק שאחרי "?" או "#", כך שהקלטים של קישור לשיתוף אינם נכללים), השפה של כל דף והאם מדובר במחשבון או במדריך, מתי ולמשך כמה זמן, האתר שהפנה אתכם או תווית הקמפיין של הקישור שבו השתמשתם (לדוגמה ביקור דרך samplesize.ai), המדינה והשפה שלכם, סוג המכשיר, הדפדפן ומערכת ההפעלה, ובאילו תכונות, אפשרויות של מערך המחקר ותצורות מוכנות נעשה שימוש, וכן המספרים והבחירות שאתם מזינים (בפרמטרי הקלט, בהרכב המחלקות, בחוגות הרווחים, בתפריטי השיטות ובחלק של המדגם המוגבל) יחד עם הערכים שהם החליפו, והשמות שאתם נותנים לשורות הטבלה, כשהם מקוצרים ולאחר הסרת כתובות דואר אלקטרוני וכתובות אינטרנט, תאריכים ומספרים ארוכים. בדף שמשיב לכתובת שאינה קיימת ("הדף לא נמצא"), הוא מתעד גם את הכתובת שהתבקשה (הנתיב שלה בלבד, ללא החלק שאחרי "?" או "#", מקוצר ל-100 תווים, כשכל כתובת דואר אלקטרוני או מספר ארוך שבה מוחלפים), והאם המבקר הגיע מדף של אתר זה, מאתר אחר (שרק הכתובת שלו מתועדת) או מאף אחד מהם.</p>
+<p>מה שמוזן: כל מספר, אפשרות ומתג שמשנים בפרמטרי הקלט (כולל טבלאות המחלקות, התוויות, הדרגות, התחומים והשכבות), בחוגות של רווח אי-הוודאות, בתפריטים של סעיף השיטות ושל סעיף המדגם המוגבל (התקציב, הספירות הזמינות ומחווני הפשרה), יחד עם הערך שהוחלף וערך ברירת המחדל; וכן השמות שניתנים לשורות של טבלאות המחלקות, התוויות, הדרגות, התחומים והשכבות. שדות אלה מיועדים לכותרות של מחלקות, תוויות, דרגות ושכבות, ולא למידע על מטופלים מסוימים, והשמות מסוננים לפני שליחתם: האתר מתוכנן להחליף כל דבר שנראה כמו כתובת דואר אלקטרוני, כתובת אינטרנט, תאריך, מספר טלפון או רצף של ארבע ספרות או יותר, ולקצר שם ל-100 תווים. שדות הטקסט החופשי של סעיף השיטות (תיאור המערכת, תקן הייחוס והצהרת היתכנות מותאמת אישית) אינם נכללים. תנאי Google אינם מאפשרים לנו לשלוח ל-Google מידע המזהה אדם, ולכן נבקש לא להקליד מידע כזה במחשבון. אנו משתמשים בערכים אלה כדי ללמוד למה המחשבון משמש (באילו מערכים, הנחות ושורות טבלה משתמשים בתכנון), כדי שנוכל לשפר את ערכי ברירת המחדל, התצורות המוכנות והתכונות שלו, ולעולם לא כדי לזהות מישהו.</p>
+<p>אופן הפעולה: Google Analytics מגדיר שתי עוגיות, <code>_ga</code> וכן <code>_ga_&lt;id&gt;</code>, שמבחינות בין הביקורים מהדפדפן שלכם לבין ביקורים אחרים. האתר קובע את משך חייהן ל-24 חודשים לכל היותר; הדפדפן שלכם עשוי למחוק אותן מוקדם יותר. Google Analytics משתמש בכתובת ה-IP שלכם כדי להעריך את המדינה שלכם; Google מציינת שהיא אינה מתעדת או שומרת את כתובות ה-IP של משתמשים באיחוד האירופי.</p>
+<p>ההגדרות שלנו: השבתנו את תכונות הפרסום, את Google signals, את התאמת המודעות האישית ואת שיתוף הנתונים שלנו עם Google עבור המוצרים שלה, והגדרנו את Google Analytics לשמור נתונים ברמת האירוע למשך 14 חודשים; לאחר מכן נותרים רק דוחות מצרפיים.</p>
+<p>בסיס משפטי: הסכמתכם (סעיף 6(1)(a) של התקנה הכללית להגנה על מידע (GDPR) והכללים בדבר עוגיות של הדירקטיבה בדבר פרטיות ותקשורת אלקטרונית (ePrivacy) ושל תקנות PECR של בריטניה). באפשרותכם לבטל אותה בכל עת, באותה קלות שבה נתתם אותה; הדבר אינו משפיע על המדידה שבוצעה קודם לכן.</p>
+<p>Google מעבדת נתונים אלה עבורנו כמעבד המידע שלנו, בהתאם לתנאי עיבוד הנתונים שלה. כיצד Google משתמשת במידע מהאתרים והאפליקציות המשתמשים בשירותיה: <a href="https://policies.google.com/technologies/partner-sites">האופן שבו Google משתמשת בנתונים כשאתם משתמשים באתרים או באפליקציות של השותפים שלנו</a>.</p>
+<p>באנר העוגיות וההגדרות שלו מוצגים בשפת הדף הנקרא, והם מסכמים מדיניות זו. מדיניות זו כתובה באנגלית; במקום שבו תרגום והטקסט באנגלית שונים זה מזה, הטקסט באנגלית הוא שחל.</p>
+<p>הבחירה שלכם: ניתן לשנות אותה בכל עת באמצעות "הגדרות עוגיות" בתחתית כל דף. Google מציעה גם תוסף דפדפן שחוסם את Google Analytics בכל אתר: <a href="https://tools.google.com/dlpage/gaoptout">https://tools.google.com/dlpage/gaoptout</a>.</p>
+<h2>מה שרת ה-MCP מקבל</h2>
+<p>כאשר העוזר שלכם קורא לכלי של SCOPE, השרת מקבל את הארגומנטים של הכלי. אלה ערכי תכנון למחקר, למשל רגישות צפויה, שוליים, תמהיל מחלקות, תקציב, או קישור לשיתוף המקודד ערכים כאלה. הם עשויים לכלול גם טקסט חופשי שתבחרו לספק, כגון שם מחלקה או שם מערכת.</p>
+<p>החיבור שלכם מעביר גם את המטא-נתונים הרגילים של הבקשה לשרת ולספק האירוח המפעיל אותו: כתובת ה-IP שממנה מגיעה הבקשה (לעיתים קרובות של ספק העוזר שלכם, ולא שלכם), השעה, הכתובת המבוקשת, סטטוס התגובה וגודלה, וכותרות טכניות כגון סוכן המשתמש (user agent).</p>
+<h2>כיצד שרת ה-MCP משתמש במידע זה</h2>
+<ul>
+<li><strong>כדי לחשב את התשובה.</strong> השרת פותח את מחשבון SCOPE בדפדפן שבשרת, מחיל את הערכים, קורא את התוצאה ומחזיר אותה לעוזר שלכם.</li>
+<li><strong>כדי להשלים חישובים ארוכים.</strong> כאשר רווח תכנון נמשך יותר מקריאה אחת, השרת ממשיך להריץ את החישוב עד 3 דקות. הוא שומר תוצאות מוכנות בזיכרון עד 10 דקות, כך שאותה קריאה, כשהיא מתבצעת שוב, מקבלת את התוצאה המוכנה. הוא מתוכנן לשמור זיכרון זה מחוץ לדיסק; הפעלה מחדש של השרת מוחקת אותו.</li>
+<li><strong>כדי להפעיל את השירות ולהגן עליו.</strong> היומנים של השרת עצמו מתוכננים לתעד שמות כלים, זמנים, גדלים וקודי שגיאה, ולא ארגומנטים של כלים. ספק האירוח מתעד מטא-נתונים של בקשות כדי להפעיל ולאבטח את הפלטפורמה שלו.</li>
+<li><strong>כדי ללמוד כיצד משתמשים ב-SCOPE.</strong> עבור כל קריאה השרת שולח ל-Google Analytics את שם הכלי, הכתובת שבה נעשה שימוש (הכללית או זו של ChatGPT), סוג הלקוח (למשל "claude" או "chatgpt", לפי סוכן המשתמש, שאינו נשלח בעצמו), החבילה שממנה הגיע החיבור כאשר תוסף או הרחבה של SCOPE מציינים אותה (למשל "claude-plugin"), אם הקריאה הצליחה וכמה זמן נמשכה, גרסת המחשבון, ושפת דף המחשבון שהתשובה מקשרת אליו והשפה שהעוזר שלכם ביקש (כל אחת כקוד שפה, כגון "es"). עבור קריאה המחשבת תוכנית הוא שולח גם את אפשרויות מערך המחקר של התוכנית ואת המזהה של התצורה המוכנה (למשל "autonomous" או "validation"), ואת סטטוס התוכנית; לעולם לא את המספרים או הטקסט שלה. סטטיסטיקות אלה מסומנות כמגיעות משרת ה-MCP, כך שהן נספרות בנפרד מביקורים באתר. כדי להשתמש בשרת בלעדיהן, יש להוסיף אותו עם הכתובת <a href="https://samplesize.org/scope/mcp?analytics=off">https://samplesize.org/scope/mcp?analytics=off</a> (עבור ChatGPT, <a href="https://samplesize.org/scope/mcp/chatgpt?analytics=off">https://samplesize.org/scope/mcp/chatgpt?analytics=off</a>); גם חיבור השולח את הכותרת <code>X-Scope-Analytics: off</code>, <code>Sec-GPC: 1</code> או <code>DNT: 1</code> אינו נספר.</li>
+</ul>
+<p>סטטיסטיקות שימוש אלה מתוכננות להשמיט טקסט חופשי (שמות של מחלקות, תוויות או שכבות, שמות מערכות, יחידות), קישורים לשיתוף, את כתובת ה-IP שלכם, את סוכן המשתמש וכל דבר אחר המזהה אתכם או את השיחה שלכם: כל קריאה מתועדת תחת מספר אקראי חדש, כך שהסטטיסטיקות אינן מקשרות בין קריאות זו לזו או לאדם. הגדרנו את Google Analytics לשמור אותן במשך 14 חודשים כנתונים ברמת האירוע; לאחר מכן נותרים רק דוחות מצרפיים. אנו מסתמכים על האינטרס הלגיטימי שלנו בשיפור כלי חינמי; ככל שהסטטיסטיקות עשויות להתייחס לאדם, ניתן להתנגד לכך באמצעות פנייה אלינו. Google מעבדת אותן עבורנו כמעבד המידע שלנו, כמתואר לעיל. איננו מוכרים או משכירים את הערכים שאתם שולחים, ואיננו משתמשים בהם לבניית פרופילים, לאימון מודלים או לפרסום.</p>
+<h2>מי עוד מעבד נתונים</h2>
+<ul>
+<li>ספק עוזר הבינה המלאכותית שלכם (למשל Anthropic, OpenAI, Google או xAI) מעבד את השיחה שלכם, כולל מה שאתם מבקשים ממנו לשלוח ל-SCOPE ומה ש-SCOPE מחזיר, בהתאם למדיניות הפרטיות של אותו ספק.</li>
+<li>ספק האירוח שלנו מעבד מטא-נתונים של בקשות, כמתואר לעיל, בהתאם לתנאים שלו.</li>
+<li>Google, כמעבד המידע שלנו עבור Google Analytics, מעבדת את נתוני הניתוח של האתר ואת סטטיסטיקות השימוש של שרת ה-MCP, כמתואר לעיל.</li>
+</ul>
+<h2>העברות אל מחוץ לאירופה</h2>
+<p>ספק האירוח שלנו ו-Google עשויים לעבד נתונים אלה בארצות הברית ובמדינות אחרות. Google LLC רשומה כמשתתפת במסגרת פרטיות הנתונים בין האיחוד האירופי לארה״ב (EU-US Data Privacy Framework), בהרחבה הבריטית שלה ובמסגרת פרטיות הנתונים בין שווייץ לארה״ב (<a href="https://www.dataprivacyframework.gov">https://www.dataprivacyframework.gov</a>), ותנאי עיבוד הנתונים של Google מתארים את אמצעי ההגנה שהיא מחילה על העברות כאלה. אם הדבר ישתנה, נעדכן סעיף זה.</p>
+<h2>שמירת נתונים</h2>
+<ul>
+<li>ארגומנטים ותוצאות של כלים: על פי התכנון, בזיכרון בלבד, למשך הקריאה, ועוד עד 10 דקות לתוצאה השמורה במטמון.</li>
+<li>ספירות הביקורים המופקות מיומני הבקשות: סיכומים יומיים בלבד, שאינם מתארים אף אדם, כל עוד הם מועילים.</li>
+<li>היומנים של השרת עצמו (שמות כלים, זמנים, גדלים, קודי שגיאה): 30 ימים, תקופת השמירה המוגדרת כברירת מחדל בשירות התיעוד שבו הוא משתמש. ספק האירוח שומר את יומני הבקשות שלו בהתאם לכללי השמירה שלו; העותק של יומני הבקשות של האתר שאנו יכולים לקרוא ולבדוק: עד 30 ימים.</li>
+<li>Google Analytics: נתונים ברמת האירוע למשך 14 חודשים (ההגדרה שלנו); דוחות מצרפיים כל עוד נכס הניתוח (analytics property) קיים.</li>
+<li>בחירת העוגיות שלכם: בדפדפן שלכם, למשך 24 חודשים. פרטי העבודה של הדף: למשך הפעלת הדפדפן, ותשובת "לא, תודה" להצעת השפה למשך 18 חודשים, אם אישרתם ניתוח נתונים.</li>
+</ul>
+<h2>הזכויות והבחירות שלכם</h2>
+<ul>
+<li>לפי התקנה הכללית להגנה על מידע (GDPR) של האיחוד האירופי ושל בריטניה (UK GDPR) וחוק הגנת המידע השוויצרי, באפשרותכם לבקש מאיתנו למסור לכם, לתקן או למחוק מידע אישי עליכם, להגביל את השימוש בו או להתנגד לו, ולקבל אותו בפורמט נייד. באפשרותכם לבטל את הסכמתכם לניתוח נתונים בכל עת; הדבר אינו משפיע על מה שנעשה קודם לכן. באפשרותכם גם להגיש תלונה לרשות להגנת מידע (באיחוד האירופי, הרשות של מדינתכם; בבריטניה, ה-ICO; בשווייץ, ה-FDPIC).</li>
+<li>מאחר שאיננו מנהלים חשבונות ואיננו שומרים תוכניות, בדרך כלל איננו יכולים לדעת אילו נתונים שייכים לכם. אם תשלחו לנו את הערך של העוגייה <code>_ga</code> שלכם, נשתמש בכלי המחיקה של Google Analytics עבור הנתונים המקושרים אליה. אם לדעתכם רשומה ביומן מתייחסת אליכם, פנו אלינו ונבדוק זאת. לבקשה שתעדיפו לא להגיש בפומבי, פתחו פנייה (issue) ללא פרטים אישיים וציינו כיצד תרצו שניצור איתכם קשר: באפשרותכם לציין אמצעי קשר לבחירתכם שאינו חייב לחשוף מי אתם, ונשיב באמצעותו.</li>
+<li>מסירת נתונים אלה אינה נדרשת לשימוש ב-SCOPE, ולא מתקבלת לגביכם כל החלטה באמצעים אוטומטיים.</li>
+<li>שימוש ב-SCOPE ללא ניתוח נתוני שימוש: יש לסרב בבאנר העוגיות, או לשמור את הדף ולהשתמש בו במצב לא מקוון (עותק שמור מתוכנן כך שלא יטען את כלי ניתוח נתוני השימוש).</li>
+<li>שימוש ב-SCOPE ללא העוזר: יש לפתוח את המחשבון בדפדפן. ניתן להסיר את המחבר, התוסף או ההרחבה של SCOPE מהעוזר בכל עת.</li>
+</ul>
+<h2>ילדים</h2>
+<p>SCOPE הוא כלי מקצועי לתכנון מחקרים. הוא אינו מיועד לילדים, ואיננו מקבלים ביודעין מידע מילדים.</p>
+<h2>שינויים</h2>
+<p>כל שינוי במדיניות זו יפורסם בדף זה, והתאריך בראש הדף יעודכן. כאשר שינוי משפיע על מה ששאלת העוגיות שואלת, האתר ישאל שוב.</p>
+<h2>יצירת קשר</h2>
+<p>שאלות על מדיניות זו ותמיכה: <a href="https://github.com/victorbrodsky/scope/issues">https://github.com/victorbrodsky/scope/issues</a>.</p>
+<footer><p class="back"><a class="back-link" href="./" data-file-href="index.html">→ מחשבון ⁦S.C.O.P.E.⁩</a></p><span translate="no">SCOPE: <a href="https://samplesize.org/scope/" data-scope-site-address>https://samplesize.org/scope/</a>.</span> <span>דף זה מפורסם לפי רישיון CC BY-SA 4.0.</span></footer>
+</main>
+<script>if(location.protocol==='file:')document.querySelectorAll('a[data-file-href]').forEach(function(a){a.setAttribute('href',a.getAttribute('data-file-href'));});</script>
+</body>
+</html>

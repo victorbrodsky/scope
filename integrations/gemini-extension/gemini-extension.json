@@ -1,11 +1,14 @@
 {
   "name": "scope-sample-size",
-  "version": "93.39.0",
+  "version": "93.40.0",
   "description": "Plan the sample size of pathology AI studies with the SCOPE calculator through its remote MCP server: Study design, inputs, Results with their intervals, the methods paragraph, the Limited-sample scenario, formulas, references and share links.",
   "mcpServers": {
     "scope": {
       "httpUrl": "https://samplesize.org/scope/mcp",
-      "timeout": 600000
+      "timeout": 600000,
+      "headers": {
+        "X-Scope-Channel": "gemini-extension"
+      }
     }
   },
   "contextFileName": "GEMINI.md"

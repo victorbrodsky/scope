@@ -1,0 +1,11 @@
+{
+ "v9332_binned_nested_sim.js": {
+  "scope_version": "93.400",
+  "build_file": "pathology-ai-sample-size-calculator.html",
+  "build_sha256": "739d7ee6d6add1f2f67e06181d65876869eaae9d1d2d13f4e584b0bf4080b2e0",
+  "run_utc": "2026-12-21T21:33:03.963Z",
+  "node": "v24.20.0",
+  "studies_per_value": 200,
+  "plans": 4
+ }
+}

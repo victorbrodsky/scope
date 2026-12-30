@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="zh-Hans-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SCOPE隐私政策</title>
+<meta name="description" content="SCOPE MCP服务器及其助手集成的SCOPE隐私政策。">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15.5' fill='%236B1E2A'/%3E%3Cellipse cx='14.5' cy='15.5' rx='9.2' ry='8.4' fill='%23F5E0E5' transform='rotate(-12 14.5 15.5)'/%3E%3Cellipse cx='12.5' cy='14' rx='4.5' ry='3.9' fill='%234A1820' transform='rotate(-12 12.5 14)'/%3E%3Ccircle cx='11.5' cy='13.2' r='1.3' fill='%23D9A77A'/%3E%3C/svg%3E">
+<style>
+:root { --bg: #ffffff; --fg: #1d1d1f; --muted: #5a5a60; --accent: #6b1e2a; --rule: #e3dcdc; --code: #f5eeee; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #171516; --fg: #ece8e8; --muted: #b3aaab; --accent: #e0b088; --rule: #3a3234; --code: #2a2425; } }
+:root[data-theme="dark"] { --bg: #171516; --fg: #ece8e8; --muted: #b3aaab; --accent: #e0b088; --rule: #3a3234; --code: #2a2425; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 4px; color: var(--accent); }
+h2 { font-size: 1.2rem; margin: 2rem 0 0.5rem; padding-top: 1rem; border-top: 1px solid var(--rule); }
+p, li { overflow-wrap: anywhere; }
+.updated { color: var(--muted); margin-top: 0; }
+a { color: var(--accent); }
+code { background: var(--code); padding: 0 4px; border-radius: 4px; font-size: 0.92em; }
+ul, ol { padding-inline-start: 1.4rem; }
+li { margin: 0.3rem 0; }
+footer { margin-top: 3rem; color: var(--muted); font-size: 0.9rem; }
+.back { margin: 0 0 1.25rem; font-size: 0.95rem; }
+.back-link { color: var(--accent); font-weight: 600; text-decoration: none; }
+.back-link:hover, .back-link:focus-visible { text-decoration: underline; text-underline-offset: 2px; }
+footer .back { margin: 0 0 0.6rem; }
+.translation-note { color: var(--muted); font-style: italic; }
+</style>
+<style id="scope-i18n-layout">/*! scope-fix:rtl (#790): right-to-left layout (dir="rtl") and the font stacks of Hebrew, Arabic, Hindi, Korean and Chinese; no rule applies to an English page */
+
+:root:lang(he) {
+  --serif: 'Cormorant Garamond', 'Noto Serif Hebrew', 'David', 'Frank Ruehl CLM', 'New Peninim MT', 'Times New Roman', serif;
+  --sans: 'Manrope', 'Noto Sans Hebrew', 'Arial Hebrew', 'Segoe UI', 'Rubik', Arial, sans-serif;
+  --mono: 'JetBrains Mono', 'Noto Sans Hebrew', 'Arial Hebrew', 'Segoe UI', Arial, monospace;
+}
+:lang(he) { font-synthesis: weight; }   /* as :lang(ja), :lang(zh), :lang(ko) already: no synthesized slant (Hebrew has no italic) */
+:root:lang(ar) {
+  --serif: 'Cormorant Garamond', 'Noto Naskh Arabic', 'Geeza Pro', 'Traditional Arabic', 'Times New Roman', serif;
+  --sans: 'Manrope', 'Noto Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif;
+  --mono: 'JetBrains Mono', 'Noto Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, monospace;
+}
+:lang(ar) { font-synthesis: weight; }   /* as :lang(he): no synthesized slant (Arabic has no italic) */
+:root:lang(hi) {
+  --serif: 'Cormorant Garamond', 'Noto Serif Devanagari', 'Kohinoor Devanagari', 'Devanagari MT', 'Nirmala UI', 'Mangal', serif;
+  --sans: 'Manrope', 'Noto Sans Devanagari', 'Kohinoor Devanagari', 'Devanagari Sangam MN', 'Nirmala UI', 'Mangal', sans-serif;
+  --mono: 'JetBrains Mono', 'Noto Sans Devanagari', 'Kohinoor Devanagari', 'Nirmala UI', 'Mangal', monospace;
+}
+:lang(hi) { font-synthesis: weight; }   /* as :lang(he): no synthesized slant (Devanagari has no italic) */
+:root:lang(ko) {
+  --serif: 'Cormorant Garamond', 'AppleMyungjo', 'Nanum Myeongjo', 'Noto Serif KR', 'Noto Serif CJK KR', 'Batang', serif;
+  --sans: 'Manrope', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', 'Nanum Gothic', sans-serif;
+  --mono: 'JetBrains Mono', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', monospace;
+}
+:root:lang(ko) body, :root:lang(ko) body * { word-break: keep-all !important; overflow-wrap: break-word; }
+:root:lang(zh) {
+  --serif: 'Cormorant Garamond', 'Songti SC', 'STSong', 'Noto Serif SC', 'Source Han Serif SC', 'Noto Serif CJK SC', 'SimSun', serif;
+  --sans: 'Manrope', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', 'Source Han Sans SC', 'Noto Sans CJK SC', sans-serif;
+  --mono: 'JetBrains Mono', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', 'Noto Sans CJK SC', monospace;
+}
+:root:lang(zh-Hant) {   /* a later page in Traditional characters (yue: zh-Hant-HK) takes the Traditional fonts */
+  --serif: 'Cormorant Garamond', 'Songti TC', 'Noto Serif TC', 'Noto Serif CJK TC', 'PMingLiU', serif;
+  --sans: 'Manrope', 'PingFang HK', 'PingFang TC', 'Microsoft JhengHei', 'Noto Sans TC', 'Noto Sans CJK TC', sans-serif;
+  --mono: 'JetBrains Mono', 'PingFang HK', 'PingFang TC', 'Microsoft JhengHei', 'Noto Sans TC', monospace;
+}
+
+:root:is(:lang(he), :lang(ar), :lang(fa), :lang(hi)) body *:not(.scope-block):not(.scope-block *):not(.sticky-shy-brand) { letter-spacing: normal !important; }
+:root:is(:lang(he), :lang(ar), :lang(fa)) em:not(#refsBody *):not(.gloss-ref *):not(.scope-block *) { font-style: normal; font-weight: 600; }
+:root:is(:lang(he), :lang(ar), :lang(fa)) :is(h1, h2, h3, cite, .scope-subtitle-line, .scope-ci-inline-label):not(#refsBody *):not(.gloss-ref *) { font-style: normal; }
+</style>
+</head>
+<body>
+<main>
+<nav class="back" aria-label="SCOPE"><a class="back-link" href="./" data-file-href="index.html">← S.C.O.P.E.计算器</a></nav>
+<h1>SCOPE隐私政策</h1>
+<!-- scope-site-analytics tag=ga4 events=inputs audience=everyone mcp=calls fonts=local -->
+<!-- scope-site-404-analytics -->
+<p class="updated">最后更新：2026年12月20日</p>
+<p class="translation-note">本页面是<a href="../privacy.html">英文版本</a>的译文。如两者存在差异，以英文版本为准。</p>
+<p>本政策适用于SCOPE网站<a href="https://samplesize.org/scope/">https://samplesize.org/scope/</a>（包括计算器及其用户手册的英文版和网站提供的其他语言版本，例如<a href="https://samplesize.org/scope/es/">https://samplesize.org/scope/es/</a>，其版本说明，以及保存在<a href="https://samplesize.org/legacy/scope/">https://samplesize.org/legacy/scope/</a>的早期版本），以及SCOPE MCP服务器<a href="https://samplesize.org/scope/mcp">https://samplesize.org/scope/mcp</a>（该服务器让AI助手能够使用SCOPE样本量计算器），同时也适用于与之连接的SCOPE插件、扩展程序和技能。</p>
+<h2>概要</h2>
+<ul>
+<li>本网站没有账户，也无需登录。我们不会询问您的身份。</li>
+<li>计算器在您的浏览器中运行，其设计是不会自行发送您输入的内容。经您许可，网站的分析会包括您输入的内容：数值和选项，以及您为表格各行所起的名称（这些名称用于类别、标签和层的标题，而非用于填写患者信息）；这些内容在发送前会经过过滤，删除电子邮件地址、网址、日期、电话号码以及连续4位及以上的数字（参见“网站上的Google Analytics”）。请不要在计算器中输入个人信息。分享链接仅在您选择打开或发送时才会携带方案（参见“网站”）。</li>
+<li>经您许可，网站使用Google Analytics统计访问量，并了解哪些页面、功能、研究设计和输入值被使用，以便我们知道需要改进什么。未经您许可，网站的设计是不加载Google Analytics，也不设置其Cookie。您可以随时通过每个页面底部的“Cookie设置”更改您的选择。</li>
+<li>我们还会根据托管服务提供商的请求日志统计访问量，不使用Cookie，且仅保留每日总数；这些统计数据不会在网站上显示（参见“网站”）。</li>
+<li>MCP服务器接收您的助手在工具调用中发送的规划值，计算出结果并将其返回。其设计是仅在内存中保存这些值，用于该次调用和短时缓存（参见“保留期限”），而不保存在数据库、文件或其日志中。</li>
+<li>MCP服务器通过Google Analytics向我们发送使用统计信息：调用了哪些工具、耗时多长、是否成功、调用使用了哪些研究设计选项和预设方案，以及结果中的链接以何种语言打开。其设计是不包含您规划值中的数字和文本、您的IP地址以及任何可识别您身份的信息。</li>
+<li>SCOPE只需要规划值。请勿输入患者数据、姓名、病历号或其他标识信息。</li>
+</ul>
+<h2>责任方</h2>
+<p>SCOPE是由Victor Brodsky, MD发起的免费开源项目，由他决定本政策所述数据的使用方式（即欧盟和英国《通用数据保护条例》（GDPR）中所称的“控制者”）。联系方式：<a href="https://github.com/victorbrodsky/scope/issues">https://github.com/victorbrodsky/scope/issues</a>。</p>
+<h2>网站</h2>
+<p>位于<a href="https://samplesize.org/scope/">https://samplesize.org/scope/</a>的计算器是一个静态网页。其计算在您的浏览器中运行，其设计是不会自行提交输入内容。其字体是页面的一部分，因此不会向其他服务器请求字体。联网时，它可能会加载自身的手册、版本说明和导览文件。旧版存档中保存的早期版本仍从Google Fonts加载字体（Google因此会收到您的IP地址和浏览器信息），因为这些版本完全按照发布时的原样保存。位于<a href="https://samplesize.org/scope/">https://samplesize.org/scope/</a>的页面及其镜像还会读取<a href="https://samplesize.org/scope/version.json">https://samplesize.org/scope/version.json</a>，这是一个标明当前版本的小文件（同一网站也可通过其托管服务提供商自己的地址访问，并在该处读取此文件）。在其他任何位置打开的页面副本（已保存的文件、其他网站）会先询问是否检查新版本，仅在您同意时才读取该文件；旧版存档中保存的早期版本不会读取该文件。该请求的设计是不携带任何输入内容和Cookie。</p>
+<p>我们的托管服务提供商会收到每个请求的常规信息（IP地址、时间、所请求的地址、来源页面和浏览器），用于提供和保护本网站。我们可能会查看这些请求日志，包括对不存在的地址的请求，以查找失效链接，并保护网站免受自动化探测；我们可读取的副本最多保留30天。进行此项查看的法律依据是我们维护网站正常运行和安全的合法利益（GDPR第6(1)(f)条）。</p>
+<p>我们还会根据这些请求日志统计访问量，不使用Cookie，也不在您的浏览器中存储任何内容，无论访问者作出何种Cookie选择，均适用于所有访问者：由我们运行的一个脚本读取日志，且仅保留每日总数（按页面和语言统计的页面浏览量、独立访问者数量的估计值，以及来自搜索引擎、其他自动化客户端和AI助手的请求所占比例）。为估计独立访问者数量，该脚本使用一个为该次运行生成、并在运行结束时丢弃的随机密钥，将每个请求的IP地址和浏览器信息转换为单向编码；地址和编码均不保留。这些总数不会在网站上显示。其法律依据是我们了解网站使用程度的合法利益（GDPR第6(1)(f)条）。</p>
+<p>您在Cookie横幅中的选择保存在此浏览器的本地存储中（而非Cookie），保留24个月，这样就不会再次询问您；该选择保留在您的设备上。同一选择适用于本网站所有语言的每个页面：计算器、手册以及这些页面。页面还会在您的浏览器中（即您的设备上）保存少量运行所需的信息：为其语言菜单找到的语言，以及如果您对其语言建议回答“不用了，谢谢”，则保存该回答，保留至浏览器会话结束，如果您已允许分析，则保留18个月。在早期版本的提示中，“隐藏此提示”会在您的浏览器中保存其操作时间，保留1小时。</p>
+<p>分享链接在其地址中携带方案的输入内容：当您打开该链接时，这些输入内容会作为地址的一部分发送到页面所在的主机，并可能出现在其请求日志和您的浏览器历史记录中。任何拥有分享链接的人都可以读取其中的输入内容，因此请勿在您分享的方案中包含标识信息。网站的设计是Google Analytics既不会收到该链接，也不会收到其携带的方案；经您许可，它仅统计您自己输入的值（见下文）。</p>
+<p>当助手在聊天中显示计算器时，页面会从<a href="https://samplesize.org/scope/">https://samplesize.org/scope/</a>加载到您的聊天窗口中。其设计是仅向聊天窗口报告当前设计、您更改的输入内容和主要结果，以便您的助手能够跟进您的操作，且不会响应来自聊天的消息。在聊天中，页面不显示Cookie横幅，也不加载分析。</p>
+<h2 id="site-analytics">网站上的Google Analytics</h2>
+<p>网站的设计是仅在您于Cookie横幅或“Cookie设置”中选择“允许分析”后，才加载Google的代码（来自googletagmanager.com）。如果您拒绝，或者您的浏览器发送了全球隐私控制（Global Privacy Control）信号且您未作其他选择，网站不会加载Google Analytics，也不会设置其Cookie。</p>
+<p>其记录的内容：您浏览的页面（其地址不含“?”或“#”之后的部分，以便排除分享链接中的输入内容）、每个页面的语言及其是计算器还是手册、访问的时间和时长、链接到本网站的来源网站或您所点击链接的推广活动标签（例如通过samplesize.ai的访问）、您所在的国家和使用的语言、设备类型、浏览器和操作系统、使用了哪些功能、研究设计选项和预设方案，以及您输入的数值和选项（包括输入参数、类别构成、区间调节项、方法菜单和样本有限情景部分中的内容）及其所替换的值，以及您为表格各行所起的名称（经过截短，并删除电子邮件地址、网址、日期和长数字）。在响应不存在地址的页面（“页面未找到”）上，它还会记录所请求的地址（仅记录其路径，不含“?”或“#”之后的部分，截短至100个字符，其中的电子邮件地址或长数字会被替换），以及访问者是来自本网站的页面、来自其他网站（仅记录该网站的地址），还是两者都不是。</p>
+<p>您输入的内容：您在输入参数（包括类别、标签、等级、分段和层的表格）、不确定性区间调节项、方法部分的菜单以及样本有限情景部分（预算、“可用数量”和权衡滑块）中更改的每个数字、选项和开关，连同其替换的值及其默认值；以及您为类别、标签、等级、分段和层表格各行所取的名称。这些字段用于填写类别、标签、等级和层的名称，而不是用于填写个体患者的信息，且名称在发送前会经过过滤：本网站的设计旨在替换任何看起来像电子邮件地址、网址、日期、电话号码或4位及以上连续数字的内容，并将名称截短至100个字符。方法部分的自由文本字段（系统描述、参考标准和自定义可行性声明）不包括在内。Google的条款不允许我们向Google发送可识别个人身份的信息，因此请勿在计算器中输入此类信息。我们使用这些值来了解计算器的用途（人们使用哪些设计、假设和表格行进行规划），以便改进其默认值、预设方案和功能，绝不用于识别任何人。</p>
+<p>方式：Google Analytics会设置两个Cookie，即<code>_ga</code>和<code>_ga_&lt;id&gt;</code>，用于区分您的浏览器的访问。本网站将其有效期设为最长24个月；您的浏览器可能会更早删除它们。Google Analytics使用您的IP地址估计您所在的国家；Google声明，它不会记录或存储欧盟用户的IP地址。</p>
+<p>我们的设置：我们已关闭广告功能、Google信号、广告个性化以及与Google共享我们的数据以用于其自身产品，并已将Google Analytics设置为将事件级数据保留14个月；此后仅保留汇总报告。</p>
+<p>法律依据：您的同意（《通用数据保护条例》（GDPR）第6(1)(a)条，以及《电子隐私指令》和英国《隐私与电子通信条例》（PECR）中关于Cookie的规定）。您可以随时撤回同意，撤回方式与给予同意同样简便；这不影响撤回之前已进行的统计。</p>
+<p>Google作为我们的处理者，根据其数据处理条款为我们处理这些数据。关于Google如何使用来自使用其服务的网站和应用的信息，请参阅：<a href="https://policies.google.com/technologies/partner-sites">当您使用我们合作伙伴的网站或应用时，Google会如何使用数据</a>。</p>
+<p>Cookie横幅及其设置以您正在阅读的页面的语言显示，是对本政策的概括。本政策以英文撰写；如译文与英文文本不一致，以英文文本为准。</p>
+<p>您的选择：您可以随时通过每个页面底部的“Cookie设置”进行更改。Google还提供一款浏览器插件，可在所有网站上屏蔽Google Analytics：<a href="https://tools.google.com/dlpage/gaoptout">https://tools.google.com/dlpage/gaoptout</a>。</p>
+<h2>MCP服务器接收的内容</h2>
+<p>当您的助手调用SCOPE工具时，服务器会接收该工具的参数。这些参数是研究的规划值，例如预期灵敏度、界值、类别构成、预算，或编码了这些值的分享链接。它们也可以包含您选择提供的自由文本，例如类别名称或系统名称。</p>
+<p>您的连接还会向服务器及运行该服务器的托管服务商传递常规的请求元数据：请求来源的IP地址（通常是您的助手提供商的地址，而非您的地址）、时间、所请求的地址、响应状态和大小，以及用户代理等技术标头。</p>
+<h2>MCP服务器如何使用这些数据</h2>
+<ul>
+<li><strong>用于计算答案。</strong>服务器在服务器端的浏览器中打开SCOPE计算器，应用这些值，读取结果并将其返回给您的助手。</li>
+<li><strong>用于完成耗时较长的计算。</strong>当某个规划区间的计算耗时超过一次调用时，服务器会让该计算继续运行最长3分钟。服务器会将已完成的结果在内存中保留最长10分钟，以便再次发出的相同调用获得已完成的结果。其设计旨在使这些内存数据不写入磁盘；服务器重启会将其清除。</li>
+<li><strong>用于运行和保护服务。</strong>服务器自身日志的设计旨在记录工具名称、耗时、大小和错误代码，而不记录工具参数。托管服务商记录请求元数据，用于运营和保护其平台。</li>
+<li><strong>用于了解SCOPE的使用情况。</strong>对于每次调用，服务器会向Google Analytics发送：工具名称、所用地址（通用地址或ChatGPT专用地址）、客户端类型（例如"claude"或"chatgpt"，取自用户代理，用户代理本身不会被发送）、当SCOPE插件或扩展注明连接来源的软件包时的该软件包（例如"claude-plugin"）、调用是否成功及其耗时、计算器的版本，以及答案所链接的计算器页面的语言和您的助手所请求的语言（均以语言代码表示，例如"es"）。对于计算规划方案的调用，服务器还会发送该方案的“研究设计”选项和预设方案的标识符（例如"autonomous"或"validation"），以及该方案的状态；绝不发送其数字或文本。这些统计数据会被标记为来自MCP服务器，以便与网站访问分开统计。如需在不发送这些统计数据的情况下使用该服务器，请使用地址<a href="https://samplesize.org/scope/mcp?analytics=off">https://samplesize.org/scope/mcp?analytics=off</a>添加服务器（ChatGPT请使用<a href="https://samplesize.org/scope/mcp/chatgpt?analytics=off">https://samplesize.org/scope/mcp/chatgpt?analytics=off</a>）；发送标头<code>X-Scope-Analytics: off</code>、<code>Sec-GPC: 1</code>或<code>DNT: 1</code>的连接也不会被统计。</li>
+</ul>
+<p>这些使用统计数据的设计旨在排除自由文本（类别、标签或层的名称、系统名称、单位）、分享链接、您的IP地址、用户代理以及可识别您或您的对话的任何其他信息：每次调用都以一个新的随机数记录，因此统计数据不会将各次调用相互关联，也不会将其与某个人关联。我们已将Google Analytics设置为以事件级数据形式将其保留14个月；此后仅保留汇总报告。我们依据的是改进一款免费工具的正当利益；在统计数据可能涉及个人的范围内，您可以联系我们提出反对。如上所述，Google作为我们的处理者为我们处理这些数据。我们不出售或出租您发送的值，也不将其用于建立用户画像、训练模型或投放广告。</p>
+<h2>其他处理数据的主体</h2>
+<ul>
+<li>您的AI助手的提供商（例如Anthropic、OpenAI、Google或xAI）根据该提供商自身的隐私政策处理您的对话，包括您要求其发送给SCOPE的内容以及SCOPE返回的内容。</li>
+<li>如上所述，我们的托管服务商根据其自身条款处理请求元数据。</li>
+<li>如上所述，Google作为我们的Google Analytics处理者，处理本网站的分析数据和MCP服务器的使用统计数据。</li>
+</ul>
+<h2>向欧洲以外地区的传输</h2>
+<p>我们的托管服务商和Google可能在美国及其他国家处理这些数据。Google LLC被列为欧盟-美国数据隐私框架、其英国扩展及瑞士-美国数据隐私框架的参与者（<a href="https://www.dataprivacyframework.gov">https://www.dataprivacyframework.gov</a>），Google的数据处理条款描述了其对此类传输所采取的保障措施。如有变化，我们将更新本节。</p>
+<h2>保留期限</h2>
+<ul>
+<li>工具参数和结果：按设计仅保存在内存中，保存期为调用持续期间，缓存结果另外最长保留10分钟。</li>
+<li>根据请求日志得出的访问计数：仅为每日总数，不描述任何个人，在其有用期间一直保留。</li>
+<li>服务器自身的日志（工具名称、耗时、大小、错误代码）：30天，即其所用日志服务的默认保留期限。托管服务商根据其保留规则保存自己的请求日志；我们可以读取和查看的网站请求日志副本：最长30天。</li>
+<li>Google Analytics：事件级数据保留14个月（我们的设置）；汇总报告在分析媒体资源存续期间一直保留。</li>
+<li>您的Cookie选择：保存在您的浏览器中，为期24个月。页面的运行细节：在浏览器会话期间保存；如果您已允许分析，您对语言建议选择的“不用了，谢谢”保存18个月。</li>
+</ul>
+<h2>您的权利和选择</h2>
+<ul>
+<li>根据欧盟和英国的《通用数据保护条例》（GDPR）以及瑞士《联邦数据保护法》，您可以要求我们向您提供、更正或删除与您有关的个人数据，限制或反对对其的使用，以及以可携带的形式接收这些数据。您可以随时撤回对分析的同意；这不影响此前已进行的处理。您也可以向数据保护机构投诉（在欧盟，为您所在国家的机构；在英国，为信息专员办公室（ICO）；在瑞士，为联邦数据保护和信息专员（FDPIC））。</li>
+<li>由于我们不保留账户，也不保存规划方案，我们通常无法分辨哪些数据属于您。如果您将您的<code>_ga</code>Cookie的值发送给我们，我们将使用Google Analytics的删除工具删除与其关联的数据。如果您认为某条日志记录与您有关，请联系我们，我们将进行调查。对于您不希望公开提出的请求，请提交一个不含个人详细信息的问题（issue），并说明您希望我们如何联系您：您可以指定一种由您选择、无需透露您身份的联系方式，我们将通过该方式答复。</li>
+<li>使用SCOPE无需提供这些数据，也不会通过自动化方式对您作出任何决定。</li>
+<li>不使用分析功能而使用SCOPE：请在Cookie横幅中拒绝，或保存页面并离线使用（保存的副本设计为不加载分析功能）。</li>
+<li>不通过助手使用SCOPE：请在浏览器中打开计算器。您可随时从您的助手中移除SCOPE连接器、插件或扩展程序。</li>
+</ul>
+<h2>儿童</h2>
+<p>SCOPE是一款专业的研究规划工具。它不面向儿童，我们也不会在知情的情况下接收儿童的信息。</p>
+<h2>变更</h2>
+<p>我们会在本页面发布本政策的任何变更，并更新顶部的日期。当变更影响Cookie询问的内容时，本网站会再次询问。</p>
+<h2>联系方式</h2>
+<p>有关本政策的问题和支持：<a href="https://github.com/victorbrodsky/scope/issues">https://github.com/victorbrodsky/scope/issues</a>。</p>
+<footer><p class="back"><a class="back-link" href="./" data-file-href="index.html">← S.C.O.P.E.计算器</a></p><span translate="no">SCOPE: <a href="https://samplesize.org/scope/" data-scope-site-address>https://samplesize.org/scope/</a>.</span> <span>本页面以CC BY-SA 4.0许可发布。</span></footer>
+</main>
+<script>if(location.protocol==='file:')document.querySelectorAll('a[data-file-href]').forEach(function(a){a.setAttribute('href',a.getAttribute('data-file-href'));});</script>
+</body>
+</html>
