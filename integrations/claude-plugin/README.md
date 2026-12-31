@@ -3,7 +3,7 @@
 ![SCOPE icon](assets/scope-icon.png)
 
 SCOPE (S.C.O.P.E., Sample, Cadence, and Offset Parameter Estimator) is an open-source calculator that plans the sample size of
-pathology artificial-intelligence (AI) studies: training sets, validation and local verification (FDA-style non-inferiority tests
+pathology artificial-intelligence (AI) studies: training sets, validation and local verification (FDA-style tests against a performance goal
 and CAP-style confidence-interval precision, with an error-free or an imperfect reference standard), reader studies of AI
 assistance, hybrid workflows, prognostic time-to-event models, and periodic or continuous performance monitoring.
 

@@ -12,7 +12,7 @@ counted):
 | Total cohort (parts, cases or units) | What to collect in all: the headline. In a periodic check it is the size of one check. |
 | Approx. patients | Total divided by the parts per patient (and by the units per part in a plan on units). |
 | Achievable power | The power each claim reaches at the recommended cohort, with its interval and, once simulated, the assurance. |
-| Achievable δ (NI margin) or CI half-width W | The margin or half-width the recommended cohort supports. |
+| Achievable δ (margin) or CI half-width W | The margin or half-width the recommended cohort supports. |
 | Events, EPV achieved, calibration, O/E | Prognostic designs: events needed and delivered, events per candidate predictor, precision criteria. |
 | Window W, check size, run lengths | Monitoring designs. |
 | Reader-averaging factor, readers | Reader studies. |

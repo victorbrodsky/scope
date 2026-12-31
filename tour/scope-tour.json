@@ -79,7 +79,7 @@
     },
     "style": {
       "title": "Statistical style",
-      "text": "**FDA-style** asks “Can we prove it is good enough?” (a non-inferiority test). **CAP-style** asks “How precisely can we measure it?” (a confidence-interval estimate).",
+      "text": "**FDA-style** asks “Can we prove it is good enough?” (a test against a performance goal). **CAP-style** asks “How precisely can we measure it?” (a confidence-interval estimate).",
       "narration": "FDA style asks, is it good enough? CAP style asks, how precisely can we measure it?"
     },
     "outcome": {
@@ -117,7 +117,7 @@
       "narration": "Power is your study's chance of success. More power means more samples."
     },
     "margin": {
-      "title": "Non-inferiority margin",
+      "title": "Performance-goal margin",
       "text": "How much worse than the benchmark you would still accept (for an AUROC endpoint, the floor AUROC₀ below the anticipated AUROC₁). A tighter (smaller) margin makes a stronger claim and needs more samples.",
       "narration": "The margin is how much worse than the benchmark you'd accept. Tighter margins need more samples."
     },

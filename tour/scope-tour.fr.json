@@ -79,7 +79,7 @@
     },
     "style": {
       "title": "Style statistique",
-      "text": "Le **style FDA** demande « Pouvons-nous prouver qu'elle est suffisamment performante ? » (un test de non-infériorité). Le **style CAP** demande « Avec quelle précision pouvons-nous la mesurer ? » (une estimation par intervalle de confiance).",
+      "text": "Le **style FDA** demande « Pouvons-nous prouver qu'elle est suffisamment performante ? » (un test par rapport à un objectif de performance). Le **style CAP** demande « Avec quelle précision pouvons-nous la mesurer ? » (une estimation par intervalle de confiance).",
       "narration": "Le style FDA demande : est-ce assez bon ? Le style CAP : avec quelle précision peut-on le mesurer ?"
     },
     "outcome": {
@@ -117,7 +117,7 @@
       "narration": "La puissance est la chance de réussite de votre étude. Plus de puissance, plus d'échantillons."
     },
     "margin": {
-      "title": "Marge de non-infériorité",
+      "title": "Marge de l'objectif de performance",
       "text": "L'écart en dessous du comparateur que vous accepteriez encore (pour un critère AUROC, le plancher AUROC₀ sous l'AUROC₁ anticipée). Une marge plus serrée (plus petite) permet une revendication plus forte et exige plus d'échantillons.",
       "narration": "La marge, c'est l'écart sous le comparateur que vous accepteriez encore. Une marge plus serrée exige plus d'échantillons."
     },

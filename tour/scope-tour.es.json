@@ -79,7 +79,7 @@
     },
     "style": {
       "title": "Estilo estadístico",
-      "text": "El **estilo FDA** pregunta “¿Podemos demostrar que es lo bastante bueno?” (una prueba de no inferioridad). El **estilo CAP** pregunta “¿Con qué precisión podemos medirlo?” (una estimación por intervalo de confianza).",
+      "text": "El **estilo FDA** pregunta “¿Podemos demostrar que es lo bastante bueno?” (una prueba frente a un objetivo de rendimiento). El **estilo CAP** pregunta “¿Con qué precisión podemos medirlo?” (una estimación por intervalo de confianza).",
       "narration": "El estilo FDA pregunta: ¿es lo bastante bueno? El estilo CAP pregunta: ¿con qué precisión podemos medirlo?"
     },
     "outcome": {
@@ -117,7 +117,7 @@
       "narration": "La potencia es la probabilidad de éxito de su estudio. Más potencia requiere más muestras."
     },
     "margin": {
-      "title": "Margen de no inferioridad",
+      "title": "Margen del objetivo de rendimiento",
       "text": "Cuánto peor que la referencia comparativa aceptaría todavía (para un criterio de valoración AUROC, el umbral AUROC₀ por debajo del AUROC₁ previsto). Un margen más estrecho (menor) permite una afirmación más sólida y requiere más muestras.",
       "narration": "El margen es cuánto peor que la referencia aceptaría. Un margen más estrecho requiere más muestras."
     },

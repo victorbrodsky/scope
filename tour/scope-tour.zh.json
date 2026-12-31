@@ -78,7 +78,7 @@
     },
     "style": {
       "title": "统计风格",
-      "text": "**FDA风格**问的是“能否证明它足够好？”（非劣效检验）。**CAP风格**问的是“能把它测得多精确？”（置信区间估计）。",
+      "text": "**FDA风格**问的是“能否证明它足够好？”（对照性能目标的检验）。**CAP风格**问的是“能把它测得多精确？”（置信区间估计）。",
       "narration": "FDA风格问的是：它够好吗？CAP风格问的是：能测得多精确？"
     },
     "outcome": {
@@ -116,9 +116,9 @@
       "narration": "检验效能是研究成功的概率。效能越高，所需样本越多。"
     },
     "margin": {
-      "title": "非劣效界值",
+      "title": "性能目标界值",
       "text": "相对于基准，您仍可接受的最大差距（对于AUROC终点，即低于预期AUROC₁的下限值AUROC₀）。界值越严格（越小），声称越强，所需样本越多。",
-      "narration": "非劣效界值是您相对基准可接受的最大差距。界值越严，样本越多。"
+      "narration": "界值是您相对基准可接受的最大差距。界值越严，样本越多。"
     },
     "help": {
       "title": "按需查看定义",
@@ -325,11 +325,11 @@
   "audio": {
     "sources": [
       {
-        "src": "zh/scope-tour.m4a?v=a17ebeb7d7",
+        "src": "zh/scope-tour.m4a?v=398dade2b4",
         "type": "audio/mp4; codecs=\"mp4a.40.2\""
       },
       {
-        "src": "zh/scope-tour.mp3?v=d14e0bbca6",
+        "src": "zh/scope-tour.mp3?v=c847ca5d03",
         "type": "audio/mpeg"
       }
     ],
@@ -389,155 +389,155 @@
       ],
       "margin": [
         79.944,
-        86.64
+        86.094
       ],
       "help": [
-        87.16,
-        90.87
+        86.614,
+        90.324
       ],
       "stepper": [
-        91.39,
-        98.899
+        90.844,
+        98.353
       ],
       "table": [
-        99.419,
-        103.935
+        98.873,
+        103.388
       ],
       "coverage": [
-        104.455,
-        110.872
+        103.908,
+        110.325
       ],
       "uiConfig": [
-        111.392,
-        116.904
+        110.845,
+        116.357
       ],
       "stickyBar": [
-        117.424,
-        121.142
+        116.877,
+        120.596
       ],
       "perClassMin": [
-        121.662,
-        127.879
+        121.116,
+        127.333
       ],
       "totalCohort": [
-        128.399,
-        134.375
+        127.853,
+        133.829
       ],
       "opPoint": [
-        134.895,
-        139.13
+        134.349,
+        138.584
       ],
       "activeFormula": [
-        139.65,
-        144.266
+        139.104,
+        143.72
       ],
       "semantic": [
-        144.786,
-        147.517
+        144.24,
+        146.971
       ],
       "semanticValues": [
-        148.037,
-        149.525
+        147.491,
+        148.979
       ],
       "methodsFields": [
-        150.045,
-        153.351
+        149.499,
+        152.805
       ],
       "methodsOut": [
-        153.871,
-        156.53
+        153.325,
+        155.984
       ],
       "limited": [
-        157.05,
-        161.681
+        156.504,
+        161.134
       ],
       "shortfall": [
-        162.201,
-        168.255
+        161.654,
+        167.709
       ],
       "slider": [
-        168.775,
-        172.473
+        168.229,
+        171.927
       ],
       "sliderMove": [
-        172.993,
-        178.537
+        172.447,
+        177.991
       ],
       "glossary": [
-        179.057,
-        182.609
+        178.511,
+        182.063
       ],
       "glossEntry": [
-        183.129,
-        190.012
+        182.583,
+        189.466
       ],
       "patients": [
-        190.532,
-        194.732
+        189.986,
+        194.186
       ],
       "references": [
-        195.252,
-        200.969
+        194.706,
+        200.423
       ],
       "safety": [
-        201.489,
-        207.251
+        200.943,
+        206.705
       ],
       "backTop": [
-        207.771,
-        213.712
+        207.225,
+        213.166
       ],
       "unitSave": [
-        214.232,
-        221.031
+        213.686,
+        220.485
       ],
       "releaseNotes": [
-        221.551,
-        226.78
+        221.005,
+        226.234
       ],
       "annotations": [
-        227.3,
-        231.898
+        226.754,
+        231.352
       ],
       "toc": [
-        232.418,
-        234.469
+        231.872,
+        233.923
       ],
       "readability": [
-        234.989,
-        242.536
+        234.443,
+        241.989
       ],
       "liveCi": [
-        243.056,
-        246.501
+        242.509,
+        245.954
       ],
       "tocSaveLoad": [
-        247.021,
-        252.249
+        246.474,
+        251.703
       ],
       "shareLink": [
-        252.769,
-        257.508
+        252.223,
+        256.962
       ],
       "manual": [
-        258.028,
-        263.707
+        257.482,
+        263.161
       ],
       "sharePreview": [
-        264.227,
-        267.378
+        263.681,
+        266.832
       ],
       "addToAi": [
-        267.898,
-        276.652
+        267.352,
+        276.105
       ],
       "language": [
-        277.172,
-        279.334
+        276.625,
+        278.788
       ],
       "finish": [
-        279.854,
-        286.048
+        279.308,
+        285.502
       ]
     },
     "clipDir": "zh/audio-segments/small",
@@ -608,46 +608,46 @@
       "perfMetric": "1e8c13ad3d",
       "multTest": "ab2fe7e775",
       "inputs": "e146982ada",
-      "power": "888724eaac",
-      "margin": "eabdbe3a95",
-      "help": "cfc66305a9",
-      "stepper": "3b33181af1",
-      "table": "d3ab38fc99",
-      "coverage": "814b2cb8fd",
-      "uiConfig": "bb7dd99930",
-      "stickyBar": "e1a63bbab1",
-      "perClassMin": "a7b283aec4",
-      "totalCohort": "49770adadf",
-      "opPoint": "6ae6c7d7c9",
-      "activeFormula": "64d2fb252a",
-      "semantic": "9abf74b447",
-      "semanticValues": "f27e3ca842",
-      "methodsFields": "9013ba3a67",
-      "methodsOut": "4f4f4ba544",
-      "limited": "7129684db6",
-      "shortfall": "430d540d46",
-      "slider": "e203135da3",
-      "sliderMove": "9084bfcfa3",
-      "glossary": "95192c9604",
-      "glossEntry": "e46c7b0b90",
-      "patients": "bd729bac26",
-      "references": "9846cf7885",
-      "safety": "cca9361062",
-      "backTop": "f4af0359f4",
-      "unitSave": "91cf965975",
-      "releaseNotes": "25d2ab99fc",
-      "annotations": "c8eb11bd02",
-      "toc": "cf027b4031",
-      "readability": "3ad401b748",
-      "liveCi": "cc8da192e4",
-      "tocSaveLoad": "1caf415960",
-      "shareLink": "85fe5489d8",
-      "manual": "41e8f507bc",
-      "sharePreview": "079751f2b7",
-      "addToAi": "f5e0994641",
-      "language": "aa5de9c7f4",
-      "finish": "85b359a15c"
+      "power": "f108a610f1",
+      "margin": "229793de73",
+      "help": "dc7c9d5290",
+      "stepper": "6aeb9a494b",
+      "table": "4878e0a4b8",
+      "coverage": "8f615e8a8b",
+      "uiConfig": "650ca2fabc",
+      "stickyBar": "4d6c1eee4d",
+      "perClassMin": "89be7a15fc",
+      "totalCohort": "cf6d6ba8b1",
+      "opPoint": "5d966513e4",
+      "activeFormula": "f16244591c",
+      "semantic": "42f8c108e7",
+      "semanticValues": "f7002ce8bf",
+      "methodsFields": "27c53de10a",
+      "methodsOut": "792ac8540e",
+      "limited": "d25b400973",
+      "shortfall": "63a4b92171",
+      "slider": "54f3457894",
+      "sliderMove": "95a75556bd",
+      "glossary": "82738fc0c2",
+      "glossEntry": "9f19136646",
+      "patients": "86dcc83d22",
+      "references": "73d581d52e",
+      "safety": "451346027c",
+      "backTop": "5ccfdd049a",
+      "unitSave": "72f2b5b909",
+      "releaseNotes": "4b909eacac",
+      "annotations": "64a25f6444",
+      "toc": "265599ba97",
+      "readability": "dfd78d4375",
+      "liveCi": "067de294cd",
+      "tocSaveLoad": "a6aaa1d7ed",
+      "shareLink": "807a7ebecc",
+      "manual": "ff2a270920",
+      "sharePreview": "fe481edebc",
+      "addToAi": "a986ab0ff8",
+      "language": "2156c913d1",
+      "finish": "703435f2a6"
     },
-    "totalSeconds": 286.45
+    "totalSeconds": 285.9
   }
 }

@@ -127,20 +127,20 @@ def engines(r, ids, formula):
 
 # Primary reference of each engine, as printed in the engine table of the supplement.
 # The census leaves the section-02 radios at their defaults, so every reader study on the Obuchowski-Rockette model is sized by the
-# exact power of the planned test (radio Power of the planned reader test = exact; the methods paragraphs in raw/design-texts-index.json say so).
-READER_ENGINE = 'Reader study, exact power of the planned analysis'
+# integrated power of the planned test (radio Power of the planned reader test = exact; the methods paragraphs in raw/design-texts-index.json say so).
+READER_ENGINE = 'Reader study, integrated power of the planned analysis'
 ENGINE_REF = {
     'Wilson half-width': 'Wilson 1927; Newcombe 1998',
     'Exact one-sided binomial design': 'Clopper & Pearson 1934',
     'Imperfect-reference correction': 'Gart & Buck 1966; Staquet 1981; Zou & Donner 2008',
-    'Balanced accuracy, AUROC, MCC, F1 tests': 'Farrington & Manning 1990; Obuchowski 2000',
+    'Balanced accuracy, AUROC, MCC, F1 tests': 'Farrington & Manning 1990; Obuchowski 1998',
     'Balanced accuracy and metric intervals': 'Price & Bonett 2004',
     'AUPRC test and interval': 'Boyd 2013',
-    'Reader study, exact power of the planned analysis': 'Obuchowski & Rockette 1995; Hillis 2007 (the test); Golub & Welsch 1969 (quadrature)',
+    'Reader study, integrated power of the planned analysis': 'Obuchowski & Rockette 1995; Hillis 2007 (the test); Golub & Welsch 1969 (quadrature)',
     'Binned agreement (limits of agreement, TOST)': 'Carkeet 2015; Shieh 2018; Schuirmann 1987',
     'Binned reader study (mean absolute error)': 'Obuchowski & Rockette 1995; folded-normal moments',
     'Mean precision and drift (t)': 't-based methods (SCOPE reference list)',
-    'Correlation (Fisher-z)': 'Fisher 1925; Meng, Rosenthal & Rubin 1992',
+    'Correlation (Fisher-z)': 'Fisher 1921; Meng, Rosenthal & Rubin 1992',
     'Ordinal weighted κ': 'Cohen 1968; Olsson 1979',
     'O/E ratio': 'Riley 2021 eq 5',
     'Calibration slope at the horizon': 'Riley 2022; Hsieh & Lavori 2000',
@@ -254,9 +254,10 @@ def main():
             walk_kind=r.get('kind', 'primary'), recheck=('' if r.get('recheck') is None else ('same' if r.get('recheck') == 'same' else 'differs')),
             leaf_options_continuousMethod=(r.get('enabled') or {}).get('continuousMethod', ''), leaf_options_multTest=(r.get('enabled') or {}).get('multTest', ''),
             signature=r['sig'], **({'read_round': r.get('round', 'final')} if rounds_stats else {})))
-    cols = list(out[0].keys()) if out else []
+    # a column of notes that is empty in every row is left out (status_reasons, invalid_configs, recheck when every result is "ok")
+    cols = [c for c in out[0].keys() if c not in ('status_reasons', 'invalid_configs', 'recheck') or any(o[c] for o in out)] if out else []
     with open(os.path.join(HERE, 'pathway-census.csv'), 'w', newline='', encoding='utf-8') as f:
-        w = csv.DictWriter(f, fieldnames=cols)
+        w = csv.DictWriter(f, fieldnames=cols, extrasaction='ignore')
         w.writeheader()
         w.writerows(out)
 

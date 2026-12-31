@@ -88,7 +88,7 @@ chart_same = sum(1 for r in chart_rows if cus(r) and cus(r)['total_raw'] == r['t
 nonok_p = [r for r in prim if r['status'] != 'ok']
 nonok_all = [r for r in rows if r['status'] != 'ok']
 n_nonok_p, n_nonok_full = len(nonok_p), n_full - full_by[('status', 'ok')]
-nonok_kinds = collections.Counter((r['status'], r['status_reasons'], r['mode'], r['outcome'], r['prognosticEndpoint']) for r in nonok_p)
+nonok_kinds = collections.Counter((r['status'], r.get('status_reasons', ''), r['mode'], r['outcome'], r['prognosticEndpoint']) for r in nonok_p)
 groups_walked = len({(r['mode'], r['outcome'], r['phase']) for r in rows})
 ngroups = sum(1 for g in radios['groups'] if g.get('section') == 'section-01')
 nopts = sum(len(g['options']) for g in radios['groups'] if g.get('section') == 'section-01')
@@ -363,7 +363,7 @@ nread = inp('n_readers', mode='assistive', phase='validation', timing='initial',
 nread_w = {'2': 'two', '3': 'three', '4': 'four', '5': 'five', '6': 'six', '7': 'seven', '8': 'eight'}.get(nread, nread)
 meth = {
     ('autonomous', 'single'): 'One-sided score test per class, sized by exact binomial enumeration (FDA); Wilson half-width with the reference-error correction (CAP)',
-    ('assistive', 'single'): f'Reader study, Obuchowski-Rockette F test with Hillis degrees of freedom, {nread_w} random readers, sized by the exact power of that test; Se and Sp as one two-endpoint claim',
+    ('assistive', 'single'): f'Reader study, Obuchowski-Rockette F test with Hillis degrees of freedom, {nread_w} random readers, sized by the integrated power of that test; Se and Sp as one two-endpoint claim',
     ('hybrid', 'single'): 'The Autonomous design on the AI-only cases and the reader study on the routed cases; each class is recruited to the larger of its two needs, and the total is the sum over the classes',
     ('autonomous', 'multi'): 'The single-label design per label at α/L',
     ('assistive', 'multi'): 'The reader study per label, each label on all cases at α/L',
@@ -514,7 +514,7 @@ else:
     B('|---|---|---|---|---|---|---|---|---|---|')
     kk = collections.defaultdict(list)
     for r in nonok_all:
-        kk[(r['status'], r['status_reasons'], r['mode'], r['outcome'], r['prognosticEndpoint'])].append(r)
+        kk[(r['status'], r.get('status_reasons', ''), r['mode'], r['outcome'], r['prognosticEndpoint'])].append(r)
     for k, rs in sorted(kk.items(), key=lambda x: -len(x[1])):
         B(f'| {k[0]} | `{k[1]}` | {k[2]} | {k[3]} | {k[4]} | {", ".join(sorted({r["phase"] for r in rs}))} | {", ".join(sorted({r["style"] for r in rs}))} | {", ".join(sorted({r["timing"] for r in rs}))} | {sum(1 for r in rs if r["walk_kind"] == "primary")} | {len(rs)} |')
     B('')

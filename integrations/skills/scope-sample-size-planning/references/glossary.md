@@ -37,7 +37,7 @@ minimum-case floor counts them.
 
 **Events per variable (EPV).** Outcome events per candidate predictor of a prediction model; a development heuristic.
 
-**FDA-style.** A non-inferiority hypothesis test with explicit power: the AI is shown to be no worse than a floor by more than a
+**FDA-style.** A hypothesis test against a performance goal, with explicit power: the AI is shown to exceed a fixed minimum set below its anticipated performance by a
 margin.
 
 **Floor (minimum-case floor).** A lower bound on evaluable cases (per class, per side, in total) that applies when the formula allows
@@ -57,7 +57,7 @@ full level.
 **Multiple-testing correction.** How α is shared among several claims (Bonferroni by default; Holm, Benjamini-Hochberg,
 Benjamini-Yekutieli).
 
-**Non-inferiority margin (δ).** The largest performance gap still acceptable.
+**Performance-goal margin (δ).** The largest gap below the anticipated performance that is still acceptable.
 
 **Per-class minimum.** The evaluable cases each class needs for its own claim.
 

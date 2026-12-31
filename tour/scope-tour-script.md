@@ -51,7 +51,7 @@ Stops whose page element is hidden for the current design are skipped automatica
 ## 7. Statistical style  `style`
 *Highlights:* Statistical style panel  ·  *Audio:* 39.16–46.63 s (7.5 s)
 
-**Tooltip:** **FDA-style** asks “Can we prove it is good enough?” (a non-inferiority test). **CAP-style** asks “How precisely can we measure it?” (a confidence-interval estimate).
+**Tooltip:** **FDA-style** asks “Can we prove it is good enough?” (a test against a performance goal). **CAP-style** asks “How precisely can we measure it?” (a confidence-interval estimate).
 
 **Narration:** “FDA style asks, is it good enough? CAP style asks, how precisely can we measure it?”
 
@@ -98,8 +98,8 @@ Stops whose page element is hidden for the current design are skipped automatica
 
 **Narration:** “Power is your study's chance of success. More power means more samples.”
 
-## 14. Non-inferiority margin  `margin`
-*Highlights:* Non-inferiority margin δ field (CI half-width W under CAP style; the floor AUROC₀ or AUPRC₀ for an AUROC or AUPRC endpoint)  ·  *Audio:* 79.01–85.17 s (6.2 s)
+## 14. Performance-goal margin  `margin`
+*Highlights:* Performance-goal margin δ field (CI half-width W under CAP style; the floor AUROC₀ or AUPRC₀ for an AUROC or AUPRC endpoint)  ·  *Audio:* 79.01–85.17 s (6.2 s)
 
 **Tooltip:** How much worse than the benchmark you would still accept (for an AUROC endpoint, the floor AUROC₀ below the anticipated AUROC₁). A tighter (smaller) margin makes a stronger claim and needs more samples.
 

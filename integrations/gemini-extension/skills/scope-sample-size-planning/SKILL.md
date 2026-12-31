@@ -1,6 +1,6 @@
 ---
 name: scope-sample-size-planning
-description: Plans the sample size of pathology AI studies with the SCOPE calculator (S.C.O.P.E., Sample, Cadence, and Offset Parameter Estimator) through its MCP tools, whose names start with scope_. It covers training sets, validation and local verification (FDA-style non-inferiority tests, CAP-style confidence-interval precision, error-free or imperfect reference standard), reader studies of AI assistance, hybrid workflows, prognostic time-to-event models, and performance monitoring. Use it when someone asks how many cases, slides, patients, events or readers a pathology or medical-image AI study needs, what a smaller sample can still show, how a SCOPE number was computed (formulas, glossary, references), or gives a SCOPE share link or JSON plan to open, review or save. It walks through the Study design, the inputs that drive the size, the Results and their intervals, the methods paragraph, the Limited-sample scenario, sharing, release notes and the manual.
+description: Plans the sample size of pathology AI studies with the SCOPE calculator (S.C.O.P.E., Sample, Cadence, and Offset Parameter Estimator) through its MCP tools, whose names start with scope_. It covers training sets, validation and local verification (FDA-style tests against a performance goal, CAP-style confidence-interval precision, error-free or imperfect reference standard), reader studies of AI assistance, hybrid workflows, prognostic time-to-event models, and performance monitoring. Use it when someone asks how many cases, slides, patients, events or readers a pathology or medical-image AI study needs, what a smaller sample can still show, how a SCOPE number was computed (formulas, glossary, references), or gives a SCOPE share link or JSON plan to open, review or save. It walks through the Study design, the inputs that drive the size, the Results and their intervals, the methods paragraph, the Limited-sample scenario, sharing, release notes and the manual.
 license: CC-BY-SA-4.0
 compatibility: Needs the SCOPE MCP server (remote, Streamable HTTP, no sign-in) at https://samplesize.org/scope/mcp, or any copy of it.
 metadata:
@@ -113,7 +113,7 @@ Ask short, plain questions, two or three at a time. You need:
 - **When** (Timing): the first study before deployment, a periodic re-check, or continuous monitoring.
 - **What the AI outputs** (Output type): one of several classes, several co-occurring labels, ordered grades, a continuous measurement
   (over the whole range, or binned into ranges), or a time-to-event risk.
-- **What kind of claim** (Statistical style): a hypothesis test with power (FDA-style non-inferiority) or a precision target for the
+- **What kind of claim** (Statistical style): a hypothesis test against a performance goal, with power (FDA-style), or a precision target for the
   confidence interval (CAP-style), and whether the reference standard is treated as error-free or as making known errors.
 - **How cases are sampled** (Sampling): enriched (rare classes over-sampled) or at natural prevalence.
 - **The primary metric**: sensitivity and specificity, balanced accuracy, MCC, F1, AUROC, AUPRC, and for time-to-event endpoints the
@@ -136,7 +136,7 @@ fields. Sort the inputs it returns into two lists.
 **Ask for the inputs that drive the size.** These describe the study and have no universal default:
 
 - the anticipated (or claimed) performance: sensitivity and specificity, accuracy, AUROC, kappa, correlation, C-index;
-- the margin or the precision target: the non-inferiority margin, the confidence-interval half-width, the tolerance, the minimum
+- the margin or the precision target: the margin below the anticipated performance, the confidence-interval half-width, the tolerance, the minimum
   acceptable value;
 - the prevalence or class mix (the composition table), and the event rate and censoring for time-to-event outcomes;
 - dropout, and clustering (parts per patient and the design effect);

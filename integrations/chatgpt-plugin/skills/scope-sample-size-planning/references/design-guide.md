@@ -16,7 +16,7 @@ the selection to the nearest available option and moves it back when the design 
 | `training-cnn` | Training (CNN; Radiology-derived) | Training a 2D network from scratch on tiles or patches, radiology-style. Steeper data-efficiency curve. |
 | `fine-tuning-imagenet` | Fine-tuning (ImageNet pretrained) | Adapting a general ImageNet backbone. |
 | `fine-tuning-foundation` | Fine-tuning (Pathology Foundation Model) | Adapting a pathology foundation model (for example UNI, Virchow, Phikon). Much smaller requirement. |
-| `validation` | Validation | Proving the device performs as intended, for example for a regulatory submission. The default. |
+| `validation` | Validation | Testing a prespecified performance claim, for example for a regulatory submission. The default. |
 | `verification-samd` | Verification of a SaMD | Confirming a manufacturer's claim in your own laboratory for software that reads images and reports a category. |
 | `verification-ivd` | Verification of an IVD | Confirming a claim for an in vitro diagnostic with a specimen-level result: a positive or negative readout, or a measurement. |
 
@@ -65,7 +65,7 @@ Each chart is calibrated to the in-control average run length (ARL0) target.
 
 | Value | Label | Use it when |
 |:---|:---|:---|
-| `fda` | Testing route ("FDA-style") | A non-inferiority hypothesis test with power (one-sided α 0.025 by default): "can I prove it is good enough?" Usual for a regulatory submission. |
+| `fda` | Testing route ("FDA-style") | A hypothesis test against a performance goal, with power (one-sided α 0.025 by default): "can I prove it is good enough?" Usual for a regulatory submission. |
 | `cap-imperfect` | Estimation route ("CAP-style") with an imperfect reference | A confidence-interval half-width target, with the reference standard's error rates entered and corrected for. The default page. |
 | `cap-gold` | Estimation route ("CAP-style") assuming a gold-standard reference | The same precision target with an error-free reference (panel-adjudicated or objectively confirmed). |
 

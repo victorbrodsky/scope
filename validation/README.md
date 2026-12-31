@@ -51,7 +51,7 @@ Time.
 | December 3 | 93.36, final build, `af45e6a9` | after a second lock (tag `prereg-93.36-r6`): the new studies c2, d2, d3 and L3; studies c, g and k again in full; in studies d and p, the parts that the final build changed; the worked examples |
 | December 6 | 93.37, `bf6aa0d2` | the values that the studies read from SCOPE, and four simulated families of study q again (see below) |
 | December 21 and 22 | 93.40, a build before the release, `739d7ee6` | every value that the studies and comparisons read from SCOPE, and the whole census; the planning-interval study (g) again in full |
-| December 29 and 30 | 93.40 as released, `64afde5d` | one census reading of each of the 1,983 pathways (first control chart and correction), the comparisons with iMRMC, pROC and the manuals, and the ten worked examples |
+| December 31 | 93.40 as released, `3271bf96` | one census reading of each of the 1,983 pathways (first control chart and correction), the comparisons with iMRMC, pROC and the manuals, the readings of 74 other software comparisons, and the ten worked examples |
 
 L1 to L3 are the three parts of the comparisons.
 

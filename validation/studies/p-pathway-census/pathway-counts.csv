@@ -159,7 +159,7 @@ by design,n/a,training (from scratch),n/a,ordinal,,4,4
 by design,n/a,training (from scratch),n/a,prognostic-time-to-event,,8,8
 by design,n/a,training (from scratch),n/a,single,,4,4
 by primary engine,,,,,Balanced accuracy and metric intervals,432,2592
-by primary engine,,,,,"Reader study, exact power of the planned analysis",414,828
+by primary engine,,,,,"Reader study, integrated power of the planned analysis",414,828
 by primary engine,,,,,"Balanced accuracy, AUROC, MCC, F1 tests",288,1440
 by primary engine,,,,,AUPRC test and interval,144,720
 by primary engine,,,,,Exact one-sided binomial design,114,474
@@ -174,7 +174,7 @@ by primary engine,,,,,O/E ratio,48,360
 by primary engine,,,,,Binned reader study (mean absolute error),36,72
 by primary engine,,,,,"Binned agreement (limits of agreement, TOST)",24,150
 by primary engine,,,,,Management-decision reader study,16,40
-by engine (any role),,,,,"Reader study, exact power of the planned analysis",900,1800
+by engine (any role),,,,,"Reader study, integrated power of the planned analysis",900,1800
 by engine (any role),,,,,Multiplicity (each claim's own power),798,6648
 by engine (any role),,,,,Monitoring charts,673,6148
 by engine (any role),,,,,Periodic check and cadence,585,1251

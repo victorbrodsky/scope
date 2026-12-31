@@ -53,9 +53,9 @@ O/E ratio,hybrid,Prognostic + Hybrid mode (natural study sampli,160
 O/E ratio,hybrid,Prognostic + Hybrid mode# management-decision ,20
 Ordinal weighted κ,autonomous,V_# V_# at the latent-normal (threshold) plann,108
 Ordinal weighted κ,hybrid,Hybrid ordinal: two-arm workflow (natural samp,72
-"Reader study, exact power of the planned analysis",assistive,Multi-label reader study (Obuchowski-Rockette ,360
-"Reader study, exact power of the planned analysis",assistive,Neval = min{ N : Pint(N) ≥ # − β } (searched f,396
-"Reader study, exact power of the planned analysis",assistive,Weighted-κ reader-averaged MRMC (Obuchowski-Ro,72
+"Reader study, integrated power of the planned analysis",assistive,Multi-label reader study (Obuchowski-Rockette ,360
+"Reader study, integrated power of the planned analysis",assistive,Neval = min{ N : Pint(N) ≥ # − β } (searched f,396
+"Reader study, integrated power of the planned analysis",assistive,Weighted-κ reader-averaged MRMC (Obuchowski-Ro,72
 Uno C and risk-reclassification endpoints,assistive,V = SDΔp#ev² / q + SDΔp#nev² / m (per patient;,160
 Uno C and risk-reclassification endpoints,assistive,V# = rev / q + rnev / m (per patient; q = πT(#,160
 Uno C and risk-reclassification endpoints,assistive,Var(Δ̂C) = Vu + Va − #ρC√(VuVa)# V = C(# − C) ,160

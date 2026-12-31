@@ -30,7 +30,7 @@
       "machineTranslated": true,
       "reviewed": false,
       "scopeVersion": "93.400",
-      "sha256": "89c07fdffd20c99a0b93b1a2e87ab6cc7cb65936ddae22d1aa23c29b5532dac2"
+      "sha256": "fa6ad2b9c6b7d27ff729b25c112ca20267b3ffe691471caca93bbd9480610247"
     },
     {
       "code": "de",
@@ -60,7 +60,7 @@
       "machineTranslated": true,
       "reviewed": false,
       "scopeVersion": "93.400",
-      "sha256": "95bfd8312d4c39553456ee06effccbd3ffe88b4bcbbd8fc87be3b4c2aaa6cec7"
+      "sha256": "8a9208924233d9e09dde89616d570645836c6f03307987256f31c5a113fdeccf"
     },
     {
       "code": "es",
@@ -90,7 +90,7 @@
       "machineTranslated": true,
       "reviewed": false,
       "scopeVersion": "93.400",
-      "sha256": "7e5a117f58cd46d6f7d59ccdc5657c37cd2eb9d70bcf168b6d46f3760073197f"
+      "sha256": "b9c92ac39f3ee78a36bc9b7cdc5e3642ab55cbfd5f649d9b491098ac2de45d06"
     },
     {
       "code": "fr",
@@ -120,7 +120,7 @@
       "machineTranslated": true,
       "reviewed": false,
       "scopeVersion": "93.400",
-      "sha256": "34147e26796d0cebb608d30eb5aa6a5b1e1f02887fcbe184b1d02a5ce3575410"
+      "sha256": "4dfe2ca1893a27a0c2440e538eab3e7a79a66fc13b3f20979f992eb02ce4c3ea"
     },
     {
       "code": "ko",
@@ -150,7 +150,7 @@
       "machineTranslated": true,
       "reviewed": false,
       "scopeVersion": "93.400",
-      "sha256": "c88130f7beb5f86977493d4b6f80420fc922da12280bd5a6a2fd2f7c440c540a"
+      "sha256": "611a1985538ec4044d416a3d036d8ecd676bde4000e91bca5055d4ba77cbc743"
     },
     {
       "code": "hi",
@@ -180,7 +180,7 @@
       "machineTranslated": true,
       "reviewed": false,
       "scopeVersion": "93.400",
-      "sha256": "ccb00ae68c25e39d103808ae0be3bf0511a721f9fc6b0271651552afe13b40a6"
+      "sha256": "d2e5f52a16b6088d81bab293b6e49aa24539ec18fa4e3ac326c4a94979995381"
     },
     {
       "code": "it",
@@ -210,7 +210,7 @@
       "machineTranslated": true,
       "reviewed": false,
       "scopeVersion": "93.400",
-      "sha256": "c11bdb1eb952910a6eebb297e38a05658fb314f5b918e6d2f85bb6e4c79bdee3"
+      "sha256": "7f6e0e3b1855b1a8f31e8fe82c4cb463373893d9650bbc260121e6e39fd8ad16"
     },
     {
       "code": "he",
@@ -240,7 +240,7 @@
       "machineTranslated": true,
       "reviewed": false,
       "scopeVersion": "93.400",
-      "sha256": "333b25c8a9534b8565604a5bf9db17ede52985e46e58db1f10287ad605a50246"
+      "sha256": "acb0c1e3643cad62710048b3091d2d7f56d3d0ce2509324efee6a5f074636534"
     },
     {
       "code": "ja",
@@ -270,7 +270,7 @@
       "machineTranslated": true,
       "reviewed": false,
       "scopeVersion": "93.400",
-      "sha256": "00993127312016975545da6a54708a818abf018f38162998f5bf34dbb28bc025"
+      "sha256": "f2bac688090df2b613d0fc6cb3ae57bcc2b975cafce873d6d3b9578cd1be6954"
     },
     {
       "code": "pt",
@@ -300,7 +300,7 @@
       "machineTranslated": true,
       "reviewed": false,
       "scopeVersion": "93.400",
-      "sha256": "306c07563132d806973cd55c7c01bdf7e62eba3900a6b03e4a4f0d53e221e039"
+      "sha256": "ec32ef62c175badae33f1517458a8cab5da855e9964983a649ec219e771a2b4c"
     },
     {
       "code": "ru",
@@ -330,7 +330,7 @@
       "machineTranslated": true,
       "reviewed": false,
       "scopeVersion": "93.400",
-      "sha256": "d5d47e115889995376a21ce57028f99a535563da38c0cf29b52dcba64b0401d9"
+      "sha256": "f53314b4d37fac699b4b684a8bff26a20be2c06da56ce3e6b81700a73823fed4"
     },
     {
       "code": "uk",
@@ -360,7 +360,7 @@
       "machineTranslated": true,
       "reviewed": false,
       "scopeVersion": "93.400",
-      "sha256": "0820afcf899476de520d41ef4324ab4f32049bb9c9357d5b30d3ed0073c8746b"
+      "sha256": "a8002b6e6667afffd2c5433a7990d04272da365cff8d40c2b89ab915e32ca8ff"
     },
     {
       "code": "zh",
@@ -390,7 +390,7 @@
       "machineTranslated": true,
       "reviewed": false,
       "scopeVersion": "93.400",
-      "sha256": "d88b068442b6bbd74d0a0cf1bf38f058a0b7bfd3a4bd1cdf5318bf99206e3a43"
+      "sha256": "6032b1b5fc2aa08bd2bd5caaabab013eb38eba1e421f3d64f024802e40ef1d75"
     },
     {
       "code": "yue",
@@ -420,7 +420,7 @@
       "machineTranslated": true,
       "reviewed": false,
       "scopeVersion": "93.400",
-      "sha256": "7774b73a25264f163dfb965cbb3a1b00b7e80c3291da3589b70599e17d775e9f"
+      "sha256": "38db0ac8ead7d71459da6ebe476285eddb0fdccc48ed969ee9da67d3606a0ad3"
     }
   ]
 }

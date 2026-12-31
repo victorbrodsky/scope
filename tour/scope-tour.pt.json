@@ -78,7 +78,7 @@
     },
     "style": {
       "title": "Estilo estatístico",
-      "text": "O **estilo FDA** pergunta “Podemos provar que é bom o suficiente?” (um teste de não inferioridade). O **estilo CAP** pergunta “Com que precisão podemos medi-lo?” (uma estimativa por intervalo de confiança).",
+      "text": "O **estilo FDA** pergunta “Podemos provar que é bom o suficiente?” (um teste em relação a uma meta de desempenho). O **estilo CAP** pergunta “Com que precisão podemos medi-lo?” (uma estimativa por intervalo de confiança).",
       "narration": "O estilo FDA pergunta: é bom o suficiente? O estilo CAP pergunta: com que precisão podemos medi-lo?"
     },
     "outcome": {
@@ -116,7 +116,7 @@
       "narration": "O poder é a chance de sucesso do seu estudo. Mais poder exige mais amostras."
     },
     "margin": {
-      "title": "Margem de não inferioridade",
+      "title": "Margem da meta de desempenho",
       "text": "Quanto pior que a referência comparativa ainda seria aceitável (para um desfecho de AUROC, o piso AUROC₀ abaixo do AUROC₁ previsto). Uma margem mais estreita (menor) sustenta uma alegação mais forte e exige mais amostras.",
       "narration": "A margem é quanto pior do que a referência você aceitaria. Margens mais estreitas exigem mais amostras."
     },

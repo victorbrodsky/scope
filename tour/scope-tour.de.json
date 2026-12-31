@@ -78,7 +78,7 @@
     },
     "style": {
       "title": "Statistischer Stil",
-      "text": "Der **FDA-Stil** fragt: „Können wir belegen, dass es gut genug ist?“ (ein Nichtunterlegenheitstest). Der **CAP-Stil** fragt: „Wie präzise können wir es messen?“ (eine Schätzung per Konfidenzintervall).",
+      "text": "Der **FDA-Stil** fragt: „Können wir belegen, dass es gut genug ist?“ (ein Test gegen ein Leistungsziel). Der **CAP-Stil** fragt: „Wie präzise können wir es messen?“ (eine Schätzung per Konfidenzintervall).",
       "narration": "Der FDA-Stil fragt: Ist es gut genug? Der CAP-Stil fragt: Wie präzise können wir es messen?"
     },
     "outcome": {
@@ -116,7 +116,7 @@
       "narration": "Power ist die Erfolgschance Ihrer Studie. Mehr Power bedeutet mehr Fälle."
     },
     "margin": {
-      "title": "Nichtunterlegenheitsgrenze",
+      "title": "Grenze zum Leistungsziel",
       "text": "Wie viel schlechter als der Vergleichsmaßstab Sie noch akzeptieren würden (bei einem AUROC-Endpunkt die Untergrenze AUROC₀ unterhalb des erwarteten AUROC₁). Eine engere (kleinere) Grenze ermöglicht eine stärkere Aussage und erfordert mehr Fälle.",
       "narration": "Die Grenze sagt, wie viel schlechter als der Vergleichsmaßstab Sie akzeptieren würden. Engere Grenzen erfordern mehr Fälle."
     },

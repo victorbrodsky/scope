@@ -32,11 +32,11 @@ export const SERVER_INSTRUCTIONS = [
 ].join('\n');
 
 const GROUP_NOTES = {
-  phase: 'The stage of the study being planned: Training or Fine-tuning (how many cases to build or adapt a model, read from a learning curve), Validation (the study that shows the AI performs as intended, for example for a regulatory submission), or Verification (a laboratory confirms a manufacturer\u0027s claim for a SaMD or an IVD).',
+  phase: 'The stage of the study being planned: Training or Fine-tuning (how many cases to build or adapt a model, read from a learning curve), Validation (the study that tests a prespecified performance claim, for example for a regulatory submission), or Verification (a laboratory confirms a manufacturer\u0027s claim for a SaMD or an IVD).',
   mode: 'Who acts on the AI output: Autonomous (the output is acted on without expert confirmation, for at least some cases), Assistive (experts review all AI output; planned as a reader study), or Hybrid (the AI decides some cases and routes the others to readers).',
   timing: 'Initial deployment (establish performance before clinical use, or again after a substantive change), Periodic monitoring (scheduled batch re-testing of a deployed AI), or Continuous monitoring (a sequential check on every incoming case; needs real-time ground truth).',
   continuousMethod: 'Shown only with Continuous timing: the sequential method (CUSUM by default, SPRT, EWMA, or an e-process).',
-  style: 'FDA-style plans a non-inferiority hypothesis test with power. CAP-style plans a confidence-interval half-width with CAP/CLSI minimum-case floors, either correcting for the stated error rates of the reference standard (imperfect reference, the page\u0027s default) or treating the reference as error-free (gold standard).',
+  style: 'FDA-style plans a hypothesis test against a performance goal, with power. CAP-style plans a confidence-interval half-width with CAP/CLSI minimum-case floors, either correcting for the stated error rates of the reference standard (imperfect reference, the page\u0027s default) or treating the reference as error-free (gold standard).',
   outcome: 'What the AI outputs: one of N mutually exclusive diagnoses (single-label), co-occurring findings (multi-label), a graded scale (ordinal), a continuous measurement binned into ranges or over its whole range, or a prognostic time-to-event prediction.',
   sampling: 'Enriched: rare classes oversampled to balanced counts (estimates reweighted afterwards). Natural: cases at the local clinical case mix.',
   perfMetric: 'The primary endpoint metric. The options offered depend on the output type; a disabled option says why (for example, time-to-event metrics need a prognostic output).',

@@ -82,7 +82,7 @@ for md in ['autonomous', 'assistive', 'hybrid']:
 
 # F. non-ok
 P('\n=== F. Status other than ok')
-c = collections.Counter((r['status'], r['status_reasons'][:80], r['mode'], r['outcome'], r['phase_group'], r['prognosticEndpoint']) for r in rows if r['status'] != 'ok')
+c = collections.Counter((r['status'], r.get('status_reasons', '')[:80], r['mode'], r['outcome'], r['phase_group'], r['prognosticEndpoint']) for r in rows if r['status'] != 'ok')
 for k in sorted(c, key=lambda x: -c[x]):
     P('   ', k, c[k])
 

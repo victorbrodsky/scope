@@ -77,7 +77,7 @@
     },
     "style": {
       "title": "통계 방식",
-      "text": "**FDA 방식**은 “충분히 좋다는 것을 증명할 수 있는가?”를 묻습니다(비열등성 검정). **CAP 방식**은 “얼마나 정밀하게 측정할 수 있는가?”를 묻습니다(신뢰구간 추정).",
+      "text": "**FDA 방식**은 “충분히 좋다는 것을 증명할 수 있는가?”를 묻습니다(성능 목표에 대한 검정). **CAP 방식**은 “얼마나 정밀하게 측정할 수 있는가?”를 묻습니다(신뢰구간 추정).",
       "narration": "FDA 방식은 묻습니다. 충분히 좋은가? 캡 방식은 묻습니다. 얼마나 정밀하게 측정할 수 있는가?"
     },
     "outcome": {
@@ -115,9 +115,9 @@
       "narration": "검정력은 연구가 성공할 확률입니다. 검정력이 높을수록 표본이 더 필요합니다."
     },
     "margin": {
-      "title": "비열등성 한계",
+      "title": "성능 목표 한계",
       "text": "기준보다 어느 정도까지 나빠도 받아들일지를 정합니다(AUROC 평가변수라면 예상 AUROC₁보다 낮은 최소 허용 AUROC₀). 한계가 엄격할수록(작을수록) 더 강한 주장이 되고 더 많은 표본이 필요합니다.",
-      "narration": "비열등성 한계는 기준보다 어느 정도까지 나빠도 받아들일지입니다. 한계가 엄격할수록 표본이 더 필요합니다."
+      "narration": "한계는 기준보다 어느 정도까지 나빠도 받아들일지입니다. 한계가 엄격할수록 표본이 더 필요합니다."
     },
     "help": {
       "title": "필요할 때 보는 정의",
@@ -324,11 +324,11 @@
   "audio": {
     "sources": [
       {
-        "src": "ko/scope-tour.m4a?v=a68c395d43",
+        "src": "ko/scope-tour.m4a?v=69eae3d1b6",
         "type": "audio/mp4; codecs=\"mp4a.40.2\""
       },
       {
-        "src": "ko/scope-tour.mp3?v=4762a64e7f",
+        "src": "ko/scope-tour.mp3?v=163698cb1a",
         "type": "audio/mpeg"
       }
     ],
@@ -388,155 +388,155 @@
       ],
       "margin": [
         88.003,
-        96.161
+        95.664
       ],
       "help": [
-        96.681,
-        100.602
+        96.184,
+        100.105
       ],
       "stepper": [
-        101.122,
-        108.895
+        100.625,
+        108.398
       ],
       "table": [
-        109.415,
-        114.242
+        108.918,
+        113.744
       ],
       "coverage": [
-        114.762,
-        121.13
+        114.264,
+        120.633
       ],
       "uiConfig": [
-        121.65,
-        129.584
+        121.153,
+        129.086
       ],
       "stickyBar": [
-        130.104,
-        133.966
+        129.606,
+        133.468
       ],
       "perClassMin": [
-        134.486,
-        141.097
+        133.988,
+        140.599
       ],
       "totalCohort": [
-        141.617,
-        149.355
+        141.119,
+        148.857
       ],
       "opPoint": [
-        149.875,
-        154.754
+        149.377,
+        154.257
       ],
       "activeFormula": [
-        155.274,
-        159.26
+        154.777,
+        158.762
       ],
       "semantic": [
-        159.78,
-        162.584
+        159.282,
+        162.087
       ],
       "semanticValues": [
-        163.104,
-        165.783
+        162.607,
+        165.286
       ],
       "methodsFields": [
-        166.303,
-        170.123
+        165.806,
+        169.626
       ],
       "methodsOut": [
-        170.643,
-        174.122
+        170.146,
+        173.624
       ],
       "limited": [
-        174.642,
-        179.598
+        174.144,
+        179.101
       ],
       "shortfall": [
-        180.118,
-        187.943
+        179.621,
+        187.445
       ],
       "slider": [
-        188.463,
-        192.732
+        187.965,
+        192.235
       ],
       "sliderMove": [
-        193.252,
-        199.622
+        192.755,
+        199.124
       ],
       "glossary": [
-        200.142,
-        203.74
+        199.644,
+        203.243
       ],
       "glossEntry": [
-        204.26,
-        211.835
+        203.763,
+        211.337
       ],
       "patients": [
-        212.355,
-        216.628
+        211.857,
+        216.131
       ],
       "references": [
-        217.148,
-        222.871
+        216.651,
+        222.374
       ],
       "safety": [
-        223.391,
-        230.394
+        222.894,
+        229.896
       ],
       "backTop": [
-        230.914,
-        238.126
+        230.416,
+        237.629
       ],
       "unitSave": [
-        238.646,
-        246.562
+        238.149,
+        246.065
       ],
       "releaseNotes": [
-        247.082,
-        252.112
+        246.585,
+        251.615
       ],
       "annotations": [
-        252.632,
-        257.265
+        252.135,
+        256.768
       ],
       "toc": [
-        257.785,
-        260.114
+        257.288,
+        259.616
       ],
       "readability": [
-        260.634,
-        268.577
+        260.136,
+        268.079
       ],
       "liveCi": [
-        269.097,
-        272.753
+        268.599,
+        272.256
       ],
       "tocSaveLoad": [
-        273.273,
-        277.28
+        272.776,
+        276.783
       ],
       "shareLink": [
-        277.8,
-        283.243
+        277.303,
+        282.746
       ],
       "manual": [
-        283.763,
-        289.336
+        283.266,
+        288.838
       ],
       "sharePreview": [
-        289.856,
-        294.115
+        289.358,
+        293.617
       ],
       "addToAi": [
-        294.635,
-        302.869
+        294.137,
+        302.372
       ],
       "language": [
-        303.389,
-        306.233
+        302.892,
+        305.736
       ],
       "finish": [
-        306.753,
-        313.552
+        306.256,
+        313.055
       ]
     },
     "clipDir": "ko/audio-segments/small",
@@ -607,46 +607,46 @@
       "perfMetric": "48fdd8062e",
       "multTest": "b79f6b0f15",
       "inputs": "7323fb9dbf",
-      "power": "dcce679cf9",
-      "margin": "fe4e1a34a1",
-      "help": "0160b22265",
-      "stepper": "bfc5036098",
-      "table": "217bef7bcc",
-      "coverage": "34b2b34f93",
-      "uiConfig": "8886339fe7",
-      "stickyBar": "7c3dfca25c",
-      "perClassMin": "5c2f59ecce",
-      "totalCohort": "e91a35fb0f",
-      "opPoint": "7011435b5f",
-      "activeFormula": "e9e55bdf50",
-      "semantic": "3d77d48e37",
-      "semanticValues": "b9451c1e14",
-      "methodsFields": "7cf56fd4ea",
-      "methodsOut": "4f0f4d4555",
-      "limited": "0f0412d7d9",
-      "shortfall": "47c8045810",
-      "slider": "74159f5f50",
-      "sliderMove": "104d33b021",
-      "glossary": "8b8d266f3c",
-      "glossEntry": "ba9e9889c4",
-      "patients": "1af05d4ff3",
-      "references": "de7115e8ba",
-      "safety": "6a67e77889",
-      "backTop": "a390a89d83",
-      "unitSave": "4f202abdda",
-      "releaseNotes": "fb2cb024df",
-      "annotations": "aede33fe2a",
-      "toc": "5bb82865c3",
-      "readability": "9d6f2f8f91",
-      "liveCi": "6ca1a73bee",
-      "tocSaveLoad": "60d8e33b0b",
-      "shareLink": "20ae706537",
-      "manual": "4f5efbc60a",
-      "sharePreview": "661ed6abfd",
-      "addToAi": "2e3c3c2ff3",
-      "language": "93a02acb43",
-      "finish": "2ddae82b72"
+      "power": "b935d66840",
+      "margin": "b828ad3157",
+      "help": "df473e8745",
+      "stepper": "a6aee56c14",
+      "table": "e6fe1ab487",
+      "coverage": "4c72a71c7e",
+      "uiConfig": "bfca611735",
+      "stickyBar": "76f99df431",
+      "perClassMin": "96cef5a911",
+      "totalCohort": "42d24f4476",
+      "opPoint": "33614baac4",
+      "activeFormula": "71515f436f",
+      "semantic": "60d239b758",
+      "semanticValues": "d0e24b3c64",
+      "methodsFields": "5e36573391",
+      "methodsOut": "658dbd5b08",
+      "limited": "b905661734",
+      "shortfall": "5b5de56774",
+      "slider": "c71e357560",
+      "sliderMove": "0cf6be56ac",
+      "glossary": "1963df6e7c",
+      "glossEntry": "850e857ad5",
+      "patients": "6dd0934782",
+      "references": "97ceef4669",
+      "safety": "7e69a22c4b",
+      "backTop": "200e4fd780",
+      "unitSave": "d734168b31",
+      "releaseNotes": "61e0655d55",
+      "annotations": "66e49ebac9",
+      "toc": "404b024b21",
+      "readability": "3e6650bef9",
+      "liveCi": "a74f5032e5",
+      "tocSaveLoad": "ff73943608",
+      "shareLink": "3effd397bd",
+      "manual": "658adea5c5",
+      "sharePreview": "29fe75b38b",
+      "addToAi": "f965a24b8d",
+      "language": "168d0e2ee1",
+      "finish": "be1d4239cc"
     },
-    "totalSeconds": 313.95
+    "totalSeconds": 313.45
   }
 }

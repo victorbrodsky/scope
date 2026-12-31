@@ -79,7 +79,7 @@
     },
     "style": {
       "title": "Stile statistico",
-      "text": "Lo **stile FDA** chiede \"Possiamo dimostrare che è abbastanza valida?\" (un test di non inferiorità). Lo **stile CAP** chiede \"Con quale precisione possiamo misurarla?\" (una stima con intervallo di confidenza).",
+      "text": "Lo **stile FDA** chiede \"Possiamo dimostrare che è abbastanza valida?\" (un test rispetto a un obiettivo di prestazione). Lo **stile CAP** chiede \"Con quale precisione possiamo misurarla?\" (una stima con intervallo di confidenza).",
       "narration": "Lo stile FDA chiede: è abbastanza valida? Lo stile CAP chiede: con quale precisione possiamo misurarla?"
     },
     "outcome": {
@@ -117,7 +117,7 @@
       "narration": "La potenza è la probabilità di successo dello studio. Più potenza richiede più campioni."
     },
     "margin": {
-      "title": "Margine di non inferiorità",
+      "title": "Margine dell'obiettivo di prestazione",
       "text": "Quanto peggio del riferimento di confronto sarebbe ancora accettabile (per un endpoint AUROC, la soglia AUROC₀ sotto l'AUROC₁ attesa). Un margine più stretto (più piccolo) consente una dichiarazione più forte e richiede più casi.",
       "narration": "Il margine indica quanto peggio del riferimento sarebbe accettabile. Un margine più stretto richiede più campioni."
     },

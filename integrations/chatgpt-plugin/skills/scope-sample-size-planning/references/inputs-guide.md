@@ -12,7 +12,7 @@ Rule of thumb: **ask** for what describes the person's study; **keep** SCOPE's d
 | Ask for | Id (symbol) | Notes |
 |:---|:---|:---|
 | Anticipated or claimed sensitivity and specificity | `Se`, `Sp` | Per class. For a verification, the manufacturer's claimed values. Defaults 0.95 are planning values, not facts. |
-| Non-inferiority margin (FDA-style) | `delta` (δ) | The largest gap still acceptable. Default 0.05 for a validation, 0.07 for a verification; no guideline sets it, so it needs a clinical reason. Smaller margins need more cases. |
+| Performance-goal margin (FDA-style) | `delta` (δ) | The largest gap still acceptable. Default 0.05 for a validation, 0.07 for a verification; no guideline sets it, so it needs a clinical reason. Smaller margins need more cases. |
 | Confidence-interval half-width (CAP-style) | `W` | Half the width of the reported interval. Default 0.05. |
 | Other metric targets | per metric | AUROC as a pair (anticipated, floor); weighted κ; correlation; C-index or time-dependent AUC; training target accuracy `Atarget`. |
 

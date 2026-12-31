@@ -34,7 +34,7 @@ Nothing here edits the calculator. The scripts only load the two builds (`index.
 | `refresh_rows.sh`, `make_refresh_targets.py` | re-read the pathways that match given radio values on both builds and rebuild every table and the summary (the re-read rows replace the rows with the same signature) |
 | `refresh_round.py` | brings the census to the frozen build of a later registration round (`preregister_studies.py`) under a dated deviation of `protocol.md`: walks again the pathways that the deviation's selectors name, compares the others with that build on the readable-build and fresh-page samples (a mode x output x phase group in which one differs is walked again in full), runs every other check again on that build and rebuilds the tables and the summary (`raw/walk-minified-<round>.jsonl`, `raw/<round>-refresh.json`; the rows record the round in the column `read_round`) |
 
-**The released build.** The census read a build of release 93.40 that preceded the release (commit 4b859f3e). `release-build-check/` repeats its 1,983 pathways (each at the first option of the chart and correction groups) on the released build (commit 74de6483, SHA-256 of `index.html` 912bbdc0..., walked on 2026-12-30 UTC; the walk of 2026-12-28 on the build before it, 76fa5d46..., gave the same): `compare.py` finds the same total, card and status for 1,983 of 1,983 (`release-build-check.csv`).
+**The released build.** The census read a build of release 93.40 that preceded the release (commit 4b859f3e). `release-build-check/` repeats its 1,983 pathways (each at the first option of the chart and correction groups) on the released build (commit 9f598895, SHA-256 of `index.html` dff4edb9..., walked on 2026-12-31 UTC; the walks of 2026-12-28 and 2026-12-30 on the two builds before it, 76fa5d46... and 912bbdc0..., gave the same): `compare.py` finds the same total, card and status for 1,983 of 1,983 (`release-build-check.csv`).
 
 ## How to re-run
 
@@ -117,7 +117,7 @@ python3 $D/refresh_round.py run --round r6                           # starts an
 | continuous (whole range), every mode | Correlation (Fisher-z) |
 | Autonomous, prognostic, validation | Calibration slope at the horizon, O/E ratio, C-statistic precision; FDA-style adds the Paired tdAUC test |
 | Autonomous, prognostic, verification | O/E ratio and the verification events floor |
-| Assistive, single-label, multi-label or ordinal | Reader study, exact power of the planned analysis (Obuchowski-Rockette test with Hillis degrees of freedom, random readers) |
+| Assistive, single-label, multi-label or ordinal | Reader study, integrated power of the planned analysis (Obuchowski-Rockette test with Hillis degrees of freedom, random readers) |
 | Assistive, continuous binned | Binned reader study (mean absolute error) |
 | Assistive, prognostic | Uno C and risk-reclassification endpoints; the management-decision endpoint is a McNemar design (Management-decision reader study) |
 | Hybrid | the Autonomous rows for the AI-only arm, then the Assistive row for the reader arm (with the management-decision endpoint, one pooled McNemar claim on the routed patients) |
